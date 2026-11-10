@@ -1,0 +1,14 @@
+{
+  "name": "naksha",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "test": "npm run test -w @naksha/engine && npm run test -w web",
+    "typecheck": "npm run typecheck -w @naksha/engine && npm run typecheck -w web"
+  }
+}

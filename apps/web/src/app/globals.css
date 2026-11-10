@@ -1,0 +1,402 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ------------------------------------------------------------------
+   Naksha 2026: soft glass, deep space, one geometric sans.
+------------------------------------------------------------------- */
+
+/* Light */
+:root {
+  color-scheme: light;
+  --bg: #f2f2f6;
+  --bg-elev: #ffffff;
+  --card: #ffffff;
+  --card-2: #f4f4f8;
+  --card-3: #ebebf1;
+  --glass: rgb(255 255 255 / 0.72);
+  --glass-strong: rgb(255 255 255 / 0.86);
+  --glass-border: rgb(16 17 30 / 0.06);
+  --glass-highlight: rgb(255 255 255 / 0.9);
+  /* Neutral tint that reads on any surface, including glass */
+  --fill: rgb(16 17 30 / 0.05);
+  --fill-2: rgb(16 17 30 / 0.09);
+  --hover: rgb(16 17 30 / 0.04);
+  --press: rgb(16 17 30 / 0.07);
+
+  --text: #0d0e16;
+  --text-2: rgb(48 49 66 / 0.72);
+  --text-3: rgb(48 49 66 / 0.48);
+  --line: rgb(16 17 30 / 0.07);
+  --line-2: rgb(16 17 30 / 0.12);
+
+  --primary: #0d0e16;
+  --on-primary: #ffffff;
+  --focus: #5b8cff;
+
+  --violet: #7b6bff;
+  --blue: #3f7bff;
+  --sky: #1fb3f5;
+  --teal: #12b8a0;
+  --mint: #2fbf77;
+  --sun: #f5a716;
+  --coral: #ff7146;
+  --rose: #f2467a;
+  --now: #ff6a3d;
+
+  --orbit-line: rgb(16 17 30 / 0.12);
+  --chart-bg: #ffffff;
+  --chart-line: rgb(16 17 30 / 0.14);
+  --moon-dark-1: #8f92aa;
+  --moon-dark-2: #5f6280;
+  --moon-rim: rgb(16 17 30 / 0.12);
+
+  --shadow-sm: 0 1px 2px rgb(16 17 30 / 0.04), 0 2px 8px rgb(16 17 30 / 0.04);
+  --shadow-md: 0 1px 2px rgb(16 17 30 / 0.04), 0 12px 32px -12px rgb(16 17 30 / 0.16);
+  --shadow-lg: 0 2px 6px rgb(16 17 30 / 0.05), 0 28px 60px -20px rgb(16 17 30 / 0.28);
+  --aurora-opacity: 0.55;
+}
+
+/* Dark */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #06070c;
+  --bg-elev: #0e0f17;
+  --card: #12131c;
+  --card-2: #191a25;
+  --card-3: #20212e;
+  --glass: rgb(22 23 34 / 0.62);
+  --glass-strong: rgb(15 16 24 / 0.86);
+  --glass-border: rgb(255 255 255 / 0.08);
+  --glass-highlight: rgb(255 255 255 / 0.14);
+  --fill: rgb(255 255 255 / 0.06);
+  --fill-2: rgb(255 255 255 / 0.11);
+  --hover: rgb(255 255 255 / 0.05);
+  --press: rgb(255 255 255 / 0.08);
+
+  --text: #f4f4f8;
+  --text-2: rgb(232 232 245 / 0.64);
+  --text-3: rgb(232 232 245 / 0.4);
+  --line: rgb(255 255 255 / 0.07);
+  --line-2: rgb(255 255 255 / 0.12);
+
+  --primary: #ffffff;
+  --on-primary: #08090f;
+  --focus: #8fb2ff;
+
+  --violet: #9b8cff;
+  --blue: #6b97ff;
+  --sky: #5cc8ff;
+  --teal: #3ad9bf;
+  --mint: #5be49b;
+  --sun: #ffc94a;
+  --coral: #ff8a5b;
+  --rose: #ff6b98;
+  --now: #ff8a5b;
+
+  --orbit-line: rgb(255 255 255 / 0.12);
+  --chart-bg: #0d0e16;
+  --chart-line: rgb(255 255 255 / 0.13);
+  --moon-dark-1: #2a2b3a;
+  --moon-dark-2: #15161f;
+  --moon-rim: rgb(255 255 255 / 0.08);
+
+  --shadow-sm: 0 1px 0 rgb(255 255 255 / 0.03) inset;
+  --shadow-md: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 20px 40px -20px rgb(0 0 0 / 0.7);
+  --shadow-lg: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 30px 70px -25px rgb(0 0 0 / 0.85);
+  --aurora-opacity: 0.9;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-elev: var(--bg-elev);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-card-3: var(--card-3);
+  --color-glass: var(--glass);
+  --color-fill: var(--fill);
+  --color-fill-2: var(--fill-2);
+  --color-glass-strong: var(--glass-strong);
+  --color-glass-border: var(--glass-border);
+  --color-hover: var(--hover);
+  --color-press: var(--press);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-ink-3: var(--text-3);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-focus: var(--focus);
+  --color-violet: var(--violet);
+  --color-blue: var(--blue);
+  --color-sky: var(--sky);
+  --color-teal: var(--teal);
+  --color-mint: var(--mint);
+  --color-sun: var(--sun);
+  --color-coral: var(--coral);
+  --color-rose: var(--rose);
+  --color-now: var(--now);
+
+  --font-sans: var(--font-figtree), var(--font-poppins), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --text-display: 2.75rem;
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  --text-title-1: 2rem;
+  --text-title-1--line-height: 1.08;
+  --text-title-1--letter-spacing: -0.03em;
+  --text-title-2: 1.5rem;
+  --text-title-2--line-height: 1.15;
+  --text-title-2--letter-spacing: -0.022em;
+  --text-title-3: 1.125rem;
+  --text-title-3--line-height: 1.3;
+  --text-title-3--letter-spacing: -0.012em;
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.55;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5;
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.45;
+  --text-caption: 0.78125rem;
+  --text-caption--line-height: 1.35;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1.2;
+
+  --radius-xl: 32px;
+  --radius-lg: 26px;
+  --radius-md: 20px;
+  --radius-sm: 14px;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+  scroll-padding-block-start: 5rem;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-feature-settings: "ss01" 1;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  font-weight: 600;
+}
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--violet) 35%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+button,
+a,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Glass surface: translucent fill, blur, a lit top edge */
+.glass {
+  background: var(--glass);
+  /* Through a variable: the CSS minifier otherwise keeps only the -webkit- form. */
+  --glass-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    var(--shadow-md);
+}
+.glass-strong {
+  background: var(--glass-strong);
+  /* Through a variable: the CSS minifier otherwise keeps only the -webkit- form. */
+  --glass-filter: blur(30px) saturate(170%);
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    var(--shadow-lg);
+}
+.surface {
+  background: var(--card);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Press feedback */
+.pressable {
+  transition-property: transform, background-color, color, box-shadow, opacity, border-color;
+  transition-duration: 160ms;
+  transition-timing-function: var(--ease-out);
+}
+.pressable:not(:disabled):not([aria-disabled="true"]):active {
+  transform: scale(0.96);
+}
+
+.theme-switching,
+.theme-switching * {
+  transition: none !important;
+}
+
+/* Ambient aurora behind each screen */
+.aurora {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: min(620px, 80vh);
+  pointer-events: none;
+  overflow: hidden;
+  opacity: var(--aurora-opacity);
+  -webkit-mask-image: linear-gradient(to bottom, black 35%, transparent);
+  mask-image: linear-gradient(to bottom, black 35%, transparent);
+}
+.aurora > span {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .aurora > span:nth-child(1) {
+    animation: drift-a 22s var(--ease-in-out) infinite alternate;
+  }
+  .aurora > span:nth-child(2) {
+    animation: drift-b 26s var(--ease-in-out) infinite alternate;
+  }
+  .aurora > span:nth-child(3) {
+    animation: drift-c 30s var(--ease-in-out) infinite alternate;
+  }
+}
+@keyframes drift-a {
+  to {
+    transform: translate3d(12%, 8%, 0) scale(1.15);
+  }
+}
+@keyframes drift-b {
+  to {
+    transform: translate3d(-14%, 6%, 0) scale(0.9);
+  }
+}
+/* Gentle float for decorative glass chips */
+@media (prefers-reduced-motion: no-preference) {
+  .float-a {
+    animation: float 7s var(--ease-in-out) infinite;
+  }
+  .float-b {
+    animation: float 8.5s var(--ease-in-out) -2s infinite;
+  }
+  .float-c {
+    animation: float 6.5s var(--ease-in-out) -4s infinite;
+  }
+  .spin-slow {
+    animation: spin 60s linear infinite;
+  }
+}
+@keyframes float {
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+@keyframes drift-c {
+  to {
+    transform: translate3d(6%, -10%, 0) scale(1.1);
+  }
+}
+
+/* Starfield for dark plates */
+.stars {
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgb(255 255 255 / 0.7), transparent 60%),
+    radial-gradient(1px 1px at 68% 12%, rgb(255 255 255 / 0.5), transparent 60%),
+    radial-gradient(1.5px 1.5px at 82% 44%, rgb(255 255 255 / 0.6), transparent 60%),
+    radial-gradient(1px 1px at 32% 62%, rgb(255 255 255 / 0.45), transparent 60%),
+    radial-gradient(1px 1px at 52% 82%, rgb(255 255 255 / 0.5), transparent 60%),
+    radial-gradient(1.5px 1.5px at 8% 86%, rgb(255 255 255 / 0.4), transparent 60%),
+    radial-gradient(1px 1px at 92% 78%, rgb(255 255 255 / 0.55), transparent 60%),
+    radial-gradient(1px 1px at 44% 32%, rgb(255 255 255 / 0.35), transparent 60%);
+}
+
+/* Shimmer for skeletons and streaming */
+.skeleton {
+  background: linear-gradient(100deg, var(--card-2) 20%, var(--card-3) 40%, var(--card-2) 60%);
+  background-size: 200% 100%;
+  border-radius: 14px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton {
+    animation: shimmer 1.6s linear infinite;
+  }
+}
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Dashed insight border (animated on capable devices) */
+.dash-border {
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    repeating-linear-gradient(90deg, var(--violet) 0 6px, transparent 6px 12px) border-box;
+}
+
+.overscroll-contain {
+  overscroll-behavior: contain;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Theme-specific image swap: <img class="only-light"> / <img class="only-dark"> */
+.only-dark {
+  display: none;
+}
+[data-theme="dark"] .only-dark {
+  display: block;
+}
+[data-theme="dark"] .only-light {
+  display: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+    color: black;
+  }
+}
