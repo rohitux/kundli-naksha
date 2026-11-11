@@ -3,11 +3,12 @@ import { Suspense } from "react";
 import { CategoryPage, categoryMeta } from "@/components/blog/blog-pages";
 import { PageFallback } from "@/components/site/site-chrome";
 import { CATEGORIES } from "@/lib/blog";
+import { limitParams } from "@/lib/prerender";
 
 type Props = { params: Promise<{ category: string }> };
 
 export function generateStaticParams() {
-  return CATEGORIES.map((c) => ({ category: c.id }));
+  return limitParams(CATEGORIES.map((c) => ({ category: c.id })));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

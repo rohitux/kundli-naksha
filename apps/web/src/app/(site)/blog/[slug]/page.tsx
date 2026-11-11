@@ -3,12 +3,13 @@ import { Suspense } from "react";
 import { ArticlePage, articleMeta } from "@/components/blog/blog-pages";
 import { PageFallback } from "@/components/site/site-chrome";
 import { liveArticles } from "@/lib/blog";
+import { limitParams } from "@/lib/prerender";
 
 type Props = { params: Promise<{ slug: string }> };
 
-// Every live article is built ahead (they are small); scheduled ones render on their first visit.
+// Amplify caps the build output: build a few articles ahead, the rest render on first visit and are cached.
 export async function generateStaticParams() {
-  return (await liveArticles()).map((a) => ({ slug: a.slug }));
+  return limitParams((await liveArticles()).map((a) => ({ slug: a.slug })));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

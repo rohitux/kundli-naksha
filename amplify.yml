@@ -12,6 +12,8 @@ applications:
           commands:
             # Amplify caps the build output size: build a few pages of each kind now, the rest on first visit.
             - NEXT_PUBLIC_GA_ID=G-6W588SEJDT PRERENDER_LIMIT=3 npm run build
+            # Source maps are debugging-only; deleting them keeps the output under the 220 MiB cap.
+            - find .next -name "*.map" -type f -delete
       artifacts:
         baseDirectory: .next
         files:
@@ -19,6 +21,8 @@ applications:
         excludePaths:
           - cache/**/*
           - dev/**/*
+          # Source maps are only for debugging and push the output past Amplify's 220 MiB cap.
+          - "**/*.map"
       cache:
         paths:
           - .next/cache/**/*

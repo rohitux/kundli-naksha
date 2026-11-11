@@ -124,7 +124,7 @@ Internal-link rules:
   - an editorial note;
   - related articles and a tool CTA;
   - BlogPosting and BreadcrumbList schema with dates and a cover image.
-- **Covers** are generated in ChatGPT with one fixed house style (deep indigo night sky, glass and gold objects, violet and magenta glow, no text). They are saved as 1536×1024 WebP (~130–160 KB) in `public/blog/covers/` and served through `next/image`.
+- **Covers** are generated in ChatGPT with one fixed house style (deep indigo night sky, glass and gold objects, violet and magenta glow, no text). They are saved as 1280×853 WebP (~110 KB) in `public/blog/covers/` and served through `next/image`. Only the first few articles are prerendered at build time (PRERENDER_LIMIT) and source maps are deleted after the build, which keeps the Amplify output under its 220 MiB cap.
 
 ## 6. The 240-article calendar
 

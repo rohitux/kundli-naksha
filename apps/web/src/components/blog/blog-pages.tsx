@@ -25,7 +25,7 @@ const articleLd = (a: Article) => ({
   keywords: [a.primaryKeyword, ...a.secondaryKeywords].join(", "),
   wordCount: a.words,
   mainEntityOfPage: `${SITE_URL}/blog/${a.slug}`,
-  image: a.cover ? { "@type": "ImageObject", url: `${SITE_URL}${a.cover}`, width: 1536, height: 1024, caption: a.coverAlt } : `${SITE_URL}/opengraph-image`,
+  image: a.cover ? { "@type": "ImageObject", url: `${SITE_URL}${a.cover}`, width: 1280, height: 853, caption: a.coverAlt } : `${SITE_URL}/opengraph-image`,
   author: { "@type": "Organization", name: `${SITE_NAME} Editorial Team`, url: `${SITE_URL}${EDITORIAL}` },
   publisher: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` } },
   ...(a.references.length ? { citation: a.references.map((r) => r.url) } : {}),
@@ -218,7 +218,7 @@ export async function articleMeta(slug: string): Promise<Metadata> {
     ...base,
     keywords: [a.primaryKeyword, ...a.secondaryKeywords],
     authors: [{ name: `${SITE_NAME} Editorial Team`, url: EDITORIAL }],
-    openGraph: { ...base.openGraph, type: "article", publishedTime: a.published, modifiedTime: a.updated, section: categoryById(a.category)?.name, ...(a.cover ? { images: [{ url: a.cover, width: 1536, height: 1024, alt: a.coverAlt }] } : {}) },
+    openGraph: { ...base.openGraph, type: "article", publishedTime: a.published, modifiedTime: a.updated, section: categoryById(a.category)?.name, ...(a.cover ? { images: [{ url: a.cover, width: 1280, height: 853, alt: a.coverAlt }] } : {}) },
     ...(a.cover ? { twitter: { ...base.twitter, images: [a.cover] } } : {}),
   };
 }
