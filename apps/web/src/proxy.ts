@@ -1,0 +1,41 @@
+import { type NextRequest, NextResponse } from "next/server";
+import { CITIES } from "@/lib/site/cities";
+import { FESTIVAL_SLUG_LIST, NAK_SLUG_LIST, PLANET_SLUG_LIST, SIGN_SLUG_LIST, YEAR_LIST } from "@/lib/site/slugs";
+
+const CITY = new Set(CITIES.map((c) => c.slug));
+const VALID: Record<string, (parts: string[]) => boolean> = {
+  panchang: ([c]) => CITY.has(c!),
+  "rahu-kaal": ([c]) => CITY.has(c!),
+  choghadiya: ([c]) => CITY.has(c!),
+  rashifal: ([s]) => SIGN_SLUG_LIST.includes(s!),
+  rashi: ([s]) => SIGN_SLUG_LIST.includes(s!),
+  "rashifal-2027": ([s]) => SIGN_SLUG_LIST.includes(s!),
+  nakshatra: ([n]) => NAK_SLUG_LIST.includes(n!),
+  "baby-names": ([n]) => NAK_SLUG_LIST.includes(n!),
+  grahas: ([p]) => PLANET_SLUG_LIST.includes(p!),
+  ekadashi: ([y]) => YEAR_LIST.includes(y!),
+  festivals: ([y, f]) => YEAR_LIST.includes(y!) && (f === undefined || FESTIVAL_SLUG_LIST.includes(f)),
+};
+
+/**
+ * Unknown cities, signs, years or festivals get a real 404 before rendering.
+ * (With Cache Components, a page would otherwise stream its shell with a 200.)
+ */
+export function proxy(request: NextRequest) {
+  const path = request.nextUrl.pathname;
+  // Never touch static files (images, icons, fonts) that share a folder name with a page.
+  if (/\.[a-z0-9]+$/i.test(path)) return NextResponse.next();
+  const parts = path.split("/").filter(Boolean);
+  if (parts[0] === "hi") parts.shift();
+  const [section, ...rest] = parts;
+  const check = section ? VALID[section] : undefined;
+  if (check && rest.length > 0 && rest.length <= 2 && !check(rest)) {
+    return NextResponse.rewrite(new URL("/not-found-page", request.url), { status: 404 });
+  }
+  return NextResponse.next();
+}
+
+export const config = {
+  matcher: [
+    "/hi/:path+","/panchang/:path+", "/rahu-kaal/:path+", "/choghadiya/:path+", "/rashifal/:path+", "/rashifal-2027/:path+", "/rashi/:path+", "/nakshatra/:path+", "/baby-names/:path+", "/grahas/:path+", "/ekadashi/:path+", "/festivals/:path+"],
+};

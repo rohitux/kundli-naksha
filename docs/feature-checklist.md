@@ -24,7 +24,15 @@ Legend: ✅ built and verified in browser · 🟡 built, partially verified or n
 | Multiple profiles, consent, strict separation | ✅ | Conversations scoped per profile |
 | Kundli matching (Ashtakoota + doshas) | ✅ | Hand-verified sample; tables need review |
 | Daily insights with "Why" | ✅ | |
-| Panchang calendar | ✅ | Festivals not included |
+| Panchang calendar | ✅ | With daily windows, Choghadiya, Hora and Hindu calendar frame |
+| Festival and vrat calendar | ✅ | North Indian Smarta rules; 17 published dates tested; reminders on mobile |
+| Muhurta finder | 🟡 | 10 activities; rules and weights need astrologer review |
+| One-tap journal with personal patterns | ✅ | Mobile; stored on device |
+| Baby names (Namakshar) | 🟡 | 180 names; meanings need native review |
+| Ashtakavarga, Yogini dasha, Jaimini, Gulika/Mandi, Varshaphal | 🟡 | Tables in methodology doc for reviewer sign-off |
+| Porutham and Papasamya | 🟡 | Vasya table and Papasamya weighting need review |
+| Partner invite link and share cards | ✅ | Mobile; link opens the app and adds the partner |
+| Local notifications (morning brief, festival reminders, dasha alerts) | ✅ | iOS and Android; no server |
 | Learning centre (8 lessons, interactives, quizzes) | ✅ | Hindi lesson bodies pending |
 | Privacy: export, delete all, delete uploads | ✅ | |
 | Printable report (Kundli, match) | 🟡 | Browser print; dedicated PDF layout later |

@@ -1,6 +1,6 @@
 "use client";
 
-import { type Chart, type KootaResult, matchCharts, type MatchResult, NAKSHATRAS } from "@naksha/engine";
+import { type Chart, type KootaResult, matchCharts, type MatchResult, moonFacts, NAKSHATRAS, papasamya, porutham } from "@naksha/engine";
 import { ArrowLeftRight, Check, ChevronDown, Plus, Printer, UserRound } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useRouter } from "next/navigation";
@@ -511,17 +511,73 @@ function MatchReport({
           </ul>
         </section>
 
+        <SouthMatch bc={bc} gc={gc} bride={bride} groom={groom} />
+
         <section className="rounded-[24px] bg-card-2/70 p-4 text-caption text-ink-2">
           <p className="font-semibold text-ink">{t("match.method")}</p>
           <p className="mt-1">{result.method}</p>
           <p className="mt-1">
             {hi
               ? `गणना चंद्र राशि और नक्षत्र से: ${bride.name} ${NAKSHATRAS[bc.planets.find((x) => x.id === "moon")!.nakshatra]!.sa}, ${groom.name} ${NAKSHATRAS[gc.planets.find((x) => x.id === "moon")!.nakshatra]!.sa}।`
-              : `Calculated from each person's Moon sign and nakshatra. Tables follow the North Indian convention; South Indian Porutham uses a different system.`}
+              : `Calculated from each person's Moon sign and nakshatra. Tables follow the North Indian convention; the South Indian Porutham and Papasamya are shown above.`}
           </p>
           <p className="mt-1">{t("common.traditionalNote")}</p>
         </section>
       </div>
     </article>
+  );
+}
+
+function SouthMatch({ bc, gc, bride, groom }: { bc: Chart; gc: Chart; bride: Profile; groom: Profile }) {
+  const { locale } = useT();
+  const hi = locale === "hi";
+  const r = useMemo(() => porutham(moonFacts(bc), moonFacts(gc)), [bc, gc]);
+  const papa = useMemo(() => papasamya(bc, gc), [bc, gc]);
+  const gradeTone = (g: string) => (g === "good" ? "mint" : g === "average" ? "sun" : "rose") as "mint" | "sun" | "rose";
+  return (
+    <section className="surface rounded-[28px] p-5">
+      <div className="flex flex-wrap items-baseline justify-between gap-3">
+        <h3 className="text-title-3">{hi ? "दक्षिण भारतीय पोरुथम" : "South Indian Porutham"}</h3>
+        <p className="text-title-2 tnum">
+          {r.matched} <span className="text-body text-ink-3">/ 10</span>
+        </p>
+      </div>
+      <div className="mt-2">
+        <Tag tone={r.essentialsOk ? "mint" : "rose"}>{r.essentialsOk ? (hi ? "रज्जु और वेध ठीक" : "Rajju and Vedha clear") : hi ? "रज्जु या वेध दोष" : "Rajju or Vedha fails"}</Tag>
+      </div>
+      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        {r.items.map((it) => (
+          <li key={it.id} className="rounded-[18px] bg-fill p-3">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-body-sm font-semibold">
+                {it.name}
+                {it.essential ? <span className="ms-1.5 text-micro text-now">{hi ? "आवश्यक" : "essential"}</span> : null}
+              </span>
+              <Tag tone={gradeTone(it.grade)}>{it.grade === "good" ? (hi ? "उत्तम" : "Good") : it.grade === "average" ? (hi ? "मध्यम" : "Average") : hi ? "नहीं" : "Poor"}</Tag>
+            </div>
+            <p className="mt-1 text-caption text-ink-2">{it.explanation}</p>
+          </li>
+        ))}
+      </ul>
+      <h4 className="mt-5 text-body font-semibold">{hi ? "पापसाम्य" : "Papasamya"}</h4>
+      <div className="mt-2 grid gap-2 sm:grid-cols-2">
+        {(
+          [
+            [bride, papa.bride],
+            [groom, papa.groom],
+          ] as const
+        ).map(([p, pts]) => (
+          <div key={p.id} className="flex items-center justify-between rounded-[18px] bg-fill p-3">
+            <span className="text-body-sm font-semibold">{p.name.split(" ")[0]}</span>
+            <span className="text-caption text-ink-2 tnum">
+              {hi ? `लग्न ${pts.fromLagna} · चंद्र ${pts.fromMoon} · शुक्र ${pts.fromVenus}` : `Lagna ${pts.fromLagna} · Moon ${pts.fromMoon} · Venus ${pts.fromVenus}`}
+            </span>
+            <span className="text-body font-bold tnum">{pts.total}</span>
+          </div>
+        ))}
+      </div>
+      <p className={cx("mt-2 text-caption", papa.balanced ? "text-mint" : "text-rose")}>{papa.note}</p>
+      <p className="mt-2 text-micro text-ink-3">{r.method}</p>
+    </section>
   );
 }

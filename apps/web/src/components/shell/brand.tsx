@@ -19,11 +19,11 @@ export function LogoMark({ className, ...rest }: SVGProps<SVGSVGElement>) {
   );
 }
 
-export function Wordmark({ className, locale = "en" }: { className?: string; locale?: string }) {
+export function Wordmark({ className, locale = "en", textClassName = "text-[1.3rem]" }: { className?: string; locale?: string; textClassName?: string }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className ?? ""}`}>
-      <LogoMark className="size-8" />
-      <span className="text-[1.3rem] leading-none font-semibold tracking-[-0.03em]">{locale === "hi" ? "नक्शा" : "naksha"}</span>
+      <LogoMark className="size-8 shrink-0" />
+      <span className={`${textClassName} leading-none font-semibold tracking-[-0.03em] whitespace-nowrap`}>{locale === "hi" ? "कुंडली नक्शा" : "kundli naksha"}</span>
     </span>
   );
 }

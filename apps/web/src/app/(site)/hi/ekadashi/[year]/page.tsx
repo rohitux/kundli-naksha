@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { EkadashiBody, ekadashiMeta } from "@/components/site/ekadashi-body";
+import { PageFallback } from "@/components/site/site-chrome";
+import { FESTIVAL_YEARS } from "@/lib/site/festivals";
+
+export function generateStaticParams() {
+  return FESTIVAL_YEARS.map((y) => ({ year: String(y) }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ year: string }> }): Promise<Metadata> {
+  const { year } = await params;
+  return ekadashiMeta(year, "hi");
+}
+
+async function PageInner({ params }: { params: Promise<{ year: string }> }) {
+  const { year } = await params;
+  return <EkadashiBody year={year} lang="hi" />;
+}
+
+export default function Page(props: Parameters<typeof PageInner>[0]) {
+  return (
+    <Suspense fallback={<PageFallback />}>
+      <PageInner {...props} />
+    </Suspense>
+  );
+}

@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "npm run dev -w web",
     "build": "npm run build -w web",
-    "test": "npm run test -w @naksha/engine && npm run test -w web",
-    "typecheck": "npm run typecheck -w @naksha/engine && npm run typecheck -w web"
+    "test": "npm run test -w @naksha/engine && npm run test -w @naksha/core && npm run test -w web",
+    "typecheck": "npm run typecheck -w @naksha/engine && npm run typecheck -w @naksha/core && npm run typecheck -w web"
   }
 }

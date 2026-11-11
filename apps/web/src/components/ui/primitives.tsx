@@ -283,23 +283,8 @@ export function EmptyState({ title, body, actions, art }: { title: string; body:
 /* Glass icons (generated artwork, light and dark variants)           */
 /* ------------------------------------------------------------------ */
 
-export type GlassIconName =
-  | "today"
-  | "kundli"
-  | "ask"
-  | "match"
-  | "learn"
-  | "panchang"
-  | "upload"
-  | "profile"
-  | "settings"
-  | "bell"
-  | "dasha"
-  | "nakshatra"
-  | "transit"
-  | "insight"
-  | "yoga"
-  | "shield";
+export type { GlassIconName } from "@naksha/core/types";
+import type { GlassIconName } from "@naksha/core/types";
 
 export function GlassIcon({ name, size = 48, className, alt = "" }: { name: GlassIconName; size?: number; className?: string; alt?: string }) {
   return (

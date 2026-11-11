@@ -1,12 +1,12 @@
-# Naksha: product strategy
+# Kundli Naksha: product strategy
 
-Naksha (नक्शा, "map") is the working name. A trademark search is required before launch.
+Kundli Naksha (नक्शा, "map") is the working name. A trademark search is required before launch.
 
 ## 1. Vision and positioning
 
 **Vision.** The most understandable and trustworthy way to explore your Kundli: accurate calculation, explained in your language, with honest framing.
 
-**Positioning statement.** For Indians who want to understand their birth chart, not just be told what will happen, Naksha is the Kundli companion that shows its working. Unlike consultation marketplaces that monetise anxiety by the minute, Naksha calculates precisely, explains every placement in plain words or full Sanskrit detail, and answers questions grounded in your own chart.
+**Positioning statement.** For Indians who want to understand their birth chart, not just be told what will happen, Kundli Naksha is the Kundli companion that shows its working. Unlike consultation marketplaces that monetise anxiety by the minute, Kundli Naksha calculates precisely, explains every placement in plain words or full Sanskrit detail, and answers questions grounded in your own chart.
 
 **Three differentiators** (chosen because the research below shows competitors under-serve them):
 
@@ -51,7 +51,7 @@ Pinterest searches for "astrology app UI" return predominantly purple gradients,
 
 ### 2.5 Competitor comparison
 
-| | AstroTalk | AstroSage | Drik Panchang | Naksha (target) |
+| | AstroTalk | AstroSage | Drik Panchang | Kundli Naksha (target) |
 |---|---|---|---|---|
 | Core model | Paid consultations | Free charts + AI + consultations | Almanac reference | Free chart + explanation + AI |
 | Explains its reasoning | Depends on astrologer | Partial | Data only | Every insight and yoga |

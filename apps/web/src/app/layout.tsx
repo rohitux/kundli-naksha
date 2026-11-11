@@ -18,20 +18,23 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://naksha.example"),
+  metadataBase: new URL("https://kundlinaksha.com"),
   title: {
-    default: "Naksha: your Kundli, better understood",
-    template: "%s | Naksha",
+    default: "Kundli Naksha: Free Janam Kundli, Panchang & Kundli Milan",
+    template: "%s | Kundli Naksha",
   },
   description:
-    "Generate an accurate Vedic Kundli, understand every part of it in plain language, ask questions about your own chart, and match two Kundlis with a documented method.",
-  applicationName: "Naksha",
+    "Make your free Janam Kundli in English or Hindi, check today's Panchang, festival dates and muhurat for your city, and match Kundlis with every guna explained. Accurate Vedic calculations you can understand.",
+  applicationName: "Kundli Naksha",
+  keywords: ["kundli", "janam kundli", "kundli in hindi", "kundli milan", "kundli matching", "panchang", "aaj ka panchang", "muhurat", "rashifal", "vedic astrology"],
   manifest: "/manifest.webmanifest",
-  appleWebApp: { capable: true, title: "Naksha", statusBarStyle: "black-translucent" },
+  appleWebApp: { capable: true, title: "Kundli Naksha", statusBarStyle: "black-translucent" },
   openGraph: {
     type: "website",
-    title: "Naksha: your Kundli, better understood",
-    description: "Accurate Vedic charts, explained simply. Ask questions in English or Hindi.",
+    title: "Kundli Naksha: Free Janam Kundli, Panchang & Kundli Milan",
+    description: "Accurate Vedic Kundli, daily Panchang and Kundli matching, explained simply in English and Hindi.",
+    siteName: "Kundli Naksha",
+    url: "https://kundlinaksha.com",
     locale: "en_IN",
   },
 };

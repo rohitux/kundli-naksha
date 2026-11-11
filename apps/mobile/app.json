@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Kundli Naksha",
+    "slug": "naksha",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "naksha",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#06070c",
+    "ios": {
+      "bundleIdentifier": "com.rohitpal.naksha",
+      "supportsTablet": true,
+      "icon": "./assets/images/icon.png",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "appleTeamId": "82LS2P9749"
+    },
+    "android": {
+      "package": "com.rohitpal.naksha",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a091a",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": true
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#06070c",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 180,
+          "dark": {
+            "backgroundColor": "#06070c",
+            "image": "./assets/images/splash-icon.png"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "./plugins/local-notifications-only.js",
+      [
+        "expo-notifications",
+        {
+          "color": "#7b6bff"
+        }
+      ],
+      "expo-sharing"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Naksha: your Kundli, better understood",
-    short_name: "Naksha",
+    name: "Kundli Naksha: Kundli, Panchang & Milan",
+    short_name: "Kundli Naksha",
     description: "Accurate Vedic Kundli, explained simply.",
     start_url: "/today",
     display: "standalone",

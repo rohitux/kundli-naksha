@@ -317,7 +317,7 @@ export function SkyDial({
   const signLabel = (i: number) => (locale === "hi" ? SIGNS[i]!.hi : mode === "advanced" ? SIGNS[i]!.sa : SIGNS[i]!.en);
 
   return (
-    <svg viewBox={`-26 -6 ${D + 52} ${D + 12}`} className={className} role="img" aria-label={title ?? "Sky dial"}>
+    <svg viewBox={`-26 -26 ${D + 52} ${D + 52}`} className={className} role="img" aria-label={title ?? "Sky dial"}>
       <defs>
         <radialGradient id="dial-face" cx="50%" cy="38%" r="65%">
           <stop offset="0%" stopColor="color-mix(in oklab, var(--violet) 22%, var(--chart-bg))" />

@@ -5,10 +5,11 @@ import { MapPin, X } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { PlaceResult } from "@/app/api/places/route";
 import { countryName } from "@/lib/format";
-import { useT } from "@/lib/i18n";
+import { type MessageKey, translate, useT } from "@/lib/i18n";
 import { uid } from "@/lib/store";
 import { useNow } from "@/lib/use-now";
 import type { Profile, Relation } from "@/lib/types";
+import { DateField, TimeField } from "./ui/date-time";
 import { Button, Checkbox, cx, Field, Input, inputClass, Segmented, Select } from "./ui/primitives";
 
 export interface ChosenPlace {
@@ -19,8 +20,10 @@ export interface ChosenPlace {
   timeZone: string;
 }
 
-export function PlaceCombobox({ value, onChange, invalid }: { value: ChosenPlace | null; onChange: (p: ChosenPlace | null) => void; invalid?: boolean }) {
-  const { t, locale } = useT();
+export function PlaceCombobox({ value, onChange, invalid, locale: forced }: { value: ChosenPlace | null; onChange: (p: ChosenPlace | null) => void; invalid?: boolean; locale?: "en" | "hi" }) {
+  const app = useT();
+  const locale = forced ?? app.locale;
+  const t = (key: MessageKey) => translate(locale, key);
   const [q, setQ] = useState("");
   const [results, setResults] = useState<PlaceResult[]>([]);
   const [open, setOpen] = useState(false);
@@ -166,7 +169,7 @@ export function BirthForm({
   submitLabel?: string;
   askRelation?: boolean;
 }) {
-  const { t } = useT();
+  const { t, locale } = useT();
   const now = useNow();
   const [name, setName] = useState(initial?.name ?? "");
   const [date, setDate] = useState(initial?.birth.date ?? "");
@@ -292,18 +295,10 @@ export function BirthForm({
 
       <div className="grid gap-6 @lg:grid-cols-2">
         <Field label={t("birth.date")} htmlFor="bf-date" error={errors.date}>
-          <Input id="bf-date" type="date" value={date} max={now ? now.toISOString().slice(0, 10) : undefined} min="1800-01-01" onChange={(e) => setDate(e.target.value)} aria-invalid={!!errors.date || undefined} className="tnum" />
+          <DateField id="bf-date" value={date} max={now ? now.toISOString().slice(0, 10) : undefined} min="1800-01-01" onChange={setDate} invalid={!!errors.date} locale={locale === "hi" ? "hi" : "en"} label={t("birth.date")} />
         </Field>
         <Field label={t("birth.time")} htmlFor="bf-time" error={errors.time}>
-          <Input
-            id="bf-time"
-            type="time"
-            value={accuracy === "unknown" ? "" : time}
-            disabled={accuracy === "unknown"}
-            onChange={(e) => setTime(e.target.value)}
-            aria-invalid={!!errors.time || undefined}
-            className="tnum disabled:opacity-50"
-          />
+          <TimeField id="bf-time" value={accuracy === "unknown" ? "" : time} disabled={accuracy === "unknown"} onChange={setTime} invalid={!!errors.time} locale={locale === "hi" ? "hi" : "en"} label={t("birth.time")} />
         </Field>
       </div>
 

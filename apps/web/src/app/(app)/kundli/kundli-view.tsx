@@ -1,9 +1,9 @@
 "use client";
 
-import { Download } from "lucide-react";
+import { ChevronLeft, ChevronRight, Download } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ChartView,
   DashasPanel,
@@ -18,16 +18,17 @@ import {
   VargasPanel,
   YogasPanel,
 } from "@/components/kundli/panels";
+import { AshtakavargaPanel, JaiminiPanel, VarshaphalPanel, YoginiPanel } from "@/components/kundli/depth-panels";
 import { Avatar, ModeToggle, ProfileSwitcher } from "@/components/shell/app-shell";
 import { NoProfile, PageSkeleton } from "@/components/shell/page-states";
-import { Aurora, cx, IconButton, Tag } from "@/components/ui/primitives";
+import { Aurora, cx, IconButton, Segmented, Tag } from "@/components/ui/primitives";
 import { useChart } from "@/lib/chart-hooks";
 import { formatBirthDate, formatBirthTime, signName } from "@/lib/format";
 import { useT } from "@/lib/i18n";
 import { useActiveProfile, useAppState } from "@/lib/store";
 import { useNow } from "@/lib/use-now";
 
-const TABS = ["overview", "chart", "planets", "houses", "nakshatras", "dashas", "yogas", "doshas", "vargas", "transits"] as const;
+const TABS = ["overview", "chart", "planets", "houses", "nakshatras", "dashas", "strength", "yogas", "doshas", "jaimini", "vargas", "annual", "transits"] as const;
 type Tab = (typeof TABS)[number];
 
 export function KundliView() {
@@ -41,6 +42,32 @@ export function KundliView() {
   const pathname = usePathname();
   const tab = (TABS as readonly string[]).includes(params.get("tab") ?? "") ? (params.get("tab") as Tab) : "overview";
   const [sheet, setSheet] = useState<SheetState>(null);
+  const [dashaSystem, setDashaSystem] = useState<"vimshottari" | "yogini">("vimshottari");
+  const [tabList, setTabList] = useState<HTMLDivElement | null>(null);
+  const [edges, setEdges] = useState({ left: false, right: false });
+
+  // Keep the selected tab in view: there are more tabs than fit, even on a laptop.
+  useEffect(() => {
+    if (!tabList) return;
+    const sel = tabList.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (!sel) return;
+    const l = tabList.getBoundingClientRect();
+    const r = sel.getBoundingClientRect();
+    if (r.left < l.left + 8 || r.right > l.right - 8) tabList.scrollTo({ left: tabList.scrollLeft + (r.left - l.left) - (l.width - r.width) / 2, behavior: "smooth" });
+  }, [tab, tabList]);
+
+  // Show the arrow buttons only when tabs are hidden on that side.
+  useEffect(() => {
+    if (!tabList) return;
+    const update = () => setEdges({ left: tabList.scrollLeft > 4, right: tabList.scrollLeft + tabList.clientWidth < tabList.scrollWidth - 4 });
+    const ro = new ResizeObserver(update);
+    ro.observe(tabList);
+    tabList.addEventListener("scroll", update, { passive: true });
+    return () => {
+      ro.disconnect();
+      tabList.removeEventListener("scroll", update);
+    };
+  }, [tabList]);
   const now = useNow();
 
   if (!ready) return <PageSkeleton />;
@@ -92,7 +119,17 @@ export function KundliView() {
         </div>
 
         <div className="no-print sticky top-0 z-20 -mx-5 mt-5 px-5 py-2 sm:-mx-8 sm:px-8">
-          <div className="glass no-scrollbar flex gap-1 overflow-x-auto rounded-full p-1.5" role="tablist" aria-label={t("kundli.title")}>
+          {edges.left ? (
+            <button type="button" aria-label={locale === "hi" ? "पिछले टैब" : "Earlier tabs"} onClick={() => tabList?.scrollBy({ left: -tabList.clientWidth * 0.6, behavior: "smooth" })} className="glass-strong absolute start-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 place-items-center rounded-full sm:start-6 sm:grid">
+              <ChevronLeft className="size-4" strokeWidth={2.4} />
+            </button>
+          ) : null}
+          {edges.right ? (
+            <button type="button" aria-label={locale === "hi" ? "और टैब" : "More tabs"} onClick={() => tabList?.scrollBy({ left: tabList.clientWidth * 0.6, behavior: "smooth" })} className="glass-strong absolute end-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 place-items-center rounded-full sm:end-6 sm:grid">
+              <ChevronRight className="size-4" strokeWidth={2.4} />
+            </button>
+          ) : null}
+          <div ref={setTabList} className="glass no-scrollbar flex gap-1 overflow-x-auto scroll-smooth rounded-full p-1.5" role="tablist" aria-label={t("kundli.title")}>
             {TABS.map((id) => (
               <button
                 key={id}
@@ -131,7 +168,23 @@ export function KundliView() {
             {tab === "planets" ? <PlanetsPanel chart={chart} open={setSheet} /> : null}
             {tab === "houses" ? <HousesPanel chart={chart} open={setSheet} /> : null}
             {tab === "nakshatras" ? <NakshatrasPanel chart={chart} open={setSheet} /> : null}
-            {tab === "dashas" ? <DashasPanel chart={chart} now={now} /> : null}
+            {tab === "dashas" ? (
+              <div className="flex flex-col gap-4">
+                <Segmented
+                  label={locale === "hi" ? "दशा पद्धति" : "Dasha system"}
+                  value={dashaSystem}
+                  onChange={setDashaSystem}
+                  options={[
+                    { value: "vimshottari", label: locale === "hi" ? "विंशोत्तरी" : "Vimshottari" },
+                    { value: "yogini", label: locale === "hi" ? "योगिनी" : "Yogini" },
+                  ]}
+                />
+                {dashaSystem === "vimshottari" ? <DashasPanel chart={chart} now={now} /> : <YoginiPanel chart={chart} now={now} />}
+              </div>
+            ) : null}
+            {tab === "strength" ? <AshtakavargaPanel chart={chart} now={now} /> : null}
+            {tab === "jaimini" ? <JaiminiPanel chart={chart} /> : null}
+            {tab === "annual" ? <VarshaphalPanel chart={chart} now={now} /> : null}
             {tab === "yogas" ? <YogasPanel chart={chart} /> : null}
             {tab === "doshas" ? <DoshasPanel chart={chart} now={now} /> : null}
             {tab === "vargas" ? <VargasPanel chart={chart} open={setSheet} /> : null}

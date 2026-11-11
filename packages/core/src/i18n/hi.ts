@@ -7,7 +7,7 @@ type DeepPartial<T> = { [K in keyof T]?: T[K] extends object ? DeepPartial<T[K]>
  * native-speaking Jyotish reviewer before launch (see docs/known-issues.md).
  */
 const hi: DeepPartial<Messages> = {
-  brand: { name: "नक्शा", tagline: "आपके आकाश का नक्शा" },
+  brand: { name: "कुंडली नक्शा", tagline: "आपके आकाश का नक्शा" },
   common: {
     continue: "आगे बढ़ें",
     back: "पीछे",
@@ -49,6 +49,10 @@ const hi: DeepPartial<Messages> = {
     match: "मिलान",
     learn: "सीखें",
     calendar: "पंचांग",
+    festivals: "पर्व",
+    muhurta: "मुहूर्त",
+    names: "नामाक्षर",
+    journal: "डायरी",
     upload: "कुंडली अपलोड करें",
     profiles: "प्रोफ़ाइल",
     settings: "सेटिंग्स",
@@ -73,7 +77,7 @@ const hi: DeepPartial<Messages> = {
     welcomeBody: "अपनी जन्म कुंडली जानें, वैदिक ज्योतिष समझें और अपने निजी प्रश्नों के उत्तर पाएँ।",
     welcomeCta: "शुरू करें",
     haveAccount: "इस डिवाइस पर पहले से सेट है?",
-    openApp: "नक्शा खोलें",
+    openApp: "कुंडली नक्शा खोलें",
     languageTitle: "आप कौन-सी भाषा पसंद करते हैं?",
     languageBody: "आप इसे कभी भी सेटिंग्स में बदल सकते हैं।",
     inPreparation: "तैयारी में",
@@ -172,6 +176,9 @@ const hi: DeepPartial<Messages> = {
       doshas: "दोष",
       vargas: "वर्ग कुंडलियाँ",
       transits: "गोचर",
+      strength: "अष्टकवर्ग",
+      jaimini: "जैमिनी",
+      annual: "वर्षफल",
     },
     lagna: "लग्न",
     moonSign: "चंद्र राशि",
@@ -251,7 +258,7 @@ const hi: DeepPartial<Messages> = {
     suggested: "ये पूछकर देखें",
     empty: "प्रश्नों के उत्तर आपकी गणना की गई कुंडली से दिए जाते हैं। हर उत्तर बताता है कि उसने किन स्थितियों का उपयोग किया।",
     thinking: "आपकी कुंडली पढ़ रहे हैं",
-    interpreterLabel: "नक्शा के ऑन-डिवाइस व्याख्याकार द्वारा उत्तर",
+    interpreterLabel: "कुंडली नक्शा के ऑन-डिवाइस व्याख्याकार द्वारा उत्तर",
     aiLabel: "आपकी कुंडली के डेटा से AI द्वारा उत्तर",
     deleteChat: "बातचीत हटाएँ",
     groups: { career: "करियर", marriage: "विवाह", finance: "धन", self: "मेरे बारे में", today: "आज" },
@@ -351,7 +358,7 @@ const hi: DeepPartial<Messages> = {
     exportData: "मेरा डेटा निर्यात करें",
     deleteAll: "इस डिवाइस का सारा डेटा हटाएँ",
     deleteAllConfirm: "इससे इस डिवाइस की हर प्रोफ़ाइल, बातचीत और अपलोड की गई फ़ाइल हमेशा के लिए हट जाएगी। इसे वापस नहीं लाया जा सकता।",
-    about: "नक्शा के बारे में",
+    about: "कुंडली नक्शा के बारे में",
     methodology: "गणना कैसे होती है",
   },
   profiles: {

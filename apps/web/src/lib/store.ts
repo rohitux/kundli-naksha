@@ -10,9 +10,9 @@
  */
 import { createStore, del, get, set } from "idb-keyval";
 import { useSyncExternalStore } from "react";
-import { type AppState, DEFAULT_SETTINGS, type Profile, type Settings } from "./types";
+import { type AppState, DEFAULT_SETTINGS, type JournalEntry, type Profile, type Settings } from "./types";
 
-const KEYS = ["profiles", "activeProfileId", "settings", "conversations", "matches", "uploads", "insights", "learn", "visits"] as const;
+const KEYS = ["profiles", "activeProfileId", "settings", "conversations", "matches", "uploads", "insights", "learn", "visits", "journal", "reminders"] as const;
 type PersistedKey = (typeof KEYS)[number];
 
 const initial: AppState = {
@@ -26,12 +26,15 @@ const initial: AppState = {
   insights: [],
   learn: { completed: [], quizScores: {} },
   visits: [],
+  journal: [],
+  reminders: { festivals: [], dailyBrief: false, dailyBriefTime: "07:00" },
 };
 
 let state: AppState = initial;
 const listeners = new Set<() => void>();
 let idb: ReturnType<typeof createStore> | null = null;
 let loadStarted = false;
+let loadPromise: Promise<void> | null = null;
 
 function db() {
   if (!idb) idb = createStore("naksha", "state");
@@ -44,8 +47,14 @@ function emit() {
   for (const l of listeners) l();
 }
 
-async function load() {
-  if (loadStarted || typeof window === "undefined") return;
+function load(): Promise<void> {
+  if (typeof window === "undefined") return Promise.resolve();
+  if (!loadPromise) loadPromise = loadOnce();
+  return loadPromise;
+}
+
+async function loadOnce() {
+  if (loadStarted) return;
   loadStarted = true;
   try {
     const entries = await Promise.all(KEYS.map(async (k) => [k, await get(k, db())] as const));
@@ -102,6 +111,11 @@ export const store = {
   setSettings(patch: Partial<Settings>) {
     store.update({ settings: { ...state.settings, ...patch } });
   },
+  /** Safe from pages that may not have loaded the store yet (the public site): waits for saved settings first. */
+  async saveSettings(patch: Partial<Settings>) {
+    await load();
+    store.setSettings(patch);
+  },
   upsertProfile(p: Profile) {
     const exists = state.profiles.some((x) => x.id === p.id);
     const profiles = exists ? state.profiles.map((x) => (x.id === p.id ? p : x)) : [...state.profiles, p];
@@ -111,6 +125,13 @@ export const store = {
     if (state.visits.includes(date)) return;
     store.update({ visits: [...state.visits, date].slice(-120) });
   },
+  addJournal(entry: JournalEntry) {
+    const journal = [entry, ...state.journal.filter((j) => !(j.profileId === entry.profileId && j.date === entry.date))].slice(0, 1000);
+    store.update({ journal });
+  },
+  removeJournal(id: string) {
+    store.update({ journal: state.journal.filter((j) => j.id !== id) });
+  },
   removeProfile(id: string) {
     const profiles = state.profiles.filter((p) => p.id !== id);
     store.update({
@@ -119,6 +140,7 @@ export const store = {
       conversations: state.conversations.filter((c) => c.profileId !== id),
       matches: state.matches.filter((m) => m.brideId !== id && m.groomId !== id),
       insights: state.insights.filter((i) => i.profileId !== id),
+      journal: state.journal.filter((j) => j.profileId !== id),
     });
   },
   async clearAll() {

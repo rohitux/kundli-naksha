@@ -1,11 +1,12 @@
 "use client";
 
-import { computePanchang, type Panchang } from "@naksha/engine";
+import { computePanchang, dayDetails, festivalsBetween, type Panchang } from "@naksha/engine";
 import { ChevronLeft, ChevronRight, MapPin, Moon, MoonStar, ShieldAlert, Sparkles, Sunrise, Sunset } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { type ReactNode, useMemo, useState } from "react";
 import { illumination, MoonDefs, MoonPhase, phaseFromTithi } from "@/components/charts/moon-phase";
+import { CalendarFrameCard, ChoghadiyaCard, FESTIVAL_COLOR, FestivalItem, HoraCard, WindowsCard } from "@/components/calendar/day-extra";
 import { PageHeader, PageSkeleton } from "@/components/shell/page-states";
 import { Aurora, cx, IconButton, Tag } from "@/components/ui/primitives";
 import { formatTime, localDateString, nakshatraName } from "@/lib/format";
@@ -51,7 +52,14 @@ export default function CalendarPage() {
     return { year, mon, lead: first.getUTCDay(), list };
   }, [today, offset, place.latitude, place.longitude, place.timeZone, settings.ayanamsha]);
 
-  if (!ready || !month) return <PageSkeleton />;
+  const festivals = useMemo(
+    () => (month ? festivalsBetween(month.list[0]!.date, month.list[month.list.length - 1]!.date, place.latitude, place.longitude, place.timeZone, settings.ayanamsha) : []),
+    [month, place.latitude, place.longitude, place.timeZone, settings.ayanamsha],
+  );
+  const selDate = month ? (month.list.find((p) => p.date === picked) ?? month.list.find((p) => p.date === today) ?? month.list[0]!).date : null;
+  const detail = useMemo(() => (selDate ? dayDetails(selDate, place.latitude, place.longitude, place.timeZone, settings.ayanamsha) : null), [selDate, place.latitude, place.longitude, place.timeZone, settings.ayanamsha]);
+
+  if (!ready || !month || !detail) return <PageSkeleton />;
 
   const go = (d: number) => {
     setDir(d);
@@ -62,7 +70,8 @@ export default function CalendarPage() {
   const monthLabel = new Intl.DateTimeFormat(intl, { month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(month.year, month.mon, 1)));
   const weekdays = Array.from({ length: 7 }, (_, i) => new Intl.DateTimeFormat(intl, { weekday: "narrow", timeZone: "UTC" }).format(new Date(Date.UTC(2024, 0, 7 + i))));
   const obsLabel = (o: Obs) => t(`calendar.${o}`);
-  const specials = month.list.filter((p) => p.observances.length);
+  const nowMs = sel.date === today && now ? now.getTime() : null;
+  const majors = festivals.filter((e) => e.kind === "festival" || e.kind === "ekadashi");
 
   return (
     <div className="relative">
@@ -153,6 +162,7 @@ export default function CalendarPage() {
                       <span className={cx("grid size-7 place-items-center rounded-full text-body-sm font-semibold tnum", isToday && "bg-primary text-on-primary")}>{i + 1}</span>
                       <MoonPhase f={f} size={26} glow className="sm:size-8" />
                       <span className="flex h-1.5 items-center gap-0.5" aria-hidden>
+                        {festivals.some((e) => e.date === p.date && e.kind === "festival") ? <span className="size-1.5 rounded-full" style={{ background: FESTIVAL_COLOR.festival }} /> : null}
                         {p.observances.map((o) => (
                           <span key={o} className="size-1.5 rounded-full" style={{ background: OBS_COLOR[o] }} />
                         ))}
@@ -167,26 +177,28 @@ export default function CalendarPage() {
 
           <div className="flex flex-col gap-4 lg:sticky lg:top-6">
             <DayDetail p={sel} tz={place.timeZone} />
-            {specials.length ? (
+            {majors.length ? (
               <section className="surface rounded-[28px] p-4">
-                <h3 className="px-1 text-body font-semibold">{locale === "hi" ? "इस महीने के विशेष दिन" : "Special days this month"}</h3>
-                <ul className="mt-2 flex flex-col">
-                  {specials.map((p) => (
-                    <li key={p.date}>
-                      <button onClick={() => setPicked(p.date)} className={cx("pressable flex w-full items-center gap-3 rounded-[16px] p-2 text-start hover:bg-hover", p.date === sel.date && "bg-card-2")}>
-                        <MoonPhase f={phaseFromTithi(p.tithi.index)} size={32} />
-                        <span className="min-w-0 flex-1">
-                          <span className="block text-body-sm font-semibold">{p.observances.map(obsLabel).join(" · ")}</span>
-                          <span className="block text-caption text-ink-3">{new Intl.DateTimeFormat(intl, { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(p.date + "T00:00:00Z"))}</span>
-                        </span>
-                        <span className="size-2.5 rounded-full" style={{ background: OBS_COLOR[p.observances[0]!] }} aria-hidden />
-                      </button>
-                    </li>
+                <div className="flex items-center justify-between px-1">
+                  <h3 className="text-body font-semibold">{locale === "hi" ? "इस महीने के पर्व और एकादशी" : "Festivals and Ekadashis this month"}</h3>
+                  <Link href="/festivals" className="text-caption font-semibold text-violet hover:underline">
+                    {locale === "hi" ? "सभी" : "All dates"}
+                  </Link>
+                </div>
+                <div className="mt-2 flex flex-col">
+                  {majors.map((e) => (
+                    <FestivalItem key={e.id + e.date} e={e} locale={locale} tz={place.timeZone} onClick={() => setPicked(e.date)} active={e.date === sel.date} />
                   ))}
-                </ul>
+                </div>
               </section>
             ) : null}
           </div>
+        </div>
+        <div className="mt-4 grid items-start gap-4 md:grid-cols-2 xl:grid-cols-4">
+          <WindowsCard d={detail} locale={locale} tz={place.timeZone} now={nowMs} />
+          <ChoghadiyaCard key={`c${sel.date}`} d={detail} locale={locale} tz={place.timeZone} now={nowMs} />
+          <HoraCard key={`h${sel.date}`} d={detail} locale={locale} tz={place.timeZone} now={nowMs} />
+          <CalendarFrameCard d={detail} locale={locale} />
         </div>
       </div>
     </div>

@@ -337,7 +337,7 @@ export function AskView() {
               <div className="mt-auto pt-10">
                 <div className="mb-4 flex items-center gap-2.5">
                   <NakshaMark size={30} />
-                  <span className="text-title-3">Naksha AI</span>
+                  <span className="text-title-3">Kundli Naksha AI</span>
                 </div>
                 <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
                   {tiles.map((tile, i) => (
@@ -375,7 +375,7 @@ export function AskView() {
                       <motion.article key={m.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ type: "spring", duration: 0.6, bounce: 0.1 }} className="flex flex-col gap-3">
                         <span className="flex items-center gap-2.5">
                           <NakshaMark size={30} />
-                          <span className="text-body font-semibold">Naksha</span>
+                          <span className="text-body font-semibold">Kundli Naksha</span>
                           <span className="rounded-full bg-card-2 px-2.5 py-0.5 text-micro font-semibold text-ink-3">{m.answeredBy === "ai" ? "AI" : m.answeredBy === "safety" ? (locale === "hi" ? "सुरक्षा" : "Care") : locale === "hi" ? "ऑन-डिवाइस" : "On-device"}</span>
                         </span>
                         <div className="sm:ps-10">
@@ -410,7 +410,7 @@ export function AskView() {
                         <motion.span animate={{ rotate: 360 }} transition={{ duration: 6, repeat: Infinity, ease: "linear" }}>
                           <NakshaMark size={30} />
                         </motion.span>
-                        <span className="text-body font-semibold">Naksha</span>
+                        <span className="text-body font-semibold">Kundli Naksha</span>
                       </span>
                       {streaming ? (
                         <div className="sm:ps-10">

@@ -10,6 +10,7 @@ import { store, useActiveProfile, useAppState } from "@/lib/store";
 import type { Locale, Profile } from "@/lib/types";
 import { cx, GlassIcon, type GlassIconName, Segmented } from "../ui/primitives";
 import { Sheet } from "../ui/sheet";
+import { ThemeToggle } from "../site/site-nav";
 import { LogoMark } from "./brand";
 
 const NAV: Array<{ href: string; key: "nav.today" | "nav.kundli" | "nav.ask" | "nav.match" | "nav.learn"; icon: GlassIconName }> = [
@@ -20,8 +21,11 @@ const NAV: Array<{ href: string; key: "nav.today" | "nav.kundli" | "nav.ask" | "
   { href: "/learn", key: "nav.learn", icon: "learn" },
 ];
 
-const MORE: Array<{ href: string; key: "nav.calendar" | "nav.upload" | "nav.profiles" | "nav.settings"; icon: GlassIconName }> = [
+const MORE: Array<{ href: string; key: "nav.calendar" | "nav.festivals" | "nav.muhurta" | "nav.names" | "nav.upload" | "nav.profiles" | "nav.settings"; icon: GlassIconName }> = [
   { href: "/calendar", key: "nav.calendar", icon: "panchang" },
+  { href: "/festivals", key: "nav.festivals", icon: "bell" },
+  { href: "/muhurta", key: "nav.muhurta", icon: "dasha" },
+  { href: "/names", key: "nav.names", icon: "nakshatra" },
   { href: "/upload", key: "nav.upload", icon: "upload" },
   { href: "/profiles", key: "nav.profiles", icon: "profile" },
   { href: "/settings", key: "nav.settings", icon: "settings" },
@@ -32,10 +36,20 @@ const PHONE_NAV = NAV.filter((n) => n.href !== "/learn");
 const PHONE_MORE: Array<{ href: string; label: (t: (k: string) => string) => string; icon: GlassIconName }> = [
   { href: "/learn", label: (t) => t("nav.learn"), icon: "learn" },
   { href: "/calendar", label: (t) => t("nav.calendar"), icon: "panchang" },
+  { href: "/festivals", label: (t) => t("nav.festivals"), icon: "bell" },
+  { href: "/muhurta", label: (t) => t("nav.muhurta"), icon: "dasha" },
+  { href: "/names", label: (t) => t("nav.names"), icon: "nakshatra" },
   { href: "/upload", label: (t) => t("nav.upload"), icon: "upload" },
   { href: "/profiles", label: (t) => t("nav.profiles"), icon: "profile" },
   { href: "/settings", label: (t) => t("nav.settings"), icon: "settings" },
   { href: "/about", label: (t) => t("settings.about"), icon: "shield" },
+];
+
+/** Desktop rail: the main five stay visible; everything else opens from a labelled More menu so the rail always fits. */
+const RAIL_MORE = PHONE_MORE.filter((m) => m.href !== "/learn");
+const RAIL_GROUPS: Array<{ title: (t: (k: string) => string, hi: boolean) => string; hrefs: string[] }> = [
+  { title: (_t, hi) => (hi ? "दैनिक" : "Daily"), hrefs: ["/calendar", "/festivals", "/muhurta", "/names"] },
+  { title: (_t, hi) => (hi ? "आपका डेटा" : "Your data"), hrefs: ["/upload", "/profiles", "/settings", "/about"] },
 ];
 
 const AVATAR_TINTS = ["from-[#ff8a5b] to-[#ff5c8a]", "from-[#6b97ff] to-[#9b8cff]", "from-[#3ad9bf] to-[#5cc8ff]", "from-[#ffc94a] to-[#ff8a5b]", "from-[#9b8cff] to-[#ff6b98]"];
@@ -162,18 +176,37 @@ export function ModeToggle({ size = "sm" }: { size?: "sm" | "md" }) {
   );
 }
 
+/** One tap between English and Hindi, from the main navigation. */
+export function AppLangToggle({ className }: { className?: string }) {
+  const { locale } = useT();
+  const hi = locale === "hi";
+  return (
+    <button
+      type="button"
+      onClick={() => store.setSettings({ locale: hi ? "en" : "hi" })}
+      aria-label={hi ? "Switch to English" : "हिन्दी में बदलें"}
+      title={hi ? "Switch to English" : "हिन्दी में बदलें"}
+      className={cx("pressable grid size-10 shrink-0 place-items-center rounded-full bg-fill-2 text-body-sm font-semibold text-ink transition-colors hover:bg-hover", className)}
+    >
+      <span lang={hi ? "en" : "hi"}>{hi ? "EN" : "हिं"}</span>
+    </button>
+  );
+}
+
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
-  const { t } = useT();
+  const { t, locale } = useT();
   const [moreOpen, setMoreOpen] = useState(false);
+  const [railMoreOpen, setRailMoreOpen] = useState(false);
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
   const moreActive = PHONE_MORE.some((m) => isActive(m.href));
+  const railMoreActive = RAIL_MORE.some((m) => isActive(m.href));
 
   return (
     <div className="relative min-h-dvh overflow-x-clip">
       {/* Desktop: floating glass rail */}
-      <aside className="glass no-print fixed inset-y-4 start-4 z-30 hidden w-[84px] flex-col items-center rounded-[30px] py-5 lg:flex">
-        <Link href="/today" aria-label="Naksha home" className="pressable grid size-12 place-items-center rounded-2xl">
+      <aside className="glass no-print no-scrollbar fixed inset-y-4 start-4 z-30 hidden w-[84px] flex-col items-center overflow-y-auto rounded-[30px] py-5 lg:flex">
+        <Link href="/today" aria-label="Kundli Naksha home" className="pressable grid size-12 place-items-center rounded-2xl">
           <LogoMark className="size-9 text-ink" />
         </Link>
         <nav className="mt-6 flex flex-col items-center gap-1.5" aria-label="Main">
@@ -186,18 +219,19 @@ export function AppShell({ children }: { children: ReactNode }) {
                   <GlassIcon name={icon} size={34} />
                 </span>
                 <span className={cx("relative text-micro font-semibold", active ? "text-ink" : "text-ink-3")}>{t(key)}</span>
+                {href === "/kundli" ? <span className="pro-chip absolute -end-0.5 top-0.5 origin-top-right scale-[0.72]">PRO</span> : null}
               </Link>
             );
           })}
         </nav>
-        <div className="mt-auto flex flex-col items-center gap-1">
-          {MORE.map(({ href, key, icon }) => (
-            <Link key={href} href={href} aria-label={t(key)} title={t(key)} aria-current={isActive(href) ? "page" : undefined} className={cx("pressable grid size-12 place-items-center rounded-2xl hover:bg-hover", isActive(href) && "bg-card-3/80")}>
-              <GlassIcon name={icon} size={28} />
-            </Link>
-          ))}
+        <div className="mt-auto flex flex-col items-center gap-2 pt-3">
+          <ThemeToggle lang={locale === "hi" ? "hi" : "en"} />
+          <AppLangToggle />
+          <RailMoreButton open={railMoreOpen} active={railMoreActive} onToggle={() => setRailMoreOpen((o) => !o)} />
         </div>
       </aside>
+
+      <RailMorePanel open={railMoreOpen} onClose={() => setRailMoreOpen(false)} isActive={isActive} />
 
       <main id="main" className="relative min-w-0 pb-[calc(110px+env(safe-area-inset-bottom))] lg:ps-[108px] lg:pb-10">
         {children}
@@ -243,6 +277,92 @@ export function AppShell({ children }: { children: ReactNode }) {
       </nav>
       <MoreSheet open={moreOpen} onOpenChange={setMoreOpen} isActive={isActive} />
     </div>
+  );
+}
+
+function RailMoreButton({ open, active, onToggle }: { open: boolean; active: boolean; onToggle: () => void }) {
+  const { t } = useT();
+  return (
+    <button
+      type="button"
+      data-rail-more
+      onClick={onToggle}
+      aria-haspopup="menu"
+      aria-expanded={open}
+      aria-current={active ? "page" : undefined}
+      className="group relative flex w-[68px] flex-col items-center gap-1 rounded-[20px] py-2"
+    >
+      {active || open ? <span className="absolute inset-0 rounded-[20px] bg-card-3/80" aria-hidden /> : null}
+      <span className={cx("relative grid size-[34px] grid-cols-2 place-items-center transition-[transform,filter,opacity] duration-200", active || open ? "scale-100" : "scale-90 opacity-75 grayscale-[40%] group-hover:scale-95 group-hover:opacity-100 group-hover:grayscale-0")} aria-hidden>
+        <GlassIcon name="panchang" size={17} />
+        <GlassIcon name="bell" size={17} />
+        <GlassIcon name="profile" size={17} />
+        <GlassIcon name="settings" size={17} />
+      </span>
+      <span className={cx("relative text-micro font-semibold", active || open ? "text-ink" : "text-ink-3")}>{t("nav.more")}</span>
+    </button>
+  );
+}
+
+/** Desktop More menu, beside the rail, with a label for every destination. */
+function RailMorePanel({ open, onClose, isActive }: { open: boolean; onClose: () => void; isActive: (href: string) => boolean }) {
+  const { t, locale } = useT();
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: PointerEvent) => {
+      const target = e.target as Element;
+      if (!ref.current?.contains(target) && !target.closest("[data-rail-more]")) onClose();
+    };
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open, onClose]);
+  const tt = t as (k: string) => string;
+  return (
+    <AnimatePresence>
+      {open ? (
+        <motion.div
+          ref={ref}
+          role="menu"
+          aria-label={t("nav.more")}
+          initial={{ opacity: 0, x: -8 }}
+          animate={{ opacity: 1, x: 0 }}
+          exit={{ opacity: 0, x: -6, transition: { duration: 0.12 } }}
+          transition={{ duration: 0.18, ease: "easeOut" }}
+          className="glass-strong no-print fixed bottom-4 start-[112px] z-40 hidden max-h-[calc(100dvh-32px)] w-[264px] overflow-y-auto overscroll-contain rounded-[24px] p-2 lg:block"
+        >
+          {RAIL_GROUPS.map((g, gi) => (
+            <div key={gi} className={cx(gi > 0 && "mt-1 border-t border-line pt-1")}>
+              <p className="px-3 pt-2 pb-1 text-caption font-semibold text-ink-3">{g.title(tt, locale === "hi")}</p>
+              {g.hrefs.map((href) => {
+                const item = RAIL_MORE.find((m) => m.href === href);
+                if (!item) return null;
+                const on = isActive(href);
+                return (
+                  <Link
+                    key={href}
+                    href={href}
+                    role="menuitem"
+                    aria-current={on ? "page" : undefined}
+                    onClick={onClose}
+                    className={cx("flex w-full items-center gap-3 rounded-[14px] px-2.5 py-2 text-start text-body-sm font-semibold transition-colors", on ? "bg-card-3 text-ink" : "text-ink-2 hover:bg-hover hover:text-ink")}
+                  >
+                    <GlassIcon name={item.icon} size={30} />
+                    <span className="flex-1">{item.label(tt)}</span>
+                    {on ? <Check className="size-4 text-violet" strokeWidth={2.5} aria-hidden /> : null}
+                  </Link>
+                );
+              })}
+            </div>
+          ))}
+        </motion.div>
+      ) : null}
+    </AnimatePresence>
   );
 }
 
@@ -347,6 +467,7 @@ function MoreSheet({ open, onOpenChange, isActive }: { open: boolean; onOpenChan
 
 /** Screen header: greeting or title, actions, and the profile avatar. */
 export function ScreenHeader({ title, subtitle, actions }: { title?: ReactNode; subtitle?: ReactNode; actions?: ReactNode }) {
+  const { locale } = useT();
   return (
     <header className="flex items-start justify-between gap-4 pt-[max(16px,env(safe-area-inset-top))]">
       <div className="min-w-0">
@@ -355,6 +476,10 @@ export function ScreenHeader({ title, subtitle, actions }: { title?: ReactNode; 
       </div>
       <div className="flex shrink-0 items-center gap-2">
         {actions}
+        <span className="flex items-center gap-2 lg:hidden">
+          <ThemeToggle lang={locale === "hi" ? "hi" : "en"} />
+          <AppLangToggle />
+        </span>
         <ProfileSwitcher />
       </div>
     </header>

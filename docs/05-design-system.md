@@ -1,4 +1,4 @@
-# Design system: "Naksha 2026"
+# Design system: "Kundli Naksha 2026"
 
 Replaces the first "Yantra" system (serif display type, paper and plate panels), which the founder rejected as dated. The new direction comes from the founder's reference boards: cosmic glass apps, Proxima-style chat, a journey-style daily view and WHOOP-style daily summary rings.
 

@@ -537,7 +537,7 @@ function CompareRow({ orb, label, doc, ours, ok, note, i }: { orb: PlanetId | nu
         <p className="truncate text-caption text-ink-2 tnum">
           <span className="text-ink-3">{locale === "hi" ? "दस्तावेज़" : "Doc"}</span> {doc}
           <span className="mx-1.5 text-ink-3">·</span>
-          <span className="text-ink-3">Naksha</span> {ours}
+          <span className="text-ink-3">Kundli Naksha</span> {ours}
         </p>
       </div>
       {ok ? (

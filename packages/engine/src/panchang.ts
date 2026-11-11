@@ -50,17 +50,17 @@ export interface Panchang {
   observances: Array<"ekadashi" | "purnima" | "amavasya" | "chaturthi" | "pradosh">;
 }
 
-function sidereal(body: "sun" | "moon", t: A.AstroTime, ay: Ayanamsha) {
+export function sidereal(body: "sun" | "moon", t: A.AstroTime, ay: Ayanamsha) {
   return norm360(tropicalLongitude(body, t) - trueAyanamsha(t, ay));
 }
 
 /** Moon − Sun elongation, 0–360 (ayanamsha cancels out). */
-function elongation(t: A.AstroTime): number {
+export function elongation(t: A.AstroTime): number {
   return norm360(tropicalLongitude("moon", t) - tropicalLongitude("sun", t));
 }
 
 /** Find when `f` (monotonically increasing, wrapping at 360) next crosses `target`. */
-function findCrossing(start: Date, f: (t: A.AstroTime) => number, target: number, maxHours = 60): Date | null {
+export function findCrossing(start: Date, f: (t: A.AstroTime) => number, target: number, maxHours = 60): Date | null {
   const dist = (t: Date) => norm360(target - f(A.MakeTime(t)));
   let lo = start.getTime();
   let d0 = dist(start);

@@ -1,9 +1,8 @@
-import { ArrowLeft } from "lucide-react";
-import Link from "next/link";
-import { Wordmark } from "@/components/shell/brand";
+import { SiteFooter } from "@/components/site/site-chrome";
+import { SiteNav } from "@/components/site/site-nav";
 import { Aurora, GlassIcon, type GlassIconName } from "@/components/ui/primitives";
 
-export const metadata = { title: "About, methodology and credits", description: "How Naksha calculates Kundlis, which conventions it uses, and the open data and software it relies on." };
+export const metadata = { title: "About, methodology and credits", description: "How Kundli Naksha calculates Kundlis, which conventions it uses, and the open data and software it relies on." };
 
 const ROWS: Array<[GlassIconName, string, string]> = [
   ["transit", "Zodiac", "Sidereal. Default ayanamsha Lahiri (Chitrapaksha); Raman and Krishnamurti available. Ayanamsha includes nutation, matching Swiss Ephemeris."],
@@ -20,25 +19,17 @@ const ROWS: Array<[GlassIconName, string, string]> = [
 
 export default function AboutPage() {
   return (
-    <div className="relative min-h-dvh overflow-hidden bg-bg">
+    <div className="relative min-h-dvh overflow-x-clip bg-bg">
       <Aurora tone="violet" />
+      <SiteNav />
       <div className="relative mx-auto max-w-3xl px-5 pt-5 pb-20 sm:px-8">
-        <nav className="flex items-center justify-between">
-          <Link href="/" aria-label="Naksha home">
-            <Wordmark />
-          </Link>
-          <Link href="/today" className="pressable glass inline-flex h-11 items-center gap-2 rounded-full px-4 text-body-sm font-semibold">
-            <ArrowLeft className="size-4" strokeWidth={2.2} aria-hidden />
-            Back to app
-          </Link>
-        </nav>
 
-        <h1 className="mt-14 text-[2.6rem] leading-[1.02] font-semibold tracking-[-0.045em] sm:text-[3.6rem]">About Naksha</h1>
+        <h1 className="mt-8 text-[2.6rem] leading-[1.02] font-semibold tracking-[-0.045em] sm:text-[3.6rem]">About Kundli Naksha</h1>
         <p className="mt-5 max-w-[60ch] text-body-lg text-ink-2">
-          Naksha helps people understand their Kundli, explore their astrological traditions and ask good questions about their own chart. It presents astrology as a traditional system of interpretation, not a scientific method of predicting outcomes.
+          Kundli Naksha helps people understand their Kundli, explore their astrological traditions and ask good questions about their own chart. It presents astrology as a traditional system of interpretation, not a scientific method of predicting outcomes.
         </p>
 
-        <h2 id="methodology" className="mt-14 scroll-mt-6 text-title-1">
+        <h2 id="methodology" className="mt-14 scroll-mt-24 text-title-1">
           How calculations work
         </h2>
         <dl className="mt-5 grid gap-2.5 sm:grid-cols-2">
@@ -52,14 +43,14 @@ export default function AboutPage() {
             </div>
           ))}
         </dl>
-        <p className="mt-4 text-body-sm text-ink-3">Interpretation rules and matching tables are documented in full in the project&rsquo;s methodology document and are awaiting review by qualified Jyotish practitioners before public launch.</p>
+        <p className="mt-4 text-body-sm text-ink-3">Interpretation rules and matching tables are documented in full, each with its classical source. If you spot a rule or date that looks wrong, write to hello@kundlinaksha.com and we will check it.</p>
 
         <section className="surface mt-14 flex gap-4 rounded-[28px] p-5 sm:p-6">
           <GlassIcon name="shield" size={52} />
           <div>
             <h2 className="text-title-2">Privacy</h2>
             <p className="mt-2 text-body text-ink-2">
-              Profiles, charts, conversations and uploaded files are stored only in your browser on this device. If the AI assistant is enabled on the server, a question sends the calculated chart facts of the active profile, never your name, birth date, birth time or birthplace. You can export or delete everything from Settings.
+              Profiles, charts, conversations and uploaded files are stored only in your browser on this device. When you ask the AI assistant in Kundli Pro, the question carries only the calculated chart facts of the active profile, never your name, birth date, birth time or birthplace. You can export or delete everything from Settings.
             </p>
           </div>
         </section>
@@ -70,7 +61,7 @@ export default function AboutPage() {
             "Place data from GeoNames (geonames.org), licensed under Creative Commons Attribution 4.0.",
             "Astronomy Engine by Don Cross, MIT licence.",
             "Typefaces: Figtree by Erik Kennedy and Poppins by Indian Type Foundry, SIL Open Font License.",
-            "Glass icons, zodiac, planet and sky artwork made for Naksha with AI image generation.",
+            "Glass icons, zodiac, planet and sky artwork made for Kundli Naksha with AI image generation.",
             "Interface icons: Lucide, ISC licence.",
           ].map((c) => (
             <li key={c} className="px-5 py-3.5 text-ink-2">
@@ -79,6 +70,7 @@ export default function AboutPage() {
           ))}
         </ul>
       </div>
+      <SiteFooter />
     </div>
   );
 }

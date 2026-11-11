@@ -1,16 +1,21 @@
 import { type BirthDetails, computeChart, currentDasha, matchCharts, NAKSHATRAS, vimshottari } from "@naksha/engine";
-import { ArrowRight, ArrowUp } from "lucide-react";
+import { ArrowRight, ArrowUp, Sparkles } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { GunaGauge, NorthChart, PlanetOrb } from "@/components/charts/charts";
 import { LiveSky } from "@/components/landing/live-sky";
-import { Wordmark } from "@/components/shell/brand";
 import { GlassIcon, type GlassIconName, Ring } from "@/components/ui/primitives";
+import { ProDashboard, ProFeatureGrid } from "@/components/site/pro";
+import { AppPromo } from "@/components/site/promo";
+import { SiteFooter, ToolCard, TOOLS } from "@/components/site/site-chrome";
+import { SiteNav } from "@/components/site/site-nav";
+import { ldJson, SITE_URL } from "@/lib/site/seo";
 
 export const metadata = {
-  title: { absolute: "Naksha: free Kundli, explained in plain language" },
+  title: { absolute: "Kundli Naksha: Free Janam Kundli, Panchang & Kundli Milan" },
   description:
-    "Create an accurate Vedic Kundli for free, understand every placement in simple words or full detail, ask questions about your own chart in English or Hindi, and match two Kundlis with all 36 gunas explained.",
+    "Free Vedic Kundli, Kundli Milan, Panchang and rashifal in English and Hindi, calculated accurately and explained clearly. Go deeper with Kundli Pro.",
+  alternates: { canonical: "/", languages: { "en-IN": "/", "hi-IN": "/hi", "x-default": "/" } },
 };
 
 const FIXED_NOW = new Date("2026-01-01T00:00:00Z");
@@ -27,12 +32,15 @@ const CALIBRATION: Array<[string, string]> = [
   ["Lagna", "0.001′"],
 ];
 
-function Tile({ icon, eyebrow, title, body, children, className = "" }: { icon: GlassIconName; eyebrow: string; title: string; body?: string; children?: ReactNode; className?: string }) {
+function Tile({ icon, eyebrow, title, body, children, className = "", pro = false }: { icon: GlassIconName; eyebrow: string; title: string; body?: string; children?: ReactNode; className?: string; pro?: boolean }) {
   return (
     <article className={`surface relative flex flex-col overflow-hidden rounded-[32px] p-6 sm:p-7 ${className}`}>
       <div className="flex items-center gap-3">
         <GlassIcon name={icon} size={44} />
-        <p className="text-caption font-semibold text-ink-3">{eyebrow}</p>
+        <p className="flex items-center gap-2 text-caption font-semibold text-ink-3">
+          {pro ? <span className="pro-chip">PRO</span> : null}
+          {eyebrow}
+        </p>
       </div>
       <h3 className="mt-4 max-w-[20ch] text-title-1">{title}</h3>
       {body ? <p className="mt-2 max-w-[48ch] text-body text-ink-2">{body}</p> : null}
@@ -49,34 +57,15 @@ export default function Landing() {
   const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
   return (
     <div className="bg-bg">
+      <div className="sticky top-0 z-40 h-0">
+        <SiteNav />
+      </div>
       {/* Hero: always the night sky */}
       <header className="relative isolate overflow-hidden bg-bg text-ink" data-theme="dark">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/art/sky-dark.jpg" alt="" aria-hidden className="absolute inset-0 -z-20 size-full object-cover" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-bg to-transparent" aria-hidden />
-        <nav className="mx-auto max-w-6xl px-4 pt-4 sm:px-8" aria-label="Main">
-          <div className="glass flex h-16 items-center justify-between rounded-full ps-5 pe-2">
-            <Link href="/" aria-label="Naksha home">
-              <Wordmark />
-            </Link>
-            <div className="flex items-center gap-1 text-body-sm font-semibold">
-              <a href="#matching" className="hidden rounded-full px-3.5 py-2 text-ink-2 hover:bg-hover hover:text-ink md:inline">
-                Matching
-              </a>
-              <Link href="/learn" className="hidden rounded-full px-3.5 py-2 text-ink-2 hover:bg-hover hover:text-ink md:inline">
-                Learn
-              </Link>
-              <Link href="/about#methodology" className="hidden rounded-full px-3.5 py-2 text-ink-2 hover:bg-hover hover:text-ink lg:inline">
-                How it&rsquo;s calculated
-              </Link>
-              <Link href="/start" className="pressable ms-1 inline-flex h-12 items-center rounded-full bg-primary px-5 text-on-primary">
-                Open Naksha
-              </Link>
-            </div>
-          </div>
-        </nav>
-
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-12 pb-20 sm:px-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:pt-16 lg:pb-28">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-32 pb-20 sm:px-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:pt-36 lg:pb-28">
           <div>
             <p className="glass inline-flex h-9 items-center gap-2 rounded-full ps-1.5 pe-3.5 text-caption font-semibold">
               <span className="rounded-full bg-primary px-2 py-0.5 text-on-primary">Free</span>
@@ -86,13 +75,13 @@ export default function Landing() {
               Your Kundli. Your life.{" "}
               <span className="bg-gradient-to-r from-violet via-rose to-sun bg-clip-text text-transparent">Better understood.</span>
             </h1>
-            <p className="mt-6 max-w-[44ch] text-body-lg text-ink-2">Discover your birth chart, understand Vedic astrology and get answers to your personal questions, in English or Hindi.</p>
+            <p className="mt-6 max-w-[44ch] text-body-lg text-ink-2">Free Kundli, matching, Panchang and rashifal, explained clearly in English or Hindi. When you want the whole picture, Kundli Pro reads your entire chart.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Link href="/start" className="pressable inline-flex h-14 items-center justify-center gap-2 rounded-full bg-primary px-7 text-body-lg font-semibold text-on-primary">
+              <Link href="/free-kundli" className="pressable inline-flex h-14 items-center justify-center gap-2 rounded-full bg-primary px-7 text-body-lg font-semibold text-on-primary">
                 Create my free Kundli
                 <ArrowRight className="size-5" strokeWidth={2.2} aria-hidden />
               </Link>
-              <Link href="/match" className="pressable glass inline-flex h-14 items-center justify-center gap-2 rounded-full px-6 text-body font-semibold">
+              <Link href="/kundli-matching" className="pressable glass inline-flex h-14 items-center justify-center gap-2 rounded-full px-6 text-body font-semibold">
                 <GlassIcon name="match" size={28} />
                 Match two Kundlis
               </Link>
@@ -131,8 +120,9 @@ export default function Landing() {
         {/* Bento */}
         <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
           <h2 className="max-w-[18ch] text-[2.2rem] leading-[1.05] font-semibold tracking-[-0.04em] sm:text-[3.2rem]">Everything your chart has to say, made clear.</h2>
+          <p className="mt-4 max-w-[56ch] text-body-lg text-ink-2">Start free with your Kundli, matching and daily Panchang. Tiles marked PRO are part of Kundli Pro, ₹251 for one Kundli.</p>
           <div className="mt-10 grid gap-4 lg:grid-cols-6">
-            <Tile icon="kundli" eyebrow="Your Kundli" title="Every part of your chart, in plain words." body="Tap any planet, house or nakshatra to see what it means. Switch between two levels whenever you like." className="lg:col-span-4">
+            <Tile pro icon="kundli" eyebrow="Your Kundli" title="Every part of your chart, in plain words." body="Tap any planet, house or nakshatra to see what it means. Switch between two levels whenever you like." className="lg:col-span-4">
               <div className="mt-6 grid items-center gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
                 <div className="rounded-[24px] bg-card-2 p-3">
                   <NorthChart lagnaSign={chart.lagna!.sign} fallbackSign={0} placements={chart.planets} locale="en" mode="simple" className="w-full" title="Example North Indian chart" />
@@ -150,7 +140,7 @@ export default function Landing() {
               </div>
             </Tile>
 
-            <Tile icon="today" eyebrow="Today" title="A daily brief to start your morning." className="lg:col-span-2">
+            <Tile pro icon="today" eyebrow="Today" title="A daily brief to start your morning." className="lg:col-span-2">
               <div className="mt-6 flex justify-between gap-2">
                 {(
                   [
@@ -170,7 +160,7 @@ export default function Landing() {
               <p className="mt-5 text-body-sm text-ink-2">Moon strength, your star for the day and the lunar phase, with the reasons behind each.</p>
             </Tile>
 
-            <Tile icon="ask" eyebrow="Ask" title="Ask about your own chart." body="Answers come from your calculated placements and show their working. Ask in English or Hindi." className="lg:col-span-3">
+            <Tile pro icon="ask" eyebrow="Ask AI" title="Ask about your own chart." body="Answers come from your calculated placements and show their working. Ask in English or Hindi." className="lg:col-span-3">
               <div className="mt-6 flex flex-col gap-3 rounded-[24px] bg-card-2 p-4" lang="hi">
                 <p className="ms-auto w-fit max-w-[85%] rounded-[20px] rounded-ee-[6px] bg-primary px-4 py-2.5 text-body-sm text-on-primary">मेरा सप्तम भाव क्या दर्शाता है?</p>
                 <div className="flex gap-2.5">
@@ -203,6 +193,36 @@ export default function Landing() {
           </div>
         </section>
 
+        {/* Kundli Pro: the flagship */}
+        <section id="kundli-pro" className="mx-auto max-w-6xl px-5 pb-20 sm:px-8 lg:pb-28" aria-labelledby="pro-title">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+            <div>
+              <p className="pro-frame inline-flex h-9 items-center gap-2 rounded-full ps-1.5 pe-3.5 text-caption font-semibold">
+                <span className="pro-chip">PRO</span>
+                Our flagship · ₹251 for one Kundli
+              </p>
+              <h2 id="pro-title" className="mt-5 max-w-[16ch] text-[2.2rem] leading-[1.05] font-semibold tracking-[-0.04em] sm:text-[3.2rem]">
+                Kundli Pro: <span className="pro-shimmer bg-[linear-gradient(90deg,var(--sun),var(--rose),var(--violet),var(--sun))] bg-clip-text text-transparent">your whole chart, read for you.</span>
+              </h2>
+              <p className="mt-5 max-w-[46ch] text-body-lg text-ink-2">The complete dashboard with divisional charts, strength, Jaimini and Varshaphal, a life timeline for every dasha, and AI that answers from your own placements.</p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <Link href="/kundli-pro" className="pro-glow pressable inline-flex h-14 items-center justify-center gap-2 rounded-full px-7 text-body-lg font-semibold">
+                  <Sparkles className="size-5" strokeWidth={2.4} aria-hidden />
+                  Explore Kundli Pro
+                </Link>
+                <Link href="/kundli-pro#demo" className="pressable inline-flex h-14 items-center justify-center gap-2 rounded-full bg-fill-2 px-6 text-body font-semibold hover:bg-hover">
+                  Try the live demo
+                  <ArrowRight className="size-4" aria-hidden />
+                </Link>
+              </div>
+            </div>
+            <ProDashboard />
+          </div>
+          <div className="mt-10">
+            <ProFeatureGrid />
+          </div>
+        </section>
+
         {/* Matching */}
         <section id="matching" className="relative isolate overflow-hidden" data-theme="dark">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -212,7 +232,7 @@ export default function Landing() {
               <GlassIcon name="match" size={56} />
               <h2 className="mt-5 max-w-[16ch] text-[2.2rem] leading-[1.05] font-semibold tracking-[-0.04em] sm:text-[3.2rem]">Kundli matching you can actually read.</h2>
               <p className="mt-5 max-w-[50ch] text-body-lg text-ink-2">All eight kootas with their inputs and reasons, Nadi and Bhakoot doshas with the exceptions tradition lists, Mangal dosha for both charts, and a clear note that the score is a traditional index, not a verdict.</p>
-              <Link href="/match" className="pressable mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-primary px-7 text-body font-semibold text-on-primary">
+              <Link href="/kundli-matching" className="pressable mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-primary px-7 text-body font-semibold text-on-primary">
                 Match two Kundlis
                 <ArrowRight className="size-5" strokeWidth={2.2} aria-hidden />
               </Link>
@@ -267,39 +287,36 @@ export default function Landing() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/art/orb.png" alt="" aria-hidden width={160} height={160} className="float-a size-40 drop-shadow-[0_20px_50px_rgb(155_140_255/0.5)]" />
             <h2 className="mt-6 max-w-[18ch] text-[2rem] leading-[1.05] font-semibold tracking-[-0.04em] sm:text-[3rem]">Meet your chart in under a minute.</h2>
-            <Link href="/start" className="pressable mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-primary px-7 text-body-lg font-semibold text-on-primary">
+            <Link href="/free-kundli" className="pressable mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-primary px-7 text-body-lg font-semibold text-on-primary">
               Create my free Kundli
               <ArrowRight className="size-5" strokeWidth={2.2} aria-hidden />
             </Link>
           </div>
         </section>
+        <section className="mx-auto max-w-6xl px-5 pb-20 sm:px-8" aria-labelledby="free-tools">
+          <h2 id="free-tools" className="text-[2rem] leading-[1.1] font-semibold tracking-[-0.03em] sm:text-[2.6rem]">
+            Free astrology tools
+          </h2>
+          <p className="mt-3 max-w-[60ch] text-body-lg text-ink-2">Panchang, rashifal, muhurat, festival dates and calculators. Free, no sign-up, and every result shows its working.</p>
+          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {TOOLS.map((t) => (
+              <ToolCard key={t.href} t={t} compact />
+            ))}
+          </div>
+          <AppPromo />
+        </section>
       </main>
 
-      <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 text-body-sm text-ink-2 sm:px-8 md:flex-row md:items-start md:justify-between">
-          <div>
-            <Wordmark />
-            <p className="mt-3 max-w-[48ch]">Astrology is a traditional system of interpretation, not a science. Naksha does not predict guaranteed outcomes.</p>
-          </div>
-          <div className="flex flex-wrap gap-x-6 gap-y-2 font-semibold">
-            <Link href="/start" className="hover:text-ink">
-              Free Kundli
-            </Link>
-            <Link href="/match" className="hover:text-ink">
-              Kundli matching
-            </Link>
-            <Link href="/learn" className="hover:text-ink">
-              Learn
-            </Link>
-            <Link href="/calendar" className="hover:text-ink">
-              Panchang
-            </Link>
-            <Link href="/about" className="hover:text-ink">
-              About and credits
-            </Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: ldJson([
+            { "@context": "https://schema.org", "@type": "WebSite", name: "Kundli Naksha", url: SITE_URL, inLanguage: ["en-IN", "hi-IN"] },
+            { "@context": "https://schema.org", "@type": "Organization", name: "Kundli Naksha", url: SITE_URL, logo: `${SITE_URL}/icon.svg` },
+          ]),
+        }}
+      />
     </div>
   );
 }

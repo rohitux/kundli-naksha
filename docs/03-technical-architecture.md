@@ -155,7 +155,7 @@ create policy own_people on profiles_people using (owner_id = auth.uid()) with c
 | Supabase project URL + keys | Accounts, sync, server storage | Create project, apply schema |
 | Apple / Google developer accounts | iOS/Android builds, IAP, push | Enrol |
 | Payment provider (e.g. Razorpay/Stripe) | Web subscriptions | Account + keys |
-| Trademark search for "Naksha" | Brand | Legal |
+| Trademark search for "Kundli Naksha" | Brand | Legal |
 | Qualified Jyotish reviewers | Interpretation rules, matching tables | Recruit |
 | Native-language reviewers | Hindi and future languages | Recruit |
 | Analytics (e.g. PostHog) | Metrics | Account + privacy review |

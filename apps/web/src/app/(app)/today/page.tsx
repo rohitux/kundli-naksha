@@ -90,7 +90,7 @@ export default function TodayPage() {
               <DailySummaryCard summary={summary} dateLabel={dateLabel} />
             </Rise>
             <Rise delay={0.08}>
-              <InsightCard title={locale === "hi" ? "नक्शा अंतर्दृष्टि" : "Naksha insight"} text={dashaInsight.text} why={dashaInsight.why} />
+              <InsightCard title={locale === "hi" ? "कुंडली नक्शा अंतर्दृष्टि" : "Kundli Naksha insight"} text={dashaInsight.text} why={dashaInsight.why} />
             </Rise>
             <Rise delay={0.12}>
               <Timeline items={summary.timeline} now={now} timeZone={place.timeZone} isToday={isToday} />

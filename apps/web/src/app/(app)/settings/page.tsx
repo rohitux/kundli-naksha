@@ -50,14 +50,14 @@ export default function SettingsPage() {
   const exportData = () => {
     const state = store.get();
     const data = JSON.stringify(
-      { exportedAt: new Date().toISOString(), app: "Naksha", profiles: state.profiles, settings: state.settings, conversations: state.conversations, matches: state.matches, learn: state.learn, uploads: state.uploads.map((u) => ({ id: u.id, fileName: u.fileName, mimeType: u.mimeType, size: u.size, createdAt: u.createdAt, profileId: u.profileId })) },
+      { exportedAt: new Date().toISOString(), app: "Kundli Naksha", profiles: state.profiles, settings: state.settings, conversations: state.conversations, matches: state.matches, learn: state.learn, uploads: state.uploads.map((u) => ({ id: u.id, fileName: u.fileName, mimeType: u.mimeType, size: u.size, createdAt: u.createdAt, profileId: u.profileId })) },
       null,
       2,
     );
     const url = URL.createObjectURL(new Blob([data], { type: "application/json" }));
     const a = document.createElement("a");
     a.href = url;
-    a.download = `naksha-export-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `kundlinaksha-export-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
@@ -144,7 +144,7 @@ export default function SettingsPage() {
             </button>
           </Group>
 
-          <Group title={locale === "hi" ? "नक्षा के बारे में" : "About Naksha"} delay={0.15}>
+          <Group title={locale === "hi" ? "कुंडली नक्शा के बारे में" : "About Kundli Naksha"} delay={0.15}>
             {(
               [
                 ["/about", t("settings.about"), "shield"],
