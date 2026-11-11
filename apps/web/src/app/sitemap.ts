@@ -4,8 +4,10 @@ import { CITIES } from "@/lib/site/cities";
 import { FESTIVAL_YEARS, majorFestivalIds } from "@/lib/site/festivals";
 import { NAK_SLUGS, PLANET_SLUGS } from "@/lib/site/guides";
 import { SITE_URL } from "@/lib/site/seo";
+import { CATEGORIES, liveArticles } from "@/lib/blog";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const articles = await liveArticles();
   const u = (path: string, priority: number, changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"]) => ({ url: `${SITE_URL}${path}`, priority, changeFrequency });
   const all = [
     u("/", 1, "daily"),
@@ -13,6 +15,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/kundli-pro", 0.9, "weekly"),
     u("/hi", 0.8, "weekly"),
     u("/about", 0.5, "monthly"),
+    u("/editorial-policy", 0.4, "yearly"),
+    u("/blog", 0.9, "daily"),
+    // Topic hubs enter the sitemap once they have a live article.
+    ...CATEGORIES.filter((c) => articles.some((a) => a.category === c.id)).map((c) => u(`/blog/category/${c.id}`, 0.7, "weekly")),
+    ...articles.map((a) => ({ ...u(`/blog/${a.slug}`, 0.8, "monthly"), lastModified: a.updated })),
     ...["/contact", "/privacy", "/terms", "/disclaimer"].map((x) => u(x, 0.3, "yearly")),
     ...TOOLS.filter((t) => !t.href.includes("/delhi") && !t.href.startsWith("/festivals")).map((t) => u(t.href, 0.9, "weekly")),
     u("/panchang", 0.9, "daily"),

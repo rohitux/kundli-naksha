@@ -225,6 +225,7 @@ const LINKS: Array<{ href: string; en: string; hi: string; wide?: boolean }> = [
   { href: "/kundli-matching", en: "Kundli Milan", hi: "कुंडली मिलान", wide: true },
   { href: "/panchang", en: "Panchang", hi: "पंचांग" },
   { href: "/rashifal", en: "Rashifal", hi: "राशिफल" },
+  { href: "/blog", en: "Learn", hi: "सीखें" },
 ];
 
 const GROUPS: Array<{ id: SiteTool["group"]; en: string; hi: string }> = [

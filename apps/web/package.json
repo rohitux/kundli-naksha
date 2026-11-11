@@ -3,11 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "blog": "node scripts/gen-blog.mjs",
+    "predev": "node scripts/gen-blog.mjs",
+    "prebuild": "node scripts/gen-blog.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "node scripts/gen-blog.mjs && tsc --noEmit",
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {

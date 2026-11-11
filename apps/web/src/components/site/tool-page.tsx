@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { GlassIcon } from "@/components/ui/primitives";
 import type { Lang } from "@/lib/site/lang";
 import { breadcrumbLd, faqLd, toolLd } from "@/lib/site/seo";
+import { ToolGuides } from "@/components/blog/blog-pages";
 import { Faq, PageIntro, ProExtras, RelatedTools, Section, SitePage, toneOf, TOOLS } from "./site-chrome";
 
 export interface ToolPageProps {
@@ -43,6 +44,7 @@ export function ToolPage(p: ToolPageProps) {
         </Section>
       ))}
       {p.proExtras ? <ProExtras items={p.proExtras} lang={lang} /> : null}
+      {hi ? null : <ToolGuides href={p.path} />}
       <Faq items={p.faqs} lang={lang} />
       <RelatedTools hrefs={p.related} lang={lang} />
     </SitePage>

@@ -312,8 +312,20 @@ export default function Landing() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: ldJson([
-            { "@context": "https://schema.org", "@type": "WebSite", name: "Kundli Naksha", url: SITE_URL, inLanguage: ["en-IN", "hi-IN"] },
-            { "@context": "https://schema.org", "@type": "Organization", name: "Kundli Naksha", url: SITE_URL, logo: `${SITE_URL}/icon.svg` },
+            { "@context": "https://schema.org", "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: "Kundli Naksha", alternateName: "कुंडली नक्शा", url: SITE_URL, inLanguage: ["en-IN", "hi-IN"], publisher: { "@id": `${SITE_URL}/#organization` } },
+            {
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
+              name: "Kundli Naksha",
+              alternateName: "कुंडली नक्शा",
+              url: SITE_URL,
+              logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` },
+              description: "Kundli Naksha is a free Vedic astrology site and app for India, in English and Hindi: Janam Kundli, Kundli matching, nakshatras, dashas and daily Panchang, calculated accurately and explained in plain language.",
+              slogan: "Astrology you can actually understand.",
+              areaServed: { "@type": "Country", name: "India" },
+              knowsAbout: ["Vedic astrology", "Jyotisha", "Janam Kundli", "Kundli matching", "Nakshatra", "Vimshottari dasha", "Panchang"],
+            },
           ]),
         }}
       />
