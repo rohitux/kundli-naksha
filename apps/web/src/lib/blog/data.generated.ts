@@ -3,6 +3,669 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "dashavatara",
+  "title": "The Dashavatara: Vishnu's Ten Avatars and Their Stories",
+  "seoTitle": "Dashavatara: Vishnu's 10 Avatars and Their Stories",
+  "description": "The ten avatars of Vishnu, from Matsya to Kalki: the story of each, how the lists differ, and the planet each avatar is linked with in Vedic astrology.",
+  "category": "deities-and-stories",
+  "primaryKeyword": "dashavatara",
+  "secondaryKeywords": [
+   "10 avatars of vishnu",
+   "vishnu avatars list",
+   "dashavatar names and stories",
+   "matsya kurma varaha narasimha vamana",
+   "avatars and planets in astrology",
+   "why vishnu takes avatar"
+  ],
+  "intent": "informational",
+  "audience": "Families, children and anyone who wants the stories of Vishnu's avatars in one place",
+  "answer": "The **Dashavatara** are the **ten principal incarnations of Lord Vishnu**, who, in the Bhagavad Gita's words, descends \"whenever dharma declines\" to restore balance. The common list is **Matsya** (fish), **Kurma** (tortoise), **Varaha** (boar), **Narasimha** (man-lion), **Vamana** (dwarf), **Parashurama**, **Rama**, **Krishna** (or Balarama in some lists), **Buddha** (in many lists) and **Kalki**, who is yet to come. Each avatar comes with a famous story, and Brihat Parashara Hora Shastra even links each one to one of the nine planets.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/dashavatara.webp",
+  "coverAlt": "A circle of ten small glowing golden emblems around a radiant lotus, including a fish, tortoise, boar, bow and flute",
+  "tools": [
+   "/festivals/2026",
+   "/panchang"
+  ],
+  "related": [
+   "lord-shiva-symbolism",
+   "lord-ganesha-story",
+   "utpanna-ekadashi-katha",
+   "tulsi-vivah-puja-vidhi"
+  ],
+  "cta": {
+   "href": "/festivals/2026",
+   "label": "Festivals of Vishnu's avatars",
+   "text": "Janmashtami, Ram Navami, Narasimha Jayanti and more, with dates"
+  },
+  "words": 1335,
+  "minutes": 6,
+  "faqs": [
+   {
+    "q": "What are the 10 avatars of Vishnu?",
+    "a": "Matsya, Kurma, Varaha, Narasimha, Vamana, Parashurama, Rama, Krishna (or Balarama), Buddha (in many lists) and Kalki."
+   },
+   {
+    "q": "Which avatar of Vishnu is yet to come?",
+    "a": "Kalki, who is said to appear at the end of the Kali Yuga to restore righteousness."
+   },
+   {
+    "q": "Is Buddha an avatar of Vishnu?",
+    "a": "Many Puranas count the Buddha as the ninth avatar. Buddhists themselves do not regard the Buddha as an avatar of Vishnu, and some Hindu lists name Balarama or Jagannath instead."
+   },
+   {
+    "q": "Why does Vishnu take avatars?",
+    "a": "According to the Bhagavad Gita, to protect the good, destroy evil and re-establish dharma whenever it declines."
+   },
+   {
+    "q": "Which avatar is linked to which planet?",
+    "a": "Brihat Parashara Hora Shastra links the Sun with Rama, the Moon with Krishna, Mars with Narasimha, Mercury with Buddha, Jupiter with Vamana, Venus with Parashurama, Saturn with Kurma, Rahu with Varaha and Ketu with Matsya."
+   }
+  ],
+  "references": [
+   {
+    "title": "Dashavatara",
+    "url": "https://en.wikipedia.org/wiki/Dashavatara",
+    "note": "the ten avatars, the variant lists and their history"
+   },
+   {
+    "title": "Bhagavad Gita",
+    "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+    "note": "source of the verses on why the avatar descends"
+   },
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "the text that links the avatars with the planets"
+   }
+  ],
+  "body": "> *\"Whenever dharma declines and adharma rises, O Arjuna, I manifest myself. To protect the good, to destroy evil and to re-establish dharma, I am born in every age.\"*\n> (Bhagavad Gita 4.7–8, paraphrased)\n\nThese verses explain the idea of the **avatar**, literally \"descent\": the divine coming down into the world in a form suited to the need of the age. **Vishnu**, the preserver in the Hindu trinity, is said to have many avatars, but ten are counted as principal: the **Dashavatara**. Here are their stories.\n\n## The ten avatars at a glance\n\n| # | Avatar | Form | Yuga | Key story |\n|---|---|---|---|---|\n| 1 | **Matsya** | Fish | Satya | Saves Manu and the Vedas from the great flood |\n| 2 | **Kurma** | Tortoise | Satya | Supports Mount Mandara during the churning of the ocean |\n| 3 | **Varaha** | Boar | Satya | Lifts the Earth from the cosmic ocean, slays Hiranyaksha |\n| 4 | **Narasimha** | Man-lion | Satya | Protects Prahlad, slays Hiranyakashipu |\n| 5 | **Vamana** | Dwarf Brahmin | Treta | Takes three steps to reclaim the worlds from Bali |\n| 6 | **Parashurama** | Warrior-sage with an axe | Treta | Humbles the arrogant kings |\n| 7 | **Rama** | Prince of Ayodhya | Treta | The Ramayana: defeats Ravana |\n| 8 | **Krishna** (or **Balarama**) | Cowherd, king, teacher | Dvapara | The Mahabharata and the Bhagavad Gita |\n| 9 | **Buddha** (in many lists) | The awakened one | Kali | Teaches compassion and non-violence |\n| 10 | **Kalki** | Rider on a white horse | End of Kali | Will end the dark age and begin a new Satya Yuga |\n\n## The stories\n\n### 1. Matsya, the fish\n\nThe sage-king **Manu** was bathing when a tiny fish asked him for protection. He placed it in a jar, then a pond, then the sea, and it kept growing. The fish revealed itself as Vishnu and warned of a great flood. Manu built a boat, gathered seeds, animals and the seven sages, and tied the boat to the fish's horn with the serpent Vasuki as a rope. Matsya towed them safely through the deluge and recovered the Vedas, which a demon had stolen.\n\n### 2. Kurma, the tortoise\n\nWhen the gods and asuras churned the ocean of milk for **amrita**, the nectar of immortality, they used Mount Mandara as the churning rod. The mountain began to sink. Vishnu became a giant tortoise and held it on his back so the churning could go on. From the ocean came poison (which Shiva drank, as told in our guide to [Lord Shiva](/blog/lord-shiva-symbolism)), Lakshmi, the wish-granting cow and finally amrita.\n\n### 3. Varaha, the boar\n\nThe demon **Hiranyaksha** dragged the Earth (Bhudevi) down into the depths of the cosmic ocean. Vishnu took the form of a mighty boar, dived into the waters, slew the demon after a long battle and raised the Earth on his tusks, restoring her to her place.\n\n### 4. Narasimha, the man-lion\n\nHiranyaksha's brother, **Hiranyakashipu**, won a boon that he could be killed by neither man nor beast, neither inside nor outside, neither by day nor by night, neither on the ground nor in the sky, by no weapon. He demanded to be worshipped, but his young son **Prahlad** remained devoted to Vishnu despite every torment. When the king struck a pillar and asked whether Vishnu was there, Narasimha burst out of it: half man, half lion. At twilight, on the threshold, holding the king on his lap, he slew him with his claws, honouring every condition of the boon. The story of Prahlad and his aunt Holika is also why we celebrate Holika Dahan.\n\n### 5. Vamana, the dwarf\n\nThe generous asura king **Bali** had conquered the three worlds. Vishnu came to his sacrifice as a small Brahmin boy and asked for three steps of land. Bali agreed. Vamana grew into the cosmic form **Trivikrama**, covered the earth and the heavens in two steps, and Bali offered his own head for the third. Vishnu sent him to rule the netherworld and blessed him; Kerala's Onam celebrates Bali's yearly return. A popular telling links this story to Vishnu's four-month sleep, which ends on [Dev Uthani Ekadashi](/blog/dev-uthani-ekadashi-katha).\n\n### 6. Parashurama, Rama with the axe\n\nBorn to the sage Jamadagni, Parashurama received an axe (parashu) from Shiva. When the arrogant king Kartavirya Arjuna stole his father's sacred cow and his sons later killed Jamadagni, Parashurama swore to rid the earth of tyrannical kings and fought them across generations. He is one of the *chiranjivis*, those said to live until the end of the age, and appears again in the Ramayana and the Mahabharata.\n\n### 7. Rama, the ideal king\n\nPrince **Rama** of Ayodhya, exiled for fourteen years with his wife **Sita** and brother **Lakshmana**, loses Sita to the demon king **Ravana**, finds her with the help of **Hanuman** and the vanara army, and defeats Ravana in Lanka. Rama is honoured as *maryada purushottama*, the ideal of righteous conduct. Diwali celebrates his return to Ayodhya; Ram Navami, his birth.\n\n### 8. Krishna, the beloved teacher\n\nBorn in a prison in Mathura and raised among the cowherds of Gokul and Vrindavan, **Krishna** is the playful child, the divine lover of Radha, the slayer of Kamsa, the king of Dwarka and, above all, the charioteer who taught Arjuna the **Bhagavad Gita** on the battlefield of Kurukshetra. Some lists, especially in South India and in traditions that see Krishna as the source of all avatars, count his brother **Balarama** as the eighth avatar instead.\n\n### 9. Buddha\n\nMany Puranic lists, from roughly the middle of the first millennium onward, include the **Buddha** as the ninth avatar, honoured for teaching compassion and non-violence. Some regional lists, especially in Maharashtra and Odisha, place **Jagannath** or **Vithoba** here, and some Vaishnava traditions list Balarama.\n\n### 10. Kalki, the one to come\n\nAt the end of the **Kali Yuga**, the present age, Vishnu is said to appear as **Kalki**, riding a white horse named Devadatta and bearing a blazing sword, to end the age of darkness and begin a new Satya Yuga.\n\n## Why the lists differ\n\nThe idea of the ten avatars developed over centuries, and different Puranas give different lists. The Bhagavata Purana even lists twenty-two avatars and adds that they are \"countless\". The ten above are the most widely accepted grouping today, but variations, especially for the eighth and ninth places, are part of a living tradition rather than errors.\n\n## The avatars and the planets\n\nBrihat Parashara Hora Shastra, the classical text of Vedic astrology, links each of the nine grahas with an avatar of Vishnu:\n\n| Planet | Avatar |\n|---|---|\n| Sun | Rama |\n| Moon | Krishna |\n| Mars | Narasimha |\n| Mercury | Buddha |\n| Jupiter | Vamana |\n| Venus | Parashurama |\n| Saturn | Kurma |\n| Rahu | Varaha |\n| Ketu | Matsya |\n\nSome devotees worship the avatar connected with a planet that is important in their chart. It is a devotional association, not a remedy that guarantees any result.\n\n## A reading of the sequence\n\nMany modern readers notice that the sequence moves from water (fish) to amphibian (tortoise) to land animal (boar) to half-human (man-lion) to small human (dwarf) to increasingly complete human forms, and see in it a poetic picture of evolution. Traditional teachers read it more as a picture of the divine meeting each age's need in the form that age requires."
+ },
+ {
+  "slug": "foreign-settlement-in-kundli",
+  "title": "Foreign Settlement in Kundli: Houses and Planets to Check",
+  "seoTitle": "Foreign Settlement in Kundli: Houses, Planets and Yogas",
+  "description": "What astrology looks at for settling abroad: the 12th, 9th, 7th and 4th houses, Rahu, the Moon and movable signs, common combinations and timing.",
+  "category": "life-questions",
+  "primaryKeyword": "foreign settlement in kundli",
+  "secondaryKeywords": [
+   "foreign settlement astrology",
+   "videsh yog in kundli",
+   "which house is for foreign travel",
+   "rahu foreign settlement",
+   "12th house foreign",
+   "will i settle abroad astrology"
+  ],
+  "intent": "informational",
+  "audience": "Students and professionals considering study, work or settlement abroad",
+  "answer": "Traditional astrology reads **foreign travel and settlement** mainly from the **12th house** (distant lands, living away), the **9th** (long journeys), the **7th** (foreign trade and partners) and the **4th** (home and homeland; leaving it). Key planets are **Rahu** (foreign and unconventional), the **Moon** (travel and change) and **Saturn** (distance and long stays), with **movable** and **water** signs adding emphasis. Common indicators include the **4th lord in the 12th**, the **Lagna lord in the 12th**, and Rahu linked to the 12th, 9th or 7th. **Timing** comes from the dashas of these planets. Visas, skills and opportunities still decide the outcome.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/foreign-settlement-in-kundli.webp",
+  "coverAlt": "A glass airplane and a small ship crossing a glowing gold world map beneath a violet night sky",
+  "tools": [
+   "/free-kundli",
+   "/dasha-calculator"
+  ],
+  "related": [
+   "career-astrology",
+   "government-job-in-kundli",
+   "12-houses-in-vedic-astrology",
+   "vimshottari-dasha-explained"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Check your 12th, 9th and 4th houses",
+   "text": "Your free Kundli shows every house lord and where it sits"
+  },
+  "words": 930,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Which house shows foreign settlement in Vedic astrology?",
+    "a": "Mainly the 12th house, supported by the 9th (long journeys), 7th (foreign trade) and 4th (home and homeland). The 4th lord in the 12th is a classic traditional indicator."
+   },
+   {
+    "q": "Which planet is responsible for going abroad?",
+    "a": "Rahu is most strongly associated with foreign lands in modern practice, along with the Moon (travel) and Saturn (distance and long stays). Their connection with the 12th or 9th house matters most."
+   },
+   {
+    "q": "Does Rahu in the 12th house mean settling abroad?",
+    "a": "It is one traditional indicator of foreign connections, especially in Rahu's dasha. The whole chart, including the 4th house and the dashas, still has to be considered."
+   },
+   {
+    "q": "When will I go abroad, according to astrology?",
+    "a": "Astrologers look at the dashas of Rahu, the 12th lord, the 9th lord or planets in the 12th house, along with transits of Saturn, Rahu and Jupiter. Your own chart decides which planets these are."
+   },
+   {
+    "q": "Can I settle abroad if my chart has no foreign yoga?",
+    "a": "Of course. People settle abroad for practical reasons every day. Astrological indicators describe traditional tendencies, not permission."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "classical source for house significations and lords"
+   },
+   {
+    "title": "Rahu",
+    "url": "https://en.wikipedia.org/wiki/Rahu",
+    "note": "Rahu in Hindu tradition and astrology"
+   },
+   {
+    "title": "House (astrology)",
+    "url": "https://en.wikipedia.org/wiki/House_%28astrology%29",
+    "note": "overview of house meanings"
+   }
+  ],
+  "body": "Studying abroad, working overseas or settling in another country is a major decision for many Indian families, and \"will I settle abroad?\" is one of the most searched astrology questions. This guide explains which parts of a Kundli traditional astrologers examine, and how to think about the answer sensibly.\n\n> **A reality check first:** visas, finances, qualifications, language and job markets decide whether you move abroad. A chart can describe traditional tendencies and timing; it cannot issue a visa or guarantee a result.\n\n## The houses of foreign travel and settlement\n\n| House | What it represents here |\n|---|---|\n| **12th** | Distant lands, living away from home, foreign residence, expenses of travel. The main house for settlement abroad |\n| **9th** | Long-distance journeys, higher education abroad, pilgrimage, fortune |\n| **7th** | Foreign trade, travel for business, a partner from another place |\n| **3rd** | Short journeys and communication; frequent travel |\n| **4th** | Home, mother, homeland and property. When it is weakened or its lord moves to the 12th, it can show leaving one's birthplace |\n| **8th** | Sudden changes and in some traditions overseas residence connected with the 12th |\n\nFor a full explanation of every house, see [the 12 houses in Vedic astrology](/blog/12-houses-in-vedic-astrology).\n\n## The planets involved\n\n| Planet | Role |\n|---|---|\n| **Rahu** | The foreigner, the unconventional, crossing boundaries. Strongly associated with foreign lands in modern practice |\n| **Moon** | Travel, change of residence, the mind's restlessness; ruler of journeys over water |\n| **Saturn** | Distance, separation, long stays, foreign labour and service |\n| **Ketu** | Detachment from roots; foreign spiritual or research connections |\n| **Jupiter and Venus** | When linked to the 12th or 9th, travel for education or comfort, and success abroad |\n\n## The signs involved\n\n- **Movable (chara) signs**, Aries, Cancer, Libra and Capricorn, are associated with travel and change. Many planets in movable signs, or the 12th, 9th or 4th house in a movable sign, add emphasis.\n- **Water signs**, Cancer, Scorpio and Pisces, are traditionally linked with crossing the seas.\n\n## Common traditional combinations\n\nAstrologers look for several of these together rather than one alone:\n\n1. **The 4th lord in the 12th house**: home moves far away.\n2. **The 12th lord in the 4th house or the 1st house**: distant lands become home.\n3. **The Lagna lord in the 12th house**, or the 12th lord in the Lagna.\n4. **A connection between the 9th and 12th lords** (conjunction, aspect or exchange of signs).\n5. **Rahu in the 12th, 9th, 7th or 1st house**, or Rahu associated with the 12th lord.\n6. **The Moon in the 12th**, or the Moon in a movable or water sign aspected by Saturn or Rahu.\n7. **Several planets in the 12th house**, or a strong, well-supported 12th house.\n8. **Similar themes in the Navamsa (D9) and other divisional charts**, and in the **Chandra Kundli** (chart from the Moon).\n\n## Travel, study or permanent settlement?\n\nTraditional readings distinguish between kinds of foreign connection:\n\n| Pattern | Traditional reading |\n|---|---|\n| 9th house emphasis, Jupiter involved | Higher studies abroad, travel for learning or pilgrimage |\n| 7th house emphasis, Mercury or Venus involved | Business travel, foreign clients, trade |\n| 3rd house emphasis | Frequent shorter trips |\n| 12th house and 4th house linked, Rahu or Saturn involved | Long-term residence away from the homeland |\n\n## Timing\n\nEven a chart with strong indicators is read for **when**:\n\n- **Dashas** of Rahu, the 12th lord, the 9th lord, or planets placed in the 12th house are the classic periods for moving abroad. You can see your periods with the [dasha calculator](/dasha-calculator); [Vimshottari dasha explained](/blog/vimshottari-dasha-explained) shows how to read them.\n- **Transits** of Saturn or Rahu over the 12th or 4th house, or Jupiter over the 9th or 12th, are often cited as triggers.\n\n## A worked example\n\nTake a **Cancer Lagna** chart. Venus rules the 4th house (Libra) and the 11th. If **Venus sits in the 12th house (Gemini)**, the 4th lord is in the 12th: a classic indicator of living away from the homeland. If **Rahu** also occupies the 9th house and the person runs **Rahu Mahadasha** during their twenties, a traditional astrologer would see a strong theme of study or work abroad in that period, and then check the D9 and transits for confirmation.\n\n## What astrology cannot tell you\n\nIt cannot tell you which country, which university or which job, and it cannot replace proper research, financial planning or immigration advice. Use it, if at all, to reflect on the themes in your life and on timing, and let practical considerations make the decision."
+ },
+ {
+  "slug": "kartik-purnima-significance",
+  "title": "Kartik Purnima and Dev Deepawali: Stories and Traditions",
+  "seoTitle": "Kartik Purnima Significance: Dev Deepawali and Its Stories",
+  "description": "Why Kartik Purnima is so holy: Shiva's victory over Tripurasura, Dev Deepawali in Varanasi, Guru Nanak Jayanti, the Pushkar fair and the customs of the day.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "kartik purnima significance",
+  "secondaryKeywords": [
+   "kartik purnima 2026",
+   "dev deepawali story",
+   "tripurari purnima",
+   "kartik purnima snan",
+   "kartik purnima deep daan",
+   "why is kartik purnima celebrated"
+  ],
+  "intent": "informational",
+  "audience": "Families who observe Kartik Purnima and travellers curious about Dev Deepawali",
+  "answer": "**Kartik Purnima**, the full moon of the month of Kartik, is one of the holiest days of the Hindu year. It is called **Tripurari Purnima** because Shiva is said to have destroyed the demon **Tripurasura** on this day, and the gods celebrated by lighting lamps in Varanasi, which is why the city celebrates **Dev Deepawali**, \"the Diwali of the gods\". It ends the sacred month of Kartik, with its holy dips (**Kartik snan**) and lamp offerings (**deep daan**), and coincides with **Guru Nanak Jayanti**, the **Pushkar fair** and Jain pilgrimages. In 2026 it falls on **24 November**.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/kartik-purnima-significance.webp",
+  "coverAlt": "Countless clay diyas glowing on river steps under a full moon, with lamps floating on the water",
+  "tools": [
+   "/festivals/2026/kartik-purnima",
+   "/panchang"
+  ],
+  "related": [
+   "dev-uthani-ekadashi-katha",
+   "tulsi-vivah-puja-vidhi",
+   "lord-shiva-symbolism"
+  ],
+  "cta": {
+   "href": "/festivals/2026/kartik-purnima",
+   "label": "See Kartik Purnima timings",
+   "text": "Purnima start and end times for your city"
+  },
+  "words": 859,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Why is Kartik Purnima celebrated?",
+    "a": "It marks Shiva's destruction of the demon Tripurasura (hence Tripurari Purnima), the gods' celebration of Dev Deepawali in Kashi, the end of the holy month of Kartik and, for Sikhs, the birth anniversary of Guru Nanak."
+   },
+   {
+    "q": "When is Kartik Purnima in 2026?",
+    "a": "On 24 November 2026, by the sunrise tithi for Delhi. Tithi timings vary slightly by city."
+   },
+   {
+    "q": "What is Dev Deepawali?",
+    "a": "\"The Diwali of the gods\", celebrated in Varanasi on Kartik Purnima, when the ghats are lit with lakhs of lamps to remember the gods' celebration of Shiva's victory over Tripurasura."
+   },
+   {
+    "q": "What should be done on Kartik Purnima?",
+    "a": "A holy bath before sunrise, lighting lamps (deep daan), charity, worship of Vishnu or Shiva, and in many homes a fast broken after offering arghya to the full moon."
+   },
+   {
+    "q": "Is Guru Nanak Jayanti on Kartik Purnima?",
+    "a": "Yes. Sikhs celebrate Guru Nanak Dev's birth anniversary (Gurpurab) on Kartik Purnima, with prabhat pheris, akhand path and langar."
+   }
+  ],
+  "references": [
+   {
+    "title": "Kartik Purnima",
+    "url": "https://en.wikipedia.org/wiki/Kartik_Purnima",
+    "note": "the festival and its observances across traditions"
+   },
+   {
+    "title": "Tripurantaka",
+    "url": "https://en.wikipedia.org/wiki/Tripurantaka",
+    "note": "the story of Shiva destroying the three cities"
+   },
+   {
+    "title": "Dev Deepawali",
+    "url": "https://en.wikipedia.org/wiki/Dev_Deepawali",
+    "note": "the festival of lights in Varanasi"
+   }
+  ],
+  "body": "Picture the ghats of Varanasi at dusk: more than a million clay lamps along the river, flickering in the water, as the Ganga aarti begins under a full moon. That is **Dev Deepawali**, and it happens on **Kartik Purnima**, a full moon celebrated across faiths and regions in India. This guide gathers its stories and customs.\n\n## When is Kartik Purnima 2026?\n\n**Tuesday 24 November 2026**, by the sunrise tithi for Delhi. Purnima tithi timings vary slightly by city, so check the [Kartik Purnima page](/festivals/2026/kartik-purnima) or the [Panchang](/panchang) for yours.\n\nIt comes four days after [Dev Uthani Ekadashi](/blog/dev-uthani-ekadashi-katha) and closes the window in which many families perform [Tulsi Vivah](/blog/tulsi-vivah-puja-vidhi).\n\n## Why it is called Tripurari Purnima\n\nThe best-known story behind the day comes from the Shiva Purana and other texts.\n\nThree asura brothers, the sons of Tarakasura, performed long austerities and won a remarkable boon from Brahma: three flying cities (*tripura*), one of gold in heaven, one of silver in the sky and one of iron on earth. They could be destroyed only when the three cities aligned in a single line, and only by a single arrow. Protected by this boon, the brothers terrorised the worlds.\n\nThe gods turned to **Shiva**. The whole universe became his weapon: the earth his chariot, the Sun and Moon its wheels, Mount Meru his bow, the serpent Vasuki its string and Vishnu himself the arrow. At the exact moment the three cities aligned, Shiva loosed a single arrow and burned them to ash. He became **Tripurari** or **Tripurantaka**, \"destroyer of the three cities\".\n\nTo celebrate, the gods descended to Kashi (Varanasi) and lit lamps along the Ganga. That is the origin of **Dev Deepawali**, celebrated on this full moon ever since. For more on Shiva's forms and symbols, see our guide to [Lord Shiva](/blog/lord-shiva-symbolism).\n\n## Other stories and observances on this day\n\n| Tradition | What it remembers |\n|---|---|\n| **Vaishnava** | In some traditions, the day of Vishnu's **Matsya** (fish) avatar; Kartik is Vishnu's most beloved month |\n| **Shaiva** | Shiva's victory over Tripurasura (Tripurari Purnima) |\n| **Sikh** | **Guru Nanak Jayanti** (Gurpurab), the birth anniversary of Guru Nanak Dev, celebrated on Kartik Purnima |\n| **Jain** | The pilgrimage season to Shatrunjaya hill at **Palitana** reopens after the monsoon |\n| **Rajasthan** | The climax of the **Pushkar fair** and holy dip in Pushkar lake |\n| **Odisha** | **Boita Bandana**: tiny boats of banana bark with lamps are floated to remember the sea-faring merchants of old Kalinga |\n| **Tamil Nadu** | Close to **Karthigai Deepam**, when lamps are lit in every home and on the hill at Tiruvannamalai (it follows the Karthigai nakshatra, so dates can differ) |\n\n## Customs of Kartik Purnima\n\n### Kartik snan (the holy dip)\n\nThroughout the month of Kartik, devotees take an early-morning bath in a river or at home before sunrise. The last and most important dip is on Kartik Purnima. Bathing at the Ganga, Yamuna, Narmada, Godavari or at Pushkar on this day is considered especially meritorious.\n\n### Deep daan (offering lamps)\n\nLighting lamps is the heart of the day: at temples, along rivers, around the tulsi plant and at the doorway of the home. Floating a lamp on a river in a leaf cup is a beautiful custom from Varanasi to Odisha.\n\n### Charity (daan)\n\nGiving food, clothes, blankets or money is traditional, especially as winter begins in North India.\n\n### Worship and fasting\n\nMany families keep a Purnima fast, perform **Satyanarayan puja**, read the Vishnu Sahasranama or worship Shiva, and break the fast after seeing the full moon and offering it water (arghya).\n\n### End of Bhishma Panchaka\n\nThe five-day **Bhishma Panchaka** observance, from Dev Uthani Ekadashi to Kartik Purnima, ends on this day. It honours Bhishma of the Mahabharata, who taught dharma from his bed of arrows.\n\n## Dev Deepawali in Varanasi\n\nIf you plan to visit:\n\n- the main lamp-lighting begins at dusk along the 80-plus ghats, from Assi to Raj Ghat;\n- boats on the river give the best view, and are booked weeks ahead;\n- the Ganga aarti at Dashashwamedh Ghat is the centrepiece;\n- crowds are enormous, so plan transport early and keep safety first."
+ },
+ {
+  "slug": "mahamrityunjaya-mantra-meaning",
+  "title": "Mahamrityunjaya Mantra: Meaning, Origin and Chanting Practice",
+  "seoTitle": "Mahamrityunjaya Mantra Meaning: Word by Word and Origin",
+  "description": "The Mahamrityunjaya mantra in Sanskrit with transliteration, word-by-word meaning, its Rig Veda origin, the story of Markandeya and how to chant it.",
+  "category": "mantras",
+  "primaryKeyword": "mahamrityunjaya mantra meaning",
+  "secondaryKeywords": [
+   "om tryambakam yajamahe meaning",
+   "mahamrityunjaya mantra in sanskrit",
+   "mahamrityunjaya mantra word by word",
+   "mahamrityunjaya jaap",
+   "rig veda 7.59.12",
+   "how to chant mahamrityunjaya mantra"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who chants or wants to understand the Mahamrityunjaya mantra",
+  "answer": "The **Mahamrityunjaya mantra** (\"great death-conquering mantra\") is a verse from the **Rig Veda (7.59.12)**, also found in the Yajurveda, addressed to **Tryambaka**, the three-eyed one, identified with **Shiva**. It reads *Om tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanam, urvārukam iva bandhanān mṛtyor mukṣīya mā'mṛtāt*, meaning: **\"We worship the fragrant three-eyed one who nourishes all. Like a ripe cucumber freed from its stem, may we be freed from death, not from immortality.\"** It is chanted for protection, healing and peace, traditionally 108 times.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/mahamrityunjaya-mantra-meaning.webp",
+  "coverAlt": "A glowing Shiva lingam with a ring of rudraksha beads, bel leaves and a brass diya beneath a crescent moon",
+  "tools": [
+   "/panchang",
+   "/festivals/2026/maha-shivaratri"
+  ],
+  "related": [
+   "lord-shiva-symbolism",
+   "gayatri-mantra-meaning",
+   "kartik-purnima-significance"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "Plan your japa by the Panchang",
+   "text": "Sunrise, Pradosh and auspicious times for your city"
+  },
+  "words": 906,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is the meaning of the Mahamrityunjaya mantra in simple words?",
+    "a": "\"We worship the three-eyed Lord Shiva, who is fragrant and nourishes all. As a ripe cucumber falls free of its vine, may he free us from death, but not from immortality.\""
+   },
+   {
+    "q": "Where does the Mahamrityunjaya mantra come from?",
+    "a": "It is a verse of the Rig Veda (7.59.12), attributed to the sage Vasishtha's family, and it also appears in the Yajurveda."
+   },
+   {
+    "q": "Why is it called the death-conquering mantra?",
+    "a": "Because it prays for freedom from death and fear, and because of its association with Shiva as Mrityunjaya, the conqueror of death, who saved the young Markandeya from Yama."
+   },
+   {
+    "q": "How many times should the Mahamrityunjaya mantra be chanted?",
+    "a": "Commonly 108 times on a mala, though 11, 21 or 27 repetitions are also traditional. Regular, attentive practice matters more than the count."
+   },
+   {
+    "q": "Can anyone chant the Mahamrityunjaya mantra?",
+    "a": "Yes. It is widely chanted by people of all backgrounds. Some traditions prefer that Vedic mantras be learned from a teacher for correct pronunciation."
+   },
+   {
+    "q": "Can the mantra cure illness?",
+    "a": "It is a prayer and a spiritual practice, not a medical treatment. Many people find it comforting during illness, but it should accompany, never replace, proper medical care."
+   }
+  ],
+  "references": [
+   {
+    "title": "Maha Mrityunjaya Mantra",
+    "url": "https://en.wikipedia.org/wiki/Maha_Mrityunjaya_Mantra",
+    "note": "the text, sources and use of the mantra"
+   },
+   {
+    "title": "Rigveda",
+    "url": "https://en.wikipedia.org/wiki/Rigveda",
+    "note": "the source collection of Vedic hymns"
+   },
+   {
+    "title": "Markandeya",
+    "url": "https://en.wikipedia.org/wiki/Markandeya",
+    "note": "the sage associated with the mantra"
+   }
+  ],
+  "body": "After the Gayatri, the **Mahamrityunjaya mantra** is probably the most widely chanted Vedic verse. It is recited in temples and hospitals, at bedsides and in daily prayer, by people seeking strength, healing and freedom from fear. Its words are remarkably gentle: not a plea to escape death at any cost, but a prayer to ripen and be released, the way a ripe fruit leaves its vine.\n\n## The mantra\n\n**Devanagari**\n\n> ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।\n> उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात् ॥\n\n**Transliteration (IAST)**\n\n> oṃ tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanam |\n> urvārukam iva bandhanān mṛtyor mukṣīya mā'mṛtāt ||\n\n**Common Roman spelling:** *Om tryambakam yajamahe sugandhim pushtivardhanam, urvarukamiva bandhanan mrityor mukshiya mamritat.*\n\n## Word-by-word meaning\n\n| Word | Meaning |\n|---|---|\n| **ॐ (Om)** | The sacred syllable |\n| **त्र्यम्बकम् (tryambakam)** | The three-eyed one (Shiva); also read as \"father of the three worlds\" or \"with three mothers\" |\n| **यजामहे (yajāmahe)** | We worship, we offer to |\n| **सुगन्धिम् (sugandhim)** | The fragrant one, whose presence is like fragrance pervading everything |\n| **पुष्टिवर्धनम् (puṣṭivardhanam)** | The one who increases nourishment, strength and wellbeing |\n| **उर्वारुकम् (urvārukam)** | A cucumber or melon (a ripe gourd) |\n| **इव (iva)** | Like |\n| **बन्धनात् (bandhanāt)** | From its bondage, from the stem that holds it |\n| **मृत्योः (mṛtyoḥ)** | From death |\n| **मुक्षीय (mukṣīya)** | May we be freed, released |\n| **मा (mā)** | Not |\n| **अमृतात् (amṛtāt)** | From immortality |\n\n### A plain translation\n\n> *We worship the fragrant, three-eyed one, who nourishes and strengthens all beings. As a ripe cucumber is freed from its stem, may we be freed from death, and not from immortality.*\n\n### The image of the cucumber\n\nThe heart of the mantra is its image. A cucumber or melon ripens on the vine and, when ready, separates effortlessly, without force or pain. The prayer asks for that kind of release from the bondage of death and fear: natural, timely, ripe. And it asks not to be separated from *amṛta*, the deathless, the divine.\n\n## Where it comes from\n\n- **Source:** Rig Veda, book 7, hymn 59, verse 12. Book 7 is attributed to the sage **Vasishtha** and his family.\n- **Also in:** the Yajurveda, including the Shukla Yajurveda (Vajasaneyi Samhita 3.60) and the Krishna Yajurveda.\n- **Deity:** **Tryambaka**, Rudra, later identified with Shiva.\n- **Other names:** the **Rudra mantra** and the **Tryambakam mantra**. Some traditions also call it the *mrita-sanjivani* mantra, the life-restoring mantra.\n\n## The story of Markandeya\n\nA beloved story connects the mantra with the young sage **Markandeya**. His parents, long childless, were granted a son by Shiva, but told he would live only sixteen years. As his sixteenth birthday came, Markandeya sat in worship of the Shiva lingam, chanting this mantra. When **Yama**, the lord of death, came and cast his noose, Markandeya clung to the lingam, and the noose encircled both. Shiva burst forth from the lingam, defeated Yama, and blessed Markandeya to remain sixteen forever. Shiva was then praised as **Mrityunjaya**, the conqueror of death, and as **Kalantaka**, the ender of time. The temple at Thirukadaiyur in Tamil Nadu is associated with this story.\n\n## How it is traditionally chanted\n\n1. **When:** at any time, but especially at dawn, at Pradosh (dusk on the 13th lunar day), on Mondays, during Shravan and on [Maha Shivaratri](/festivals/2026/maha-shivaratri). You can check sunrise and Pradosh times in the [Panchang](/panchang).\n2. **Where:** a clean, quiet place, before a Shiva lingam or image if possible, facing east or north.\n3. **How many times:** 11, 21, 27 or **108** times is common, counted on a rudraksha mala. Families sometimes organise a collective *jaap* of 1.25 lakh repetitions over several days.\n4. **How:** clearly and steadily, aloud, softly or silently, keeping the meaning in mind. Offering water or bel leaves to a lingam while chanting is a common practice.\n5. **Pronunciation:** go slowly at *tryambakaṃ* and *mukṣīya*; it helps to learn from a teacher or a recording by a Vedic chanter.\n\n## What it can and cannot do\n\nMany people chant the Mahamrityunjaya mantra during illness, for loved ones in hospital, or when afraid. Devotees find it steadying and consoling, and calm, focused repetition can help many people feel more at peace. It is a spiritual practice, **not a medical treatment**: please follow your doctor's advice and use the mantra alongside it, never instead of it."
+ },
+ {
+  "slug": "north-indian-vs-south-indian-chart",
+  "title": "North Indian vs South Indian Kundli: How to Read Both Charts",
+  "seoTitle": "North Indian vs South Indian Chart: How to Read Both",
+  "description": "The two Kundli layouts explained: what is fixed in each, how to find the Lagna, the direction to count houses and signs, and the same chart drawn both ways.",
+  "category": "kundli-basics",
+  "primaryKeyword": "north indian vs south indian chart",
+  "secondaryKeywords": [
+   "north indian chart how to read",
+   "south indian chart how to read",
+   "diamond kundli",
+   "kundli chart styles",
+   "east indian chart",
+   "convert north indian to south indian chart"
+  ],
+  "intent": "informational",
+  "audience": "People who received a Kundli in an unfamiliar layout, or who want to read both",
+  "answer": "Both layouts contain exactly the same information. In the **North Indian (diamond) chart**, the **houses are fixed**: the top-centre diamond is always the 1st house (the Lagna) and houses run **anti-clockwise**; the numbers inside are **sign numbers** (1 = Aries … 12 = Pisces). In the **South Indian (square) chart**, the **signs are fixed**: Pisces is always the top-left box and signs run **clockwise**; the Lagna is marked in its box with a diagonal line or \"Asc/La\", and houses are counted from there. Once you know what is fixed, either is easy to read.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/north-indian-vs-south-indian-chart.webp",
+  "coverAlt": "Two glowing gold chart grids side by side, a diamond-patterned square and a ring of twelve boxes",
+  "tools": [
+   "/free-kundli",
+   "/ascendant-calculator"
+  ],
+  "related": [
+   "how-to-read-kundli",
+   "what-is-janam-kundli",
+   "12-houses-in-vedic-astrology",
+   "lagna-vs-rashi"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Make your Kundli in either style",
+   "text": "Your free Kundli can be shown North or South Indian"
+  },
+  "words": 994,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "What do the numbers in a North Indian Kundli mean?",
+    "a": "They are sign numbers, from 1 for Aries to 12 for Pisces. The houses are the fixed positions, starting with the top-centre diamond as the 1st house."
+   },
+   {
+    "q": "How do I find the Lagna in a South Indian chart?",
+    "a": "Look for the box marked with a diagonal line, \"Asc\", \"La\" or \"Lagna\". That sign is the 1st house; count clockwise from it."
+   },
+   {
+    "q": "Do the two styles give different predictions?",
+    "a": "No. They show exactly the same chart. Any difference in a reading comes from the astrologer's interpretation, not the layout."
+   },
+   {
+    "q": "Which direction do houses go in a North Indian chart?",
+    "a": "Anti-clockwise, starting from the top-centre diamond."
+   },
+   {
+    "q": "Is the South Indian chart read clockwise?",
+    "a": "Yes. The signs are fixed in clockwise order starting with Pisces in the top-left box, and houses are counted clockwise from the Lagna's box."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "overview of the Vedic chart and its regional styles"
+   },
+   {
+    "title": "Horoscope",
+    "url": "https://en.wikipedia.org/wiki/Horoscope",
+    "note": "history and forms of the birth chart"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "how our charts are calculated"
+   }
+  ],
+  "body": "A family in Lucknow and a family in Chennai might show you the same person's Kundli and you would think they were different documents. The first is a square full of diamonds and triangles; the second is a ring of twelve boxes. They are the **North Indian** and **South Indian** chart styles, and they hold identical information arranged differently. This guide teaches you to read both. If you are new to Kundlis, start with [what a Janam Kundli is](/blog/what-is-janam-kundli).\n\n## The one idea to remember\n\n| | North Indian | South Indian |\n|---|---|---|\n| What stays in the same place | **Houses** | **Signs** |\n| Where the Lagna is | Always the top-centre diamond | In whichever box holds the Lagna sign, marked |\n| Numbers inside mean | Sign numbers (1–12) | Usually none; signs are known by position |\n| Direction | Houses anti-clockwise | Signs clockwise |\n| Common in | North, West and Central India, Nepal | Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana, Sri Lanka |\n\n## Reading a North Indian chart\n\nThe square is divided by its two diagonals and by a diamond joining the midpoints of its sides. That creates **four diamonds** and **eight triangles**: twelve houses.\n\n1. **Find the 1st house.** It is always the **top-centre diamond**. The number written in it is your **Lagna sign**.\n2. **Count anti-clockwise.** The small triangle to the upper left is the 2nd house, the triangle below it the 3rd, the **left diamond** the 4th, then the 5th and 6th triangles, the **bottom diamond** the 7th, the 8th and 9th triangles, the **right diamond** the 10th, and the 11th and 12th triangles back to the top.\n3. **Read the numbers as signs.** 1 = Aries, 2 = Taurus, 3 = Gemini, 4 = Cancer, 5 = Leo, 6 = Virgo, 7 = Libra, 8 = Scorpio, 9 = Sagittarius, 10 = Capricorn, 11 = Aquarius, 12 = Pisces.\n4. **Read the planets** written in each house.\n\nThe four diamonds are the four **kendras** (1st, 4th, 7th, 10th), which makes the angular houses easy to spot at a glance.\n\n## Reading a South Indian chart\n\nA square grid of 4 × 4 boxes, with the four centre boxes left empty (often used for the name or details). The twelve outer boxes are the twelve **signs**, always in the same place:\n\n| | | | |\n|---|---|---|---|\n| **Pisces** | **Aries** | **Taurus** | **Gemini** |\n| **Aquarius** | | | **Cancer** |\n| **Capricorn** | | | **Leo** |\n| **Sagittarius** | **Scorpio** | **Libra** | **Virgo** |\n\n1. **Find the Lagna.** Look for the box marked with a diagonal line, \"Asc\", \"La\" or \"Lagna\". That sign is your 1st house.\n2. **Count clockwise** from that box for the 2nd, 3rd and later houses.\n3. **Read the planets** in each box; their sign is simply the box they sit in.\n\n## The same chart, drawn both ways\n\nHere is the chart used throughout our guides: a person born on **15 August 1990 at 6:30 am in Delhi**, Leo Lagna.\n\n### North Indian layout (as a list)\n\n| House | Position | Sign number | Planets |\n|---|---|---|---|\n| 1st | Top-centre diamond | 5 (Leo) | Lagna, Mercury |\n| 2nd | Top-left triangle | 6 (Virgo) | — |\n| 3rd | Upper-left side triangle | 7 (Libra) | — |\n| 4th | Left diamond | 8 (Scorpio) | — |\n| 5th | Lower-left side triangle | 9 (Sagittarius) | Saturn |\n| 6th | Bottom-left triangle | 10 (Capricorn) | Rahu |\n| 7th | Bottom-centre diamond | 11 (Aquarius) | — |\n| 8th | Bottom-right triangle | 12 (Pisces) | — |\n| 9th | Lower-right side triangle | 1 (Aries) | Mars |\n| 10th | Right diamond | 2 (Taurus) | Moon |\n| 11th | Upper-right side triangle | 3 (Gemini) | — |\n| 12th | Top-right triangle | 4 (Cancer) | Sun, Jupiter, Venus, Ketu |\n\n### South Indian layout\n\n| | | | |\n|---|---|---|---|\n| Pisces: — | Aries: Mars | Taurus: Moon | Gemini: — |\n| Aquarius: — | | | Cancer: Sun, Jupiter, Venus, Ketu |\n| Capricorn: Rahu | | | **Leo: Lagna**, Mercury |\n| Sagittarius: Saturn | Scorpio: — | Libra: — | Virgo: — |\n\nSame planets, same signs, same houses. In the South Indian chart, counting clockwise from Leo: Virgo is the 2nd house, Libra the 3rd, and so on to Cancer, the 12th, which holds four planets, exactly as in the North Indian chart.\n\n## Converting between the two\n\n**North to South:** for each house in the North Indian chart, take its sign number and place the planets in that sign's fixed box in the South Indian grid. Mark the Lagna sign's box.\n\n**South to North:** write the Lagna sign's number in the top diamond, then write the next sign numbers anti-clockwise. Copy each planet into the house holding its sign.\n\n## The East Indian style\n\nIn Bengal, Odisha and parts of the North-East, a third style is used. Like the South Indian chart, it fixes the **signs** rather than the houses, but arranges them differently in a square divided into boxes and triangles. The principle is the same: find the box marked as the Lagna and count from there.\n\n## Which style is better?\n\nNeither. Astrologers trained in one style read it faster, and that is all. North Indian charts make the houses (and so the kendras and trikonas) instantly visible; South Indian charts make the signs, and therefore transits and aspects by sign, instantly visible. Use whichever your family uses, and learn to recognise the other. Then continue with [how to read a Kundli](/blog/how-to-read-kundli)."
+ },
+ {
+  "slug": "saturn-in-10th-house",
+  "title": "Saturn in the 10th House: Career and Status",
+  "seoTitle": "Saturn in 10th House: Career, Status and Each Lagna",
+  "description": "What Saturn in the 10th house means for career and reputation, how its sign changes the result for each Lagna, Shasha yoga, aspects and timing.",
+  "category": "planets-and-houses",
+  "primaryKeyword": "saturn in 10th house",
+  "secondaryKeywords": [
+   "shani in 10th house",
+   "saturn in tenth house career",
+   "saturn in 10th house for each ascendant",
+   "shasha yoga",
+   "saturn in 10th house effects",
+   "saturn in 10th house in capricorn"
+  ],
+  "intent": "informational",
+  "audience": "People with Saturn in the 10th house who want a balanced reading of what it means for career",
+  "answer": "**Saturn in the 10th house** is traditionally associated with a career built **slowly, through discipline and responsibility**, often rising to authority **later in life**. It favours structured, long-term work: administration, government, law, engineering, construction, management and service. Its results depend on the sign: in **Capricorn, Aquarius or Libra** (own or exalted) it forms **Shasha yoga**, one of the five great-person yogas, while in **Aries** (debilitated) it calls for patience and humility. From the 10th, Saturn aspects the 12th, 4th and 7th houses.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/saturn-in-10th-house.webp",
+  "coverAlt": "A ringed Saturn above a tall tower of stacked glass and stone blocks climbing toward a golden light",
+  "tools": [
+   "/free-kundli",
+   "/dasha-calculator",
+   "/sade-sati-calculator"
+  ],
+  "related": [
+   "saturn-mahadasha",
+   "career-astrology",
+   "saturn-in-7th-house",
+   "12-houses-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Check Saturn in your chart",
+   "text": "Your free Kundli shows Saturn's sign, house, dignity and aspects"
+  },
+  "words": 858,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Saturn in the 10th house good for career?",
+    "a": "It is often very good for long-term career success, especially in Capricorn, Aquarius or Libra, where it forms Shasha yoga. Results tend to come slowly and through sustained effort."
+   },
+   {
+    "q": "Does Saturn in the 10th house delay success?",
+    "a": "It is traditionally associated with a slower rise and recognition later in life, often after the early thirties. The success it gives is usually stable."
+   },
+   {
+    "q": "What is Shasha yoga?",
+    "a": "One of the five Pancha Mahapurusha yogas, formed when Saturn is in its own sign or exaltation in a kendra (1st, 4th, 7th or 10th house). It is associated with authority, leadership and perseverance."
+   },
+   {
+    "q": "Which careers suit Saturn in the 10th house?",
+    "a": "Traditionally administration, government, law, engineering, construction, mining, manufacturing, agriculture, social work and management of large institutions, but the whole chart and personal interest matter more."
+   },
+   {
+    "q": "Does Saturn in the 10th house affect family life?",
+    "a": "Saturn's aspect on the 4th house can make work demanding and take time away from home. Many people with this placement consciously protect family time."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "classical source for aspects, dignities and the Pancha Mahapurusha yogas"
+   },
+   {
+    "title": "Shani",
+    "url": "https://en.wikipedia.org/wiki/Shani",
+    "note": "Saturn in Hindu tradition and astrology"
+   },
+   {
+    "title": "House (astrology)",
+    "url": "https://en.wikipedia.org/wiki/House_%28astrology%29",
+    "note": "overview of house meanings, including the tenth house"
+   }
+  ],
+  "body": "Saturn in the 10th house has a reputation in both directions. Some texts promise great authority; popular sites warn of setbacks. Both point at the same truth: Saturn in the house of career makes work a central, serious, long-term project. Rewards come, but rarely quickly. This guide explains the traditional reading in detail.\n\n## Saturn and the 10th house\n\nThe **10th house** (karma bhava) is the house of profession, status, reputation and public action. It is the strongest of the kendras (angular houses), so a planet here is prominent. See [career astrology](/blog/career-astrology) for how the 10th house is read in general.\n\n**Saturn** signifies discipline, duty, structure, patience, labour, institutions and time. In the 10th, these qualities shape the whole working life.\n\n## The traditional reading\n\n- **Slow, steady rise:** recognition often comes after the early thirties and grows with time. Saturn is said to mature around age 36.\n- **Responsibility:** people with this placement are often given heavy responsibilities early, and become known for reliability.\n- **Structured fields:** administration, government, law, engineering, mining, construction, manufacturing, agriculture, social work, management of large organisations and long-established institutions.\n- **Authority through service:** in classical terms, authority that comes from work and duty rather than inheritance or charm.\n- **Challenges:** periods of delay, heavy workloads, demanding superiors, and the risk of becoming workaholic or overly cautious. Ethical shortcuts tend to backfire under Saturn.\n\n### Shasha yoga\n\nWhen Saturn is in its own sign (Capricorn or Aquarius) or its exaltation (Libra) **in a kendra**, it forms **Shasha yoga**, one of the five **Pancha Mahapurusha yogas**. Classical texts describe a person with Shasha yoga as commanding, capable of leading many people, and respected for their perseverance. In the 10th house this yoga is especially linked with career authority.\n\n## How the sign changes everything\n\nThe sign Saturn occupies in the 10th depends on your Lagna.\n\n| Lagna | Saturn in the 10th in | Dignity | Houses Saturn rules | Traditional emphasis |\n|---|---|---|---|---|\n| Aries | Capricorn | **Own sign: Shasha yoga** | 10th, 11th | Strong career authority and gains through steady work |\n| Taurus | Aquarius | **Own sign (moolatrikona): Shasha yoga** | 9th, 10th (yogakaraka) | One of the best placements: fortune and career combined |\n| Gemini | Pisces | Neutral | 8th, 9th | Research, teaching, philosophy; career with transformations |\n| Cancer | Aries | **Debilitated** | 7th, 8th | Career through partnerships with effort; check cancellation of debility |\n| Leo | Taurus | Friendly | 6th, 7th | Service, business partnerships, steady professional work |\n| Virgo | Gemini | Friendly | 5th, 6th | Analytical, educational or advisory work; competitive success |\n| Libra | Cancer | Enemy sign | 4th, 5th (yogakaraka) | Property, education, public service; emotional demands at work |\n| Scorpio | Leo | Enemy sign | 3rd, 4th | Effort-driven career; friction with authority to manage |\n| Sagittarius | Virgo | Friendly | 2nd, 3rd | Finance, communication, detail-oriented work |\n| Capricorn | Libra | **Exalted: Shasha yoga** | 1st, 2nd (Lagna lord) | Exceptional career strength; fairness and authority |\n| Aquarius | Scorpio | Enemy sign | 12th, 1st (Lagna lord) | Deep, research-oriented or behind-the-scenes careers |\n| Pisces | Sagittarius | Neutral | 11th, 12th | Gains through institutions, foreign work, advisory roles |\n\n## Saturn's aspects from the 10th house\n\nSaturn aspects the 3rd, 7th and 10th houses from itself. From the 10th it influences:\n\n- **the 12th house**: expenses, travel, sleep and foreign links; sometimes a career connected with distant places;\n- **the 4th house**: home and inner peace; work can take time away from family, so balance matters;\n- **the 7th house**: partnerships and marriage; a serious approach to commitments. See [Saturn in the 7th house](/blog/saturn-in-7th-house) for that house in depth.\n\n## Timing: when Saturn delivers\n\n- **Saturn's Mahadasha or Antardasha** activates this placement strongly. Read [Saturn Mahadasha](/blog/saturn-mahadasha) for the nine sub-periods.\n- **Saturn's transits** over the 10th house, or Sade Sati, often coincide with restructuring and new responsibility.\n- **Age:** many traditional astrologers say Saturn's results ripen after 36.\n\n## What to check before concluding\n\n1. Saturn's **sign and dignity** (table above).\n2. **Aspects** onto Saturn, especially Jupiter's, which softens and supports.\n3. The **10th lord**, its strength and placement.\n4. The **Sun** (the natural significator of authority) and its relationship with Saturn, since they are natural enemies.\n5. The **D10 chart**.\n6. The **dashas** running in your working years."
+ },
+ {
+  "slug": "sidereal-vs-tropical-zodiac",
+  "title": "Sidereal vs Tropical Zodiac Explained",
+  "seoTitle": "Sidereal vs Tropical Zodiac: The Difference Explained",
+  "description": "The astronomy behind the two zodiacs: what anchors each, how precession opened a 24° gap, why Makar Sankranti misses the solstice, and the Ophiuchus myth.",
+  "category": "vedic-astrology-basics",
+  "primaryKeyword": "sidereal vs tropical zodiac",
+  "secondaryKeywords": [
+   "sidereal zodiac meaning",
+   "tropical zodiac meaning",
+   "precession of equinoxes astrology",
+   "what is ayanamsha",
+   "ophiuchus 13th sign",
+   "why makar sankranti is on 14 january"
+  ],
+  "intent": "informational",
+  "audience": "Readers who want to understand the astronomy behind Vedic and Western signs",
+  "answer": "The **tropical zodiac** (used in Western astrology) starts 0° Aries at the **March equinox**, so it follows the **seasons**. The **sidereal zodiac** (used in Vedic astrology) is anchored to the **fixed stars**, so it follows the **constellations**. Because the Earth's axis slowly wobbles (**precession**), the equinox drifts backwards against the stars by about **50 arc-seconds a year**, one degree every 72 years. The gap between the two zodiacs, the **ayanamsha**, is about **24°14′** in late 2026 by the Lahiri standard, so most positions are one sign earlier in a Vedic chart.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/sidereal-vs-tropical-zodiac.webp",
+  "coverAlt": "The Earth tilted on its axis with a faint circle traced by its pole, beneath a starry band of zodiac constellations",
+  "tools": [
+   "/about",
+   "/moon-sign-calculator",
+   "/gochar"
+  ],
+  "related": [
+   "vedic-vs-western-astrology",
+   "what-is-vedic-astrology",
+   "lagna-vs-rashi"
+  ],
+  "cta": {
+   "href": "/about",
+   "label": "See how Kundli Naksha calculates",
+   "text": "Our methodology page lists the ayanamsha and accuracy tests"
+  },
+  "words": 965,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is the difference between sidereal and tropical zodiac?",
+    "a": "The tropical zodiac starts at the March equinox and follows the seasons; the sidereal zodiac is fixed to the stars. Because of precession they are now about 24 degrees apart."
+   },
+   {
+    "q": "Which zodiac does Vedic astrology use?",
+    "a": "The sidereal zodiac, usually with the Lahiri ayanamsha. Indian festival dates such as Makar Sankranti are also based on it."
+   },
+   {
+    "q": "How much is the ayanamsha in 2026?",
+    "a": "About 24°14′ by the Lahiri ayanamsha in November 2026, increasing by roughly 50 arc-seconds each year."
+   },
+   {
+    "q": "Why is my Western sign different from my Vedic sign?",
+    "a": "Because the two zodiacs are about 24 degrees apart, positions in a Vedic chart are usually one sign earlier than in a Western chart."
+   },
+   {
+    "q": "Is Ophiuchus a real 13th zodiac sign?",
+    "a": "No. Ophiuchus is a constellation crossed by the ecliptic, but both astrological zodiacs use twelve equal 30-degree signs, not constellation boundaries."
+   }
+  ],
+  "references": [
+   {
+    "title": "Sidereal and tropical astrology",
+    "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+    "note": "the two zodiacs compared"
+   },
+   {
+    "title": "Axial precession",
+    "url": "https://en.wikipedia.org/wiki/Axial_precession",
+    "note": "the astronomy of the Earth's wobble"
+   },
+   {
+    "title": "Ayanamsa",
+    "url": "https://en.wikipedia.org/wiki/Ayanamsa",
+    "note": "ayanamsha systems, including Lahiri"
+   },
+   {
+    "title": "Makar Sankranti",
+    "url": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+    "note": "the solar festival and its drift from the solstice"
+   }
+  ],
+  "body": "Ask why your Vedic sign differs from your Western one and you will hear \"different zodiacs\". This article explains what that really means astronomically, in plain language, so you can see that both systems describe something real: one the seasons, the other the stars. For the astrological consequences, read [Vedic vs Western astrology](/blog/vedic-vs-western-astrology).\n\n## Two ways to say where Aries begins\n\nBoth zodiacs are a band of twelve equal 30° signs along the **ecliptic**, the Sun's apparent yearly path through the sky. They differ only in **where they start counting**.\n\n| | Tropical zodiac | Sidereal zodiac |\n|---|---|---|\n| 0° Aries is… | The Sun's position at the **March equinox** | A point fixed against the **stars** |\n| Follows | The seasons and the Sun's declination | The background constellations |\n| Used by | Most Western astrology | Vedic (Indian) astrology, and some Western astrologers |\n| Moves against the stars? | Yes, slowly backwards | No |\n\n## Why they drift apart: precession\n\nThe Earth spins like a top, and like a top its axis slowly wobbles, tracing a circle in the sky over roughly **25,800 years**. This is called the **precession of the equinoxes**. As the axis turns, the point where the celestial equator crosses the ecliptic, the equinox point, slides backwards along the zodiac by about **50.3 arc-seconds per year**: one degree every 72 years.\n\nThe tropical zodiac moves with the equinox. The sidereal zodiac does not. So every year the two drift a little further apart.\n\n## The ayanamsha: measuring the gap\n\nThe angle between the two zodiacs is the **ayanamsha** (Sanskrit *ayana*, movement, and *amsha*, portion). Different traditions fix the sidereal starting point slightly differently, which is why there are several ayanamshas. Values calculated by Kundli Naksha's engine:\n\n| Ayanamsha | Value in November 2026 |\n|---|---|\n| **Lahiri (Chitrapaksha)**, India's official standard | **24°14′** |\n| Krishnamurti (KP) | 24°08′ |\n| Raman | 22°47′ |\n\nThe Lahiri ayanamsha places the bright star **Spica (Chitra)** at 0° Libra in the sidereal zodiac. It was adopted in 1955 by the Government of India's Calendar Reform Committee for the national almanac. By Lahiri's definition the two zodiacs coincided around the year 285 CE. Our [calculation methodology](/about#methodology) explains how we apply it.\n\n### How fast is it growing?\n\n| Year | Lahiri ayanamsha |\n|---|---|\n| 1956 | 23°15′ |\n| 2000 | 23°51′ |\n| 2026 | 24°14′ |\n| 2050 | 24°34′ |\n\n## What this means for your chart\n\nSubtract the ayanamsha (about 24°) from any tropical position to get the sidereal one. If a planet is in the first 24° of a tropical sign, it lands in the previous sign in a Vedic chart; if it is in the last 6°, it stays in the same sign.\n\n**Example:** the Sun on 1 November is at about 9° tropical Scorpio. Subtracting 24° gives about 15° sidereal Libra. So a Western Scorpio is usually a Vedic Libra by Sun sign.\n\n## Why Makar Sankranti is on 14 or 15 January\n\nIndian festivals tied to the Sun use the sidereal zodiac. **Makar Sankranti** is the Sun's entry into sidereal Capricorn. Around 1,700 years ago, when the zodiacs coincided, that was the **winter solstice**, the Sun's turning point northward (uttarayana). Since then precession has pulled the two apart by about 24 days' worth of the Sun's motion, so the Sankranti now falls on **14 or 15 January**, more than three weeks after the solstice (around 21 December). It keeps drifting later by about a day every 70-odd years.\n\nThe same reasoning explains why [Vrishchika Sankranti](/blog/vrishchika-sankranti-2026) and every other Sankranti fall about three and a half weeks after the Western \"sign change\" dates.\n\n## Signs are not constellations\n\nBoth zodiacs use **signs**, which are equal 30° slices. The **constellations** that gave the signs their names are unequal in size: Virgo is huge, Cancer is small, and the Sun spends very different lengths of time in each. The sidereal zodiac is *anchored* to the stars, but its signs are still equal slices, not the irregular constellation boundaries.\n\n### What about Ophiuchus, the \"13th sign\"?\n\nEvery few years a news story claims astrology is wrong because the Sun also passes through the constellation **Ophiuchus**. This mixes up constellations and signs. Modern astronomical constellation boundaries (set in 1930) include a stretch of Ophiuchus on the ecliptic, but neither the tropical nor the sidereal zodiac uses those boundaries. Both divide the ecliptic into twelve equal signs by definition. There is no thirteenth sign in either system.\n\n## Is one zodiac \"correct\"?\n\nBoth are internally correct for what they measure. The tropical zodiac tracks the seasons, so tropical Aries always begins at the March equinox. The sidereal zodiac tracks the stars, so sidereal Aries always begins at the same place among the stars. Which one you use depends on the astrological tradition you follow. Vedic astrology has used the sidereal zodiac for its whole history, including the [27 nakshatras](/blog/what-is-nakshatra), which are named after stars and only make sense against the stars."
+ },
+ {
+  "slug": "utpanna-ekadashi-katha",
+  "title": "Utpanna Ekadashi Vrat Katha: How Ekadashi Was Born",
+  "seoTitle": "Utpanna Ekadashi Vrat Katha: How Ekadashi Was Born",
+  "description": "The story of Utpanna Ekadashi, when a goddess born from Vishnu defeated the demon Mura and became Ekadashi, plus its 2026 date and how the fast is kept.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "utpanna ekadashi katha",
+  "secondaryKeywords": [
+   "utpanna ekadashi 2026",
+   "utpanna ekadashi story",
+   "birth of ekadashi devi",
+   "mura demon story",
+   "margashirsha krishna ekadashi",
+   "utpanna ekadashi vrat vidhi"
+  ],
+  "intent": "informational",
+  "audience": "Devotees who keep Ekadashi, especially those beginning the practice",
+  "answer": "**Utpanna Ekadashi** remembers the \"birth\" (*utpanna*) of **Ekadashi Devi**. According to the popular puranic story, the demon **Mura** attacked Lord Vishnu while he rested in a cave; a radiant goddess emerged from Vishnu's body and slew the demon. Pleased, Vishnu named her **Ekadashi** and blessed all who fast on her day. It falls on the **Ekadashi of the waning moon after Kartik Purnima** (Margashirsha Krishna in the North Indian calendar), which in 2026 is **4 December**. Many devotees **begin their lifelong Ekadashi practice** on this day.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/utpanna-ekadashi-katha.webp",
+  "coverAlt": "A radiant golden goddess figure of light emerging from a glowing cave, with a sword of light and a lit diya",
+  "tools": [
+   "/ekadashi/2026",
+   "/panchang"
+  ],
+  "related": [
+   "ekadashi-vrat-rules",
+   "dev-uthani-ekadashi-katha",
+   "kartik-purnima-significance"
+  ],
+  "cta": {
+   "href": "/ekadashi/2026",
+   "label": "See Utpanna Ekadashi timings",
+   "text": "Ekadashi and parana times for your city"
+  },
+  "words": 867,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Why is it called Utpanna Ekadashi?",
+    "a": "*Utpanna* means \"born\" or \"arisen\". The day remembers the birth of Ekadashi Devi, the goddess who emerged from Vishnu to slay the demon Mura."
+   },
+   {
+    "q": "When is Utpanna Ekadashi in 2026?",
+    "a": "On 4 December 2026, by the sunrise tithi for Delhi, with parana on 5 December. Check the times for your city."
+   },
+   {
+    "q": "Who was Mura?",
+    "a": "A powerful demon in the puranic story who defeated the gods. When he tried to attack the sleeping Vishnu, Ekadashi Devi emerged and destroyed him. Krishna is sometimes called Murari, \"enemy of Mura\", from a related story."
+   },
+   {
+    "q": "Can I start Ekadashi fasting from Utpanna Ekadashi?",
+    "a": "Yes. It is the traditional day to begin, because it marks the origin of Ekadashi itself. Many people start with a simple fruit-and-milk fast."
+   },
+   {
+    "q": "What should be eaten on Utpanna Ekadashi?",
+    "a": "The same as every Ekadashi: fruits, milk, nuts, sabudana, potatoes and fasting flours such as singhara and kuttu, with rock salt. Grains and pulses are avoided."
+   }
+  ],
+  "references": [
+   {
+    "title": "Ekadashi",
+    "url": "https://en.wikipedia.org/wiki/Ekadashi",
+    "note": "the fast, its names and its origin story"
+   },
+   {
+    "title": "Padma Purana",
+    "url": "https://en.wikipedia.org/wiki/Padma_Purana",
+    "note": "the Purana associated with the Ekadashi mahatmya stories"
+   },
+   {
+    "title": "Hindu calendar",
+    "url": "https://en.wikipedia.org/wiki/Hindu_calendar",
+    "note": "amanta and purnimanta month systems"
+   }
+  ],
+  "body": "Every Ekadashi has its own story, but **Utpanna Ekadashi** tells the story of Ekadashi herself: how the fast came to exist. That is why many teachers recommend starting the practice of keeping Ekadashi on this day. Here is the katha, what it means and how the day is observed.\n\n## When is Utpanna Ekadashi 2026?\n\n**Friday 4 December 2026**, by the sunrise tithi for Delhi, with parana (breaking the fast) on the morning of 5 December. Times differ by city; see the [Ekadashi 2026 page](/ekadashi/2026).\n\n### Which month is it in?\n\nIndian calendars count months in two ways:\n\n| Calendar | Name of this Ekadashi's month |\n|---|---|\n| Purnimanta (months end on the full moon; most of North India) | Margashirsha Krishna Ekadashi |\n| Amanta (months end on the new moon; Gujarat, Maharashtra, South India) | Kartik Krishna Ekadashi |\n\nIt is the same day; only the month name differs. In both, it is the first Ekadashi after [Kartik Purnima](/blog/kartik-purnima-significance).\n\n## The Utpanna Ekadashi vrat katha\n\nThe story is told in the Ekadashi mahatmya traditions associated with the Padma and Bhavishya Puranas. In the katha, Lord Krishna tells it to Yudhishthira.\n\nIn the Satya Yuga there lived a fearsome demon named **Mura** (Murasura), son of Nadijangha. He grew so powerful that he drove Indra and the gods out of heaven. The gods went first to Shiva, who sent them to Vishnu, the protector of the worlds.\n\nVishnu fought Mura and his armies for what the story calls a thousand celestial years. He destroyed countless demons, but Mura himself would not fall. Weary, Vishnu withdrew to rest in a cave called **Himavati** near Badrikashram, in the Himalayas.\n\nMura followed him there, intending to kill the Lord as he slept. But as the demon raised his weapon, a **radiant young woman** shining with divine weapons emerged from Vishnu's body. She challenged Mura, fought him, and with a single blow (in some tellings, with just the sound \"hum\") reduced him to ashes.\n\nWhen Vishnu awoke and saw the slain demon, he asked who had saved him. The goddess replied that she had been born from his own power to protect him. Delighted, Vishnu said:\n\n> *\"Because you were born on the eleventh day of the waning moon, you will be called Ekadashi. Whoever fasts on your day with devotion will be freed from their sins and will reach my abode.\"*\n\nFrom that day, Ekadashi became the most beloved fast of Vishnu's devotees. Because this is the day she appeared, it is called **Utpanna** (\"born\", \"arisen\") Ekadashi.\n\n### What the story means\n\nDevotees often read the story symbolically:\n\n- **Mura** stands for the inner obstacles (restlessness, laziness, sin) that attack us when our awareness \"sleeps\".\n- **Ekadashi** is the power of disciplined devotion that arises from the divine within us and overcomes them.\n- **The fast** is a day of turning the senses inward, so that this power can awaken.\n\n## How Utpanna Ekadashi is observed\n\nThe rules are those of every Ekadashi; our guide to [Ekadashi vrat rules](/blog/ekadashi-vrat-rules) covers them in full. In brief:\n\n1. **Dashami (3 December):** a simple, light meal, no grains at night.\n2. **Ekadashi (4 December):** wake before sunrise, bathe, and take a sankalpa (resolve) to fast. Worship Vishnu with tulsi leaves, flowers, incense, a ghee lamp and fruits. Read or listen to this katha. Avoid all grains and pulses; eat fruits, milk and fasting foods, or keep a stricter fast if your health allows.\n3. **Night:** many devotees stay awake in kirtan or japa.\n4. **Dvadashi (5 December):** break the fast in the parana window, after offering food to Vishnu and, if possible, to someone in need.\n\n### Beginning the Ekadashi practice\n\nTraditionally, a person who wants to keep Ekadashi regularly takes the vow on Utpanna Ekadashi and then fasts on both Ekadashis of every month. If you are starting, begin with a light phalahar fast and build up. Please speak to your doctor first if you have any health condition.\n\n## Mantras for the day\n\n- *Om Namo Bhagavate Vasudevaya*, the twelve-syllable Vishnu mantra\n- The **Vishnu Sahasranama**, the thousand names of Vishnu\n- *Hare Krishna Hare Krishna, Krishna Krishna Hare Hare, Hare Rama Hare Rama, Rama Rama Hare Hare*, in many Vaishnava homes"
+ },
+ {
   "slug": "dev-uthani-ekadashi-katha",
   "title": "Dev Uthani Ekadashi: The Story of Vishnu's Awakening and How It Is Observed",
   "seoTitle": "Dev Uthani Ekadashi: Story, Meaning and How to Observe It",
@@ -91,6 +754,1294 @@ export const ARTICLES: Article[] = [
    }
   ],
   "body": "Of the twenty-four Ekadashis in the year, few are celebrated as warmly as **Dev Uthani Ekadashi**. In villages across North India, courtyards are decorated with rice-flour drawings, sugarcane stalks are tied into little canopies, and families gather at dusk to sing the gods awake. It is also the day the wedding season quietly reopens. This guide explains what the day means, the stories told about it, and how it is traditionally observed.\n\n> **Date in 2026:** Dev Uthani Ekadashi falls on **20 November 2026** by the sunrise tithi in Delhi. Ekadashi dates can differ by a day between cities, and between Smarta and Vaishnava calendars, so check the [Ekadashi 2026 page](/ekadashi/2026) or [today's Panchang](/panchang) for your location.\n\n## What the name means\n\nThe festival has several names, all describing the same idea:\n\n| Name | Meaning |\n|---|---|\n| Dev Uthani / Devutthana Ekadashi | \"The Ekadashi on which the gods rise\" |\n| Prabodhini Ekadashi | \"The Ekadashi of awakening\" |\n| Haribodhini Ekadashi | \"The Ekadashi on which Hari (Vishnu) wakes\" |\n| Kartiki Ekadashi | \"The Ekadashi of Kartik\", the name used in Maharashtra |\n\nIt falls on the eleventh lunar day (**Ekadashi**) of the waxing fortnight (**Shukla paksha**) of **Kartik**, usually in late October or November.\n\n## Why Vishnu \"sleeps\" and \"wakes\"\n\nHindu tradition describes Vishnu resting on the coils of the serpent **Shesha** in the cosmic ocean. Once a year he enters a four-month **yoga nidra**, a meditative sleep. It begins on **Devshayani Ekadashi** (Ashadha Shukla Ekadashi, around June or July) and ends on **Dev Uthani Ekadashi**. The months in between are called **Chaturmas**, \"the four months\".\n\nPuranic and folk traditions tell more than one story about why this happens.\n\n### The story of Vamana and King Bali\n\nThe most widely told version links the sleep to **Vamana**, Vishnu's dwarf incarnation. The generous demon-king **Bali** had grown so powerful that he ruled all three worlds. Vishnu came to him as a small Brahmin boy and asked for just three steps of land. Bali agreed. Vamana then grew to cosmic size, covered the earth and the heavens in two steps, and Bali, true to his word, offered his own head for the third.\n\nPleased by Bali's devotion and honesty, Vishnu made him king of the netherworld (Patala) and granted him a boon. In many tellings, Bali asked Vishnu to stay with him, and Vishnu agreed to spend part of each year in his realm. The four months of Chaturmas are popularly understood as that time, and Dev Uthani Ekadashi as Vishnu's return.\n\n### Rest after battle\n\nOther tellings say Vishnu rested after a long battle with a demon, sometimes named as **Shankhasura**, and that the gods asked him to keep a regular period of rest so that his awakening would bring renewed blessings to the world. Different regions and texts emphasise different stories; what they share is the image of the preserver of the universe resting and then returning to his work.\n\n### What the story means\n\nMany teachers read the story symbolically. Chaturmas coincides with the monsoon, traditionally a time for staying in one place, for study, fasting and inward practice; wandering monks stopped travelling and stayed in one village. Vishnu's awakening at the end of the rains marks a return to outward activity: travel, celebration, marriage and new beginnings.\n\n## Why weddings begin again\n\nDuring Chaturmas, Hindu families traditionally avoid weddings, griha pravesh (moving into a new home), mundan and other major ceremonies, because the deity who presides over the order of the world is \"asleep\". With Vishnu's awakening, auspicious ceremonies can begin again. That is why the weeks after Dev Uthani Ekadashi are among the busiest wedding weeks of the year, and why many families plan their first wedding muhurat for this period. If you are choosing a date, the [muhurat finder](/muhurat) shows auspicious windows for your city.\n\n## How Dev Uthani Ekadashi is observed\n\nCustoms vary from region to region and family to family. These are the most common.\n\n### The fast (vrat)\n\n1. **The day before (Dashami):** many eat a single simple meal and avoid grains in the evening.\n2. **On Ekadashi:** devotees fast from sunrise. Some keep a *nirjala* fast without water; most keep a *phalahar* fast of fruit, milk, nuts and permitted foods such as sabudana, potatoes, singhara (water chestnut) flour or kuttu. Rice and other grains are avoided on every Ekadashi.\n3. **Breaking the fast (parana):** the fast is broken on the next morning, **Dvadashi**, within the parana window given in the Panchang, traditionally after worship and after offering food to others.\n\nPeople who are unwell, pregnant, elderly or on medication are traditionally exempted from strict fasting, and many families observe a light fast instead. Health always comes first.\n\n### Worship (puja)\n\nA simple home puja usually includes:\n\n1. Cleaning the home and the place of worship in the morning, and bathing.\n2. Placing an image or idol of **Vishnu** (or Krishna, or a Shaligram) on a clean cloth.\n3. Offering water, flowers, **tulsi leaves**, sandalwood paste, incense, a ghee lamp and seasonal fruits.\n4. Reading or listening to the Ekadashi katha and chanting a Vishnu mantra such as *Om Namo Bhagavate Vasudevaya* or the Vishnu Sahasranama.\n5. In the evening, performing aarti and the **awakening ritual**.\n\n### Waking the gods\n\nThe best-loved custom of the day happens at dusk. In many homes in Uttar Pradesh, Bihar and nearby regions, women draw the **feet of the gods** or simple figures of the deities on the floor with rice-flour paste or chalk. Sugarcane stalks are tied together to form a small canopy (mandap) over the drawing, and seasonal produce such as sugarcane, singhara, sweet potato, ber (jujube), radish and new grain is placed beneath. The offerings are covered with a sieve or basket.\n\nThen the family gathers, rings bells or taps a thali, and sings to wake the gods. A widely sung refrain begins *\"Utho Dev, baitho Dev...\"* (\"Rise, O gods, be seated, O gods...\"). Lamps are lit around the home, much as on Diwali, and the gods are invited to bless the household and the auspicious season ahead.\n\n### Tulsi Vivah\n\nMany families celebrate **Tulsi Vivah**, the ceremonial marriage of the sacred tulsi plant to Vishnu (as Shaligram or Krishna), on Dev Uthani Ekadashi or on Dvadashi, the next day; some continue celebrating until Kartik Purnima. The tulsi plant is dressed like a bride, a small mandap of sugarcane is built, and the wedding rites are performed with songs and sweets. It is seen as the first wedding of the new season.\n\n### Pandharpur and Kartiki Ekadashi\n\nIn Maharashtra, **Kartiki Ekadashi** is one of the two great pilgrimage days at the **Vitthal temple in Pandharpur**, alongside Ashadhi Ekadashi. Devotees (warkaris) arrive singing the abhangas of the saints, and the official worship at the temple is performed on behalf of the state.\n\n## The days around it\n\n| Day | Observance |\n|---|---|\n| Devshayani Ekadashi (Ashadha Shukla 11) | Vishnu's sleep begins; Chaturmas starts |\n| Dev Uthani Ekadashi (Kartik Shukla 11) | Vishnu awakens; Chaturmas ends |\n| Dvadashi (next day) | Parana (breaking the fast); Tulsi Vivah in many homes |\n| Ekadashi to Kartik Purnima | Bhishma Panchaka, five days of special observance in some traditions |\n| Kartik Purnima | Dev Deepawali in Varanasi; holy bathing; end of the Kartik month's observances |\n\n## Is there an astrological side?\n\nEkadashi is defined by the angle between the Sun and the Moon: it is the eleventh tithi, the period in which the Moon moves from 120° to 132° ahead of the Sun. Because the tithi does not line up neatly with the calendar day, the date of an Ekadashi depends on where you are and on the rule your tradition follows for which day the tithi \"belongs\" to. Kundli Naksha's [Panchang](/panchang) calculates the tithi at sunrise for your city, which is the rule most households follow."
+ },
+ {
+  "slug": "gayatri-mantra-meaning",
+  "title": "Gayatri Mantra: Meaning Word by Word, Origin and How to Chant",
+  "seoTitle": "Gayatri Mantra Meaning: Word by Word, Origin, How to Chant",
+  "description": "The Gayatri mantra in Sanskrit with transliteration, a word-by-word meaning, its origin in the Rig Veda, and the traditional way to chant it.",
+  "category": "mantras",
+  "primaryKeyword": "gayatri mantra meaning",
+  "secondaryKeywords": [
+   "gayatri mantra word by word meaning",
+   "om bhur bhuva swaha meaning",
+   "gayatri mantra in sanskrit",
+   "gayatri mantra lyrics",
+   "how to chant gayatri mantra",
+   "gayatri mantra rig veda"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who chants or wants to understand the Gayatri mantra",
+  "answer": "The **Gayatri mantra** is a verse from the **Rig Veda (3.62.10)**, attributed to the sage **Vishvamitra** and addressed to **Savitr**, the divine, life-giving power of the Sun. With its traditional opening it reads *Om bhūr bhuvaḥ svaḥ, tat savitur vareṇyaṃ, bhargo devasya dhīmahi, dhiyo yo naḥ pracodayāt*, meaning: **\"Om. Earth, sky, heaven. We meditate on the adorable radiance of the divine Savitr; may it inspire our minds.\"** It is a prayer for clear, illumined thinking, traditionally chanted at dawn, noon and dusk.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/gayatri-mantra-meaning.webp",
+  "coverAlt": "A radiant golden rising Sun over calm water, with a lotus and a brass diya in the foreground",
+  "tools": [
+   "/panchang"
+  ],
+  "related": [
+   "lord-shiva-symbolism",
+   "lord-ganesha-story",
+   "what-is-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's sunrise time",
+   "text": "Sunrise, sunset and the day's Panchang for your city"
+  },
+  "words": 952,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is the meaning of the Gayatri mantra in simple words?",
+    "a": "\"We meditate on the glorious light of the divine Sun; may it inspire and illumine our minds.\" The opening words name the three worlds: earth, sky and heaven."
+   },
+   {
+    "q": "Who wrote the Gayatri mantra?",
+    "a": "It is a verse of the Rig Veda (3.62.10), attributed to the sage Vishvamitra. Vedic hymns are traditionally regarded as \"heard\" (shruti) by sages rather than composed."
+   },
+   {
+    "q": "Which god is the Gayatri mantra addressed to?",
+    "a": "To Savitr, the divine life-giving power of the Sun. In later tradition the mantra itself is also worshipped as Goddess Gayatri."
+   },
+   {
+    "q": "What does \"Om bhur bhuva swaha\" mean?",
+    "a": "\"Om. Earth, atmosphere, heaven.\" These are the three vyahritis, invoking the three worlds. They were added before the Rig Vedic verse in later ritual practice."
+   },
+   {
+    "q": "When is the best time to chant the Gayatri mantra?",
+    "a": "Traditionally at the three junctions of the day (dawn, noon and dusk), with dawn, facing the rising Sun, considered best."
+   },
+   {
+    "q": "How many times should the Gayatri mantra be chanted?",
+    "a": "There is no fixed rule for everyone. Common counts are 3, 11, 27 or 108 times. Steadiness and attention matter more than number."
+   }
+  ],
+  "references": [
+   {
+    "title": "Gayatri Mantra",
+    "url": "https://en.wikipedia.org/wiki/Gayatri_Mantra",
+    "note": "the text, history and use of the mantra"
+   },
+   {
+    "title": "Rigveda",
+    "url": "https://en.wikipedia.org/wiki/Rigveda",
+    "note": "the source collection of Vedic hymns"
+   },
+   {
+    "title": "Vishvamitra",
+    "url": "https://en.wikipedia.org/wiki/Vishvamitra",
+    "note": "the sage to whom the mantra is attributed"
+   }
+  ],
+  "body": "Few verses in the world have been recited as continuously as the **Gayatri mantra**. For around three thousand years it has been part of daily prayer, of the sacred-thread ceremony (upanayana) and of countless lives. It is short, just twenty-four syllables in its Vedic form, and its meaning is simple and universal: a prayer that our minds be illumined.\n\n## The mantra\n\n**Devanagari**\n\n> ॐ भूर्भुवः स्वः ।\n> तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।\n> धियो यो नः प्रचोदयात् ॥\n\n**Transliteration (IAST)**\n\n> oṃ bhūr bhuvaḥ svaḥ |\n> tat savitur vareṇyaṃ bhargo devasya dhīmahi |\n> dhiyo yo naḥ pracodayāt ||\n\n**Common Roman spelling:** *Om bhur bhuvah svah, tat savitur varenyam, bhargo devasya dhimahi, dhiyo yo nah prachodayat.*\n\n## Word-by-word meaning\n\n| Word | Meaning |\n|---|---|\n| **ॐ (Om)** | The sacred syllable, the sound of the absolute |\n| **भूः (bhūḥ)** | Earth, the physical world |\n| **भुवः (bhuvaḥ)** | The atmosphere, the space between |\n| **स्वः (svaḥ)** | Heaven, the luminous world |\n| **तत् (tat)** | That |\n| **सवितुः (savituḥ)** | Of Savitr, the divine vivifying power of the Sun |\n| **वरेण्यम् (vareṇyam)** | Most excellent, worthy of being chosen and adored |\n| **भर्गः (bhargaḥ)** | Radiance, splendour, purifying light |\n| **देवस्य (devasya)** | Of the divine, of the god |\n| **धीमहि (dhīmahi)** | We meditate on, we hold in our minds |\n| **धियः (dhiyaḥ)** | Thoughts, intellect, understanding |\n| **यः (yaḥ)** | Who, which |\n| **नः (naḥ)** | Our |\n| **प्रचोदयात् (pracodayāt)** | May (he) inspire, awaken, set in motion |\n\n### A plain translation\n\n> *Om. Earth, sky and heaven. We meditate on the adorable radiance of the divine Savitr. May that light inspire our minds.*\n\nDifferent translators choose different words, such as \"splendour\", \"glory\" or \"light\" for *bhargas*, \"illumine\", \"guide\" or \"impel\" for *pracodayāt*, but the sense is shared: we contemplate the divine light, and ask it to awaken our understanding.\n\n## Where it comes from\n\n- **Source:** Rig Veda, book 3, hymn 62, verse 10. Book 3 is traditionally associated with the sage **Vishvamitra** and his family, so the mantra is attributed to him.\n- **Deity:** **Savitr**, the Vedic god of the Sun's life-giving, stimulating power: the Sun as the one who rouses all beings at dawn. The mantra is therefore also called the **Savitri** mantra.\n- **Metre:** *gāyatrī*, three lines of eight syllables. The mantra is so famous that the metre's name became its name.\n- **The opening:** *Om bhūr bhuvaḥ svaḥ* is not part of the Rig Veda verse. These three words, the *vyāhṛtis*, were added in later ritual use and are found in the Yajurveda and Upanishadic traditions. Today the mantra is almost always chanted with them.\n\nIn chanting, *vareṇyaṃ* is often pronounced *vareṇiyaṃ* to keep the eight-syllable metre of the line.\n\n## Why it is so revered\n\n- **Its subject is universal.** It asks not for wealth or victory, but for a clear and awakened mind.\n- **It is the mantra of initiation.** In the traditional upanayana ceremony, the Gayatri is the mantra a student first receives from the teacher.\n- **Texts praise it highly.** The Bhagavad Gita (10.35) has Krishna say that among metres he is the Gayatri. Smriti texts call it the essence of the Vedas.\n- **It became a goddess.** In later tradition, the mantra is personified as **Goddess Gayatri**, often shown with five faces, seated on a lotus.\n\n## How it is traditionally chanted\n\nCustoms vary by family and tradition. Common practice:\n\n1. **Time:** the three *sandhyās*: dawn, midday and dusk. Dawn, facing the rising Sun, is considered best. You can find today's sunrise in the [Panchang](/panchang).\n2. **Place and posture:** a clean, quiet spot; seated comfortably with the spine upright; facing east in the morning.\n3. **Preparation:** a few calm breaths, perhaps a short prayer to [Ganesha](/blog/lord-ganesha-story).\n4. **Repetition:** 3, 11, 27 or 108 times, often counted on a mala of 108 beads.\n5. **Manner:** clearly and unhurriedly, aloud, softly, or silently in the mind. Tradition considers mental repetition the most powerful.\n6. **Attention:** hold the meaning in mind: the light of the Sun, and the wish that it illumine your thoughts.\n\n### Who may chant it?\n\nHistorically, Vedic recitation was restricted to those who had received initiation. Many teachers and movements, from the 19th-century reformers onwards, have taught it openly to everyone, regardless of caste or gender, and this is common practice today. If your family follows a particular tradition, follow its guidance.\n\n## The Gayatri and astrology\n\nThe Gayatri is addressed to the Sun, and in Jyotish the Sun (Surya) is the significator of the self, vitality, father and authority. Many people chant it as a Surya prayer, especially at sunrise on Sundays. It is a devotional practice, not a remedy that guarantees any result."
+ },
+ {
+  "slug": "government-job-in-kundli",
+  "title": "Government Job in Kundli: Traditional Indicators",
+  "seoTitle": "Government Job in Kundli: What Astrology Looks At",
+  "description": "Which houses, planets and yogas traditional astrology links with a government job, how timing is judged with dashas, and why preparation still decides results.",
+  "category": "life-questions",
+  "primaryKeyword": "government job in kundli",
+  "secondaryKeywords": [
+   "government job astrology",
+   "sarkari naukri yog in kundli",
+   "will i get government job astrology",
+   "sun in 10th house government job",
+   "planets for government job",
+   "govt job prediction by date of birth"
+  ],
+  "intent": "informational",
+  "audience": "Students and aspirants preparing for government exams who want to understand what their chart traditionally says",
+  "answer": "Traditional astrology links a **government job** mainly with the **Sun** (authority and the state), especially when it is strong and connected with the **10th house** (career) or its lord. Supporting factors include **Saturn** (public service and administration), **Jupiter** (judiciary, advisory and teaching roles), **Mars** (defence and police), a strong **6th house** (service and competitive exams) and the **D10** chart. Timing is judged from the **dashas** of these planets. These are traditional indicators only: preparation, persistence and opportunity decide exam results.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/government-job-in-kundli.webp",
+  "coverAlt": "A classical government building with columns in gold and glass under a radiant golden Sun",
+  "tools": [
+   "/free-kundli",
+   "/dasha-calculator"
+  ],
+  "related": [
+   "career-astrology",
+   "12-houses-in-vedic-astrology",
+   "saturn-mahadasha",
+   "vimshottari-dasha-explained"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Check your Sun and 10th house",
+   "text": "Your free Kundli shows every planet's house and dignity"
+  },
+  "words": 952,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Which planet gives a government job?",
+    "a": "Traditionally the Sun, as the significator of authority and the state, especially when strong and connected with the 10th house. Saturn, Jupiter and Mars support particular kinds of government service."
+   },
+   {
+    "q": "Is the Sun in the 10th house good for a government job?",
+    "a": "It is one of the classic indicators, because the Sun gains directional strength in the 10th house. Its sign, aspects and the rest of the chart still matter."
+   },
+   {
+    "q": "Can astrology predict success in UPSC or other exams?",
+    "a": "No reading can predict exam results reliably. Astrology describes traditional tendencies and timing; preparation and strategy decide outcomes."
+   },
+   {
+    "q": "Which house is for government jobs?",
+    "a": "The 10th house (career and authority), supported by the 6th house (service and competition). The Sun's link with these houses is the key factor in traditional analysis."
+   },
+   {
+    "q": "Which dasha is good for a government job?",
+    "a": "Traditionally the dasha of the Sun, the 10th lord, the 6th lord or a planet in the 10th house, especially when that planet is strong. Your own chart decides which planets these are."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "classical source on house lords, directional strength and yogas"
+   },
+   {
+    "title": "Phaladeepika",
+    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
+    "note": "includes professions associated with each planet"
+   },
+   {
+    "title": "Surya",
+    "url": "https://en.wikipedia.org/wiki/Surya",
+    "note": "the Sun in Hindu tradition and astrology"
+   }
+  ],
+  "body": "\"Will I get a government job?\" is one of the most searched astrology questions in India, and one of the most emotionally loaded. Millions of young people spend years preparing for UPSC, state PSC, SSC, banking, railways and defence exams. This guide explains what traditional astrology looks at for government service, honestly and without false promises.\n\n> **Read this first:** no chart guarantees or rules out a government job. Exams reward preparation, strategy and persistence. Astrology, at best, offers a traditional lens on strengths and timing. Please don't give up on, or bet everything on, a reading.\n\n## The planets traditionally linked with government service\n\n| Planet | Traditional link | Typical roles associated |\n|---|---|---|\n| **Sun (Surya)** | The king, authority, the state | Administrative services, government leadership, officer posts |\n| **Saturn (Shani)** | Service, the public, rules and institutions | Public administration, clerical and long-term service roles, PSUs |\n| **Jupiter (Guru)** | Wisdom, law, counsel | Judiciary, legal services, teaching in government institutions, advisory posts |\n| **Mars (Mangal)** | Courage, command, uniforms | Army, police, paramilitary, fire services, engineering services |\n| **Moon (Chandra)** | The public, popularity | Public-facing departments; also politics in some traditions |\n| **Mercury (Budh)** | Accounts, communication | Banking, audit, accounts and communication services |\n| **Rahu** | Unconventional power, foreign links | Linked by some modern astrologers with bureaucracy and intelligence services |\n\nThe **Sun** is the key planet. A strong Sun, well connected with the career houses, is the classic indicator of authority and government.\n\n## The houses involved\n\n| House | Role |\n|---|---|\n| **10th** | Career, status, authority: the main house |\n| **6th** | Service (naukri), competition, exams, rivals: important for competitive selection |\n| **1st** | The self and strength of the chart |\n| **5th** | Intelligence and learning, relevant to exams |\n| **9th** | Fortune and the support of elders and mentors |\n| **11th** | Gains and fulfilment of ambitions |\n\nFor a full explanation of each house, see [the 12 houses in Vedic astrology](/blog/12-houses-in-vedic-astrology). For the wider method of career analysis, read [career astrology](/blog/career-astrology).\n\n## Common traditional indicators\n\nAstrologers look for combinations such as:\n\n1. **The Sun in the 10th house.** The Sun gains directional strength (dig bala) in the 10th, which is traditionally linked with authority and recognition.\n2. **The Sun in its own sign (Leo) or exaltation (Aries)**, especially in a kendra (1st, 4th, 7th or 10th house).\n3. **A connection between the Sun and the 10th lord**: conjunction, aspect, or one placed in the other's sign.\n4. **The 10th lord in the 6th, or the 6th lord in the 10th**: linking career with service and competition.\n5. **Saturn strong and connected with the 10th or 6th house**, pointing to long-term service.\n6. **Jupiter aspecting the 10th house or its lord**, associated with respected, stable positions.\n7. **Mars strong in the 10th, 3rd or 6th house**, associated with uniformed and defence services.\n8. **Raj yogas**: links between kendra and trikona lords, traditionally associated with status.\n9. **The D10 (Dashamsha) chart** repeating the same themes, especially a strong Sun or 10th lord there.\n\nNo single factor is decisive. Astrologers look for several pointing the same way.\n\n## Timing: when might it happen?\n\nTraditional timing combines **dashas** and **transits**:\n\n- the **Mahadasha or Antardasha of the Sun, the 10th lord or the 6th lord**, or of planets placed in the 10th house;\n- **Jupiter's transit** over the 10th or 11th house from the Moon or the Lagna;\n- **Saturn's transit** over or aspecting the 10th house, often associated with responsibility and settling into a role.\n\nYou can see which dasha you are running with the free [dasha calculator](/dasha-calculator); [Vimshottari dasha explained](/blog/vimshottari-dasha-explained) shows how to read it, and [Saturn Mahadasha](/blog/saturn-mahadasha) covers Saturn's long period in detail.\n\n## A worked example\n\nConsider an **Aries Lagna** chart with the **Sun in Capricorn in the 10th house**. Capricorn is Saturn's sign, and Saturn is the 10th and 11th lord for Aries. The Sun in the 10th has directional strength, and its link with the career lord Saturn is a traditional pointer toward administration and public service. An astrologer would then check:\n- Saturn's own strength;\n- whether Jupiter aspects the Sun or the 10th house;\n- the D10 chart;\n- whether the Sun's or Saturn's dasha falls during the exam-taking years.\n\n## What astrology cannot tell you\n\n- It cannot tell you your exam rank or whether you will clear a particular attempt.\n- It cannot replace a study plan, mock tests or mentorship.\n- It should never be a reason to stop preparing, or to keep preparing for years against your own better judgement.\n\nA healthy way to use it is reflective: *Which kinds of roles fit my temperament? Which periods might suit a big push? Where do I need support?*"
+ },
+ {
+  "slug": "lord-shiva-symbolism",
+  "title": "Lord Shiva: His Forms, Symbols and What They Mean",
+  "seoTitle": "Lord Shiva Symbolism: His Forms, Symbols and Meaning",
+  "description": "What Shiva's third eye, crescent moon, Ganga, serpent, trishul, damaru and blue throat mean, his major forms such as Nataraja, and the 12 Jyotirlingas.",
+  "category": "deities-and-stories",
+  "primaryKeyword": "lord shiva symbolism",
+  "secondaryKeywords": [
+   "meaning of shiva symbols",
+   "why shiva has third eye",
+   "why shiva is blue",
+   "forms of shiva",
+   "nataraja meaning",
+   "12 jyotirlinga list",
+   "shiva lingam meaning"
+  ],
+  "intent": "informational",
+  "audience": "Devotees, students and anyone curious about the meaning behind Shiva's form",
+  "answer": "**Shiva** is one of the principal deities of Hinduism: within the Trimurti he is the **destroyer and transformer**, alongside Brahma the creator and Vishnu the preserver, and for Shaivas he is the supreme being. He is also **Adiyogi**, the first yogi, and the great ascetic of **Mount Kailash**. Every part of his form carries meaning: the **third eye** (wisdom that burns desire), the **crescent moon** (mastery of time), the **Ganga** in his hair, the **serpent** (energy under control), the **trishul**, the **damaru** (the sound of creation) and the **blue throat** from drinking the poison of the cosmic ocean.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/lord-shiva-symbolism.webp",
+  "coverAlt": "A serene golden silhouette suggesting Lord Shiva in meditation before snowy Mount Kailash, with a crescent moon, trishul and damaru",
+  "tools": [
+   "/festivals/2026/maha-shivaratri",
+   "/panchang"
+  ],
+  "related": [
+   "lord-ganesha-story",
+   "tulsi-vivah-puja-vidhi",
+   "what-is-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/festivals/2026/maha-shivaratri",
+   "label": "See Maha Shivaratri dates",
+   "text": "Dates and the four prahar timings for your city"
+  },
+  "words": 990,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "Why does Shiva have a third eye?",
+    "a": "It represents wisdom and inner vision. In a famous story, Shiva opened his third eye and burned Kamadeva, the god of desire, who had disturbed his meditation: knowledge destroying blind desire."
+   },
+   {
+    "q": "Why is Shiva's throat blue?",
+    "a": "During the churning of the cosmic ocean, a deadly poison (halahala) emerged. Shiva drank it to save the world, and Parvati held his throat so it would not go further. His throat turned blue, earning him the name Neelkantha."
+   },
+   {
+    "q": "Why does Shiva wear a crescent moon?",
+    "a": "It shows his mastery over time, whose passing the Moon's phases mark. One story says Shiva gave refuge to the Moon when Daksha's curse made it waste away."
+   },
+   {
+    "q": "What does the Shiva lingam represent?",
+    "a": "An infinite column of light without beginning or end, according to the Shiva Purana: Shiva as the formless reality beyond all forms."
+   },
+   {
+    "q": "Which are the 12 Jyotirlingas?",
+    "a": "Somnath, Mallikarjuna, Mahakaleshwar, Omkareshwar, Kedarnath, Bhimashankar, Kashi Vishwanath, Trimbakeshwar, Vaidyanath, Nageshwar, Rameshwaram and Grishneshwar."
+   },
+   {
+    "q": "Why is tulsi not offered to Shiva?",
+    "a": "Tradition reserves tulsi for Vishnu and his forms; some stories connect this with Vrinda and Jalandhara, told in our guide to [Tulsi Vivah](/blog/tulsi-vivah-puja-vidhi). Bel leaves are Shiva's favourite offering."
+   }
+  ],
+  "references": [
+   {
+    "title": "Shiva",
+    "url": "https://en.wikipedia.org/wiki/Shiva",
+    "note": "overview of the deity, iconography and worship"
+   },
+   {
+    "title": "Nataraja",
+    "url": "https://en.wikipedia.org/wiki/Nataraja",
+    "note": "the dancing form of Shiva"
+   },
+   {
+    "title": "Ardhanarishvara",
+    "url": "https://en.wikipedia.org/wiki/Ardhanarishvara",
+    "note": "the half-Shiva, half-Parvati form"
+   },
+   {
+    "title": "Lingam",
+    "url": "https://en.wikipedia.org/wiki/Lingam",
+    "note": "the aniconic form and its stories"
+   }
+  ],
+  "body": "Shiva is perhaps the most paradoxical of the Hindu gods: an ascetic who is also a devoted husband, a destroyer who is also called **Shankara**, \"the one who brings peace\", a fearsome Rudra who is also **Bholenath**, \"the innocent lord\" who is easily pleased. Understanding his symbols is one of the best ways into the richness of Hindu thought.\n\n## Who Shiva is\n\n- **In the Trimurti**, Shiva is the destroyer, or more precisely the **transformer**: the force that dissolves what has run its course so that creation can begin again.\n- **For Shaivas**, Shiva is the supreme reality itself: creator, preserver and destroyer.\n- **As Adiyogi**, the first yogi, he is the source of yoga and meditation.\n- **As a householder**, he is the husband of **Parvati** and the father of **Ganesha** and **Kartikeya**. Read [the story of Lord Ganesha](/blog/lord-ganesha-story) for the best-loved family tale.\n- **In the Vedas**, he appears as **Rudra**, the fierce god of storms, healing and the wild, praised in the Shri Rudram.\n\n## The meaning of Shiva's symbols\n\n| Symbol | Traditional meaning |\n|---|---|\n| **Third eye** | Wisdom and inner vision. When it opened, it burned Kamadeva, the god of desire, to ashes: knowledge destroys blind desire |\n| **Crescent moon** | Time, which Shiva wears as an ornament because he is beyond it. In one story he sheltered the Moon, who was wasting away under Daksha's curse |\n| **Ganga in his matted hair** | When the river descended from heaven, only Shiva could break her fall; he caught her in his locks and released her gently to the earth |\n| **Matted hair (jata)** | The ascetic and the wild, untamed power of nature |\n| **Serpent around the neck** | Energy and fear brought under control; also kundalini, the coiled power within |\n| **Blue throat (Neelkantha)** | He swallowed the poison halahala that rose from the churning of the ocean to protect the world; Parvati held his throat so it went no further |\n| **Trishul (trident)** | The three gunas (sattva, rajas, tamas), or the three times (past, present, future), held in balance |\n| **Damaru (drum)** | The rhythm of creation; from its sound, tradition says, came the Sanskrit sounds |\n| **Ash (vibhuti)** | Impermanence: everything returns to ash |\n| **Tiger skin** | Mastery over pride and desire |\n| **Rudraksha** | \"Rudra's eye\"; tears of compassion, used in malas for japa |\n| **Nandi the bull** | His mount and gatekeeper; patience, strength and devotion |\n| **Mount Kailash** | His abode: stillness at the centre of the world |\n\n## The major forms of Shiva\n\n| Form | What it shows |\n|---|---|\n| **Nataraja** | The lord of dance. In a ring of fire, he dances the cosmic dance of creation and dissolution, one foot raised, the other on the demon of ignorance. The bronze Nataraja of Chidambaram is world-famous |\n| **Ardhanarishvara** | Half Shiva, half Parvati: the inseparability of masculine and feminine, consciousness and energy |\n| **Dakshinamurti** | Shiva as the silent teacher, facing south, teaching through silence under a banyan tree |\n| **Lingam** | The aniconic form: a column of light without beginning or end, worshipped in temples and homes |\n| **Bhairava** | The fierce protector, guardian of sacred places such as Kashi |\n| **Pashupati** | Lord of all beings; the great temple at Kathmandu |\n| **Mahakala** | Lord of time and death, worshipped at Ujjain |\n| **Gangadhara** | Bearer of the Ganga |\n| **Bholenath** | The innocent, easily pleased lord of folk devotion |\n\n### The lingam\n\nThe **Shiva lingam** is the most common form of worship. The Shiva Purana tells how Brahma and Vishnu argued over who was greater, and an endless column of fire appeared between them. Neither could find its top or bottom. The column was Shiva, and the lingam represents that infinite light. Devotees offer water, milk, bel leaves and flowers to it, especially on Mondays.\n\n## The 12 Jyotirlingas\n\nThe twelve **Jyotirlingas** are shrines where Shiva is said to have manifested as a column of light. Visiting them is a lifelong pilgrimage for many devotees.\n\n| Jyotirlinga | Location |\n|---|---|\n| Somnath | Gujarat |\n| Mallikarjuna | Srisailam, Andhra Pradesh |\n| Mahakaleshwar | Ujjain, Madhya Pradesh |\n| Omkareshwar | Madhya Pradesh |\n| Kedarnath | Uttarakhand |\n| Bhimashankar | Maharashtra |\n| Kashi Vishwanath | Varanasi, Uttar Pradesh |\n| Trimbakeshwar | Nashik, Maharashtra |\n| Vaidyanath | Deoghar, Jharkhand (some traditions name Parli, Maharashtra) |\n| Nageshwar | Dwarka, Gujarat |\n| Rameshwaram | Tamil Nadu |\n| Grishneshwar | near Ellora, Maharashtra |\n\n## How Shiva is worshipped\n\n- **Mondays (Somvar):** the weekly day of Shiva; many keep a Somvar fast.\n- **Pradosh:** the twilight of the 13th lunar day, twice a month.\n- **Shravan month (July–August):** the holiest month for Shiva, with the Kanwar Yatra in North India.\n- **Maha Shivaratri:** the great night of Shiva, with fasting and worship through four prahars of the night. See the [Maha Shivaratri page](/festivals/2026/maha-shivaratri).\n- **Mantra:** *Om Namah Shivaya*, the five-syllable Panchakshari mantra, and the Mahamrityunjaya mantra from the Rig Veda.\n- **Offerings:** water, milk, bel (bilva) leaves, dhatura, bhasma and white flowers. Tulsi is offered to Vishnu, not usually to Shiva."
+ },
+ {
+  "slug": "tulsi-vivah-puja-vidhi",
+  "title": "Tulsi Vivah: The Story of Vrinda, Its Meaning and Puja Vidhi",
+  "seoTitle": "Tulsi Vivah: Story of Vrinda, Meaning and Puja Vidhi",
+  "description": "Why tulsi is married to Vishnu each Kartik: the story of Vrinda and Jalandhara, the 2026 dates, and a simple step-by-step Tulsi Vivah puja vidhi for home.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "tulsi vivah puja vidhi",
+  "secondaryKeywords": [
+   "tulsi vivah story",
+   "tulsi vivah 2026",
+   "vrinda jalandhar story",
+   "tulsi shaligram vivah",
+   "tulsi vivah samagri",
+   "how to do tulsi vivah at home"
+  ],
+  "intent": "informational",
+  "audience": "Families who perform Tulsi Vivah at home and anyone curious about the ritual",
+  "answer": "**Tulsi Vivah** is the ceremonial marriage of the sacred **tulsi** (holy basil) plant to **Lord Vishnu**, usually in his form as a **Shaligram** stone or as Krishna. It is performed at the end of Chaturmas, on **Dev Uthani Ekadashi or the next day (Dvadashi)**, and in some homes on any day up to Kartik Purnima. In 2026 those days are **20 and 21 November**. The ritual remembers **Vrinda**, the devoted wife of the asura Jalandhara, who became the tulsi plant, and it opens the season of weddings. A home puja treats the tulsi as a bride: dressing her, building a sugarcane mandap and performing the wedding rites with song.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/tulsi-vivah-puja-vidhi.webp",
+  "coverAlt": "A tulsi plant in a decorated brass pot dressed in a red bridal cloth under a sugarcane canopy, with diyas and a Shaligram stone",
+  "tools": [
+   "/ekadashi/2026",
+   "/festivals/2026",
+   "/muhurat"
+  ],
+  "related": [
+   "dev-uthani-ekadashi-katha",
+   "ekadashi-vrat-rules",
+   "lord-ganesha-story"
+  ],
+  "cta": {
+   "href": "/ekadashi/2026",
+   "label": "See Dev Uthani Ekadashi timings",
+   "text": "Ekadashi and Dvadashi times for your city"
+  },
+  "words": 1244,
+  "minutes": 6,
+  "faqs": [
+   {
+    "q": "When is Tulsi Vivah in 2026?",
+    "a": "Families perform it on Dev Uthani Ekadashi (20 November 2026) or on Dvadashi (21 November 2026), and some on any day up to Kartik Purnima (24 November 2026). Check the timings for your city."
+   },
+   {
+    "q": "Who is Tulsi married to?",
+    "a": "To Lord Vishnu, usually in the form of a Shaligram stone, or to Krishna. The Shaligram is linked to Vrinda's curse in the story."
+   },
+   {
+    "q": "What is the story behind Tulsi Vivah?",
+    "a": "Vrinda, the devoted wife of the asura Jalandhara, was deceived by Vishnu so that Jalandhara could be defeated. She cursed Vishnu to become a stone (Shaligram) and was reborn as the tulsi plant, whom Vishnu promised to marry every year."
+   },
+   {
+    "q": "Can Tulsi Vivah be done at home without a priest?",
+    "a": "Yes. Many families perform a simple ceremony themselves with prayers, the seven rounds and songs. Some prefer to invite a priest for a full Vedic wedding ritual."
+   },
+   {
+    "q": "Why do weddings start after Tulsi Vivah?",
+    "a": "Weddings are traditionally avoided during Chaturmas, when Vishnu is said to sleep. Tulsi Vivah, after his awakening, is seen as the first wedding of the season. Human wedding dates are then chosen by muhurat; the [muhurat finder](/muhurat) shows auspicious days."
+   },
+   {
+    "q": "Should tulsi leaves be plucked on Ekadashi?",
+    "a": "Many traditions say tulsi leaves should not be plucked on Ekadashi, on Sundays or after sunset; leaves for worship are gathered the day before."
+   }
+  ],
+  "references": [
+   {
+    "title": "Tulsi",
+    "url": "https://en.wikipedia.org/wiki/Tulsi",
+    "note": "the plant's place in Hindu worship, including Tulsi Vivah"
+   },
+   {
+    "title": "Jalandhara",
+    "url": "https://en.wikipedia.org/wiki/Jalandhara",
+    "note": "the puranic story of Jalandhara and Vrinda"
+   },
+   {
+    "title": "Shaligram",
+    "url": "https://en.wikipedia.org/wiki/Shaligram",
+    "note": "the sacred stone worshipped as Vishnu"
+   }
+  ],
+  "body": "In many Indian homes, the tulsi plant in the courtyard is treated as a member of the family. Once a year, at the end of the monsoon months, she is dressed as a bride and married to Lord Vishnu with full wedding rites, music and sweets. This is **Tulsi Vivah**, one of the most charming festivals of the year, and the traditional start of the wedding season.\n\n## When Tulsi Vivah is performed\n\nTulsi Vivah follows **Dev Uthani (Prabodhini) Ekadashi**, the day Vishnu is said to wake from his four-month sleep. Families follow one of three customs:\n\n| Custom | Day in 2026 |\n|---|---|\n| On Dev Uthani Ekadashi itself | Friday 20 November 2026 |\n| On Dvadashi, the next day (very common) | Saturday 21 November 2026 |\n| Any day from Ekadashi to Kartik Purnima | 20–24 November 2026 |\n\nDates follow the sunrise tithi for Delhi; check the [Ekadashi page](/ekadashi/2026) for your city. For the story of Vishnu's awakening, read our guide to [Dev Uthani Ekadashi](/blog/dev-uthani-ekadashi-katha).\n\n## The story of Vrinda and Jalandhara\n\nLike many puranic stories, this one is told in more than one way, in texts such as the Shiva Purana and the Padma Purana and in countless folk retellings. The outline is shared.\n\n**Jalandhara** was a mighty asura, born, in one telling, from the fire of Shiva's third eye when it was cast into the ocean. He grew so powerful that he conquered the heavens. His strength had a secret source: his wife **Vrinda**, a devoted follower of Vishnu, whose purity and devotion to her husband (her *pativrata*) made him invincible.\n\nWhen Jalandhara went to battle against Shiva himself, the gods knew he could not be defeated while Vrinda's vow remained unbroken. Vishnu took on Jalandhara's form and appeared before Vrinda, who welcomed him as her husband. In that moment her vow was broken, and on the battlefield Shiva was finally able to slay Jalandhara.\n\nWhen Vrinda realised what had happened, she cursed Vishnu to become a lifeless stone, the **Shaligram**. Her grief was so great that she gave up her life. Moved by her devotion, Vishnu blessed her: she would be reborn as the **tulsi** plant, more sacred to him than any other, and he would marry her every year. No worship of Vishnu would be complete without a tulsi leaf.\n\n### What the story is taken to mean\n\nDevotees read the story as a tribute to Vrinda's devotion and as an acknowledgement, even by the gods, of the wrong done to her. That is why tulsi is honoured above every other plant in Vishnu worship, and why her wedding is celebrated with such affection. Tulsi Vivah is also seen as the first marriage after Chaturmas: once Tulsi is married, human weddings can begin.\n\n## Why tulsi is sacred\n\nBeyond the story, tulsi has long been revered in Indian homes. Its leaves are offered in Vishnu and Krishna worship, placed in charanamrit, and strung into malas for japa. Watering the tulsi and lighting a lamp before her each evening, especially through the month of Kartik, is a daily practice in many households. Tulsi also has a long history in Ayurveda, though that is separate from its religious role.\n\n## Tulsi Vivah samagri (what you need)\n\n| Item | Use |\n|---|---|\n| Tulsi plant in a pot, cleaned and decorated | The bride |\n| Shaligram stone, or an idol or picture of Vishnu or Krishna | The groom |\n| Sugarcane stalks (4) | To build the wedding canopy (mandap) |\n| Red chunari or small sari, bangles, bindi, sindoor, mehendi | Bridal adornment for Tulsi |\n| Yellow cloth or dhoti, janeu (sacred thread) | For the groom |\n| Flowers, garlands, haldi, kumkum, sandalwood paste, akshat (rice) | Worship |\n| Ghee lamp, incense, camphor for aarti | Worship |\n| Seasonal offerings: sugarcane, singhara, sweet potato, ber, amla, fruits, sweets | Bhog |\n| Kalash with water, mango leaves and a coconut | Ritual pot |\n\n## Puja vidhi: a simple home ceremony\n\nFamilies perform Tulsi Vivah with as much or as little elaboration as they like; some invite a priest, many simply follow these steps together with songs.\n\n1. **Prepare the space.** Clean the area around the tulsi in the evening. Draw a rangoli and place the pot on a raised platform.\n2. **Build the mandap.** Tie four sugarcane stalks over the pot to form a canopy and decorate it with flowers and mango leaves.\n3. **Dress the bride.** Wrap Tulsi in the red chunari, adorn her with bangles and a bindi, and apply haldi and kumkum to the pot.\n4. **Prepare the groom.** Bathe the Shaligram (or idol) with water or panchamrit, dress it in yellow cloth and place it beside the tulsi, usually on the right.\n5. **Ganesh puja and sankalpa.** Begin, as with every ritual, by remembering [Lord Ganesha](/blog/lord-ganesha-story), then state your intention to perform Tulsi Vivah.\n6. **Worship both.** Offer water, sandalwood paste, flowers, akshat, incense and a lamp, chanting a Vishnu mantra such as *Om Namo Bhagavate Vasudevaya*.\n7. **Kanyadaan.** The family members who \"give away\" the bride, often the couple of the house, hold the tulsi's hand (a leaf or the pot) and offer her to the groom.\n8. **Saat phere.** Carry the Shaligram around the tulsi seven times, or move the tulsi pot around the groom, while family members sing wedding songs.\n9. **Tie the knot.** Join a thread or a cloth between the two as the wedding knot, and shower akshat and flowers.\n10. **Aarti and bhog.** Perform aarti, offer the seasonal produce and sweets, and distribute prasad.\n\nMany families also keep a light fast until the ceremony is done, following the [Ekadashi vrat rules](/blog/ekadashi-vrat-rules).\n\n## Regional traditions\n\n- **Maharashtra and Gujarat:** Tulsi Vivah is a festive community event, with the tulsi courtyard (vrindavan) painted and lit, and mangalashtak sung as at a human wedding.\n- **Uttar Pradesh and Bihar:** combined with the Dev Uthani customs of drawing the gods' feet and covering seasonal produce with a sieve.\n- **Temples:** many Vishnu and Krishna temples hold grand Tulsi Vivah ceremonies, sometimes with processions.\n- **Saurashtra (Gujarat):** in some temples, Tulsi Vivah is performed with Krishna as the groom in elaborate wedding processions."
+ },
+ {
+  "slug": "vedic-vs-western-astrology",
+  "title": "Vedic vs Western Astrology: The Real Differences",
+  "seoTitle": "Vedic vs Western Astrology: The Real Differences",
+  "description": "Why your Vedic sign differs from your Western one: sidereal vs tropical zodiacs, Moon and Lagna vs Sun sign, houses, aspects, nakshatras and dashas compared.",
+  "category": "vedic-astrology-basics",
+  "primaryKeyword": "vedic vs western astrology",
+  "secondaryKeywords": [
+   "difference between vedic and western astrology",
+   "sidereal vs tropical",
+   "why is my vedic sign different",
+   "indian astrology vs western astrology",
+   "which astrology is more accurate"
+  ],
+  "intent": "informational",
+  "audience": "People who know their Western sun sign and are confused by their Vedic chart",
+  "answer": "Vedic (Indian) and Western astrology use the same planets and signs but measure and read them differently. **Vedic astrology uses the sidereal zodiac**, fixed to the stars, which is now about **24° behind** the **tropical zodiac** used in the West, so most placements shift back one sign. Vedic astrology centres on the **Moon sign and Lagna** rather than the Sun sign, uses **whole-sign houses, house-based aspects, 27 nakshatras, divisional charts and dasha periods**, and ignores Uranus, Neptune and Pluto. Western astrology centres on the **Sun sign**, uses degree-based aspects and is often more psychological in style.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/vedic-vs-western-astrology.webp",
+  "coverAlt": "Two transparent zodiac wheels, one gold and one silver, overlapping and slightly offset in a violet night sky",
+  "tools": [
+   "/moon-sign-calculator",
+   "/free-kundli",
+   "/ascendant-calculator"
+  ],
+  "related": [
+   "what-is-vedic-astrology",
+   "lagna-vs-rashi",
+   "how-to-read-kundli",
+   "what-is-nakshatra"
+  ],
+  "cta": {
+   "href": "/moon-sign-calculator",
+   "label": "Find your Vedic Moon sign",
+   "text": "Free, from your date, time and place of birth"
+  },
+  "words": 988,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Why is my Vedic sign different from my Western sign?",
+    "a": "Because Vedic astrology uses the sidereal zodiac, which is now about 24 degrees behind the tropical zodiac used in the West. Most planets move back one sign. Also, Indians usually mean the Moon sign when they say \"sign\"."
+   },
+   {
+    "q": "Is Vedic astrology older than Western astrology?",
+    "a": "Both have very old roots. India's earliest astronomical text, the Vedanga Jyotisha, is ancient, while horoscopic astrology developed through exchanges between Mesopotamian, Greek and Indian traditions. Each developed in its own direction over two thousand years."
+   },
+   {
+    "q": "What is ayanamsha?",
+    "a": "The angular difference between the tropical and sidereal zodiacs, caused by the precession of the equinoxes. It is about 24 degrees today. Lahiri is the most widely used ayanamsha in India."
+   },
+   {
+    "q": "Does Vedic astrology use Uranus, Neptune and Pluto?",
+    "a": "Not traditionally. Classical Jyotish uses the seven visible planets plus Rahu and Ketu. Some modern Indian astrologers note the outer planets, but they are not part of the classical system."
+   },
+   {
+    "q": "Which should I follow for daily horoscopes?",
+    "a": "If you read an Indian rashifal, use your Vedic Moon sign. If you read a Western horoscope, use your Western Sun sign. Mixing them will give you the wrong column."
+   }
+  ],
+  "references": [
+   {
+    "title": "Sidereal and tropical astrology",
+    "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+    "note": "the two zodiacs and how they differ"
+   },
+   {
+    "title": "Axial precession",
+    "url": "https://en.wikipedia.org/wiki/Axial_precession",
+    "note": "the astronomy behind the growing gap between them"
+   },
+   {
+    "title": "Ayanamsa",
+    "url": "https://en.wikipedia.org/wiki/Ayanamsa",
+    "note": "the correction used in Indian astrology, including Lahiri"
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "overview of the Vedic system"
+   }
+  ],
+  "body": "If you have ever read that you are a Scorpio, then had an Indian astrologer tell you that you are a Libra, you have met the biggest difference between the two traditions. Both are right on their own terms. They simply start from different reference points and then build different systems on top. This guide sets them side by side.\n\n## Difference 1: the zodiac itself\n\nBoth traditions divide the sky into twelve 30° signs, Aries to Pisces. The question is **where Aries begins**.\n\n- **Western (tropical) astrology** starts Aries at the **spring equinox**, the point where the Sun crosses the celestial equator each March. It is a zodiac of the seasons.\n- **Vedic (sidereal) astrology** starts Aries against the **fixed stars**. It is a zodiac of the constellations.\n\nAbout two thousand years ago the two lined up. But the Earth's axis slowly wobbles (**precession**), so the equinox point drifts backwards against the stars by roughly 1° every 72 years. Today the gap, called the **ayanamsha**, is about **24°**. Most Indian astrologers use the **Lahiri** ayanamsha, India's official standard; Kundli Naksha uses it by default.\n\n**The practical effect:** subtract about 24° from any Western position to get the Vedic one. A planet in the first 24° of a Western sign usually falls in the previous sign in a Vedic chart.\n\n| Born around | Western Sun sign | Vedic Sun sign |\n|---|---|---|\n| 1 November | Scorpio | Libra |\n| 20 December | Sagittarius | Sagittarius (just) |\n| 5 April | Aries | Pisces |\n| 25 July | Leo | Cancer |\n\n## Difference 2: what matters most\n\n| | Vedic | Western (popular) |\n|---|---|---|\n| Main reference | **Lagna** (ascendant) and **Moon sign** | **Sun sign** |\n| \"What's your sign?\" means | Your Moon sign (rashi) | Your Sun sign |\n| Daily horoscopes written for | Moon sign | Sun sign |\n\nIn Vedic astrology the Moon represents the mind and is used for transits, Sade Sati and matching, while the Lagna sets up the whole chart. Our guide to [Lagna vs Rashi](/blog/lagna-vs-rashi) explains both.\n\n## Difference 3: planets\n\n| | Vedic | Western |\n|---|---|---|\n| Visible planets (Sun to Saturn) | Yes | Yes |\n| Rahu and Ketu (lunar nodes) | **Central**, treated as grahas | Used as the North and South Nodes, less central |\n| Uranus, Neptune, Pluto | Not traditionally used | Widely used |\n\n## Difference 4: houses\n\nVedic astrology traditionally uses **whole-sign houses**: each house is exactly one sign, starting with the Lagna's sign. Popular Western astrology mostly uses quadrant systems such as **Placidus**, where houses have unequal sizes and can start mid-sign. A planet can therefore sit in a different house in each system. See [the 12 houses in Vedic astrology](/blog/12-houses-in-vedic-astrology).\n\n## Difference 5: aspects\n\n- **Vedic:** aspects are counted by **sign**. Every planet aspects the 7th sign from itself; Mars also aspects the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th.\n- **Western:** aspects are **angles in degrees** with orbs: conjunction (0°), sextile (60°), square (90°), trine (120°), opposition (180°).\n\n## Difference 6: tools only Vedic astrology uses\n\n| Tool | What it does |\n|---|---|\n| **27 nakshatras** | Lunar mansions of 13°20′ used for personality, matching, naming and dashas. [What is a nakshatra?](/blog/what-is-nakshatra) |\n| **Dashas** | Planetary periods (such as the 120-year Vimshottari) that time life chapters. [Vimshottari dasha explained](/blog/vimshottari-dasha-explained) |\n| **Divisional charts (vargas)** | Sub-charts such as the D9 for marriage and the D10 for career |\n| **Yogas** | Named planetary combinations such as Raj yoga and Gajakesari yoga |\n| **Panchang and muhurta** | Tithi, nakshatra and yoga of each day, used to choose auspicious times |\n| **Kundli matching** | Ashtakoot Guna Milan and Porutham for marriage |\n\nWestern astrology has its own tools, such as secondary progressions, solar returns and asteroid work, and the outer planets.\n\n## Difference 7: style and purpose\n\nTraditional Vedic astrology tends to be **event-oriented and practical**: when will I marry, what career suits me, which date is auspicious. Much modern Western astrology is **psychological and descriptive**, focusing on personality and inner growth. Both traditions contain both styles; this is a tendency, not a rule.\n\n## Which one is more accurate?\n\nNeither has been shown to work in controlled scientific tests, so \"more accurate\" is not something evidence can settle. What can be said is that each is internally consistent: the sidereal zodiac really does match the constellations, and the tropical zodiac really does match the seasons. People choose based on culture, the questions they want to explore and which language resonates with them. Kundli Naksha works in the Vedic tradition and calculates it carefully; read more in [What is Vedic astrology?](/blog/what-is-vedic-astrology).\n\n## Can you use both?\n\nYes, as long as you don't mix them up. Use one system's chart with that system's rules. Mixing a Western Sun sign with Vedic house rules, for example, produces confusion rather than insight."
+ },
+ {
+  "slug": "what-is-janam-kundli",
+  "title": "What Is a Janam Kundli? Everything a Birth Chart Shows",
+  "seoTitle": "What Is a Janam Kundli? Everything Your Birth Chart Shows",
+  "description": "What a Janam Kundli is, what each section of a printed Kundli contains (charts, planet table, avakhada chakra, dashas, Panchang) and what it is used for.",
+  "category": "kundli-basics",
+  "primaryKeyword": "what is janam kundli",
+  "secondaryKeywords": [
+   "janam kundli meaning",
+   "what is kundli",
+   "janampatri",
+   "kundli vs horoscope",
+   "what does a kundli contain",
+   "avakhada chakra",
+   "birth chart meaning"
+  ],
+  "intent": "informational",
+  "audience": "People who have a Kundli (or are about to make one) and want to know what is in it",
+  "answer": "A **Janam Kundli** (also Janampatri or Janma Kundali) is a **map of the sky at the exact time and place of your birth**, drawn according to Vedic astrology. It shows the **Lagna** (rising sign), the **twelve houses**, where the **nine grahas** were, your **Moon sign (Rashi)** and **birth nakshatra**, and usually a **planet table**, an **avakhada chakra** summary, divisional charts such as the **Navamsa (D9)**, the **Vimshottari dasha** timeline and the **Panchang** of your birth day. It is used for understanding a person, timing life events, naming, matching for marriage and choosing muhurats.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/what-is-janam-kundli.webp",
+  "coverAlt": "An unrolled glowing parchment scroll showing a gold diamond-shaped birth chart, with a brass diya and marigolds",
+  "tools": [
+   "/free-kundli",
+   "/moon-sign-calculator",
+   "/nakshatra-calculator"
+  ],
+  "related": [
+   "how-to-read-kundli",
+   "lagna-vs-rashi",
+   "what-is-vedic-astrology",
+   "12-houses-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Make your free Janam Kundli",
+   "text": "Every section explained, in English or Hindi, with no sign-up"
+  },
+  "words": 1065,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "What is the difference between Kundli and Janam Kundli?",
+    "a": "They mean the same thing. \"Janam\" (birth) just makes it explicit that it is a birth chart, as opposed to a chart for a question (prashna) or an event."
+   },
+   {
+    "q": "Can I make a Janam Kundli without my birth time?",
+    "a": "You can make a partial one. Planet signs and usually your Moon sign and nakshatra are known, but the Lagna and houses are not. Astrologers then read the chart from the Moon. See [what you can and cannot know without a birth time](/free-kundli)."
+   },
+   {
+    "q": "What is the avakhada chakra in a Kundli?",
+    "a": "A summary box of Moon-based details (rashi, nakshatra, pada, gana, yoni, nadi, varna, vashya and name syllable) used for matching, naming and muhurta."
+   },
+   {
+    "q": "Is an online Kundli as accurate as one made by a pandit?",
+    "a": "The calculations can be more accurate, since modern software computes positions precisely. What matters is that the birth details and settings (such as the ayanamsha) are correct. Interpretation is a separate skill."
+   },
+   {
+    "q": "Which chart style is better, North or South Indian?",
+    "a": "Neither: they contain the same information. North Indian charts fix the houses; South Indian charts fix the signs. Use whichever your family is used to."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "the components of a Vedic birth chart"
+   },
+   {
+    "title": "Horoscope",
+    "url": "https://en.wikipedia.org/wiki/Horoscope",
+    "note": "history of the term and the birth chart"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "how our Kundlis are calculated"
+   }
+  ],
+  "body": "In many Indian families, a child's **Janam Kundli** is made within days of birth, often by the family priest, and kept for life. It is consulted for the child's name, for school and career questions, for marriage matching and for important dates. But what exactly is in it? This guide walks through every part of a typical Kundli, so the document makes sense even before you learn to interpret it. When you are ready to read it, continue with [how to read a Kundli](/blog/how-to-read-kundli).\n\n## The meaning of the words\n\n- **Janam / Janma** means birth.\n- **Kundli / Kundali** comes from a word meaning circle or coil: the circle of the zodiac.\n- **Janampatri / Janmapatrika** means \"birth document\".\n\nIn English it is called a **birth chart**, **natal chart** or **horoscope**. Strictly, \"horoscope\" originally meant the rising sign (the Lagna), but in everyday speech all of these words mean the same thing.\n\n## What you need to make one\n\n| Detail | Why it matters |\n|---|---|\n| **Date of birth** | Sets the positions of all the planets |\n| **Exact time of birth** | Sets the Lagna and houses, which change about every two hours; also refines the Moon's nakshatra and dasha dates |\n| **Place of birth** | Gives latitude, longitude and the time zone (including historical offsets) |\n\nWith these, the software (or an astrologer with tables) calculates the sidereal positions of the planets using an **ayanamsha**, usually Lahiri, and draws the chart. Kundli Naksha's method is documented on the [About page](/about#methodology).\n\n## The sections of a typical Kundli\n\n### 1. Birth details and Panchang\n\nThe first page usually repeats your name, date, time and place, and gives the **Panchang of your birth moment**: the weekday (vara), lunar day (tithi), nakshatra, yoga and karana, plus sunrise and sunset. Older Kundlis also give the Vikram Samvat and Shaka year and the ayanamsha used.\n\n### 2. The Lagna chart (D1)\n\nThe main chart: twelve houses, the sign in each, and the planets in them. It is drawn in a North Indian (diamond) or South Indian (square) style. The Lagna, the sign rising in the east at your birth, is the 1st house. See [Lagna vs Rashi](/blog/lagna-vs-rashi) for why it matters so much.\n\n### 3. The Moon chart (Chandra Kundli)\n\nThe same planets, redrawn with the Moon's sign as the 1st house. Astrologers read important themes from both charts.\n\n### 4. The planet table\n\nA table of each graha with its **sign**, **degree**, **nakshatra and pada**, **house**, and often whether it is **retrograde**, **combust**, **exalted** or **debilitated**. This is the raw data behind the charts.\n\n### 5. The avakhada chakra\n\nA summary box of the details used in matching, naming and muhurta, all derived from the Moon. For a person born on 15 August 1990 at 6:30 am in Delhi, it would include:\n\n| Item | Value |\n|---|---|\n| Rashi (Moon sign) | Vrishabha (Taurus) |\n| Rashi lord | Venus |\n| Nakshatra and pada | Rohini, pada 2 |\n| Nakshatra lord | Moon |\n| Namakshar (name syllable) | Va |\n| Gana | Manushya |\n| Yoni | Serpent |\n| Nadi | Antya |\n| Varna | Vaishya |\n| Vashya | Chatushpada (quadruped) |\n\nThese are exactly the factors compared in [36 Guna Milan](/blog/guna-milan-36-gunas-explained).\n\n### 6. Divisional charts (vargas)\n\nMost Kundlis include at least the **Navamsa (D9)**, used for marriage and the strength of planets, and often the **Dashamsha (D10)** for career and others such as the D2, D3, D7 and D12. Each divides the signs into finer parts and needs an accurate birth time.\n\n### 7. The dasha table\n\nThe **Vimshottari dasha** timeline: the Mahadasha running at birth (and the balance remaining), then every Mahadasha and Antardasha with dates. This turns the chart into a timeline. Read [Vimshottari dasha explained](/blog/vimshottari-dasha-explained).\n\n### 8. Doshas and yogas\n\nMany Kundlis list **Mangal dosha**, **Kaal Sarp** and **Sade Sati** status, and notable **yogas** such as Gajakesari or Raj yogas. Good software explains the rule behind each one and the commonly cited cancellations; Kundli Naksha always shows both.\n\n### 9. Ashtakavarga and strength tables (detailed Kundlis)\n\nDetailed reports include **Ashtakavarga** points and **Shadbala** (planetary strength), used by astrologers for finer judgements about houses and transits.\n\n## What a Kundli is used for\n\n| Use | What is looked at |\n|---|---|\n| Understanding a person | Lagna, Moon, house lords, strong and weak planets |\n| Timing | Dashas and transits (gochar) |\n| Naming a baby | The Moon's nakshatra pada (namakshar). See [baby names by nakshatra](/baby-names) |\n| Marriage matching | Moon sign and nakshatra (Guna Milan), Mangal dosha, 7th house |\n| Muhurat | Your Moon sign and nakshatra checked against the day's Panchang |\n| Career, education, health questions | The relevant houses, their lords and divisional charts |\n\n## Kundli, horoscope and rashifal: what's the difference?\n\n- A **Kundli** is your personal birth chart, unique to your date, time and place.\n- **Rashifal** is a general forecast for everyone with the same Moon sign, based on current transits. It is far less personal. See today's [rashifal](/rashifal).\n- **Horoscope** can mean either, depending on who is speaking.\n\n## Does a Kundli ever change?\n\nThe birth chart itself never changes. What changes is **which dasha is running** and **where the planets are transiting** relative to it, which is why astrologers read the same Kundli differently at different ages."
+ },
+ {
+  "slug": "yoni-koota",
+  "title": "Yoni Koota: The 14 Animal Yonis in Kundli Matching",
+  "seoTitle": "Yoni Koota: The 14 Animal Yonis in Kundli Matching",
+  "description": "How Yoni koota works in Guna Milan: the 14 animal yonis, which nakshatras belong to each, the seven enemy pairs that score zero, and how to read the result.",
+  "category": "kundli-matching",
+  "primaryKeyword": "yoni koota",
+  "secondaryKeywords": [
+   "yoni matching",
+   "yoni dosha",
+   "nakshatra yoni list",
+   "yoni koota score",
+   "enemy yoni",
+   "animal yoni in astrology"
+  ],
+  "intent": "informational",
+  "audience": "Couples reading the Yoni line of a Kundli matching report",
+  "answer": "**Yoni koota** is the fourth of the eight kootas in Ashtakoot matching and is worth **4 of the 36 gunas**. Each of the 27 nakshatras is assigned one of **14 animal yonis** (horse, elephant, sheep, serpent, dog, cat, rat, cow, buffalo, tiger, deer, monkey, mongoose and lion). The same yoni scores **4**, friendly animals score 2–3, and the **seven natural enemy pairs**, such as cat and rat or cow and tiger, score **0**. Tradition reads Yoni as a measure of physical compatibility, instinct and temperament.",
+  "published": "2026-11-13",
+  "updated": "2026-11-13",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/yoni-koota.webp",
+  "coverAlt": "Small glossy glass animal figurines, an elephant, horse, deer and lion, arranged in a gold ring under a violet sky",
+  "tools": [
+   "/kundli-matching",
+   "/nakshatra-calculator"
+  ],
+  "related": [
+   "guna-milan-36-gunas-explained",
+   "bhakoot-dosha",
+   "nadi-dosha",
+   "what-is-nakshatra"
+  ],
+  "cta": {
+   "href": "/kundli-matching",
+   "label": "See your Yoni score",
+   "text": "The free matching tool shows both yonis and every koota"
+  },
+  "words": 710,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What is Yoni koota in Kundli matching?",
+    "a": "It is the fourth of eight kootas in Ashtakoot Guna Milan, worth 4 points. It compares the animal yonis of the two partners' Moon nakshatras to judge physical and instinctive compatibility."
+   },
+   {
+    "q": "What is Yoni dosha?",
+    "a": "When the two yonis are natural enemies, the Yoni koota scores 0. This is sometimes called Yoni dosha. It is generally treated as less serious than Nadi or Bhakoot dosha."
+   },
+   {
+    "q": "Which yonis are enemies?",
+    "a": "Horse–buffalo, elephant–lion, sheep–monkey, serpent–mongoose, dog–deer, cat–rat and cow–tiger."
+   },
+   {
+    "q": "Which nakshatra has the mongoose yoni?",
+    "a": "Only Uttara Ashadha. It is the one yoni with a single nakshatra."
+   },
+   {
+    "q": "Is a low Yoni score a reason not to marry?",
+    "a": "Not on its own. It is one factor of eight in Guna Milan. Families and astrologers usually look at the full score, the doshas and the complete charts."
+   }
+  ],
+  "references": [
+   {
+    "title": "Nakshatra",
+    "url": "https://en.wikipedia.org/wiki/Nakshatra",
+    "note": "the 27 nakshatras and their attributes, including yoni"
+   },
+   {
+    "title": "Hindu astrology (Jyotisha)",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "background on Ashtakoot matching"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "the matching tables we use"
+   }
+  ],
+  "body": "Of all the kootas, **Yoni** is the most vivid: it turns each birth star into an animal. Families reading a matching report often wonder why it says \"tiger and cow, 0 of 4\". This guide explains the animals, how they are scored and how much weight the result deserves.\n\n## What Yoni measures\n\n*Yoni* means origin or source. In matching, it describes the instinctive, physical nature associated with each person's Moon nakshatra. Tradition uses it to judge **physical and intimate compatibility, instinctive behaviour and comfort with each other**. It is worth 4 points, the fourth-heaviest koota after Nadi (8), Bhakoot (7) and Gana (6). See [36 Guna Milan explained](/blog/guna-milan-36-gunas-explained) for all eight.\n\n## The 14 yonis and their nakshatras\n\nEvery nakshatra has one animal. Thirteen animals have two nakshatras each; the mongoose has only one, making 27.\n\n| Yoni (animal) | Nakshatras |\n|---|---|\n| Horse (Ashwa) | Ashwini, Shatabhisha |\n| Elephant (Gaja) | Bharani, Revati |\n| Sheep / goat (Mesha) | Krittika, Pushya |\n| Serpent (Sarpa) | Rohini, Mrigashira |\n| Dog (Shvana) | Ardra, Mula |\n| Cat (Marjara) | Punarvasu, Ashlesha |\n| Rat (Mushaka) | Magha, Purva Phalguni |\n| Cow (Gau) | Uttara Phalguni, Uttara Bhadrapada |\n| Buffalo (Mahisha) | Hasta, Swati |\n| Tiger (Vyaghra) | Chitra, Vishakha |\n| Deer (Mriga) | Anuradha, Jyeshtha |\n| Monkey (Vanara) | Purva Ashadha, Shravana |\n| Mongoose (Nakula) | Uttara Ashadha |\n| Lion (Simha) | Dhanishta, Purva Bhadrapada |\n\nDon't know your nakshatra? The [nakshatra calculator](/nakshatra-calculator) finds it, and [What is a nakshatra?](/blog/what-is-nakshatra) explains what it means.\n\n## How Yoni is scored\n\nThe score comes from a fixed traditional table that compares the two animals:\n\n| Relationship between the two yonis | Score |\n|---|---|\n| Same animal | 4 |\n| Friendly | 3 |\n| Neutral | 2 |\n| Unfriendly | 1 |\n| Natural enemies | 0 |\n\n### The seven enemy pairs\n\nThese are the pairs that score zero, sometimes called **Yoni dosha**:\n\n| Enemy pair | Nakshatras involved |\n|---|---|\n| Horse – Buffalo | Ashwini, Shatabhisha with Hasta, Swati |\n| Elephant – Lion | Bharani, Revati with Dhanishta, Purva Bhadrapada |\n| Sheep – Monkey | Krittika, Pushya with Purva Ashadha, Shravana |\n| Serpent – Mongoose | Rohini, Mrigashira with Uttara Ashadha |\n| Dog – Deer | Ardra, Mula with Anuradha, Jyeshtha |\n| Cat – Rat | Punarvasu, Ashlesha with Magha, Purva Phalguni |\n| Cow – Tiger | Uttara Phalguni, Uttara Bhadrapada with Chitra, Vishakha |\n\nThe pairs reflect relationships observed in nature and folklore: the mongoose and the snake, the cat and the rat, the tiger and the cow.\n\n### Some examples\n\n- **Rohini and Mrigashira** are both serpent: **4/4**.\n- **Ashwini (horse) and Anuradha (deer)** are friendly in the table: **3/4**.\n- **Pushya (sheep) and Shravana (monkey)** are enemies: **0/4**.\n\n## How much weight to give Yoni\n\nYoni is one koota of eight and carries 4 of 36 points. A zero here lowers the total but is not considered a serious dosha on its own in most traditions, unlike [Nadi](/blog/nadi-dosha) or [Bhakoot](/blog/bhakoot-dosha). Some astrologers point out that a strong Graha Maitri (mental compatibility) or a good Tara score can balance a weak Yoni.\n\nSome traditions also assign a male or female quality to each nakshatra's yoni and refine the score accordingly. Kundli Naksha uses the standard 14 × 14 table found in most North Indian matching references and states its method on every result.\n\n## Yoni beyond matching\n\nThe yoni of a nakshatra is also used to describe temperament in nakshatra lore. Horse-yoni nakshatras are linked with speed and independence, elephant with strength and dignity, serpent with depth and intensity, and so on. These descriptions are symbolic and are best read as part of the whole nakshatra, not as literal animal traits."
+ },
+ {
+  "slug": "bhakoot-dosha",
+  "title": "Bhakoot Dosha: Meaning, 2/12, 5/9 and 6/8, and Exceptions",
+  "seoTitle": "Bhakoot Dosha: 2/12, 5/9, 6/8 Meaning and Exceptions",
+  "description": "What Bhakoot dosha means in Kundli matching, how 2/12, 5/9 and 6/8 Moon-sign positions are counted, the classical exceptions, and why it is so common.",
+  "category": "kundli-matching",
+  "primaryKeyword": "bhakoot dosha",
+  "secondaryKeywords": [
+   "bhakoot dosha effects",
+   "bhakoot dosha cancellation",
+   "shadashtak dosha",
+   "6/8 bhakoot",
+   "nav pancham dosha",
+   "dwirdwadash dosha",
+   "how to calculate bhakoot dosha"
+  ],
+  "intent": "informational",
+  "audience": "Couples and families whose matching report shows 0 out of 7 for Bhakoot",
+  "answer": "**Bhakoot dosha** occurs in Kundli matching when the two partners' **Moon signs** sit **2/12, 5/9 or 6/8** places from each other. The Bhakoot koota, worth **7 of the 36 gunas**, then scores zero. It is very common: for any Moon sign, six of the twelve possible partner signs create it. Classical texts relax it when **both Moon signs share the same ruling planet** or their rulers are **natural friends**, and many astrologers also weigh the rest of the match before treating it as a problem.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/bhakoot-dosha.webp",
+  "coverAlt": "Two glass Moon spheres on a gold zodiac ring joined by an arc of light, with a small golden balance between them",
+  "tools": [
+   "/kundli-matching",
+   "/moon-sign-calculator"
+  ],
+  "related": [
+   "guna-milan-36-gunas-explained",
+   "nadi-dosha",
+   "lagna-vs-rashi"
+  ],
+  "cta": {
+   "href": "/kundli-matching",
+   "label": "Check Bhakoot for your couple",
+   "text": "The free matching tool shows the Moon signs, the distance and any exception"
+  },
+  "words": 944,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Bhakoot dosha serious?",
+    "a": "Tradition takes it seriously because it carries 7 of the 36 points. But it is present in about half of all random pairs, it has classical exceptions, and it describes only the Moon signs. Most astrologers read it together with the rest of the match."
+   },
+   {
+    "q": "Which Bhakoot dosha is the worst?",
+    "a": "Traditionally the 6/8 (Shadashtaka) relationship is considered the most serious, followed by 2/12. Many astrologers consider 5/9 the mildest."
+   },
+   {
+    "q": "Is Bhakoot dosha cancelled if the Moon sign lords are the same?",
+    "a": "Yes. This is the most widely accepted exception. For example, Aries and Scorpio are a 6/8 pair, but both are ruled by Mars, so the dosha is considered cancelled."
+   },
+   {
+    "q": "Can a marriage happen with Bhakoot dosha?",
+    "a": "Many do. Whether a family proceeds usually depends on whether an exception applies, how the rest of the match scores, and the full charts. Astrology is one input among many in such a decision."
+   },
+   {
+    "q": "How is Bhakoot different from Nadi dosha?",
+    "a": "Bhakoot compares the two Moon signs (by their distance); Nadi compares the two Moon nakshatras (by their nadi group). They are separate kootas worth 7 and 8 points."
+   },
+   {
+    "q": "Does Bhakoot dosha matter in South Indian matching?",
+    "a": "South Indian Porutham has a related check called Rasi porutham, also based on the distance between Moon signs, with its own rules. The Ashtakoot Bhakoot koota is the North Indian convention."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "the classical source for sign rulers and planetary friendships used in the exceptions"
+   },
+   {
+    "title": "Hindu astrology (Jyotisha)",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "background on rashis and marriage matching"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "our Ashtakoota tables and how exceptions are reported"
+   }
+  ],
+  "body": "After [Nadi](/blog/nadi-dosha), **Bhakoot** is the heaviest koota in Ashtakoot matching: it carries 7 of the 36 points. When it scores zero, reports call it **Bhakoot dosha** (or Rashi dosha), and families often ask what it means and whether it can be ignored. The short answer: it is common, it has classical exceptions, and it is one factor in a much bigger picture.\n\n## What Bhakoot measures\n\nBhakoot compares the **Moon signs** (rashis) of the two partners by counting how many signs apart they are. Tradition associates this koota with family welfare, shared prosperity and the couple's emotional rhythm, because the Moon represents the mind and the Moon sign is the basis of so much of daily astrology. See [36 Guna Milan explained](/blog/guna-milan-36-gunas-explained) for how Bhakoot fits with the other seven kootas.\n\n## How to count it\n\nCount from the bride's Moon sign to the groom's, including the starting sign, and then count back the other way. The two numbers always form a pair:\n\n| Pair of positions | Name | Bhakoot score |\n|---|---|---|\n| 1/1 (same sign) | — | 7 |\n| 2/12 | Dwi-dwadasha (Dwirdwadash) | **0** |\n| 3/11 | — | 7 |\n| 4/10 | — | 7 |\n| 5/9 | Nava-panchama (Nav pancham) | **0** |\n| 6/8 | Shadashtaka (Shadashtak) | **0** |\n| 7/7 (opposite signs) | Sama-saptaka | 7 |\n\n**Example:** the bride's Moon is in Aries and the groom's in Virgo. Counting from Aries to Virgo gives 6 (Aries, Taurus, Gemini, Cancer, Leo, Virgo); counting from Virgo back to Aries gives 8. That is a **6/8** relationship, so Bhakoot scores 0.\n\nIf you do not know a Moon sign, the [Moon sign calculator](/moon-sign-calculator) finds it from birth details.\n\n## Why it is so common\n\nPick any Moon sign. Of the twelve possible partner signs, six fall in a 2nd, 12th, 5th, 9th, 6th or 8th position from it. So **about half of all random pairs** have Bhakoot dosha before any exception is considered. That alone is a good reason not to treat it as rare or alarming.\n\n## What tradition associates with each type\n\nTexts and family traditions describe the three types differently. These are traditional associations, not predictions:\n\n| Type | Traditionally associated with |\n|---|---|\n| 6/8 (Shadashtaka) | Considered the most serious of the three: friction, health worries and disagreements |\n| 5/9 (Nava-panchama) | Concerns around children and differing outlooks |\n| 2/12 (Dwi-dwadasha) | Financial strain and expenses |\n\nInterestingly, some astrologers regard **5/9** as a naturally harmonious trine in other contexts, and treat it as the mildest of the three in matching.\n\n## Classical exceptions (parihara)\n\nTexts on matching describe conditions under which Bhakoot dosha is cancelled. The two most widely accepted, which Kundli Naksha's [matching tool](/kundli-matching) checks, are:\n\n1. **The same planet rules both Moon signs.** For example Aries and Scorpio (both Mars, a 6/8 pair), Taurus and Libra (both Venus, 6/8), or Capricorn and Aquarius (both Saturn, 2/12).\n2. **The two ruling planets are natural friends of each other.** For example Leo (Sun) with Sagittarius (Jupiter) is 5/9, and the Sun and Jupiter are mutual friends, so the dosha is relaxed. Gemini (Mercury) with Taurus (Venus) is 2/12, and Mercury and Venus are mutual friends.\n\nSome traditions add further relaxations, for example when the Nadi koota scores in full, when Graha Maitri and Tara score well, or when the overall total is high. Astrologers differ on these, so treat them as points for discussion rather than rules.\n\n> **How our tool reports it:** Kundli Naksha shows the exception next to the Bhakoot result but never adds the 7 points back to your total. You see the rule, the exception and the score separately, and can decide how much weight to give each.\n\n## Bhakoot dosha in context\n\nBhakoot is one of eight kootas, and the kootas themselves look only at the two Moons. An astrologer who wants to say something meaningful about a marriage will also look at:\n\n- **Nadi and Gana**, the other heavily weighted kootas;\n- **Mangal dosha** in both charts ([what Mangal dosha is and its cancellations](/mangal-dosha-calculator));\n- **the 7th house, its lord and Venus** in each chart (see [Saturn in the 7th house](/blog/saturn-in-7th-house) for how one placement is read);\n- **the dashas** each person will run in the coming years.\n\nAnd beyond astrology, of course: shared values, communication, family support and respect."
+ },
+ {
+  "slug": "career-astrology",
+  "title": "Career Astrology: Reading the 10th House for Your Profession",
+  "seoTitle": "Career Astrology: How to Read Your Kundli for Career",
+  "description": "How Vedic astrology reads career: the 10th house and its lord, planets linked with professions, the D10 chart, supporting houses and timing by dasha.",
+  "category": "life-questions",
+  "primaryKeyword": "career astrology",
+  "secondaryKeywords": [
+   "career prediction by date of birth",
+   "10th house career",
+   "which career is best for me astrology",
+   "career in kundli",
+   "profession in vedic astrology",
+   "10th lord in houses"
+  ],
+  "intent": "informational",
+  "audience": "Students and working people who want to understand what their chart traditionally says about career",
+  "answer": "In Vedic astrology, career is read mainly from the **10th house** (karma bhava), its **lord**, the **planets in or aspecting it**, and the **D10 (Dashamsha)** chart, supported by the **2nd and 11th houses** (earnings and gains) and the **6th** (daily work and service). Each planet is linked with fields of work, for example Mercury with commerce and communication or Mars with engineering, defence and sport. **Timing** comes from the dashas of planets connected to the 10th house. Astrology describes tendencies; skills, effort and opportunity decide outcomes.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/career-astrology.webp",
+  "coverAlt": "A glass staircase rising to a golden Sun, with a gold briefcase, book, laurel wreath and small crown on its steps",
+  "tools": [
+   "/free-kundli",
+   "/dasha-calculator",
+   "/ascendant-calculator"
+  ],
+  "related": [
+   "12-houses-in-vedic-astrology",
+   "how-to-read-kundli",
+   "saturn-mahadasha",
+   "vimshottari-dasha-explained"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Check your 10th house",
+   "text": "Your free Kundli shows the sign, lord and planets of every house"
+  },
+  "words": 1165,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "Which house is for career in Vedic astrology?",
+    "a": "The 10th house is the main house of career and status. The 6th (daily work), 2nd (earnings) and 11th (gains) are also important, along with the D10 divisional chart."
+   },
+   {
+    "q": "Can astrology tell me which career is best for me?",
+    "a": "It can describe traditional tendencies from your 10th house, its lord and your strongest planets. The best career choice still depends on your interests, skills and opportunities."
+   },
+   {
+    "q": "What is the 10th lord?",
+    "a": "The planet that rules the sign on your 10th house. Its placement, strength and dasha periods are central to career analysis."
+   },
+   {
+    "q": "Which planet is responsible for a government job?",
+    "a": "Traditionally the Sun (authority and government), supported by Saturn (service and administration) and Jupiter, especially when connected with the 10th house. Our guide to government jobs in a Kundli covers this in detail."
+   },
+   {
+    "q": "When will my career improve, according to astrology?",
+    "a": "Astrologers look at the dasha of planets linked to the 10th house and at transits of Saturn and Jupiter. The free [dasha calculator](/dasha-calculator) shows which periods you are in."
+   },
+   {
+    "q": "Is the D10 chart necessary?",
+    "a": "Many astrologers consider it essential for detailed career analysis. It needs an accurate birth time, because it changes every few minutes."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "the classical source on bhava lords, divisional charts and yogas"
+   },
+   {
+    "title": "Phaladeepika",
+    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
+    "note": "classical text that includes professions by planet"
+   },
+   {
+    "title": "House (astrology)",
+    "url": "https://en.wikipedia.org/wiki/House_%28astrology%29",
+    "note": "overview of house meanings, including the tenth house"
+   }
+  ],
+  "body": "\"Which career suits me?\" is one of the most common questions people bring to an astrologer, and one of the top searches about astrology in India. Jyotish has a detailed vocabulary for work and profession. This guide explains how astrologers read it, so you can look at your own chart with clearer eyes.\n\n> **A word before we start:** a chart does not decide your career for you. Interest, ability, training and opportunity matter far more. At its best, career astrology is a lens for reflecting on your strengths and on timing.\n\n## The houses of career\n\n| House | Role in career analysis |\n|---|---|\n| **10th (Karma bhava)** | The main house: profession, status, reputation, authority, the actions you are known for |\n| 6th | Daily work, service, employment, competition, colleagues |\n| 2nd | Earnings, savings, speech (important for teaching, law, sales) |\n| 11th | Income, gains, networks, fulfilment of ambitions |\n| 1st | Self, energy and the direction of life; the Lagna lord's placement shows where effort flows |\n| 7th | Business partnerships, clients and dealing with the public |\n| 3rd | Self-effort, communication, media, entrepreneurship |\n| 9th | Fortune, higher learning, mentors |\n\nThe **2nd, 6th and 10th** houses form the *artha trikona*, the triangle of wealth and work. For more on every house, see [the 12 houses in Vedic astrology](/blog/12-houses-in-vedic-astrology).\n\n## Step 1: Look at the 10th house and its sign\n\nThe sign on the 10th house colours how you approach work:\n\n- **Fire signs** (Aries, Leo, Sagittarius): leadership, initiative, visible roles.\n- **Earth signs** (Taurus, Virgo, Capricorn): practical, structured, finance and administration.\n- **Air signs** (Gemini, Libra, Aquarius): communication, ideas, networks, technology.\n- **Water signs** (Cancer, Scorpio, Pisces): care, research, healing, creative and intuitive work.\n\nPlanets in the 10th house add their own colour, and planets aspecting it (especially Jupiter and Saturn) shape the career too.\n\n## Step 2: Follow the 10th lord\n\nThe planet that rules the 10th sign is the **10th lord** (dashamesh). Where it sits shows where career energy flows:\n\n| 10th lord in | Traditional reading |\n|---|---|\n| 1st house | Self-made career, personal reputation, independent work |\n| 2nd house | Career linked to finance, family business, speech, food |\n| 3rd house | Media, writing, sales, short travel, self-effort |\n| 4th house | Property, education, vehicles, working from home or near family |\n| 5th house | Teaching, advisory, creative work, speculation, children-related fields |\n| 6th house | Service, healthcare, law, competitive fields, employment rather than business |\n| 7th house | Business, partnerships, client-facing roles, foreign trade |\n| 8th house | Research, insurance, investigation, sudden career changes |\n| 9th house | Higher education, law, religion, mentors, long-distance work |\n| 10th house | Strong career focus and authority |\n| 11th house | Large networks, gains, organisations, fulfilment of ambitions |\n| 12th house | Foreign countries, hospitals, spiritual institutions, behind-the-scenes roles |\n\n## Step 3: The planets and professions\n\nEach graha is traditionally linked with fields of work. The strongest planet connected to your 10th house, its lord or the Lagna often points to a natural direction:\n\n| Planet | Traditionally linked fields |\n|---|---|\n| Sun | Government, administration, politics, medicine, leadership roles |\n| Moon | Hospitality, nursing, food, public-facing work, travel, dairy, psychology |\n| Mars | Engineering, defence, police, surgery, sport, real estate, mechanics |\n| Mercury | Commerce, accounting, writing, IT, teaching, communication, trade |\n| Jupiter | Teaching, law, finance, banking, counselling, religion, advisory roles |\n| Venus | Arts, design, fashion, film, music, luxury goods, hospitality, beauty |\n| Saturn | Labour-intensive industries, mining, construction, administration, service, long-term institutions |\n| Rahu | Technology, foreign companies, media, aviation, research, unconventional fields |\n| Ketu | Research, spirituality, coding, healing arts, specialised technical work |\n\nThese are tendencies within a tradition, not limits. A strong Mercury does not stop someone becoming a surgeon.\n\n## Step 4: The Dashamsha (D10) chart\n\nClassical texts recommend the **D10**, a divisional chart that divides each sign into ten parts, for detailed career analysis. Astrologers look at the D10 Lagna, its 10th house and lord, and how strong the main career planets are there. The D10 is very sensitive to birth time (it changes roughly every 12 minutes), so an accurate time matters.\n\n## Step 5: Strength and yogas\n\n- A strong, well-placed 10th lord and planets in the 10th house support a stable career.\n- **Raj yogas** (links between the lords of kendras and trikonas) are associated with status and authority.\n- **Dhana yogas** (links between the 2nd, 11th, 5th and 9th lords) relate to wealth.\n- **Pancha Mahapurusha yogas** (Mars, Mercury, Jupiter, Venus or Saturn strong in a kendra) are linked with distinction in that planet's field.\n\n## Step 6: Timing\n\nAstrologers time career events with **dashas** and **transits**:\n\n- The [Mahadasha](/blog/vimshottari-dasha-explained) or Antardasha of the 10th lord, a planet in the 10th or the D10's key planets often brings job changes, promotions or new directions.\n- **Saturn's** transit over the 10th house, or aspecting it, is associated with responsibility and restructuring. See [Saturn Mahadasha](/blog/saturn-mahadasha) for how Saturn's long period works.\n- **Jupiter's** transit over the 10th or 11th house from the Moon is traditionally favourable for growth.\n\n## A worked example\n\nA person with a **Leo Lagna** has Taurus on the 10th house, so **Venus** is the 10th lord. If Venus sits in the 12th house (Cancer), the traditional reading points toward work connected with foreign places, hospitality, creative fields or institutions that operate behind the scenes. If the **Moon** is exalted in Taurus in the 10th house, as in the chart in our [how to read a Kundli](/blog/how-to-read-kundli) example, public-facing and emotionally engaging work becomes another strong theme. An astrologer would then check the D10 and the dashas before saying more.\n\n## What career astrology cannot do\n\nIt cannot tell you that you will definitely succeed or fail in a particular job, and it cannot replace aptitude tests, mentors, career counselling or real-world experience. Use it to ask good questions: *Where does my energy naturally go? Which periods suit a big change? What strengths am I underusing?*"
+ },
+ {
+  "slug": "ekadashi-vrat-rules",
+  "title": "Ekadashi Vrat Rules: What to Eat, What to Avoid and How to Break the Fast",
+  "seoTitle": "Ekadashi Vrat Rules: What to Eat, Avoid and Parana Time",
+  "description": "The Ekadashi fast made simple: types of fast, foods allowed and avoided, Dashami and Dvadashi rules, parana timing and Hari Vasara, and who should go easy.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "ekadashi vrat rules",
+  "secondaryKeywords": [
+   "what to eat on ekadashi",
+   "ekadashi fasting rules",
+   "ekadashi parana time",
+   "can we eat rice on ekadashi",
+   "ekadashi food list",
+   "nirjala ekadashi rules"
+  ],
+  "intent": "informational",
+  "audience": "Anyone observing Ekadashi for the first time or wanting a reliable checklist",
+  "answer": "On **Ekadashi**, the 11th lunar day of each fortnight, devotees of Vishnu traditionally **avoid all grains and pulses** (especially rice), along with onion, garlic, meat, eggs and alcohol. Fruits, milk and curd, nuts, sabudana, potatoes, sweet potatoes and flours such as **singhara, kuttu and rajgira** are commonly eaten, with rock salt (sendha namak). The fast runs from sunrise on Ekadashi and is **broken the next morning (Dvadashi) within the parana time** given in the Panchang, avoiding the first quarter of Dvadashi called **Hari Vasara**. Anyone unwell, pregnant or elderly can keep a lighter fast.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/ekadashi-vrat-rules.webp",
+  "coverAlt": "A brass thali with fruits, makhana, sabudana and a lit diya beside a tulsi plant under a crescent moon",
+  "tools": [
+   "/ekadashi/2026",
+   "/panchang"
+  ],
+  "related": [
+   "lord-ganesha-story",
+   "vrishchika-sankranti-2026",
+   "what-is-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/ekadashi/2026",
+   "label": "See every Ekadashi date",
+   "text": "All Ekadashis of the year with parana times for your city"
+  },
+  "words": 1037,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "Can we eat rice on Ekadashi?",
+    "a": "No. Rice is the one food every Ekadashi tradition avoids. All other grains and pulses are also traditionally avoided. Rice is often eaten to break the fast on Dvadashi."
+   },
+   {
+    "q": "Can I drink water or tea during the Ekadashi fast?",
+    "a": "Yes, unless you are keeping a nirjala fast. Water, milk and, in many families, tea or coffee without grain-based additives are fine."
+   },
+   {
+    "q": "Can I eat potatoes and sabudana on Ekadashi?",
+    "a": "Yes. Potatoes, sweet potatoes, sabudana and fasting flours such as singhara, kuttu and rajgira are standard Ekadashi foods."
+   },
+   {
+    "q": "What is Hari Vasara?",
+    "a": "The first quarter of the Dvadashi tithi. Tradition says the Ekadashi fast should not be broken during Hari Vasara, so parana is done after it ends but before Dvadashi itself ends."
+   },
+   {
+    "q": "What happens if I break the Ekadashi fast by mistake?",
+    "a": "Tradition emphasises intention. Many people simply resume the fast, offer a prayer and continue. There is no need for fear or expensive rituals."
+   },
+   {
+    "q": "How many Ekadashis are there in a year?",
+    "a": "24 in a normal year, two in each lunar month, and 26 in a year with an extra (adhika) month."
+   }
+  ],
+  "references": [
+   {
+    "title": "Ekadashi",
+    "url": "https://en.wikipedia.org/wiki/Ekadashi",
+    "note": "overview of the fast, its rules and the named Ekadashis"
+   },
+   {
+    "title": "Hindu calendar",
+    "url": "https://en.wikipedia.org/wiki/Hindu_calendar",
+    "note": "tithis, pakshas and lunar months"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "how we calculate tithis and parana times"
+   }
+  ],
+  "body": "Ekadashi is the most widely kept fast in the Hindu calendar. It comes twice a month, on the eleventh day (*ekadashi*) of the waxing and the waning Moon, and is dedicated to Lord Vishnu. Rules differ a little between families and sampradayas, but the core is shared. This guide gives you a clear, practical checklist.\n\n## What Ekadashi is\n\nThe Hindu lunar month has two fortnights (pakshas): the bright half (**Shukla paksha**) as the Moon grows, and the dark half (**Krishna paksha**) as it wanes. The 11th lunar day (tithi) of each is an Ekadashi, so there are **24 Ekadashis** in a normal year and **26** in a year with an extra (adhika) month. Each has its own name and story, from Putrada to Nirjala to Dev Uthani. You can see every date and parana time on the [Ekadashi 2026 page](/ekadashi/2026).\n\n## Types of Ekadashi fast\n\nChoose the level that suits your health and tradition. All are considered valid.\n\n| Type | What it means |\n|---|---|\n| **Nirjala** | No food and no water from sunrise to the next sunrise. Traditionally kept mainly on Nirjala Ekadashi (Jyeshtha Shukla). |\n| **Jalahar** | Water only. |\n| **Ksheerbhoji** | Milk and milk products only. |\n| **Phalahar** | Fruits, milk and permitted fasting foods. The most common form. |\n| **Ekabhukta** | One simple meal of permitted foods in the day. |\n\n## The three days of the fast\n\n### Dashami (the day before)\n\nEat a light, sattvic meal, ideally only once, and avoid rice in the evening. Many people also avoid onion and garlic from Dashami.\n\n### Ekadashi (the fast day)\n\nWake early, bathe, and begin the fast with a resolve (sankalpa) before Vishnu. Spend the day in prayer, reading or chanting, and keep to the food rules below. Staying awake at night in kirtan or japa (jagaran) is a traditional practice on major Ekadashis.\n\n### Dvadashi (the next day)\n\nBreak the fast (parana) in the morning **within the parana window** listed in the Panchang. Traditionally you first offer food to Vishnu and, if possible, to a Brahmin, a guest or someone in need.\n\n## Foods commonly allowed\n\n| Category | Examples |\n|---|---|\n| Fruits | All fresh fruits: banana, apple, papaya, pomegranate, coconut |\n| Dairy | Milk, curd, buttermilk, paneer, ghee, makhana kheer |\n| Nuts and seeds | Almonds, cashews, walnuts, peanuts, makhana (fox nuts) |\n| Starches | Sabudana (tapioca pearls), potato, sweet potato, arbi (taro), raw banana, pumpkin |\n| Fasting flours | Singhara (water chestnut), kuttu (buckwheat), rajgira (amaranth) |\n| Others | Samak rice (barnyard millet) in many families, rock salt (sendha namak), black pepper, cumin, green chilli, ginger, sugar, jaggery |\n\n## Foods traditionally avoided\n\n| Avoid | Why tradition gives |\n|---|---|\n| **Rice** and all grains (wheat, maize, barley, millets used as grains) | The central rule of Ekadashi; puranic stories describe grains as unfit on this day |\n| **Pulses and legumes** (dal, chickpeas, rajma, soy) | Treated like grains |\n| Onion and garlic | Considered tamasic |\n| Meat, fish and eggs | Not eaten on any vrat day |\n| Alcohol and tobacco | Not consistent with a vrat |\n| Common (sea) salt | Many families use only rock salt |\n| Spices such as turmeric, asafoetida, mustard seeds | Avoided in some traditions, used in others |\n\nFamilies differ on details such as samak rice, tomatoes, certain spices and whether peanuts are allowed. When in doubt, follow your elders or your temple tradition.\n\n## Parana: how and when to break the fast\n\nParana means \"completing\" the vrat, and the timing matters in tradition:\n\n- **Break the fast on Dvadashi**, after sunrise, within the parana window in your Panchang.\n- **Avoid Hari Vasara**, the first quarter of the Dvadashi tithi. If Dvadashi begins at night, Hari Vasara may already have passed by sunrise.\n- **Break it before Dvadashi ends.** If Dvadashi ends early in the morning, parana must be done before that.\n- **Avoid the midday period** if you can; morning is preferred.\n- **Start gently:** water or a fruit, then a simple meal. Many families break the fast with a little rice, since the grain fast is now complete.\n\nBecause tithis start and end at different times in different cities, parana times change with location. Kundli Naksha's [Ekadashi page](/ekadashi/2026) and [Panchang](/panchang) calculate them for your city.\n\n## Smarta and Vaishnava dates\n\nSometimes two consecutive days are listed as Ekadashi. This happens because traditions use different rules about Dashami overlapping the start of the day. The **Smarta** date (followed by most households) and the **Vaishnava** date (followed by ISKCON and many Vaishnava sampradayas) may then differ by one day. Follow the date your family or temple follows.\n\n## Who should not fast strictly\n\nTradition itself exempts people for whom fasting could cause harm. A lighter fast, or simply avoiding grains while eating normally otherwise, is considered acceptable for:\n\n- children and the elderly;\n- pregnant or breastfeeding women;\n- anyone who is unwell or recovering;\n- people with diabetes, low blood pressure or other conditions, or on regular medication.\n\n**Please consult your doctor** before a nirjala or water-only fast. Devotion does not require putting your health at risk.\n\n## Simple Ekadashi meal ideas\n\n- Sabudana khichdi with peanuts and potato\n- Kuttu or singhara ki puri with aloo sabzi (rock salt)\n- Samak rice khichdi (if your family allows it)\n- Makhana kheer or roasted makhana\n- Fruit chaat with rock salt and pepper\n- Rajgira paratha with curd"
+ },
+ {
+  "slug": "lord-ganesha-story",
+  "title": "Lord Ganesha: Symbolism, Names and the Stories Behind Them",
+  "seoTitle": "Lord Ganesha: Birth Story, Symbolism and His Names",
+  "description": "Who Lord Ganesha is, the story of his elephant head, why he is worshipped first, the meaning of his form, the stories behind his names, and his festivals.",
+  "category": "deities-and-stories",
+  "primaryKeyword": "lord ganesha story",
+  "secondaryKeywords": [
+   "ganesha birth story",
+   "why ganesha has elephant head",
+   "ganesha symbolism",
+   "names of ganesha meaning",
+   "ekadanta story",
+   "why ganesha is worshipped first"
+  ],
+  "intent": "informational",
+  "audience": "Families, children and anyone curious about the stories and meaning of Ganesha",
+  "answer": "**Ganesha** (Ganapati, Vinayaka) is the elephant-headed son of **Shiva and Parvati**, revered as the **remover of obstacles** and the lord of beginnings, wisdom and learning, which is why he is **worshipped first** in almost every Hindu ritual. The best-known story, from the Shiva Purana, tells how Parvati created him to guard her door, how Shiva, not knowing him, cut off his head, and how he was restored with an elephant's head and made the foremost of the gods. Each part of his form carries a meaning, and each of his many names tells a story.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/lord-ganesha-story.webp",
+  "coverAlt": "A golden glass form suggesting Lord Ganesha, with a brass plate of modaks and a lit diya under a violet night sky",
+  "tools": [
+   "/festivals/2026/ganesh-chaturthi",
+   "/panchang"
+  ],
+  "related": [
+   "what-is-vedic-astrology",
+   "ekadashi-vrat-rules"
+  ],
+  "cta": {
+   "href": "/festivals/2026/ganesh-chaturthi",
+   "label": "See Ganesh Chaturthi dates",
+   "text": "Dates and puja muhurat for your city"
+  },
+  "words": 1229,
+  "minutes": 6,
+  "faqs": [
+   {
+    "q": "Why does Ganesha have an elephant head?",
+    "a": "According to the Shiva Purana, Shiva cut off the head of the boy Parvati had created when the boy blocked his way, and then restored him with the head of an elephant. The Brahmavaivarta Purana gives a different story involving Shani's gaze."
+   },
+   {
+    "q": "Why is Ganesha worshipped first?",
+    "a": "Shiva granted him the boon of being worshipped before all other gods. A popular story adds that he won the contest of circling the universe by walking around his parents."
+   },
+   {
+    "q": "Who are Ganesha's parents and brother?",
+    "a": "His parents are Shiva and Parvati, and his brother is Kartikeya, also called Murugan or Skanda."
+   },
+   {
+    "q": "Why is Ganesha called Ekadanta?",
+    "a": "Ekadanta means \"one tusk\". One story says he broke a tusk to use as a pen while writing the Mahabharata for Vyasa; another says he lost it fighting Parashurama."
+   },
+   {
+    "q": "What is Ganesha's vahana?",
+    "a": "A mouse, called Mushika or Mushaka. It is often read as a symbol of desire and the restless mind, kept under control by wisdom."
+   },
+   {
+    "q": "Why should we not see the Moon on Ganesh Chaturthi?",
+    "a": "A popular story says Ganesha cursed the Moon for laughing at him, so that anyone seeing it on Bhadrapada Shukla Chaturthi would be falsely blamed. Many families still avoid looking at the Moon that night."
+   }
+  ],
+  "references": [
+   {
+    "title": "Ganesha",
+    "url": "https://en.wikipedia.org/wiki/Ganesha",
+    "note": "overview of the deity, iconography, stories and worship"
+   },
+   {
+    "title": "Ganesha Purana",
+    "url": "https://en.wikipedia.org/wiki/Ganesha_Purana",
+    "note": "a Purana devoted to Ganesha"
+   },
+   {
+    "title": "Mudgala Purana",
+    "url": "https://en.wikipedia.org/wiki/Mudgala_Purana",
+    "note": "the Purana describing Ganesha's eight forms"
+   }
+  ],
+  "body": "Before a wedding, a griha pravesh, an exam, a new business or even a new account book, Hindus first remember **Ganesha**. \"Shri Ganeshaya Namah\" begins countless letters and prayers. Few deities are as widely loved across India, by children and scholars alike. This guide brings together the main stories about Ganesha and what his unusual form is said to mean.\n\n## Who Ganesha is\n\nGanesha is the son of **Shiva** and **Parvati**, and the brother of **Kartikeya** (Murugan). He is honoured as:\n\n- **Vighnaharta**, the remover of obstacles (and, in some texts, the placer of obstacles in the path of the unrighteous);\n- **the lord of beginnings**, invoked at the start of every undertaking;\n- **the patron of wisdom, learning and the arts**, and of writers and students;\n- **Ganapati**, lord of the *ganas*, Shiva's attendants.\n\nTwo Puranas are devoted entirely to him, the **Ganesha Purana** and the **Mudgala Purana**, and a whole tradition of worship, the Ganapatya, regards him as the supreme deity.\n\n## The story of the elephant head\n\nThere are several versions. The most widely told comes from the **Shiva Purana**.\n\nOne day, while Shiva was away, Parvati wished to bathe undisturbed. From the turmeric paste on her body she shaped a boy, gave him life, and asked him to guard her door and let no one enter.\n\nWhen Shiva returned, the boy, who had never seen him, blocked the way. Shiva's attendants could not move him, and in the fight that followed Shiva cut off the boy's head. Parvati's grief and anger shook the worlds. To console her, Shiva sent his attendants north with instructions to bring the head of the first living being they found. They returned with the head of an elephant, which Shiva placed on the boy's body, bringing him back to life.\n\nShiva then declared the boy his own son, made him the leader of his ganas, and decreed that he would be **worshipped first, before any other god**.\n\n### Another version\n\nThe **Brahmavaivarta Purana** tells it differently: at Ganesha's birth celebration, the planet-god **Shani** (Saturn), whose gaze was said to harm whatever it fell on, reluctantly looked at the child, and the baby's head was lost. Vishnu then brought an elephant's head to restore him. Different regions favour different versions; what they share is a child restored and raised above all.\n\n## Why Ganesha is worshipped first\n\nBesides Shiva's boon, a much-loved story explains it. The gods once held a contest: whoever circled the universe first would be honoured first. Kartikeya set off at once on his peacock. Ganesha, whose mount is a small mouse, calmly walked around his parents, Shiva and Parvati, and said that for a child, his parents are the whole universe. Delighted, they declared him the winner. In some tellings the prize is a divine fruit; in Tamil tradition, Murugan's disappointment leads him to settle on the hill of Palani.\n\n## What his form means\n\nDevotees and teachers often read each feature of Ganesha's form as a lesson:\n\n| Feature | Traditional meaning |\n|---|---|\n| Large elephant head | Wisdom and intelligence |\n| Big ears | Listen more |\n| Small eyes | Concentration and focus |\n| Trunk | Adaptability: strong enough to uproot a tree, gentle enough to pick up a needle |\n| Single tusk (Ekadanta) | Keeping the good and letting go of the rest; sacrifice for knowledge |\n| Large belly | The capacity to digest all of life's experiences, good and bad |\n| Modak in hand | The sweetness and reward of spiritual effort |\n| Axe (parashu) | Cutting attachments |\n| Noose (pasha) | Drawing the devotee closer to the goal |\n| Raised hand (abhaya mudra) | \"Do not fear\" |\n| The mouse (Mushika) | Desire and restless mind, brought under control |\n\n## The stories behind his names\n\nGanesha has many names, collected in hymns such as the Ganesha Sahasranama. A few with well-known stories:\n\n| Name | Meaning | Story or reason |\n|---|---|---|\n| **Ganapati / Ganesha** | Lord of the ganas | Made leader of Shiva's attendants |\n| **Vinayaka** | The supreme leader | One who has no leader above him |\n| **Vighneshvara** | Lord of obstacles | Removes obstacles for the devoted |\n| **Ekadanta** | One-tusked | In one telling he broke his tusk to keep writing the Mahabharata as Vyasa dictated it; in another, it was lost in a fight with Parashurama |\n| **Vakratunda** | Curved trunk | Named in the popular prayer \"Vakratunda Mahakaya…\" |\n| **Lambodara** | Pot-bellied | In one story his belly held the universe; in another, he ate so many modaks at a feast that his belly grew |\n| **Gajanana** | Elephant-faced | From his elephant head |\n| **Sumukha** | Pleasant-faced | His gentle, auspicious appearance |\n\n### Why we don't look at the Moon on Ganesh Chaturthi\n\nA popular story says that once, as a well-fed Ganesha rode home on his mouse after a feast, he stumbled and his belly burst open. The Moon laughed. Ganesha cursed the Moon, and anyone who looked at it on that night, to suffer false blame. When the Moon repented, the curse was limited to the night of Bhadrapada Shukla Chaturthi. In the Bhagavata tradition, even Krishna was once falsely accused of stealing the Syamantaka jewel after glimpsing the Moon on that night. To this day, many families avoid looking at the Moon on Ganesh Chaturthi.\n\n## Festivals of Ganesha\n\n| Festival | When | What happens |\n|---|---|---|\n| **Ganesh Chaturthi** | Bhadrapada Shukla Chaturthi (August–September) | Clay idols installed at home and in public pandals for 1½ to 10 days, then immersed (visarjan), most famously in Maharashtra |\n| **Sankashti Chaturthi** | Every Krishna Chaturthi | A monthly fast broken after moonrise |\n| **Vinayaka Chaturthi** | Every Shukla Chaturthi | A monthly day of Ganesha worship |\n| **Ganesh Jayanti (Maghi Ganeshotsav)** | Magha Shukla Chaturthi | Observed especially in Maharashtra and Goa |\n\nYou can find the dates for your city on our [Ganesh Chaturthi page](/festivals/2026/ganesh-chaturthi) and in the [Panchang](/panchang).\n\n## Ganesha across India and beyond\n\nIn Maharashtra, the eight **Ashtavinayaka** shrines are a famous pilgrimage circuit. In Mumbai, Siddhivinayak is one of the most visited temples in the country. In much of North and West India Ganesha is shown with his consorts **Riddhi** (prosperity) and **Siddhi** (spiritual attainment); in many South Indian traditions he is a bachelor. His image appears far beyond India too, in Nepal, Sri Lanka, Thailand, Indonesia and Japan."
+ },
+ {
+  "slug": "mars-transit-leo-2026",
+  "title": "Mars Transit in Leo (November 2026): Effects by Moon Sign",
+  "seoTitle": "Mars Transit in Leo 2026: Dates and Effects by Moon Sign",
+  "description": "Mars enters Leo on 12 November 2026, turns retrograde in January and returns in April. Exact dates and what tradition says for each Moon sign.",
+  "category": "dasha",
+  "primaryKeyword": "mars transit leo 2026",
+  "secondaryKeywords": [
+   "mangal gochar 2026",
+   "mars in leo transit effects",
+   "mars retrograde leo 2027",
+   "mars transit november 2026",
+   "mars transit effects on moon sign"
+  ],
+  "intent": "informational",
+  "audience": "Readers who follow transits (gochar) for their Moon sign",
+  "answer": "**Mars enters Leo (Simha) at 8:19 pm IST on 12 November 2026.** It stays there unusually long because it turns **retrograde in Leo on 10 January 2027**, slips back into Cancer on **10 March 2027**, turns direct on **1 April** and re-enters Leo on **26 April 2027**, finally moving into Virgo on **5 July 2027**. Leo is a friendly sign for Mars, so the transit is traditionally read as energetic and confident. By Moon sign, tradition rates Mars best when it transits the **3rd, 6th or 11th** house from the Moon: for 2026–27 that favours **Gemini, Pisces and Libra** Moon signs.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/mars-transit-leo-2026.webp",
+  "coverAlt": "A glossy red planet Mars rising above a golden glass lion silhouette in a violet night sky",
+  "tools": [
+   "/gochar",
+   "/moon-sign-calculator",
+   "/rashifal"
+  ],
+  "related": [
+   "vimshottari-dasha-explained",
+   "lagna-vs-rashi",
+   "12-houses-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/gochar",
+   "label": "See every transit for your Moon sign",
+   "text": "The free transit calendar shows dates and what each one means for you"
+  },
+  "words": 1144,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "When does Mars enter Leo in 2026?",
+    "a": "On 12 November 2026 at 8:19 pm IST, by the sidereal (Lahiri) zodiac used in Vedic astrology."
+   },
+   {
+    "q": "How long will Mars stay in Leo?",
+    "a": "Because of its retrograde, Mars is in Leo from 12 November 2026 to 10 March 2027, then in Cancer until 26 April 2027, then in Leo again until 5 July 2027."
+   },
+   {
+    "q": "Is Mars strong in Leo?",
+    "a": "Leo is ruled by the Sun, a natural friend of Mars, so Mars is considered comfortable and fairly strong there. It is exalted in Capricorn and debilitated in Cancer."
+   },
+   {
+    "q": "Which Moon signs benefit most from Mars in Leo?",
+    "a": "Traditionally Gemini (Leo is their 3rd house), Libra (11th house) and Pisces (6th house), because Mars gives its best transit results in the 3rd, 6th and 11th houses from the Moon."
+   },
+   {
+    "q": "Is Mars retrograde in 2027 a bad time?",
+    "a": "Not in itself. Retrograde Mars is traditionally a time to review, repair and complete rather than to start bold new ventures or pick fights. How it affects you depends on your chart."
+   },
+   {
+    "q": "Does this transit affect Manglik status?",
+    "a": "No. Mangal dosha is judged from Mars's position in your birth chart, which never changes. Transits are temporary and are read separately. Check your birth chart with the [Mangal dosha calculator](/mangal-dosha-calculator)."
+   }
+  ],
+  "references": [
+   {
+    "title": "Phaladeepika",
+    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
+    "note": "Mantreswara's classical work, including the chapter on transit (gochara) results from the Moon"
+   },
+   {
+    "title": "Mars in Hindu astrology (Mangala)",
+    "url": "https://en.wikipedia.org/wiki/Mangala",
+    "note": "Mars's significations in Jyotish"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "how transit dates are calculated (Lahiri ayanamsha)"
+   }
+  ],
+  "body": "Mars (Mangal) is the planet of energy, courage, property, competition and drive. Most years it moves through a sign in about six weeks. In 2026–27 it lingers: a retrograde period keeps it moving between **Leo and Cancer for almost eight months**. That makes this one of the longer Mars transits of the decade, and one worth understanding.\n\n> **All dates and times below are calculated by Kundli Naksha's engine** using the sidereal zodiac with the Lahiri ayanamsha, in Indian Standard Time. Other sites may differ by a few hours if they use a different ayanamsha.\n\n## The timeline\n\n| Date (IST) | Event |\n|---|---|\n| 12 Nov 2026, 8:19 pm | Mars enters Leo |\n| 10 Jan 2027, 6:26 pm | Mars turns retrograde in Leo |\n| 10 Mar 2027, 12:14 am | Mars (retrograde) moves back into Cancer |\n| 1 Apr 2027, 7:45 pm | Mars turns direct in Cancer |\n| 26 Apr 2027, 11:48 am | Mars re-enters Leo |\n| 5 Jul 2027, 4:35 am | Mars moves on into Virgo |\n\nSo there are really three phases: Mars **direct in Leo** (mid-November to early January), **retrograde** (January to April, partly in Cancer, where Mars is debilitated) and **direct in Leo again** (late April to early July).\n\n## What Mars in Leo means\n\nLeo is a fixed fire sign ruled by the Sun, which is a natural friend of Mars. Classical texts treat Mars in Leo as comfortable: its fire meets the Sun's sign of authority and self-expression. The general themes:\n\n- **Confidence and initiative:** a good period for taking the lead, starting projects that need courage, and competitive efforts.\n- **Authority and recognition:** Leo is about visibility, so Mars here pushes people to be seen and to act decisively.\n- **The watch-outs:** impatience, ego clashes, overwork and hasty decisions, especially in heated situations.\n\n### Mars with Jupiter and Ketu in Leo\n\nMars does not travel alone at first. **Jupiter** entered Leo on 31 October 2026 and stays until 25 January 2027, so Mars and Jupiter share the sign from November to January. This combination is called **Guru-Mangal yoga** and is traditionally linked with purposeful action, courage guided by principle, and success in teaching, law, sport and leadership.\n\n**Ketu** is also in Leo until 5 December 2026, when the nodes change signs. A Mars–Ketu conjunction is traditionally read as sharp and impulsive, so the first three weeks of the transit favour careful, deliberate action over sudden moves.\n\n### Mars's aspects from Leo\n\nMars aspects the 4th, 7th and 8th signs from itself. From Leo, it aspects **Scorpio**, **Aquarius** and **Pisces**. Saturn sits in Pisces throughout this period, so Mars and Saturn are in aspect. Astrologers usually read Mars–Saturn contacts as a time when effort meets resistance: progress comes through patience and steady work rather than force.\n\n## The retrograde phase\n\nA retrograde planet appears to move backwards from Earth. In Jyotish, a retrograde Mars is not \"bad\"; it is read as energy turned inward. Plans tend to be revised, old disputes or unfinished projects return, and it is wiser to complete and repair than to launch. While Mars is back in **Cancer** (10 March to 26 April 2027), it is in its sign of debilitation, so tradition counsels extra calm in conflicts and care with property and vehicle decisions.\n\n## Effects by Moon sign\n\nTransits in Vedic astrology are read from your **Moon sign** (Rashi), not your Sun sign. If you are not sure of yours, the [Moon sign calculator](/moon-sign-calculator) finds it in seconds, and our guide to [Lagna vs Rashi](/blog/lagna-vs-rashi) explains the difference. Classical works such as Phaladeepika say Mars gives its best transit results in the **3rd, 6th and 11th** houses from the Moon.\n\n| Moon sign | Leo is your… | Traditional emphasis |\n|---|---|---|\n| Aries (Mesha) | 5th house | Energy for creative work and study; patience with children and in romance |\n| Taurus (Vrishabha) | 4th house | Home, property and family matters active; avoid friction at home |\n| Gemini (Mithuna) | 3rd house | **Favourable:** courage, effort, short travel and initiative rewarded |\n| Cancer (Karka) | 2nd house | Finances and family speech in focus; choose words carefully |\n| Leo (Simha) | 1st house | High energy and drive; watch temper, rest and health |\n| Virgo (Kanya) | 12th house | Expenses and travel; good for behind-the-scenes effort, rest well |\n| Libra (Tula) | 11th house | **Favourable:** gains, networking and ambitions supported |\n| Scorpio (Vrishchika) | 10th house | Career push and responsibility; channel ambition constructively |\n| Sagittarius (Dhanu) | 9th house | Higher learning and travel; respect for teachers and elders |\n| Capricorn (Makara) | 8th house | A time for caution, research and inner work rather than risk |\n| Aquarius (Kumbha) | 7th house | Partnerships energised; avoid needless arguments with a spouse or partner |\n| Pisces (Meena) | 6th house | **Favourable:** competition, exams, debts and health routines go well |\n\nThese are traditional tendencies, not predictions. A transit's real effect depends on your whole chart: where Mars sits at birth, which houses it rules for your Lagna, and the [dasha](/blog/vimshottari-dasha-explained) you are running. A Mars transit over your 8th house during a strong Mars dasha reads very differently from the same transit in a quiet period.\n\n## Practical ways to use this transit\n\n- **Start what needs courage** while Mars is direct in Leo (November–January and May–June): a fitness routine, a difficult conversation, a new initiative at work.\n- **Revise and finish** during the retrograde (January–April): renovate, repair, complete pending projects.\n- **Slow down in conflict**, especially in mid-November (Mars with Ketu) and while Mars is in Cancer (March–April).\n- **Property and vehicle purchases:** many families prefer to wait until Mars is direct; if you have a date in mind, check the [muhurat finder](/muhurat)."
+ },
+ {
+  "slug": "saturn-mahadasha",
+  "title": "Saturn Mahadasha: 19 Years of Discipline, Explained",
+  "seoTitle": "Saturn Mahadasha: Effects, Antardashas and How to Read It",
+  "description": "What Saturn (Shani) Mahadasha means, why results depend on Saturn's place in your chart, its nine Antardashas with lengths, and how it differs from Sade Sati.",
+  "category": "dasha",
+  "primaryKeyword": "saturn mahadasha",
+  "secondaryKeywords": [
+   "shani mahadasha",
+   "saturn mahadasha effects",
+   "shani mahadasha antardasha",
+   "saturn mahadasha for each ascendant",
+   "is saturn mahadasha bad",
+   "shani dasha 19 years"
+  ],
+  "intent": "informational",
+  "audience": "People entering or living through Shani Mahadasha who want a balanced explanation",
+  "answer": "**Saturn (Shani) Mahadasha** is the **19-year** period of Saturn in the Vimshottari dasha system. It is associated with **responsibility, hard work, structure, patience and long-term results**. Whether it feels heavy or productive depends on Saturn in your own chart: its **sign and strength**, the **houses it rules** for your Lagna (it is the most helpful planet, a yogakaraka, for **Taurus and Libra** Lagnas) and the **house it occupies**. It is divided into nine Antardashas, starting with Saturn–Saturn (about 3 years). It is **not the same as Sade Sati**, which is a transit.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/saturn-mahadasha.webp",
+  "coverAlt": "A dark-blue Saturn with golden rings behind a gold hourglass and a short flight of glass steps",
+  "tools": [
+   "/dasha-calculator",
+   "/sade-sati-calculator",
+   "/free-kundli"
+  ],
+  "related": [
+   "vimshottari-dasha-explained",
+   "saturn-in-7th-house",
+   "12-houses-in-vedic-astrology",
+   "how-to-read-kundli"
+  ],
+  "cta": {
+   "href": "/dasha-calculator",
+   "label": "Find your Saturn Mahadasha dates",
+   "text": "Free Vimshottari timeline with every Antardasha"
+  },
+  "words": 1182,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "Is Saturn Mahadasha always bad?",
+    "a": "No. For Taurus and Libra Lagnas, Saturn is the yogakaraka and its Mahadasha is often one of the best periods of life. Even elsewhere, a well-placed Saturn in the 3rd, 6th, 10th or 11th house tends to give steady, lasting results."
+   },
+   {
+    "q": "How long is Saturn Mahadasha?",
+    "a": "19 years in the Vimshottari system. If you were born in it, only the remaining balance applies, which can be anything from a few months to almost 19 years."
+   },
+   {
+    "q": "Which Antardasha is the best in Saturn Mahadasha?",
+    "a": "It depends on your chart, but Saturn–Venus and Saturn–Mercury are often productive because Venus and Mercury are Saturn's natural friends. Saturn–Jupiter can be constructive too."
+   },
+   {
+    "q": "What comes after Saturn Mahadasha?",
+    "a": "Mercury Mahadasha, which lasts 17 years. The order of the nine Mahadashas never changes."
+   },
+   {
+    "q": "Can Saturn Mahadasha and Sade Sati happen together?",
+    "a": "Yes, they can overlap. They are calculated differently: one is a dasha period from your birth nakshatra, the other a transit of Saturn over your Moon sign. Astrologers read the combination as a demanding but formative period."
+   },
+   {
+    "q": "Should I wear a blue sapphire in Saturn Mahadasha?",
+    "a": "Kundli Naksha does not recommend gemstones. Traditional astrologers themselves treat blue sapphire with great caution and never recommend it from the dasha alone."
+   }
+  ],
+  "references": [
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "the Vimshottari system and its periods"
+   },
+   {
+    "title": "Shani",
+    "url": "https://en.wikipedia.org/wiki/Shani",
+    "note": "Saturn in Hindu tradition and astrology"
+   },
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "classical source of the dasha periods and planetary dignities"
+   }
+  ],
+  "body": "Few phrases cause as much anxiety in Indian households as \"Shani ki Mahadasha\". Yet many people do their most important work during Saturn's period: they build careers, buy homes, take on responsibility and become respected for their reliability. Saturn is the planet of time and effort. Its Mahadasha rewards patience and punishes shortcuts, and how it unfolds depends on the place Saturn holds in your own chart.\n\n## Saturn Mahadasha at a glance\n\n| | |\n|---|---|\n| Length | 19 years (the third-longest Mahadasha) |\n| Comes after | Jupiter Mahadasha (16 years) |\n| Followed by | Mercury Mahadasha (17 years) |\n| Who starts life in it | People whose Moon is in Pushya, Anuradha or Uttara Bhadrapada nakshatra |\n| Saturn's own signs | Capricorn (Makara), Aquarius (Kumbha) |\n| Exalted / debilitated | Libra (Tula) / Aries (Mesha) |\n| Natural significations | Discipline, duty, labour, endurance, the elderly, servants and workers, land, iron, delays, longevity, renunciation |\n\nIf you want the background on how dashas work, read [Vimshottari dasha explained](/blog/vimshottari-dasha-explained). To find your own dates, use the free [dasha calculator](/dasha-calculator).\n\n## Why the same dasha feels different for different people\n\nA Mahadasha brings forward everything its planet represents **in your chart**. Astrologers judge Saturn's period from four things.\n\n### 1. Saturn's strength\n\n| Saturn's condition | Typical reading |\n|---|---|\n| Exalted (Libra) or own sign (Capricorn, Aquarius) | Steady rise, authority earned through work, lasting gains |\n| Friendly sign (Taurus, Gemini, Virgo) | Generally constructive; results come with effort |\n| Neutral sign (Sagittarius, Pisces) | Mixed; depends heavily on house and aspects |\n| Enemy sign (Aries is debility; Cancer, Leo, Scorpio are enemy signs) | Slower progress, more obstacles to work through; check for cancellation of debility |\n| Retrograde | Lessons revisited, delayed but often deeper results |\n\n### 2. The houses Saturn rules for your Lagna\n\nSaturn's role changes completely with the ascendant:\n\n| Lagna | Houses Saturn rules | Role in the chart |\n|---|---|---|\n| Taurus | 9th and 10th | **Yogakaraka**: the single most helpful planet; its dasha is often a high point for career and fortune |\n| Libra | 4th and 5th | **Yogakaraka**: home, property, education and children supported |\n| Capricorn | 1st and 2nd | Lagna lord: the period is about self, health, family and wealth |\n| Aquarius | 12th and 1st | Lagna lord: personal growth, sometimes travel or spending |\n| Gemini | 8th and 9th | Mixed: fortune with transformation |\n| Virgo | 5th and 6th | Mixed: learning, children and competition |\n| Aries | 10th and 11th | Career and gains, through steady effort |\n| Cancer | 7th and 8th | Partnerships and transformation; patience in relationships |\n| Leo | 6th and 7th | Work, service and partnership; competitive success with effort |\n| Scorpio | 3rd and 4th | Courage, effort, property and home |\n| Sagittarius | 2nd and 3rd | Wealth, family, communication and effort |\n| Pisces | 11th and 12th | Gains and expenses; foreign connections |\n\n### 3. The house Saturn occupies\n\nSaturn in the 3rd, 6th, 10th or 11th house (the upachaya houses, which grow with time) tends to give good results in its dasha, because its persistence pays off there. In the 7th house it gains directional strength; see [Saturn in the 7th house](/blog/saturn-in-7th-house) for a full example. In the 8th or 12th it often brings themes of research, solitude, foreign lands or spiritual growth.\n\n### 4. Aspects and associations\n\nJupiter's aspect on Saturn is traditionally protective. Saturn joined with or aspected by malefics, or placed with the Moon, needs a more careful reading.\n\n## The nine Antardashas of Saturn Mahadasha\n\nSaturn's 19 years are divided into nine sub-periods in the fixed Vimshottari order. Each sub-period blends Saturn's themes with those of its lord.\n\n| Antardasha | Length | Common themes (modified by your chart) |\n|---|---|---|\n| Saturn–Saturn | 3 years, 0 months, 3 days | Settling into responsibility; foundations laid; the \"feel\" of the whole Mahadasha emerges |\n| Saturn–Mercury | 2 years, 8 months, 9 days | Business, analysis, communication; Mercury is Saturn's friend, often productive |\n| Saturn–Ketu | 1 year, 1 month, 9 days | Detachment, introspection, sudden changes of direction |\n| Saturn–Venus | 3 years, 2 months | Comfort, relationships, assets; Venus is Saturn's friend, often a rewarding phase |\n| Saturn–Sun | 11 months, 12 days | Authority, government, father; Sun and Saturn are natural enemies, so a phase for humility |\n| Saturn–Moon | 1 year, 7 months | Emotions, mother, home; can feel heavy, care for rest and mental health |\n| Saturn–Mars | 1 year, 1 month, 9 days | Energy and conflict; channel into work, avoid confrontation |\n| Saturn–Rahu | 2 years, 10 months, 6 days | Ambition, foreign links, technology; intense and unconventional |\n| Saturn–Jupiter | 2 years, 6 months, 12 days | Wisdom, guidance, growth; often closes the Mahadasha on a constructive note |\n\n## Saturn Mahadasha and Sade Sati are different\n\nPeople often confuse the two:\n\n| | Saturn Mahadasha | Sade Sati |\n|---|---|---|\n| What it is | A 19-year dasha period | Saturn's transit over the signs around your Moon |\n| How long | 19 years | About 7½ years |\n| Who has it | Only people whose dasha cycle reaches Saturn | Everyone, roughly every 29–30 years |\n| Calculated from | The Moon's nakshatra at birth | Saturn's current sign vs your Moon sign |\n\nThey can overlap, and astrologers read the overlap carefully, but neither is a sentence of misfortune. You can check your Sade Sati dates with the free [Sade Sati calculator](/sade-sati-calculator).\n\n## What Saturn asks of you\n\nClassical texts describe Saturn as a stern but fair teacher. The themes people commonly report in its Mahadasha:\n\n- **Responsibility grows:** a bigger role at work, caring for family or elders, commitments that last.\n- **Results come slowly but stay:** promotions, property or reputation built over years rather than months.\n- **Shortcuts backfire:** honesty, punctuality and consistency are rewarded; carelessness is exposed.\n- **Simplicity:** many people become more practical, less extravagant and more focused.\n\n## Traditional practices, described honestly\n\nFamilies often observe Saturday practices during Saturn's period: lighting a sesame-oil lamp, reciting the Shani mantra or Hanuman Chalisa, feeding the poor, and serving elders or labourers. These are devotional and ethical practices that many people find steadying. They are not guarantees, and you never need to buy an expensive gemstone or ritual. A blue sapphire, in particular, is a powerful stone in tradition that astrologers themselves advise against wearing casually."
+ },
+ {
+  "slug": "vrishchika-sankranti-2026",
+  "title": "Vrishchika Sankranti 2026: The Sun Enters Scorpio",
+  "seoTitle": "Vrishchika Sankranti 2026: Date, Time and Meaning",
+  "description": "The Sun enters sidereal Scorpio at 7:43 pm IST on 16 November 2026. The exact time, why it is observed on 17 November, and what this Sankranti means.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "vrishchika sankranti 2026",
+  "secondaryKeywords": [
+   "vrishchika sankranti date",
+   "sun transit scorpio 2026",
+   "surya gochar vrishchik",
+   "sankranti november 2026",
+   "vishnupadi sankranti"
+  ],
+  "intent": "informational",
+  "audience": "Readers who follow Sankrantis, Panchang and the Sun's transits",
+  "answer": "**Vrishchika Sankranti 2026** is the Sun's entry into sidereal **Scorpio (Vrishchika)** at **7:43 pm IST on Monday 16 November 2026**. Because the entry happens after sunset, the traditional bathing, charity and worship (punya kaal) is observed the next morning, **17 November**. It begins the solar month of Vrishchika (Karthigai in Tamil Nadu, Vrischikam in Kerala, where the Sabarimala pilgrimage season opens), and the Sun stays in Scorpio until **16 December 2026**.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/vrishchika-sankranti-2026.webp",
+  "coverAlt": "A golden Sun moving between glass zodiac segments above a red glass scorpion, with a brass diya glowing in front",
+  "tools": [
+   "/panchang",
+   "/gochar",
+   "/festivals/2026"
+  ],
+  "related": [
+   "mars-transit-leo-2026",
+   "lagna-vs-rashi",
+   "what-is-nakshatra"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's Panchang for your city",
+   "text": "Sunrise, tithi, nakshatra and auspicious times, calculated for where you are"
+  },
+  "words": 914,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When is Vrishchika Sankranti in 2026?",
+    "a": "The Sun enters sidereal Scorpio at 7:43 pm IST on 16 November 2026. Because this is after sunset, the observance (punya kaal) is on the morning of 17 November."
+   },
+   {
+    "q": "What should be done on Vrishchika Sankranti?",
+    "a": "Traditionally a holy bath before sunrise, an offering of water to the Sun, prayer, and charity such as giving food or clothes. Many people also recite Surya mantras or the Aditya Hridayam."
+   },
+   {
+    "q": "Is Vrishchika Sankranti an auspicious day for new work?",
+    "a": "Sankranti days are considered holy for worship and charity. For starting new ventures, most families still choose a specific muhurat; you can check good dates with the [muhurat finder](/muhurat)."
+   },
+   {
+    "q": "Why do Indian calendars show a different date from Western astrology?",
+    "a": "Indian calendars use the sidereal zodiac, which is about 24 degrees behind the tropical zodiac used in Western astrology, so the Sun's entry into each sign comes about three and a half weeks later."
+   },
+   {
+    "q": "What is the next Sankranti after Vrishchika?",
+    "a": "Dhanu Sankranti, when the Sun enters Sagittarius, at 10:25 am IST on 16 December 2026. It begins the month of Kharmas, when weddings traditionally pause until Makar Sankranti."
+   }
+  ],
+  "references": [
+   {
+    "title": "Sankranti",
+    "url": "https://en.wikipedia.org/wiki/Sankranti",
+    "note": "the twelve solar transitions and how they are observed"
+   },
+   {
+    "title": "Hindu calendar",
+    "url": "https://en.wikipedia.org/wiki/Hindu_calendar",
+    "note": "solar and lunar months in Indian calendars"
+   },
+   {
+    "title": "Kundli Naksha calculation methodology",
+    "url": "https://kundlinaksha.com/about#methodology",
+    "note": "how we calculate the Sun's sidereal ingress"
+   }
+  ],
+  "body": "Every month the Sun moves from one sign of the zodiac into the next. Each of these moments is a **Sankranti** (\"transition\"), and twelve of them mark the Indian solar year. The best known is Makar Sankranti in January, but every Sankranti is considered a holy moment for bathing, charity and prayer. In November it is **Vrishchika Sankranti**, the Sun's entry into Scorpio.\n\n## Date and time in 2026\n\n| Event | Date and time (IST) |\n|---|---|\n| Sun enters sidereal Scorpio | **Monday 16 November 2026, 7:43 pm** |\n| Observance (punya kaal) | **Tuesday 17 November 2026**, morning |\n| Sun enters Sagittarius (Dhanu Sankranti) | Wednesday 16 December 2026, 10:25 am |\n\nTimes are calculated by Kundli Naksha's engine with the Lahiri ayanamsha, the standard used by Indian Panchangs. The exact moment is the same everywhere in India; only sunrise and sunset change with your city.\n\n### Why the observance moves to the next day\n\nThe holy window around a Sankranti is called **punya kaal**. Traditional Panchangs place it in daylight: when the Sun changes sign after sunset, as it does this year, the observance falls on the following morning. That is why most calendars list Vrishchika Sankranti 2026 on **17 November**. Different regional traditions use slightly different rules for the length of the window, so local Panchangs may vary by a few hours.\n\n## Why this is a sidereal date\n\nWestern astrology says the Sun enters Scorpio around 23 October. Vedic astrology uses the **sidereal zodiac**, anchored to the stars, which today is about 24 degrees behind the seasonal (tropical) zodiac. So the Indian Sankranti falls about three and a half weeks later. Our guide to the [difference between Lagna and Rashi](/blog/lagna-vs-rashi) explains more about how Vedic signs are counted.\n\n## What kind of Sankranti it is\n\nTradition groups the twelve Sankrantis by the nature of the sign the Sun enters:\n\n| Type | Signs | Meaning |\n|---|---|---|\n| Ayana Sankranti | Makara, Karka | The Sun's turning points: northward and southward journeys |\n| Vishuva Sankranti | Mesha, Tula | The \"equinox\" Sankrantis |\n| Vishnupadi Sankranti | Vrishabha, Simha, **Vrishchika**, Kumbha | Entries into the four fixed signs |\n| Shadashiti Mukha Sankranti | Mithuna, Kanya, Dhanu, Meena | Entries into the four dual signs |\n\nVrishchika Sankranti is a **Vishnupadi** Sankranti, one of the four entries into fixed signs. Texts on dharma recommend bathing, prayer to Surya and Vishnu, and charity at these times.\n\n## How it is observed around India\n\n- **Bathing and charity:** a holy dip in a river or at home before sunrise on 17 November, followed by offering water (arghya) to the Sun and giving food, clothes or money to those in need.\n- **Kerala:** Vrishchika Sankranti begins the Malayalam month of **Vrischikam**, and the first day of Vrischikam opens the Mandala season of the **Sabarimala** pilgrimage. Many devotees begin their 41-day vrat around this time.\n- **Tamil Nadu:** the Tamil month of **Karthigai** begins, the month of Karthigai Deepam.\n- **Bengal and Odisha:** the solar month of **Agrahayan** (Margashirsha) begins.\n- **Everyday practice:** many families simply light a diya, recite the Gayatri mantra or the Aditya Hridayam, and give a little in charity.\n\n## The Sun in Scorpio: what it means astrologically\n\nScorpio is a fixed water sign ruled by Mars, a natural friend of the Sun, so the Sun is in a **friendly sign** during this month. Scorpio's themes of depth, research, hidden matters and transformation colour the Sun's significations of authority, vitality and purpose. Traditionally it is a good month for focused, determined work and for completing difficult tasks.\n\n### By Moon sign\n\nTransits are read from the Moon sign. Classical texts give the Sun its best transit results in the **3rd, 6th, 10th and 11th** houses from the Moon. From 16 November to 16 December 2026, that favours four Moon signs:\n\n| Moon sign | Scorpio is your… | Traditional emphasis |\n|---|---|---|\n| Gemini | 6th house | **Favourable:** health routines, competition and service |\n| Virgo | 3rd house | **Favourable:** courage, communication and initiative |\n| Capricorn | 11th house | **Favourable:** gains and recognition from seniors |\n| Aquarius | 10th house | **Favourable:** career visibility and authority |\n| Other Moon signs | 1st, 2nd, 4th, 5th, 7th, 8th, 9th or 12th | A month to pace yourself and keep plans steady |\n\nThe Sun's transits are brief and mild compared with those of slow planets like Saturn and Jupiter. For the bigger picture of the season, see our guide to the [Mars transit in Leo](/blog/mars-transit-leo-2026), which runs through the same weeks."
+ },
+ {
+  "slug": "what-is-vedic-astrology",
+  "title": "What Is Vedic Astrology (Jyotish)? A Clear Introduction",
+  "seoTitle": "What Is Vedic Astrology (Jyotish)? A Clear Introduction",
+  "description": "Vedic astrology (Jyotish) explained simply: its origins, three branches, the building blocks of a Kundli, the key texts, and what it can and cannot do.",
+  "category": "vedic-astrology-basics",
+  "primaryKeyword": "what is vedic astrology",
+  "secondaryKeywords": [
+   "jyotish meaning",
+   "vedic astrology explained",
+   "indian astrology",
+   "jyotish shastra",
+   "how does vedic astrology work",
+   "vedic astrology for beginners"
+  ],
+  "intent": "informational",
+  "audience": "Complete beginners and anyone curious about Indian astrology",
+  "answer": "**Vedic astrology**, called **Jyotish** (\"the science of light\") in Sanskrit, is India's traditional system of astrology. It reads a **birth chart (Kundli)** cast in the **sidereal zodiac**, using the **Lagna** (ascendant), twelve **houses**, nine **grahas**, 27 **nakshatras**, **divisional charts** and **dasha** periods to describe a person's tendencies and to time life events. It grew out of the Vedanga Jyotisha and was systematised in texts such as Brihat Parashara Hora Shastra and Varahamihira's works. It is a cultural and interpretive tradition, not an established science.",
+  "published": "2026-11-12",
+  "updated": "2026-11-12",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/what-is-vedic-astrology.webp",
+  "coverAlt": "An open ancient manuscript on a glass pedestal beneath a glowing brass armillary sphere, a crescent moon and gold-lined constellations",
+  "tools": [
+   "/free-kundli",
+   "/tools",
+   "/moon-sign-calculator"
+  ],
+  "related": [
+   "how-to-read-kundli",
+   "lagna-vs-rashi",
+   "what-is-nakshatra",
+   "vimshottari-dasha-explained"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Make your free Kundli",
+   "text": "See every building block of Jyotish in your own chart"
+  },
+  "words": 1237,
+  "minutes": 6,
+  "faqs": [
+   {
+    "q": "What does Jyotish mean?",
+    "a": "Jyotish comes from the Sanskrit *jyoti*, \"light\", and means the study of the heavenly lights. It is the traditional Indian name for astrology and astronomy together."
+   },
+   {
+    "q": "Is Vedic astrology the same as Indian astrology?",
+    "a": "Yes. \"Vedic astrology\", \"Hindu astrology\", \"Indian astrology\" and \"Jyotish\" all refer to the same tradition, though there are regional schools and systems such as KP and Lal Kitab within it."
+   },
+   {
+    "q": "Why is my Vedic zodiac sign different from my Western one?",
+    "a": "Vedic astrology uses the sidereal zodiac, which is about 24 degrees behind the tropical zodiac used in the West. Most people's Vedic Sun sign is therefore one sign earlier. Indian astrology also gives more weight to the Moon sign and the Lagna than to the Sun sign."
+   },
+   {
+    "q": "Which is the oldest text of Vedic astrology?",
+    "a": "The Vedanga Jyotisha is the oldest surviving text, but it deals with calendar astronomy. Brihat Parashara Hora Shastra is regarded as the foundational text of natal (birth chart) astrology."
+   },
+   {
+    "q": "Do I need my birth time for a Vedic chart?",
+    "a": "For the full chart, yes: the Lagna and houses depend on the exact time and place. Without a time, you can still know your Moon sign and usually your nakshatra, and astrologers read the chart from the Moon."
+   },
+   {
+    "q": "Is Vedic astrology accurate?",
+    "a": "Its astronomical calculations are very accurate. Its predictions have not been shown to work in controlled scientific tests. Many people use it as a traditional framework for reflection rather than as a prediction machine."
+   }
+  ],
+  "references": [
+   {
+    "title": "Jyotisha",
+    "url": "https://en.wikipedia.org/wiki/Jyotisha",
+    "note": "history, branches and texts of Indian astrology"
+   },
+   {
+    "title": "Vedanga",
+    "url": "https://en.wikipedia.org/wiki/Vedanga",
+    "note": "the six auxiliary disciplines of the Vedas, including Jyotisha"
+   },
+   {
+    "title": "Vedanga Jyotisha",
+    "url": "https://en.wikipedia.org/wiki/Vedanga_Jyotisha",
+    "note": "the earliest surviving text"
+   },
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "the foundational text of natal astrology"
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "includes the scientific assessment and the Narlikar experiment"
+   }
+  ],
+  "body": "For many Indian families, astrology is simply part of life: a Kundli made at birth, a Panchang on the wall, a muhurat chosen for a wedding. Behind these everyday practices sits a large and old body of knowledge called **Jyotish**. This guide explains what it is, how it works, where it came from and how to think about it today.\n\n## The word \"Jyotish\"\n\n**Jyotish** (ज्योतिष) comes from *jyoti*, \"light\". It is usually translated as \"the science of light\" or \"the study of the heavenly lights\". In English it is called **Vedic astrology** or **Hindu astrology**, because it developed within the Vedic tradition and is one of the six **Vedangas**, the auxiliary disciplines that supported Vedic ritual.\n\n## Where it came from\n\nThe oldest surviving text is the **Vedanga Jyotisha**, a short work on keeping the calendar for Vedic rituals using the Sun, the Moon and the nakshatras. It is astronomy and calendar-making, not horoscopes.\n\nOver the following centuries, Indian astronomers and astrologers absorbed and developed ideas including the twelve zodiac signs and planetary horoscopy, and built a distinctively Indian system around the nakshatras, dashas and divisional charts. Key milestones:\n\n| Work | Author / tradition | Why it matters |\n|---|---|---|\n| Vedanga Jyotisha | Lagadha (traditional attribution) | Earliest text; calendar and nakshatras |\n| Brihat Parashara Hora Shastra | Attributed to the sage Parashara | The foundational text of natal astrology, houses, yogas and the Vimshottari dasha |\n| Brihat Jataka, Brihat Samhita | Varahamihira (6th century CE) | Classic works on natal astrology and on omens, weather and society |\n| Saravali | Kalyanavarma | A large compendium of planetary results |\n| Phaladeepika | Mantreswara | A concise, widely studied handbook |\n| Jaimini Sutras | Attributed to Jaimini | A parallel system with sign-based dashas and karakas |\n\nTexts were copied, expanded and commented on for centuries, so scholars debate the dates of many versions. What survives today is a living tradition rather than a single book.\n\n## The three branches\n\nTraditional Jyotish has three parts (skandhas):\n\n1. **Siddhanta:** mathematical astronomy, the calculation of planetary positions, eclipses and calendars.\n2. **Samhita:** mundane astrology, covering omens, weather, agriculture, countries and natural events.\n3. **Hora:** the astrology of individuals, which is what most people mean by Vedic astrology today.\n\nMuhurta (choosing auspicious times) and Prashna (answering a question from the chart of the moment it is asked) grew out of these.\n\n## The building blocks of a Kundli\n\nA Vedic birth chart combines several layers. Each one has its own guide on our blog:\n\n| Building block | What it is | Read more |\n|---|---|---|\n| **Sidereal zodiac** | Signs measured against the fixed stars, about 24° behind the Western zodiac | [Lagna vs Rashi](/blog/lagna-vs-rashi) |\n| **Lagna** | The sign rising in the east at birth; becomes the 1st house | [How to read a Kundli](/blog/how-to-read-kundli) |\n| **12 houses (bhavas)** | Areas of life, from self (1st) to liberation (12th) | [The 12 houses](/blog/12-houses-in-vedic-astrology) |\n| **9 grahas** | Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu | [The grahas](/grahas/sun) |\n| **27 nakshatras** | Lunar mansions of 13°20′ each | [What is a nakshatra?](/blog/what-is-nakshatra) |\n| **Yogas** | Specific planetary combinations with named results | Raj yoga, Dhan yoga and others |\n| **Divisional charts (vargas)** | Sub-charts such as the D9 (Navamsa) for marriage and dharma | Navamsa guide (coming soon) |\n| **Dashas** | Planetary periods that time events | [Vimshottari dasha](/blog/vimshottari-dasha-explained) |\n| **Gochar (transits)** | Current planetary movements read against the birth chart | [Transit calendar](/gochar) |\n\n### Grahas are not only \"planets\"\n\nThe word *graha* means \"that which grasps or seizes\". The nine grahas include the two luminaries (Sun and Moon) and the two lunar nodes, **Rahu and Ketu**, which are mathematical points where the Moon's path crosses the Sun's. They are \"shadow planets\": not physical bodies, but very important in the system.\n\n## How Vedic astrology differs from Western astrology\n\n| | Vedic (Jyotish) | Popular Western astrology |\n|---|---|---|\n| Zodiac | Sidereal (fixed stars) | Tropical (seasons) |\n| Most important factors | Lagna and Moon | Sun sign |\n| Nakshatras | Central | Not used |\n| Timing | Dasha periods plus transits | Mainly transits and progressions |\n| Planets | Seven visible planets plus Rahu and Ketu | Includes Uranus, Neptune, Pluto |\n| Divisional charts | Widely used | Not used |\n\n## What Jyotish is used for\n\n- **Understanding a person:** temperament, strengths, challenges and tendencies.\n- **Timing:** which areas of life come to the foreground in which period, through dashas and transits.\n- **Matching for marriage:** comparing two charts, most famously through [36 Guna Milan](/blog/guna-milan-36-gunas-explained).\n- **Choosing times:** muhurat for weddings, moving home or starting a business.\n- **The calendar:** the Panchang (tithi, nakshatra, yoga, karana, weekday) that sets festival dates. See [today's Panchang](/panchang).\n\n## Is Vedic astrology scientific?\n\nHonestly: **no**, not by the standards of modern science. Its astronomy is real and precise: Indian astronomers computed planetary positions and eclipses with great skill. But the *interpretive* claims, that planetary positions shape personality or events, have not held up in controlled tests. In one well-known Indian experiment in 2008, led by astrophysicist Jayant Narlikar, participating astrologers were asked to identify, from birth charts alone, which children were academically gifted and which had intellectual disabilities. Their results were no better than chance.\n\nMany people still find Jyotish meaningful as a cultural tradition, a language for reflection and a framework for important decisions. Kundli Naksha presents it in exactly that spirit: we calculate the astronomy accurately, explain the traditional interpretations clearly, say where traditions disagree, and never use it to frighten anyone or to sell remedies. You can read how we work in our [editorial policy](/editorial-policy).\n\n## How to start learning\n\n1. **Make your own Kundli** and look at it as you read; abstract rules become concrete very quickly.\n2. **Learn the signs and houses first**, then the planets, then how they combine.\n3. **Read your Moon sign and nakshatra**, the two factors used most in everyday Indian astrology.\n4. **Learn the dasha system**, which turns a static chart into a timeline.\n5. **Read one classical text in translation**, such as Brihat Parashara Hora Shastra or Phaladeepika, alongside a modern commentary."
  },
  {
   "slug": "12-houses-in-vedic-astrology",

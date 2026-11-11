@@ -89,9 +89,16 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith(".md")).sort()) {
   });
 }
 const slugs = new Set(articles.map((a) => a.slug));
+const bySlug = new Map(articles.map((a) => [a.slug, a]));
 for (const a of articles) {
+  // A live article must never point at one that is not live yet (it would 404 until its date).
+  const later = (s) => bySlug.get(s) && bySlug.get(s).published > a.published;
   for (const r of a.related) if (!slugs.has(r)) errors.push(`${a.slug}: related article "${r}" does not exist`);
-  for (const l of a.body.matchAll(/\]\((\/blog\/([a-z0-9-]+))\)/g)) if (!slugs.has(l[2])) errors.push(`${a.slug}: links to missing article ${l[1]}`);
+  else if (later(r)) errors.push(`${a.slug}: related article "${r}" publishes later (${bySlug.get(r).published})`);
+  for (const l of [...a.body.matchAll(/\]\((\/blog\/([a-z0-9-]+))\)/g), ...a.faqs.flatMap((f) => [...f.a.matchAll(/\]\((\/blog\/([a-z0-9-]+))\)/g)])]) {
+    if (!slugs.has(l[2])) errors.push(`${a.slug}: links to missing article ${l[1]}`);
+    else if (later(l[2])) errors.push(`${a.slug}: links to ${l[1]}, which publishes later (${bySlug.get(l[2]).published})`);
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(a.published)) errors.push(`${a.slug}: published must be YYYY-MM-DD`);
 }
 const kw = new Map();

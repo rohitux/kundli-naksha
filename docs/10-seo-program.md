@@ -154,7 +154,7 @@ Rules:
   - Rahu enters Capricorn and Ketu enters Cancer on 5 Dec 2026 (mean node);
   - Saturn goes direct on 11 Dec 2026;
   - Saturn enters Aries on 3 Jun 2027;
-  - Jupiter enters Cancer on 25 Jun 2027.
+  - Jupiter returns to exalted Cancer on 25 Jan 2027 and moves into Leo on 26 Jun 2027.
 - **Quality over quota.** An article that fails research or fact-checking moves to the backlog with a reason; nothing ships just to fill a slot.
 - **Sanskrit mantras** (Vedic and classical texts) are public domain. Articles give the original, a transliteration and the meaning, and cite the source text. Hanuman Chalisa (Tulsidas, 16th century) is also public domain.
 
