@@ -1,3 +1,4 @@
+import { limitParams } from "@/lib/prerender";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { RashiBody, rashiMeta } from "@/components/site/guide-bodies";
@@ -6,7 +7,7 @@ import { PageFallback, SIGN_SLUGS } from "@/components/site/site-chrome";
 type Props = { params: Promise<{ sign: string }> };
 
 export function generateStaticParams() {
-  return SIGN_SLUGS.map((sign) => ({ sign }));
+  return limitParams(SIGN_SLUGS.map((sign) => ({ sign })));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

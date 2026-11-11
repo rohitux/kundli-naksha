@@ -1,3 +1,4 @@
+import { limitParams } from "@/lib/prerender";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { GrahaBody, grahaMeta } from "@/components/site/guide-bodies";
@@ -7,7 +8,7 @@ import { PLANET_SLUGS } from "@/lib/site/guides";
 type Props = { params: Promise<{ planet: string }> };
 
 export function generateStaticParams() {
-  return PLANET_SLUGS.map((planet) => ({ planet }));
+  return limitParams(PLANET_SLUGS.map((planet) => ({ planet })));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

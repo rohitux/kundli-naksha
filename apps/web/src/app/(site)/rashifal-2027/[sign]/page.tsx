@@ -1,10 +1,11 @@
+import { limitParams } from "@/lib/prerender";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PageFallback, SIGN_SLUGS } from "@/components/site/site-chrome";
 import { YearlySignBody, yearlySignMeta } from "@/components/site/yearly-view";
 
 export function generateStaticParams() {
-  return SIGN_SLUGS.map((sign) => ({ sign }));
+  return limitParams(SIGN_SLUGS.map((sign) => ({ sign })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ sign: string }> }): Promise<Metadata> {

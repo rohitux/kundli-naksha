@@ -1,3 +1,4 @@
+import { limitParams } from "@/lib/prerender";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/shell/page-states";
@@ -5,7 +6,7 @@ import { LESSONS } from "@/lib/lessons";
 import { LessonView } from "./lesson-view";
 
 export function generateStaticParams() {
-  return LESSONS.map((l) => ({ slug: l.slug }));
+  return limitParams(LESSONS.map((l) => ({ slug: l.slug })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {

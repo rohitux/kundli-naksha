@@ -1,3 +1,4 @@
+import { limitParams } from "@/lib/prerender";
 import { PageFallback } from "@/components/site/site-chrome";
 import { Suspense } from "react";
 import type { Metadata } from "next";
@@ -5,7 +6,7 @@ import { FestivalYearBody, festivalYearMeta } from "@/components/site/bodies";
 import { FESTIVAL_YEARS } from "@/lib/site/festivals";
 
 export function generateStaticParams() {
-  return FESTIVAL_YEARS.map((y) => ({ year: String(y) }));
+  return limitParams(FESTIVAL_YEARS.map((y) => ({ year: String(y) })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ year: string }> }): Promise<Metadata> {

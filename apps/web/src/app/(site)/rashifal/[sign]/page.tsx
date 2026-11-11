@@ -1,3 +1,4 @@
+import { limitParams } from "@/lib/prerender";
 import { PageFallback } from "@/components/site/site-chrome";
 import { Suspense } from "react";
 import type { Metadata } from "next";
@@ -5,7 +6,7 @@ import { RashifalSignBody, rashifalSignMeta } from "@/components/site/bodies";
 import { SIGN_SLUGS } from "@/components/site/site-chrome";
 
 export function generateStaticParams() {
-  return SIGN_SLUGS.map((sign) => ({ sign }));
+  return limitParams(SIGN_SLUGS.map((sign) => ({ sign })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ sign: string }> }): Promise<Metadata> {
