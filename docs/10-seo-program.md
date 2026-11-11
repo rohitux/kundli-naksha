@@ -158,7 +158,7 @@ Rules:
 - **Quality over quota.** An article that fails research or fact-checking moves to the backlog with a reason; nothing ships just to fill a slot.
 - **Sanskrit mantras** (Vedic and classical texts) are public domain. Articles give the original, a transliteration and the meaning, and cite the source text. Hanuman Chalisa (Tulsidas, 16th century) is also public domain.
 
-Honest status: 9 of 240 are written. At 8 per day, keeping the quality bar needs a writing session every day, with a human editor reading each piece before its date.
+Status (12 Nov 2026): 64 of 240 are written, covering Days 1–8 (to 18 November), each with a ChatGPT cover. Days 9–30 are planned. At 8 per day, keeping the quality bar needs a writing session every day, with a human editor reading each piece before its date.
 
 ## 7. Technical changes (implemented locally)
 

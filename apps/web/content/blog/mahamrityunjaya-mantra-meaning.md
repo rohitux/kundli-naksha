@@ -108,6 +108,6 @@ It is a prayer and a spiritual practice, not a medical treatment. Many people fi
 
 ## References
 
-- [Maha Mrityunjaya Mantra](https://en.wikipedia.org/wiki/Maha_Mrityunjaya_Mantra) — the text, sources and use of the mantra
+- [Mahamrityunjaya Mantra](https://en.wikipedia.org/wiki/Mahamrityunjaya_Mantra) — the text, sources and use of the mantra
 - [Rigveda](https://en.wikipedia.org/wiki/Rigveda) — the source collection of Vedic hymns
 - [Markandeya](https://en.wikipedia.org/wiki/Markandeya) — the sage associated with the mantra
