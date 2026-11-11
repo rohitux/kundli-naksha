@@ -11,7 +11,7 @@ applications:
         build:
           commands:
             # Amplify caps the build output size: build a few pages of each kind now, the rest on first visit.
-            - PRERENDER_LIMIT=3 npm run build
+            - NEXT_PUBLIC_GA_ID=G-6W588SEJDT PRERENDER_LIMIT=3 npm run build
       artifacts:
         baseDirectory: .next
         files:

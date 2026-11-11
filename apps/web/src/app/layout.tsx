@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Poppins } from "next/font/google";
+import { Analytics } from "@/components/analytics";
 import { Providers } from "@/components/providers";
 import "./globals.css";
 
@@ -60,6 +61,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="min-h-dvh bg-bg text-ink">
         <Providers>{children}</Providers>
+        <Analytics />
       </body>
     </html>
   );

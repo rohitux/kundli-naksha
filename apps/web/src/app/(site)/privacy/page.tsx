@@ -33,7 +33,7 @@ export default function Page() {
         },
         {
           h: "Cookies and tracking",
-          body: <p>We do not use advertising cookies or sell data. If we add privacy-friendly analytics later, we will update this page first and, where required, ask for your consent.</p>,
+          body: <p>We do not use advertising cookies or sell data. We use Google Analytics to count page visits so we can improve the site. It only sets cookies if you choose &ldquo;Allow&rdquo;; until then Google receives anonymous, cookieless pings. We never send your name, birth details or charts to Google. You can change your choice by clearing this site&apos;s data in your browser.</p>,
         },
         {
           h: "Notifications",
