@@ -14,7 +14,7 @@ applications:
             - NEXT_PUBLIC_GA_ID=G-6W588SEJDT PRERENDER_LIMIT=3 npm run build
             # Source maps are debugging-only; deleting them keeps the output under the 220 MiB cap.
             # Commands here run from the repo root (preBuild cd's there), so match any .next folder.
-            - find . -path "*/node_modules" -prune -o -path "*/.next/*" -name "*.map" -type f -delete
+            - find . -path "*/.next/*" -name "*.map" -type f -not -path "*/node_modules/*" -exec rm -f {} +
       artifacts:
         baseDirectory: .next
         files:
