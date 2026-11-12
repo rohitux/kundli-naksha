@@ -1,4 +1,5 @@
 import { cacheLife } from "next/cache";
+import { connection } from "next/server";
 import { ARTICLES } from "./data.generated";
 import type { Article } from "./types";
 
@@ -13,13 +14,24 @@ export const isLive = (a: Article, today = todayIST()) => a.status === "publishe
 /** Every article with its live state, for the proxy, sitemap and llms.txt (which run per request). */
 export const ALL_ARTICLES = ARTICLES;
 
-/** Live articles, newest first. Cached for an hour so scheduled articles appear without a deploy. */
-export async function liveArticles(): Promise<Article[]> {
+/** Live articles for a given IST date. Cached per date, so each new day gets a fresh list. */
+async function liveArticlesOn(today: string): Promise<Article[]> {
   "use cache";
-  cacheLife("hours");
-  const today = todayIST();
+  cacheLife("days");
   return ARTICLES.filter((a) => isLive(a, today));
 }
+
+/**
+ * Live articles, newest first. Reads today's date on each request (so scheduled
+ * articles appear at midnight IST with no deploy), then uses the per-date cache.
+ */
+export async function liveArticles(): Promise<Article[]> {
+  await connection();
+  return liveArticlesOn(todayIST());
+}
+
+/** Build-time list (for generateStaticParams), where there is no request. */
+export const liveArticlesAtBuild = () => ARTICLES.filter((a) => isLive(a, todayIST()));
 
 export async function liveArticle(slug: string) {
   return (await liveArticles()).find((a) => a.slug === slug);

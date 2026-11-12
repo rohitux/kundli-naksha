@@ -15,6 +15,7 @@ import { breadcrumbLd, faqLd, pageMeta } from "@/lib/site/seo";
 import { animalBySlug, ANIMALS, bestMatches, ELEMENT_TEXT, yearsFor } from "@/lib/world/chinese";
 import { dreamBySlug, DREAMS } from "@/lib/world/dreams";
 import { horoscopeFor } from "@/lib/world/horoscope";
+import { requestNow } from "@/lib/site/today";
 import { ANGEL, angelBySlug, DIGIT, reduceKeep, digitSum } from "@/lib/world/numbers";
 import { cardBySlug, DECK, SUIT_INFO } from "@/lib/world/tarot";
 import { compatibility, ELEMENT_INFO, MODALITY_INFO, pairSlug, parsePair, WPLANETS, WSIGNS } from "@/lib/world/zodiac";
@@ -87,10 +88,15 @@ export async function MercuryTable() {
 /* Daily horoscope                                                       */
 /* ------------------------------------------------------------------ */
 
-async function horoscopeToday() {
+async function horoscopeOn(date: string) {
   "use cache";
-  cacheLife("hours");
-  return horoscopeFor(localDateString(new Date(), "Asia/Kolkata"));
+  cacheLife("days");
+  return horoscopeFor(date);
+}
+
+/** Today's horoscopes: the date is read per request, the result cached per date. */
+async function horoscopeToday() {
+  return horoscopeOn(localDateString(await requestNow(), "Asia/Kolkata"));
 }
 
 const longDate = (date: string) => new Intl.DateTimeFormat("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));

@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { type ReactNode, Suspense } from "react";
 import type { Lang } from "@/lib/site/lang";
 import { breadcrumbLd, faqLd, toolLd } from "@/lib/site/seo";
 import { ToolGuides } from "@/components/blog/blog-pages";
@@ -50,7 +50,11 @@ export function ToolPage(p: ToolPageProps) {
         </Section>
       ))}
       {p.proExtras ? <ProExtras items={p.proExtras} lang={lang} /> : null}
-      {hi ? null : <ToolGuides href={p.path} />}
+      {hi ? null : (
+        <Suspense fallback={null}>
+          <ToolGuides href={p.path} />
+        </Suspense>
+      )}
       <Faq items={p.faqs} lang={lang} />
       <RelatedTools hrefs={p.related} lang={lang} />
       {tool?.art || p.art ? <Passport current={p.path} compact /> : null}
