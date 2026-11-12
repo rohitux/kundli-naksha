@@ -299,7 +299,14 @@ export default function Landing() {
           </h2>
           <p className="mt-3 max-w-[60ch] text-body-lg text-ink-2">Panchang, rashifal, muhurat, festival dates and calculators. Free, no sign-up, and every result shows its working.</p>
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {TOOLS.map((t) => (
+            {TOOLS.filter((t) => !t.art).map((t) => (
+              <ToolCard key={t.href} t={t} compact />
+            ))}
+          </div>
+          <h3 className="mt-12 text-title-1">Tarot, horoscopes and numerology</h3>
+          <p className="mt-2 max-w-[60ch] text-body text-ink-2">Western astrology, tarot, angel numbers, dream meanings, Chinese zodiac and more, built with the same care.</p>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {TOOLS.filter((t) => t.art).map((t) => (
               <ToolCard key={t.href} t={t} compact />
             ))}
           </div>

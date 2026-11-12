@@ -25,3 +25,4 @@ export * from "./annual";
 export * from "./porutham";
 export * from "./muhurta";
 export * from "./gochar";
+export * from "./western";

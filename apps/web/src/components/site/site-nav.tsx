@@ -7,7 +7,8 @@ import { type ReactNode, useEffect, useId, useRef, useState, useSyncExternalStor
 import { Wordmark } from "@/components/shell/brand";
 import { cx, GlassIcon } from "@/components/ui/primitives";
 import { store } from "@/lib/store";
-import { hiHref, type SiteTool, toneOf, TOOLS } from "@/lib/site/tools-data";
+import { hiHref, isWorld, type SiteTool, toneOf, TOOLS } from "@/lib/site/tools-data";
+import { ToolGlyph } from "./tool-glyph";
 
 type Lang = "en" | "hi";
 type ThemeSetting = "system" | "light" | "dark";
@@ -311,8 +312,21 @@ function ToolsMenu({ lang }: { lang: Lang }) {
             </span>
           </Link>
         </div>
+        <div className="mt-4 border-t border-line pt-4">
+          <p className="px-2 pb-2 text-micro font-semibold tracking-wide text-ink-3 uppercase">{t(lang, "World astrology · tarot · numerology", "विश्व ज्योतिष · टैरो · अंक ज्योतिष")}</p>
+          <ul className="grid grid-cols-5 gap-0.5">
+            {TOOLS.filter(isWorld).map((x) => (
+              <li key={x.href}>
+                <Link href={x.href} onClick={() => setOpen(false)} style={{ ["--tone" as string]: toneOf(x.icon) }} className="mega-item flex items-center gap-2 rounded-[14px] px-2 py-1.5 text-body-sm leading-tight font-semibold text-ink-2 hover:text-ink">
+                  <ToolGlyph t={x} size={24} className="shrink-0" />
+                  <span className="min-w-0 truncate">{x.title}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
         <div className="mt-4 flex items-center justify-between border-t border-line pt-3 text-body-sm">
-          <span className="text-ink-3">{t(lang, "20 free tools with full results. No sign-up needed.", "20 मुफ़्त टूल, पूरे परिणाम के साथ। रजिस्ट्रेशन की ज़रूरत नहीं।")}</span>
+          <span className="text-ink-3">{t(lang, "40 free tools with full results. No sign-up needed.", "40 मुफ़्त टूल, पूरे परिणाम के साथ। रजिस्ट्रेशन की ज़रूरत नहीं।")}</span>
           <Link href="/tools" onClick={() => setOpen(false)} className="font-semibold text-ink hover:underline">
             {t(lang, "All free tools →", "सभी टूल →")}
           </Link>
@@ -361,7 +375,7 @@ function MobileMenu({ lang, open, onClose, altHref }: { lang: Lang; open: boolea
             {TOOLS.map((x) => (
               <li key={x.href}>
                 <Link href={href(lang, x.href)} onClick={onClose} className="flex items-center gap-2 rounded-[14px] p-2 text-body-sm leading-tight font-semibold text-ink-2 hover:bg-fill hover:text-ink">
-                  <GlassIcon name={x.icon} size={26} className="shrink-0" />
+                  <ToolGlyph t={x} size={26} className="shrink-0" />
                   <span className="min-w-0">{lang === "hi" ? x.hi : x.title}</span>
                 </Link>
               </li>

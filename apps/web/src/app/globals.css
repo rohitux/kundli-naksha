@@ -1040,3 +1040,154 @@ a,
 .article-body tbody tr:last-child > * {
   border-bottom: 0;
 }
+
+/* ------------------------------------------------------------------ */
+/* World tools: tarot, numerology, charts, moon, palm, Human Design      */
+/* ------------------------------------------------------------------ */
+
+/* Tarot cards */
+.tarot-sm { width: 62px; height: 99px; font-size: 7px; }
+.tarot-md { width: 100px; height: 160px; font-size: 10px; }
+@media (min-width: 420px) { .tarot-md { width: 120px; height: 192px; font-size: 12px; } }
+.tarot-lg { width: 168px; height: 269px; font-size: 15px; }
+@media (min-width: 640px) {
+  .tarot-md { width: 150px; height: 240px; font-size: 14px; }
+  .tarot-lg { width: 190px; height: 304px; font-size: 16px; }
+}
+.tarot-face,
+.tarot-back {
+  position: relative;
+  display: block;
+  border-radius: 0.9em;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgb(167 139 250 / 0.38), transparent 60%),
+    radial-gradient(90% 60% at 50% 100%, rgb(217 70 239 / 0.28), transparent 65%),
+    linear-gradient(160deg, #1b1145 0%, #120b30 55%, #0b0720 100%);
+  box-shadow:
+    0 0 0 1px rgb(245 196 81 / 0.45),
+    0 14px 30px -12px rgb(20 8 60 / 0.6),
+    inset 0 0 0 0.35em #120b30,
+    inset 0 0 0 0.42em rgb(245 196 81 / 0.4);
+  color: #f6eedc;
+}
+.tarot-inner { display: flex; height: 100%; flex-direction: column; padding: 0.75em 0.7em 0.6em; }
+.tarot-art { position: relative; display: grid; flex: 1; place-items: center; }
+.tarot-halo {
+  position: absolute;
+  inset: 12% 6%;
+  border-radius: 999px;
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--suit) 40%, transparent), transparent);
+}
+.tarot-glyph { position: relative; font-size: 4.1em; line-height: 1; color: var(--suit); text-shadow: 0 0 0.35em color-mix(in oklab, var(--suit) 70%, transparent); }
+.tarot-pips { position: relative; display: grid; grid-template-columns: repeat(2, auto); gap: 0.35em 0.9em; color: var(--suit); }
+.tarot-pips[data-n="3"], .tarot-pips[data-n="5"], .tarot-pips[data-n="7"], .tarot-pips[data-n="9"] { grid-template-columns: repeat(3, auto); }
+.tarot-name { text-align: center; font-size: 0.82em; font-weight: 600; letter-spacing: 0.04em; line-height: 1.15; color: #f6e2a8; }
+
+.flip-card { position: relative; display: inline-block; perspective: 1200px; border-radius: 0.9em; }
+.flip-card .flip-side {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition: transform 720ms var(--ease-out);
+  transition-delay: var(--d, 0ms);
+}
+.flip-card .flip-front { transform: rotateY(180deg); }
+.flip-card.is-flipped .flip-back { transform: rotateY(-180deg); }
+.flip-card.is-flipped .flip-front { transform: rotateY(0deg); }
+.flip-card.is-flipped .tarot-face { animation: card-glow 1.6s var(--ease-out) var(--d, 0ms) both; }
+@keyframes card-glow {
+  0% { box-shadow: 0 0 0 1px rgb(245 196 81 / 0.45), 0 0 0 0 rgb(245 196 81 / 0); }
+  40% { box-shadow: 0 0 0 1px rgb(245 196 81 / 0.8), 0 0 46px 6px rgb(245 196 81 / 0.45); }
+}
+button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transition: transform 200ms var(--ease-out); }
+
+.card-fan .fan-card {
+  transform: translateX(-50%) rotate(var(--a));
+  transition: transform 260ms var(--ease-out), opacity 300ms ease;
+  animation: fan-in 520ms var(--ease-out) both;
+  animation-delay: calc(var(--i) * 28ms);
+}
+.card-fan .fan-card:not(:disabled):hover,
+.card-fan .fan-card:focus-visible { transform: translateX(-50%) rotate(var(--a)) translateY(-18px); }
+.card-fan .fan-card:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 0.9em; }
+@keyframes fan-in { from { opacity: 0; transform: translateX(-50%) rotate(0deg) translateY(20px); } }
+
+.deck-card { transform: translate(calc(var(--i) * 2px), calc(var(--i) * -2px)); }
+.deck-shuffle .deck-card { animation: deck-riffle 360ms var(--ease-in-out) 3; animation-delay: calc(var(--i) * 60ms); }
+@keyframes deck-riffle { 50% { transform: translate(calc((var(--i) - 1) * 22px), -10px) rotate(calc((var(--i) - 1) * 9deg)); } }
+
+.tarot-stage { background: radial-gradient(90% 70% at 50% 0%, color-mix(in oklab, var(--violet) 10%, transparent), transparent 70%), var(--card); }
+.answer-stamp { animation: stamp-in 520ms cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+@keyframes stamp-in { from { opacity: 0; transform: scale(1.6) rotate(-6deg); filter: blur(6px); } }
+
+/* Meters, medallions, chips */
+.meter-fill { animation: meter-grow 1s var(--ease-out) both; transform-origin: left; }
+@keyframes meter-grow { from { transform: scaleX(0); } }
+.num-medallion {
+  background:
+    radial-gradient(circle at 35% 30%, color-mix(in oklab, var(--sun) 30%, transparent), transparent 60%),
+    radial-gradient(circle at 70% 75%, color-mix(in oklab, var(--violet) 35%, transparent), transparent 65%),
+    var(--card-2);
+  box-shadow: 0 0 0 1px var(--line-2), 0 18px 40px -18px color-mix(in oklab, var(--violet) 70%, transparent), inset 0 1px 0 rgb(255 255 255 / 0.18);
+  animation: medal-in 700ms cubic-bezier(0.2, 1.3, 0.4, 1) both;
+}
+@keyframes medal-in { from { opacity: 0; transform: scale(0.6) rotate(-20deg); } }
+.step-chip, .letter-tile { animation: rise-in 380ms var(--ease-out) both; }
+.animal-medal { background: radial-gradient(circle at 40% 35%, color-mix(in oklab, var(--coral) 28%, transparent), var(--card-2)); box-shadow: 0 0 0 1px var(--line-2), 0 18px 40px -20px color-mix(in oklab, var(--coral) 80%, transparent); animation: medal-in 700ms cubic-bezier(0.2, 1.3, 0.4, 1) both; }
+.angel-input { caret-color: var(--sun); text-shadow: 0 0 28px color-mix(in oklab, var(--sun) 45%, transparent); }
+
+/* Passport */
+.passport {
+  background:
+    radial-gradient(100% 120% at 100% 0%, color-mix(in oklab, var(--sun) 12%, transparent), transparent 55%),
+    radial-gradient(90% 100% at 0% 100%, color-mix(in oklab, var(--violet) 14%, transparent), transparent 60%),
+    var(--card);
+  box-shadow: var(--shadow-md), inset 0 0 0 1px var(--line);
+}
+.passport-stamp { background: var(--fill); filter: grayscale(1); opacity: 0.55; transition: transform 160ms var(--ease-out), opacity 200ms ease, filter 200ms ease; }
+.passport-stamp:hover { opacity: 0.9; transform: translateY(-2px); }
+.passport-stamp.is-stamped {
+  filter: none;
+  opacity: 1;
+  background: color-mix(in oklab, var(--sun) 16%, var(--card-2));
+  box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--sun) 60%, transparent);
+  animation: stamp-pop 520ms cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+@keyframes stamp-pop { from { opacity: 0.4; transform: scale(1.25) rotate(-6deg); } }
+
+/* Lo Shu */
+.loshu-cell { transition: background 200ms ease, box-shadow 200ms ease, transform 200ms var(--ease-out); animation: medal-in 520ms cubic-bezier(0.2, 1.3, 0.4, 1) both; }
+.loshu-cell.is-on { background: color-mix(in oklab, var(--sun) 16%, var(--card-2)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--sun) 45%, transparent); }
+.loshu-cell.is-off { background: var(--fill); color: var(--text-3); }
+.loshu-cell.is-hl { transform: scale(1.06); box-shadow: inset 0 0 0 2px var(--violet), 0 10px 30px -12px var(--violet); }
+
+/* Chart wheel */
+.chart-wheel .wheel-planet { animation: rise-in 500ms var(--ease-out) both; }
+.chart-wheel .aspect-line { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw-line 1.2s var(--ease-out) forwards; }
+@keyframes draw-line { to { stroke-dashoffset: 0; } }
+
+/* Moon */
+.moon-stage { background: radial-gradient(70% 90% at 15% 30%, color-mix(in oklab, var(--violet) 14%, transparent), transparent 70%), var(--card); }
+.moon-glow { background: radial-gradient(closest-side, rgb(255 246 214 / 0.65), transparent); transform: scale(1.35); filter: blur(10px); }
+.merc-hero.is-retro { background: radial-gradient(80% 100% at 50% 0%, color-mix(in oklab, var(--coral) 18%, transparent), transparent 70%), var(--card); }
+.merc-hero.is-direct { background: radial-gradient(80% 100% at 50% 0%, color-mix(in oklab, var(--mint) 16%, transparent), transparent 70%), var(--card); }
+
+/* Palm */
+.palm-hand { fill: color-mix(in oklab, var(--sun) 14%, var(--card-2)); stroke: var(--line-2); stroke-width: 1.2; transition: fill 240ms ease; }
+.palm-hand.is-on { fill: color-mix(in oklab, var(--violet) 22%, var(--card-2)); stroke: var(--violet); }
+.palm-line { fill: none; stroke: color-mix(in oklab, var(--text) 30%, transparent); stroke-width: 2.4; stroke-linecap: round; transition: stroke 240ms ease, stroke-width 240ms ease; }
+.palm-line.is-on { stroke: var(--violet); stroke-width: 4; filter: drop-shadow(0 0 6px color-mix(in oklab, var(--violet) 70%, transparent)); }
+
+/* Human Design */
+.hd-channel { stroke: color-mix(in oklab, var(--text) 13%, transparent); }
+.hd-channel.is-on { stroke: color-mix(in oklab, var(--rose) 70%, var(--text)); }
+.hd-center { fill: color-mix(in oklab, var(--text) 6%, var(--card)); stroke: color-mix(in oklab, var(--text) 40%, transparent); stroke-width: 1.5; animation: medal-in 520ms cubic-bezier(0.2, 1.3, 0.4, 1) both; transform-box: fill-box; transform-origin: center; }
+.hd-center.is-on { fill: var(--c); stroke: color-mix(in oklab, var(--c) 70%, black); }
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-card .flip-side { transition: none; }
+  .card-fan .fan-card, .deck-shuffle .deck-card, .answer-stamp, .meter-fill, .num-medallion, .step-chip, .letter-tile, .animal-medal, .passport-stamp.is-stamped, .loshu-cell, .chart-wheel .wheel-planet, .hd-center, .flip-card.is-flipped .tarot-face { animation: none; }
+  .chart-wheel .aspect-line { animation: none; stroke-dashoffset: 0; }
+}

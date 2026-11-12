@@ -3,13 +3,14 @@ import type { ReactNode } from "react";
 import { SIGNS } from "@naksha/engine";
 import { AppPromo } from "./promo";
 import { SiteNav } from "./site-nav";
-import { GlassIcon } from "@/components/ui/primitives";
 import { CITIES } from "@/lib/site/cities";
 import { ldJson } from "@/lib/site/seo";
 
 
 export { hiHref, type SiteTool, toneOf, TOOLS } from "@/lib/site/tools-data";
 import { hiHref, type SiteTool, toneOf, TOOLS } from "@/lib/site/tools-data";
+import { ToolGlyph } from "./tool-glyph";
+export { ToolGlyph } from "./tool-glyph";
 
 /** A tool as a living card: glass icon tile, hover glow in the tool's colour, sliding arrow. */
 export function ToolCard({ t, lang = "en", compact = false }: { t: SiteTool; lang?: "en" | "hi"; compact?: boolean }) {
@@ -17,7 +18,7 @@ export function ToolCard({ t, lang = "en", compact = false }: { t: SiteTool; lan
   return (
     <Link href={hi ? hiHref(t.href) : t.href} style={{ ["--tone" as string]: toneOf(t.icon) }} className={`tool-card surface flex items-start gap-3.5 rounded-[24px] ${compact ? "p-3.5" : "p-4 sm:p-5"}`}>
       <span className={`tool-tile grid shrink-0 place-items-center rounded-[18px] ${compact ? "size-12" : "size-14"}`}>
-        <GlassIcon name={t.icon} size={compact ? 34 : 40} className="tool-icon" />
+        <ToolGlyph t={t} size={compact ? 34 : 40} className="tool-icon" />
       </span>
       <span className="min-w-0 flex-1">
         <span className="flex items-center justify-between gap-2">
@@ -26,7 +27,7 @@ export function ToolCard({ t, lang = "en", compact = false }: { t: SiteTool; lan
             →
           </span>
         </span>
-        <span className="block text-caption text-ink-3">{hi ? t.title : t.hi}</span>
+        {t.art ? null : <span className="block text-caption text-ink-3">{hi ? t.title : t.hi}</span>}
         {compact ? null : <span className="mt-1.5 block text-body-sm text-ink-2">{hi ? t.bodyHi : t.body}</span>}
       </span>
     </Link>
@@ -169,7 +170,8 @@ export function SiteFooter({ lang = "en" }: { lang?: "en" | "hi" }) {
   const tool = (t: SiteTool): [string, string] => [hi ? hiHref(t.href) : t.href, hi ? t.hi : t.title];
   const cols: Array<{ title: string; links: Array<[string, string]> }> = [
     { title: L("Daily and dates", "पंचांग और तिथियाँ"), links: TOOLS.filter((t) => t.group === "daily").map(tool) },
-    { title: L("Calculators", "कुंडली और गणना"), links: TOOLS.filter((t) => t.group !== "daily").map(tool) },
+    { title: L("Calculators", "कुंडली और गणना"), links: TOOLS.filter((t) => t.group !== "daily" && !t.art).map(tool) },
+    ...(hi ? [] : [{ title: "World astrology", links: TOOLS.filter((t) => t.art).map(tool) }]),
     { title: L("Panchang by city", "शहरों का पंचांग"), links: [...cities.map((c): [string, string] => [`${hi ? "/hi" : ""}/panchang/${c.slug}`, hi ? `${c.hi} पंचांग` : `${c.name} Panchang`]), [hi ? "/hi/panchang" : "/panchang", L("All cities", "सभी शहर")]] },
     { title: L("Rashifal", "राशिफल"), links: SIGNS.map((s, i): [string, string] => [`${hi ? "/hi" : ""}/rashifal/${SIGN_SLUGS[i]}`, hi ? `${s.hi} राशिफल` : `${s.en} (${s.sa}) rashifal`]) },
     {
@@ -194,7 +196,7 @@ export function SiteFooter({ lang = "en" }: { lang?: "en" | "hi" }) {
   ];
   return (
     <footer lang={hi ? "hi" : undefined} className="relative mt-10 border-t border-line">
-      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-2 sm:px-8 lg:grid-cols-5">
+      <div className={`mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-2 sm:px-8 ${cols.length > 5 ? "lg:grid-cols-6" : "lg:grid-cols-5"}`}>
         {cols.map((c) => (
           <div key={c.title}>
             <p className="text-body-sm font-semibold">{c.title}</p>

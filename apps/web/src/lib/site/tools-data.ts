@@ -1,6 +1,11 @@
 import type { GlassIconName } from "@naksha/core/types";
+import { WORLD_TOOLS } from "@/lib/world/tools";
 
-export type SiteTool = { href: string; title: string; hi: string; body: string; bodyHi: string; icon: GlassIconName; group: "daily" | "kundli" | "dosha" | "names" };
+export type SiteTool = { href: string; title: string; hi: string; body: string; bodyHi: string; icon: GlassIconName; group: "daily" | "kundli" | "dosha" | "names" | "tarot" | "western" | "numbers"; art?: string };
+
+/** The Vedic tool groups (the original, bilingual set). */
+export const VEDIC_GROUPS = ["daily", "kundli", "dosha", "names"] as const;
+export const isWorld = (t: SiteTool) => !!t.art;
 
 const TONE: Record<GlassIconName, string> = { kundli: "var(--violet)", match: "var(--rose)", panchang: "var(--sun)", today: "var(--coral)", shield: "var(--rose)", dasha: "var(--teal)", insight: "var(--mint)", bell: "var(--sun)", transit: "var(--sky)", nakshatra: "var(--blue)", profile: "var(--violet)", ask: "var(--violet)", learn: "var(--mint)", upload: "var(--sky)", settings: "var(--sky)", yoga: "var(--sun)" };
 export const toneOf = (icon: GlassIconName) => TONE[icon] ?? "var(--violet)";
@@ -26,6 +31,8 @@ export const TOOLS: SiteTool[] = [
   { href: "/numerology-calculator", title: "Numerology Calculator", hi: "अंक ज्योतिष", body: "Moolank, Bhagyank and name number with their planets.", bodyHi: "मूलांक, भाग्यांक और नामांक, उनके स्वामी ग्रह सहित।", icon: "insight", group: "names" },
   { href: "/rashi-by-name", title: "Rashi by Name", hi: "नाम से राशि", body: "Find the Rashi and nakshatra your name's first syllable belongs to.", bodyHi: "नाम के पहले अक्षर से जानें आपकी नाम राशि और नक्षत्र।", icon: "profile", group: "names" },
   { href: "/baby-names", title: "Baby Names by Nakshatra", hi: "नक्षत्र से नाम", body: "Lucky first syllables and names for each birth star.", bodyHi: "हर जन्म नक्षत्र के नामाक्षर और उनसे शुरू होने वाले नाम।", icon: "nakshatra", group: "names" },
+  // World tools (English only): Western astrology, tarot, numerology and more.
+  ...WORLD_TOOLS.map((w): SiteTool => ({ href: w.href, title: w.title, hi: w.title, body: w.body, bodyHi: w.body, icon: w.icon, group: w.group, art: w.art })),
 ];
 
 const HI_READY = ["/panchang", "/rashifal", "/rashifal-2027", "/rahu-kaal/", "/choghadiya/", "/festivals/", "/gochar", "/free-kundli", "/kundli-matching", "/moon-sign-calculator", "/nakshatra-calculator", "/ascendant-calculator", "/mangal-dosha-calculator", "/kaal-sarp-dosh-calculator", "/sade-sati-calculator", "/dasha-calculator", "/numerology-calculator", "/rashi-by-name", "/muhurat", "/baby-names"];
