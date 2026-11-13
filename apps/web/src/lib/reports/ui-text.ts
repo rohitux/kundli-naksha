@@ -42,6 +42,7 @@ export interface ReportUi {
   timelineAria: (label: string, from: string, to: string, score: number) => string;
   timelineNote: string;
   strongest: string;
+  ringNote: string;
   method: string;
   era: string;
   foot: string;
@@ -83,6 +84,7 @@ const EN: ReportUi = {
   timelineAria: (label, from, to, score) => `${label}, ${from} to ${to}, score ${score} out of 100`,
   timelineNote: "Bars sit on one shared timeline; a darker bar is a stronger period.",
   strongest: "strongest",
+  ringNote: "Each koota's arc is as wide as the points it can award, so a full circle is 36.",
   method: "Lahiri ayanamsha, whole-sign houses, North Indian chart",
   era: "CE",
   foot: "Kundli Naksha · kundlinaksha.com · Calculated with the Naksha engine (Lahiri ayanamsha). For reflection and planning; not a substitute for professional advice.",
@@ -124,6 +126,7 @@ const HI: ReportUi = {
   timelineAria: (label, from, to, score) => `${label}, ${from} से ${to} तक, अंक ${score} में से 100`,
   timelineNote: "सभी पट्टियाँ एक ही समय-रेखा पर हैं; गहरी पट्टी अधिक प्रबल काल है।",
   strongest: "सबसे प्रबल",
+  ringNote: "हर कूट का चाप उतना ही चौड़ा है जितने अंक वह दे सकता है, इसलिए पूरा वृत्त 36 का है।",
   method: "लाहिड़ी अयनांश, पूर्ण राशि भाव, उत्तर भारतीय चक्र",
   era: "ई.",
   foot: "कुंडली नक्शा · kundlinaksha.com · नक्शा इंजन से गणना (लाहिड़ी अयनांश)। चिंतन और योजना के लिए; किसी पेशेवर सलाह का विकल्प नहीं।",

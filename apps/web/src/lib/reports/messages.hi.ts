@@ -1114,3 +1114,14 @@ Object.assign(MESSAGES_HI_EXTRA, {
 });
 
 PATTERNS_HI_5.push([/^(\d+) bindus$/, (m) => `${m[1]} बिंदु`]);
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  /* the sub-heads that break the longer sections */
+  Strengths: "बल",
+  "Care points": "सावधानी के बिंदु",
+  Guidance: "मार्गदर्शन",
+  "The strongest windows": "सबसे प्रबल काल",
+  "Porutham and Mangal": "पोरुत्तम और मंगल",
+  "Why the chart leans this way": "कुंडली इस ओर क्यों झुकती है",
+  "The major transits, in order": "मुख्य गोचर, क्रम से",
+});

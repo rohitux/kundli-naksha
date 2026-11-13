@@ -302,7 +302,9 @@ function BlockView({ b }: { b: Block }) {
       if (patri) {
         const peak = Math.max(...b.items.map((i) => i.score));
         return (
-          <div tabIndex={0} role="region" aria-label={ui.period} className={cx("rd-sheet overflow-x-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus)]", b.items.length <= 6 && "rd-sheet--whole")}>
+          <>
+          <Timeline items={b.items} />
+          <div tabIndex={0} role="region" aria-label={ui.period} className={cx("rd-sheet mt-5 overflow-x-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus)]", b.items.length <= 6 && "rd-sheet--whole")}>
             <table>
               <thead>
                 <tr>
@@ -326,6 +328,7 @@ function BlockView({ b }: { b: Block }) {
               </tbody>
             </table>
           </div>
+          </>
         );
       }
       return <Timeline items={b.items} />;
@@ -455,6 +458,10 @@ function BlockView({ b }: { b: Block }) {
           })}
         </div>
       );
+    case "h3":
+      return <h3 className="rd-subhead">{b.text}</h3>;
+    case "kootas":
+      return <KootaRing items={b.items} total={b.total} />;
     case "months": {
       if (patri) {
         const cols = b.items[0]?.areas.map((a2) => a2.label) ?? [];
@@ -553,6 +560,76 @@ function pairs(blocks: Block[]): Block[][] {
     } else out.push([blocks[i]!]);
   }
   return out;
+}
+
+/* ------------------------------------------------------------------ */
+/* Ashtakoota ring                                                      */
+/* ------------------------------------------------------------------ */
+
+const polar = (cx: number, cy: number, r: number, deg: number): [number, number] => {
+  const a = ((deg - 90) * Math.PI) / 180;
+  return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+};
+/** An annular wedge between two radii and two angles. */
+function band(cx: number, cy: number, r1: number, r2: number, a0: number, a1: number) {
+  const [x0, y0] = polar(cx, cy, r2, a0);
+  const [x1, y1] = polar(cx, cy, r2, a1);
+  const [x2, y2] = polar(cx, cy, r1, a1);
+  const [x3, y3] = polar(cx, cy, r1, a0);
+  const big = a1 - a0 > 180 ? 1 : 0;
+  return `M ${x0} ${y0} A ${r2} ${r2} 0 ${big} 1 ${x1} ${y1} L ${x2} ${y2} A ${r1} ${r1} 0 ${big} 0 ${x3} ${y3} Z`;
+}
+
+/**
+ * The eight kootas as one circle. A koota's arc is as wide as the points it
+ * can award, so a full circle is 36 and the struck length is the score —
+ * the shape shows where the points were lost, which a total cannot.
+ */
+function KootaRing({ items, total }: { items: Array<{ name: string; score: number; max: number }>; total: number }) {
+  const ui = useUi();
+  const sum = items.reduce((a, k) => a + k.max, 0) || 36;
+  const CX = 210;
+  const CY = 148;
+  const R2 = 88;
+  const R1 = 66;
+  const GAP = 1.6;
+  let at = 0;
+  const segs = items.map((k) => {
+    const span = (k.max / sum) * 360;
+    const a0 = at + GAP / 2;
+    const a1 = at + span - GAP / 2;
+    at += span;
+    return { k, a0, a1, mid: (a0 + a1) / 2, fill: a0 + (a1 - a0) * (k.max ? k.score / k.max : 0) };
+  });
+  return (
+    <figure className="rd-ring">
+      <svg viewBox="0 0 420 296" role="img" aria-label={`${total} / ${sum}`} className="w-full">
+        {segs.map(({ k, a0, a1, mid, fill }) => {
+          const [lx, ly] = polar(CX, CY, k.max <= 2 ? 122 : 106, mid);
+          const anchor = Math.abs(Math.cos(((mid - 90) * Math.PI) / 180)) < 0.25 ? "middle" : mid < 180 ? "start" : "end";
+          return (
+            <g key={k.name}>
+              <path d={band(CX, CY, R1, R2, a0, a1)} fill="var(--line)" />
+              {k.score > 0 ? <path d={band(CX, CY, R1, R2, a0, fill)} fill="var(--hingul, currentColor)" /> : null}
+              <text x={lx} y={ly} textAnchor={anchor} fontSize={9} letterSpacing="0.06em" fill="var(--text-3)" style={{ textTransform: "uppercase" }}>
+                {k.name}
+              </text>
+              <text x={lx} y={ly + 12} textAnchor={anchor} fontSize={10.5} fontWeight={600} fill="var(--text-2)" style={{ fontVariantNumeric: "tabular-nums" }}>
+                {k.score}/{k.max}
+              </text>
+            </g>
+          );
+        })}
+        <text x={CX} y={CY - 2} textAnchor="middle" fontSize={30} fontWeight={500} fill="var(--text)" style={{ fontVariantNumeric: "tabular-nums" }}>
+          {total}
+        </text>
+        <text x={CX} y={CY + 18} textAnchor="middle" fontSize={11} letterSpacing="0.1em" fill="var(--text-3)">
+          / {sum}
+        </text>
+      </svg>
+      <figcaption>{ui.ringNote}</figcaption>
+    </figure>
+  );
 }
 
 function SectionView({ s, n, kind }: { s: Section; n: number; kind: string }) {

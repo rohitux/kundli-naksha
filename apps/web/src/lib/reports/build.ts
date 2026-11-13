@@ -22,6 +22,11 @@ import { MESSAGES_HI, MESSAGES_HI_EXTRA, PATTERNS_HI, PATTERNS_HI_2, PATTERNS_HI
 export type Tone = "good" | "care" | "info";
 export type Block =
   | { t: "p"; text: string }
+  /** A sub-head inside a long section, so three lists are not one wall. */
+  | { t: "h3"; text: string }
+  /** The eight kootas as a ring: each arc is as wide as the points it can
+   *  award, so the struck length around the circle is the score out of 36. */
+  | { t: "kootas"; items: Array<{ name: string; score: number; max: number }>; total: number }
   | { t: "facts"; items: Array<{ label: string; value: string; sub?: string }> }
   | { t: "callout"; tone: Tone; title?: string; text: string }
   | { t: "list"; items: string[]; style?: "check" | "dot" | "care" }
@@ -372,6 +377,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     blocks: [
       { t: "p", text: `Marriage tends to happen in the dasha or sub-period of planets connected with the 7th house (here ${pn(lord7)}, the 7th lord), Venus, the Darakaraka (${pn(dk)}) and planets in the 7th, especially when Jupiter's transit touches the 7th house, its lord or the Lagna. Each sub-period below is scored on those links.` },
       { t: "timeline", items: ranked.slice(0, 18).map((w) => ({ label: `${pn(w.a.path[0]!)} – ${pn(w.a.lord)}`, start: w.a.start, end: w.a.end, score: w.score, note: `Age ${Math.floor(w.age)}${w.jupHits ? " · Jupiter's transit supports" : ""}`, noteLabel: "Age" })) },
+      { t: "h3", text: "The strongest windows" },
       strong.length
         ? { t: "list", style: "check", items: strong.map((w) => `${monthYear(w.a.start)} to ${monthYear(w.a.end)}: ${pn(w.a.path[0]!)}–${pn(w.a.lord)} period (score ${w.score})${w.jupHits ? ", with Jupiter's transit supporting" : ""}.`) }
         : { t: "callout", tone: "info", text: "No sub-period stands out strongly in this window; marriage can still happen in any period when the wider chart and your circumstances support it." },
@@ -400,7 +406,8 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
       kicker: "Ashtakoota and Porutham",
       teaser: `Guna Milan: ${m.total} of 36.`,
       blocks: [
-        { t: "meters", items: [{ label: "Guna Milan (Ashtakoota)", value: clamp((m.total / 36) * 100, 0, 100), raw: { value: m.total, max: 36 }, note: m.total >= 25 ? "Very good. 18 of 36 is the traditional threshold." : m.total >= 18 ? "Acceptable. 18 of 36 is the traditional threshold." : "Below the traditional threshold of 18 of 36. Tradition weighs Nadi, Bhakoot and Mangal alongside the total, so read the rows below before drawing a conclusion." }] },
+        { t: "p", text: m.total >= 25 ? "Very good. 18 of 36 is the traditional threshold." : m.total >= 18 ? "Acceptable. 18 of 36 is the traditional threshold." : "Below the traditional threshold of 18 of 36. Tradition weighs Nadi, Bhakoot and Mangal alongside the total, so read the rows below before drawing a conclusion." },
+        { t: "kootas", items: m.kootas.map((k) => ({ name: k.name, score: k.score, max: k.max })), total: m.total },
         { t: "table", head: ["Koota", "Compares", "Score"], rows: m.kootas.map((k) => [k.name, k.compares, `${k.score} / ${k.max}`]) },
         {
           t: "callout",
@@ -416,6 +423,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
               : "No Bhakoot dosha: the Moon signs sit at a distance tradition considers harmonious."
           }`,
         },
+        { t: "h3", text: "Porutham and Mangal" },
         { t: "p", text: `South Indian Porutham: ${por.matched} of 10 matched${por.essentialsOk ? ", with Rajju and Vedha clear" : "; Rajju or Vedha needs attention"}. Mangal: ${m.mangal.note}` },
       ],
     });
@@ -453,8 +461,11 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     kicker: "Living it well",
     teaser: `${plural(strengths.length, "strength")} and ${plural(care.length, "care point")} for your marriage.`,
     blocks: [
+      { t: "h3", text: "Strengths" },
       { t: "list", style: "check", items: strengths },
+      { t: "h3", text: "Care points" },
       { t: "list", style: "care", items: care },
+      { t: "h3", text: "Guidance" },
       { t: "list", style: "dot", items: T.GUIDANCE_MARRIAGE },
     ],
   });
@@ -654,6 +665,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
     teaser: `Your chart leans ${bizPct >= 55 ? "towards business" : bizPct <= 45 ? "towards employment" : "evenly"}.`,
     blocks: [
       { t: "meters", items: [{ label: "Business inclination", value: bizPct }, { label: "Employment inclination", value: 100 - bizPct }] },
+      { t: "h3" as const, text: "Why the chart leans this way" },
       why.length ? { t: "list", style: "check", items: why } : { t: "p", text: "No strong pull either way: you can succeed in a role or in your own venture; let opportunity and temperament decide." },
       { t: "p", text: bizPct >= 55 ? "A sensible path is often to gain experience in a job first, then build your own venture during a strong dasha period." : "You may do best within an organisation where your skills grow with responsibility; consulting or a side venture can come later." },
     ],
@@ -848,6 +860,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
     teaser: "Saturn into Aries and Jupiter's moves, counted from your Moon and Lagna.",
     blocks: [
       { t: "facts", items: (["saturn", "jupiter", "rahu", "ketu"] as PlanetId[]).map((id) => { const p = jan1.find((x) => x.id === id)!; return { label: `${pn(id)} on 1 January`, value: signEn(p.sign, locale), sub: `${T.ORD[fromMoon(p.sign) - 1]} from your Moon${fromLagna(p.sign) ? ` · ${T.ORD[fromLagna(p.sign)! - 1]} from Lagna` : ""}` }; }) },
+      { t: "h3", text: "The major transits, in order" },
       { t: "table", head: ["Date", "Event", "From your Moon", "From your Lagna"], rows: events.map((e) => [fmt(e.at), `${pn(e.planet)} ${e.kind === "ingress" ? `enters ${signEn(e.sign, locale)}` : e.kind === "retrograde" ? `turns retrograde in ${signEn(e.sign, locale)}` : `turns direct in ${signEn(e.sign, locale)}`}`, `${T.ORD[fromMoon(e.sign) - 1]} house${GOCHARA_GOOD[e.planet].includes(fromMoon(e.sign)) ? " (favourable)" : ""}`, fromLagna(e.sign) ? `${T.ORD[fromLagna(e.sign)! - 1]} house` : "—"]) },
       { t: "p", text: "Transits are read from the Moon (classical gochara) and, for timing life areas, from the Lagna. A favourable transit opens doors; a challenging one asks for patience in that house's matters." },
     ],
@@ -1199,6 +1212,7 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
       kicker: "Ashtakoota",
       teaser: `${match.total} of 36 gunas.`,
       blocks: [
+        { t: "kootas", items: match.kootas.map((k) => ({ name: k.name, score: k.score, max: k.max })), total: match.total },
         { t: "table", head: ["Koota", "Score"], rows: match.kootas.map((k) => [k.name, `${k.score} / ${k.max}`]) },
         { t: "p", text: `${match.nadiDosha.present ? "Nadi dosha is present" + (match.nadiDosha.exceptions.length ? `, with exceptions (${match.nadiDosha.exceptions.join("; ")})` : "") : "No Nadi dosha"}. ${match.bhakootDosha.present ? `Bhakoot dosha${match.bhakootDosha.exceptions.length ? " is relaxed by classical exceptions" : " is present"}` : "No Bhakoot dosha"}. ${match.mangal.note}` },
       ],

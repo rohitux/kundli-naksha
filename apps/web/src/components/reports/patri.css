@@ -607,11 +607,7 @@
   font-weight: 500;
   font-size: 1rem;
 }
-.report-doc[data-variant="patri"] .rd-subhead::before {
-  content: "॥ ";
-  font-family: var(--font-deva), serif;
-  color: var(--hingul);
-}
+
 
 /* A strength is a figure with a short scale beside it, the way a register
    prints a reading. A rail the full measure of the page is a progress bar,
@@ -689,4 +685,22 @@
   .report-doc[data-variant="patri"] .rd-toc-t::after {
     display: none;
   }
+}
+
+/* The koota ring: one circle, read at a glance, with the table beneath it
+   for the exact figures. Centred and held to a width where the eight
+   labels around the rim stay clear of one another. */
+.rd-ring {
+  margin-inline: auto;
+  max-width: 24rem;
+}
+.rd-ring svg {
+  display: block;
+}
+.rd-ring figcaption {
+  margin-block-start: 0.1rem;
+  text-align: center;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--text-3);
 }
