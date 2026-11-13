@@ -13,7 +13,7 @@ import { NUMBER_INFO, numerology } from "@naksha/core/numerology";
 import type { ReportKind } from "./catalog";
 import { interp } from "./interp";
 import { copyFor, type Copy } from "./copy";
-import { MESSAGES_HI, MESSAGES_HI_EXTRA, PATTERNS_HI, PATTERNS_HI_2, PATTERNS_HI_3 } from "./messages.hi";
+import { MESSAGES_HI, MESSAGES_HI_EXTRA, PATTERNS_HI, PATTERNS_HI_2, PATTERNS_HI_3, PATTERNS_HI_4 } from "./messages.hi";
 
 /* ------------------------------------------------------------------ */
 /* Model                                                                 */
@@ -87,7 +87,7 @@ function localise<T>(value: T, locale: "en" | "hi"): T {
   const tr = (x: string): string => {
     const direct = MESSAGES_HI[x] ?? MESSAGES_HI_EXTRA[x];
     if (direct) return direct;
-    for (const [re, out] of [...PATTERNS_HI_2, ...PATTERNS_HI_3, ...PATTERNS_HI]) {
+    for (const [re, out] of [...PATTERNS_HI_2, ...PATTERNS_HI_3, ...PATTERNS_HI_4, ...PATTERNS_HI]) {
       const m = x.match(re);
       if (m) return out(m);
     }
