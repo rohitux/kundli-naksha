@@ -38,9 +38,6 @@ function ReportCard({ r }: { r: ReportInfo }) {
           <p className="text-title-3 leading-tight">{r.title}</p>
           <p className="mt-0.5 text-caption text-ink-3">{r.pages}</p>
         </div>
-        <span className="tool-arrow text-ink-3" aria-hidden>
-          →
-        </span>
       </div>
       <p className="text-body-sm text-ink-2">{r.tagline}</p>
       <div className="mt-auto flex items-center justify-between border-t border-line pt-3">
@@ -183,7 +180,7 @@ export function ReportLanding({ slug }: { slug: string }) {
         ]),
       ]}
     >
-      <PageIntro eyebrow={`Personal report · ${r.pages}`} title={r.title} art={<WorldIcon name={r.icon} size={84} />} tone={r.tone}>
+      <PageIntro eyebrow="Personal report" title={r.title} art={<WorldIcon name={r.icon} size={84} />} tone={r.tone}>
         {r.tagline}
       </PageIntro>
 
@@ -204,19 +201,23 @@ export function ReportLanding({ slug }: { slug: string }) {
             <p className="text-body-sm font-medium">{r.pages} · yours to keep as a PDF</p>
             <p className="mt-0.5 text-caption text-ink-3">No subscription. Read the opening sections free before you pay.</p>
           </div>
+          {/* The free sample is the only proof on this page that costs the
+              reader nothing, so it is a button and not a grey pill. */}
           <Link
             href={`/reports/${r.slug}/sample`}
-            className="pressable inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-fill-2 px-5 text-body-sm font-semibold hover:bg-hover"
+            className="pressable inline-flex h-11 w-full shrink-0 items-center justify-center gap-1.5 rounded-full border border-line-2 bg-fill-2 px-5 text-body-sm font-semibold text-ink hover:bg-hover sm:w-auto"
           >
-            See a full sample <ArrowRight className="size-3.5" aria-hidden />
+            Read a full sample free <ArrowRight className="size-3.5" aria-hidden />
           </Link>
         </div>
-        <div className="mt-4">
-          <ReportBuilder kind={r.kind} />
-        </div>
-        <p className="mt-3 flex items-center gap-2 px-1 text-caption text-ink-3">
+        {/* Before the form, not after it: nobody is reassured about their
+            birth details by a line they meet below the submit button. */}
+        <p className="mt-4 flex items-center gap-2 px-1 text-caption text-ink-3">
           <Lock className="size-3.5 shrink-0" aria-hidden /> Calculated in your browser. Your birth details never leave this device.
         </p>
+        <div className="mt-2">
+          <ReportBuilder kind={r.kind} />
+        </div>
       </section>
 
       <Section title="What is inside">
