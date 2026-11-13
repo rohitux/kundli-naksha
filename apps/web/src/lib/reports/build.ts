@@ -27,8 +27,10 @@ export type Block =
   | { t: "callout"; tone: Tone; title?: string; text: string }
   | { t: "list"; items: string[]; style?: "check" | "dot" | "care" }
   | { t: "table"; head: string[]; rows: string[][]; caption?: string }
-  | { t: "meters"; items: Array<{ label: string; value: number; note?: string }> }
-  | { t: "timeline"; items: Array<{ label: string; start: string; end: string; score: number; note: string }> }
+  /** `value` is 0-100 and drives the bar. `raw` overrides the printed figure
+   *  where the real scale is not a percentage (Guna Milan is out of 36). */
+  | { t: "meters"; items: Array<{ label: string; value: number; note?: string; raw?: { value: number; max: number } }> }
+  | { t: "timeline"; items: Array<{ label: string; start: string; end: string; score: number; note: string; noteLabel?: string }> }
   | { t: "chart"; title: string; lagnaSign: number | null; fallbackSign: number; placements: Array<{ id: PlanetId; sign: number; retrograde?: boolean }>; caption?: string }
   | { t: "names"; items: Array<{ en: string; hi: string; meaning: string; number: number; stars: number; tag?: string }> }
   | { t: "dates"; items: Array<{ date: string; weekday: string; grade: string; score: number; windows: string[]; tithi: string; nakshatra: string; why: string[] }> }
@@ -301,7 +303,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
   sections.push({
     id: "mangal",
     title: "Mangal dosha, explained honestly",
-    kicker: "Kuja dosha",
+    kicker: "Mangal dosha · also called Manglik or Kuja dosha",
     teaser: mangal.present ? (mangal.effective ? "Present: how to read it calmly." : "Present but cancelled by classical rules.") : "Not present in your chart.",
     blocks: [
       { t: "callout", tone: mangal.effective ? "care" : "good", title: mangal.present ? (mangal.effective ? "Mangal dosha is present" : "Mangal dosha is present but cancelled") : "No Mangal dosha", text: mangal.present ? (mangal.effective ? "Mars sits in one of the traditional houses. In matching, the classical advice is simply to prefer a partner who also has Mangal dosha, or a chart where it is cancelled. It is not a curse; a large share of all charts meet this condition." : `Classical cancellations apply: ${mangal.cancellations.join("; ")}.`) : `Mars is not in the 1st, 2nd, 4th, 7th, 8th or 12th house from your ${[...new Set(mangal.checks.map((ch) => (ch.from === "lagna" ? "Lagna" : ch.from === "moon" ? "Moon" : "Venus")))].join(", ")}.${c.lagna ? "" : " Without a birth time the Lagna cannot be checked."}` },
@@ -316,7 +318,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     teaser: strong.length ? `${strong.length} strong windows found, the first from ${monthYear(strong[0]!.a.start)}.` : "Your dasha and transit windows, ranked.",
     blocks: [
       { t: "p", text: `Marriage tends to happen in the dasha or sub-period of planets connected with the 7th house (here ${pn(lord7)}, the 7th lord), Venus, the Darakaraka (${pn(dk)}) and planets in the 7th, especially when Jupiter's transit touches the 7th house, its lord or the Lagna. Each sub-period below is scored on those links.` },
-      { t: "timeline", items: ranked.slice(0, 18).map((w) => ({ label: `${pn(w.a.path[0]!)} – ${pn(w.a.lord)}`, start: w.a.start, end: w.a.end, score: w.score, note: `Age ${Math.floor(w.age)}${w.jupHits ? " · Jupiter supports" : ""}` })) },
+      { t: "timeline", items: ranked.slice(0, 18).map((w) => ({ label: `${pn(w.a.path[0]!)} – ${pn(w.a.lord)}`, start: w.a.start, end: w.a.end, score: w.score, note: `Age ${Math.floor(w.age)}${w.jupHits ? " · Jupiter's transit supports" : ""}`, noteLabel: "Age" })) },
       strong.length
         ? { t: "list", style: "check", items: strong.map((w) => `${monthYear(w.a.start)} to ${monthYear(w.a.end)}: ${pn(w.a.path[0]!)}–${pn(w.a.lord)} period (score ${w.score})${w.jupHits ? ", with Jupiter's transit supporting" : ""}.`) }
         : { t: "callout", tone: "info", text: "No sub-period stands out strongly in this window; marriage can still happen in any period when the wider chart and your circumstances support it." },
@@ -345,9 +347,22 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
       kicker: "Ashtakoota and Porutham",
       teaser: `Guna Milan: ${m.total} of 36.`,
       blocks: [
-        { t: "meters", items: [{ label: "Guna Milan (Ashtakoota)", value: clamp((m.total / 36) * 100, 0, 100), note: `${m.total} of 36 · ${m.total >= 25 ? "very good" : m.total >= 18 ? "acceptable" : "below the traditional 18"}` }] },
+        { t: "meters", items: [{ label: "Guna Milan (Ashtakoota)", value: clamp((m.total / 36) * 100, 0, 100), raw: { value: m.total, max: 36 }, note: m.total >= 25 ? "Very good. 18 of 36 is the traditional threshold." : m.total >= 18 ? "Acceptable. 18 of 36 is the traditional threshold." : "Below the traditional threshold of 18 of 36. Tradition weighs Nadi, Bhakoot and Mangal alongside the total, so read the rows below before drawing a conclusion." }] },
         { t: "table", head: ["Koota", "Compares", "Score"], rows: m.kootas.map((k) => [k.name, k.compares, `${k.score} / ${k.max}`]) },
-        { t: "callout", tone: m.nadiDosha.present && !m.nadiDosha.exceptions.length ? "care" : "info", title: "Nadi and Bhakoot", text: `${m.nadiDosha.present ? `Nadi dosha present${m.nadiDosha.exceptions.length ? `, with exceptions: ${m.nadiDosha.exceptions.join("; ")}` : ""}.` : "No Nadi dosha."} ${m.bhakootDosha.present ? `Bhakoot dosha (${m.bhakootDosha.kind})${m.bhakootDosha.exceptions.length ? `, relaxed by: ${m.bhakootDosha.exceptions.join("; ")}` : ""}.` : "No Bhakoot dosha."}` },
+        {
+          t: "callout",
+          tone: m.nadiDosha.present && !m.nadiDosha.exceptions.length ? "care" : "info",
+          title: "Nadi and Bhakoot",
+          text: `${
+            m.nadiDosha.present
+              ? `Nadi dosha is present: both charts fall in the same nadi, the constitutional group counted from the birth star, which tradition reads as a caution about health and children. ${m.nadiDosha.exceptions.length ? `It is cancelled here by: ${m.nadiDosha.exceptions.join("; ")}.` : "Classical texts cancel it when the Moon signs differ, the birth stars differ or the rashi lords are the same, and many families weigh the whole chart rather than this one factor."}`
+              : "No Nadi dosha: the two charts fall in different nadis, which is what tradition looks for."
+          } ${
+            m.bhakootDosha.present
+              ? `Bhakoot dosha (${m.bhakootDosha.kind}) is present: the distance between the two Moon signs is one tradition reads as a strain on harmony.${m.bhakootDosha.exceptions.length ? ` It is relaxed by: ${m.bhakootDosha.exceptions.join("; ")}.` : ""}`
+              : "No Bhakoot dosha: the Moon signs sit at a distance tradition considers harmonious."
+          }`,
+        },
         { t: "p", text: `South Indian Porutham: ${por.matched} of 10 matched${por.essentialsOk ? ", with Rajju and Vedha clear" : "; Rajju or Vedha needs attention"}. Mangal: ${m.mangal.note}` },
       ],
     });
@@ -768,9 +783,17 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date()): Repo
       { t: "p", text: "Transits are read from the Moon (classical gochara) and, for timing life areas, from the Lagna. A favourable transit opens doors; a challenging one asks for patience in that house's matters." },
     ],
   });
+  const satKind = sat[0]?.kind;
+  const satTitle = !sat.length
+    ? `Saturn and your Moon in ${year}`
+    : satKind === "ashtama"
+      ? `Ashtama Shani in ${year}`
+      : satKind === "kantaka"
+        ? `Kantaka Shani in ${year}`
+        : `Sade Sati in ${year}`;
   sections.push({
     id: "sadesati",
-    title: `Sade Sati in ${year}`,
+    title: satTitle,
     kicker: "Saturn and your Moon",
     teaser: sat.length ? "A Saturn phase is active for you in this year." : "No Saturn phase for your Moon this year.",
     blocks: sat.length
@@ -889,7 +912,16 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
           { label: "Rashi (Moon sign)", value: sign(rashi) },
           { label: "Nakshatra lord", value: pn(nak.lord) },
           { label: "Deity and symbol", value: nak.deity, sub: nak.symbol },
-          { label: "Gana", value: nak.gana.charAt(0).toUpperCase() + nak.gana.slice(1) },
+          {
+            label: "Gana",
+            value: nak.gana.charAt(0).toUpperCase() + nak.gana.slice(1),
+            sub:
+              nak.gana === "deva"
+                ? "One of three temperament groups every nakshatra belongs to: gentle and cooperative by nature."
+                : nak.gana === "manushya"
+                  ? "One of three temperament groups every nakshatra belongs to: a balance of warmth and self-interest, the most common group."
+                  : "One of three temperament groups every nakshatra belongs to. Despite the name, it means forthright and strong-willed, not malevolent; it is used only for matching, never as a judgement on a child.",
+          },
           { label: "Lagna", value: c.lagna ? sign(c.lagna.sign) : "Needs birth time" },
         ] },
         { t: "p", text: NAKSHATRA_NATURE[moon.nakshatra]! },
@@ -1087,11 +1119,24 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
       kicker: "Related ceremonies",
       teaser: "Good dates before and after the wedding.",
       blocks: [
-        { t: "facts", items: [
-          ...engagement.slice(0, 2).map((e, i) => ({ label: i === 0 ? "Engagement / roka" : "Engagement, alternative", value: fmtD(e.date) })),
-          ...griha.slice(0, 2).map((e, i) => ({ label: i === 0 ? "Griha pravesh" : "Griha pravesh, alternative", value: fmtD(e.date) })),
-        ] },
-        { t: "p", text: "Engagement dates are checked as general auspicious days for both of you; griha pravesh dates follow the main wedding date." },
+        ...(engagement.length || griha.length
+          ? [
+              {
+                t: "facts" as const,
+                items: [
+                  ...engagement.slice(0, 2).map((e, i) => ({ label: i === 0 ? "Engagement / roka" : "Engagement, alternative", value: fmtD(e.date) })),
+                  ...griha.slice(0, 2).map((e, i) => ({ label: i === 0 ? "Griha pravesh" : "Griha pravesh, alternative", value: fmtD(e.date) })),
+                ],
+              },
+              { t: "p" as const, text: "Engagement dates are checked as general auspicious days for both of you; griha pravesh dates follow the main wedding date." },
+            ]
+          : [
+              {
+                t: "callout" as const,
+                tone: "info" as const,
+                text: "No clear engagement or griha pravesh date falls inside the window you chose. Widen the window on the form and these will fill in.",
+              },
+            ]),
       ],
     },
     {

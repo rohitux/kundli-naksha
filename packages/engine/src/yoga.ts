@@ -250,7 +250,7 @@ export function computeYogas(chart: Chart): YogaResult[] {
           requiresLagna: true,
           planets: [id],
           rule: "A single planet that rules both a kendra (4th, 7th or 10th) and a trikona (5th or 9th) from the Lagna.",
-          evidence: `${P(id)} rules houses ${hs.join(" and ")} for a ${signName(chart.lagna!.sign)} Lagna.`,
+          evidence: `${P(id)} rules houses ${hs.join(" and ")} for ${/^[AEIOU]/.test(signName(chart.lagna!.sign)) ? "an" : "a"} ${signName(chart.lagna!.sign)} Lagna.`,
           source: "Brihat Parashara Hora Shastra",
         });
       }

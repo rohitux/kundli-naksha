@@ -448,3 +448,28 @@
     radial-gradient(90% 130% at 100% 0%, color-mix(in oklab, var(--rt) 78%, white 6%), transparent 60%),
     linear-gradient(140deg, #1d1140 0%, color-mix(in oklab, var(--rt) 55%, #2b1a55) 55%, #140b2e 100%);
 }
+
+/* The chart key. Three lines, set quietly under the diagram. */
+.rd-chart-key {
+  margin: 0.9rem auto 0;
+  max-width: 34rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  list-style: none;
+  padding: 0.8rem 1rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-3);
+}
+.rd-chart-key li {
+  display: grid;
+  grid-template-columns: 0.9rem minmax(0, 1fr);
+  gap: 0.4rem;
+}
+.rd-chart-key li::before {
+  content: "।";
+  color: var(--hingul);
+}

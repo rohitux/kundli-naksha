@@ -90,8 +90,8 @@ function Meters({ items }: { items: Extract<Block, { t: "meters" }>["items"] }) 
           <div key={m.label} className="rd-gauge">
             <dt>{m.label}</dt>
             <dd>
-              {m.value}
-              <small>{ui.outOf}</small>
+              {m.raw ? m.raw.value : m.value}
+              <small>{m.raw ? `/${m.raw.max}` : ui.outOf}</small>
             </dd>
             <span className="rd-gauge-track" data-top={m.value === top ? 1 : 0} aria-hidden>
               <span style={{ width: `${Math.max(1.5, m.value)}%` }} />
@@ -309,7 +309,7 @@ function BlockView({ b }: { b: Block }) {
                   <th>{ui.from}</th>
                   <th>{ui.to}</th>
                   <th>{ui.bala}</th>
-                  <th>{ui.theme}</th>
+                  <th>{b.items[0]?.noteLabel ?? ui.theme}</th>
                 </tr>
               </thead>
               <tbody>
@@ -338,6 +338,15 @@ function BlockView({ b }: { b: Block }) {
             {b.title}
             {b.caption ? ` · ${b.caption}` : ""}
           </figcaption>
+          {/* Without this a first-time reader cannot tell what the twelve
+              compartments or the small numbers are. */}
+          {patri ? (
+            <ul className="rd-chart-key">
+              <li>{hi ? "सबसे ऊपर बीच वाला खाना पहला भाव (लग्न) है; भाव वहाँ से वामावर्त चलते हैं।" : "The top-centre compartment is the 1st house (Lagna); houses run anticlockwise from there."}</li>
+              <li>{hi ? "छोटा नीला अंक उस भाव की राशि है, 1 मेष से 12 मीन तक।" : "The small blue number in each compartment is its sign, 1 for Aries through 12 for Pisces."}</li>
+              <li>{hi ? "चिह्न ग्रह हैं; भाव वही है जहाँ ग्रह बैठा है।" : "The marks are the planets, each sitting in the house it occupies."}</li>
+            </ul>
+          ) : null}
         </figure>
       );
     case "names":
