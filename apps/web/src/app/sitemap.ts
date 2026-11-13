@@ -7,6 +7,7 @@ import { SITE_URL } from "@/lib/site/seo";
 import { CATEGORIES, liveArticles } from "@/lib/blog";
 import { hiHref } from "@/lib/site/tools-data";
 import { WORLD_SLUGS } from "@/lib/world/slugs";
+import { REPORTS } from "@/lib/reports/catalog";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const articles = await liveArticles();
@@ -24,6 +25,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...articles.map((a) => ({ ...u(`/blog/${a.slug}`, 0.8, "monthly"), lastModified: a.updated })),
     ...["/contact", "/privacy", "/terms", "/disclaimer"].map((x) => u(x, 0.3, "yearly")),
     ...TOOLS.filter((t) => !t.href.includes("/delhi") && !t.href.startsWith("/festivals")).map((t) => u(t.href, 0.9, "weekly")),
+    // Paid reports.
+    u("/reports", 0.95, "weekly"),
+    ...REPORTS.flatMap((r) => [u(`/reports/${r.slug}`, 0.9, "weekly"), u(`/reports/${r.slug}/sample`, 0.7, "monthly")]),
     // World tools and their detail pages (English only).
     u("/horoscope", 0.9, "daily"),
     ...WORLD_SLUGS.horoscope.map((s) => u(`/horoscope/${s}`, 0.8, "daily")),

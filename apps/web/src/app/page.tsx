@@ -8,6 +8,8 @@ import { GlassIcon, type GlassIconName, Ring } from "@/components/ui/primitives"
 import { ProDashboard, ProFeatureGrid } from "@/components/site/pro";
 import { AppPromo } from "@/components/site/promo";
 import { SiteFooter, ToolCard, TOOLS } from "@/components/site/site-chrome";
+import { REPORTS } from "@/lib/reports/catalog";
+import { WorldIcon } from "@/components/world/world-icon";
 import { SiteNav } from "@/components/site/site-nav";
 import { ldJson, SITE_URL } from "@/lib/site/seo";
 
@@ -308,6 +310,17 @@ export default function Landing() {
           <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {TOOLS.filter((t) => t.art).map((t) => (
               <ToolCard key={t.href} t={t} compact />
+            ))}
+          </div>
+          <h3 className="mt-12 text-title-1">Personal reports</h3>
+          <p className="mt-2 max-w-[60ch] text-body text-ink-2">Detailed reports built from your own chart, for the questions people actually ask. Free preview first, then one payment, no subscription.</p>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+            {REPORTS.map((r) => (
+              <Link key={r.slug} href={`/reports/${r.slug}`} style={{ ["--tone" as string]: r.tone }} className="tool-card surface flex flex-col gap-2.5 rounded-[24px] p-4">
+                <WorldIcon name={r.icon} size={44} className="tool-icon" />
+                <span className="text-body font-semibold">{r.title}</span>
+                <span className="mt-auto text-body-sm text-ink-2">₹{r.price} · free preview</span>
+              </Link>
             ))}
           </div>
           <AppPromo />

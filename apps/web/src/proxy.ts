@@ -3,6 +3,7 @@ import { CITIES } from "@/lib/site/cities";
 import { BLOG_SLUGS } from "@/lib/blog/slugs.generated";
 import { CATEGORIES } from "@/lib/blog/categories";
 import { WORLD_SLUGS } from "@/lib/world/slugs";
+import { REPORTS } from "@/lib/reports/catalog";
 import { FESTIVAL_SLUG_LIST, NAK_SLUG_LIST, PLANET_SLUG_LIST, SIGN_SLUG_LIST, YEAR_LIST } from "@/lib/site/slugs";
 
 const CITY = new Set(CITIES.map((c) => c.slug));
@@ -24,6 +25,8 @@ const VALID: Record<string, (parts: string[]) => boolean> = {
   grahas: ([p]) => PLANET_SLUG_LIST.includes(p!),
   ekadashi: ([y]) => YEAR_LIST.includes(y!),
   blog: ([a, b]) => (a === "category" ? b !== undefined && CATEGORY.has(b) : b === undefined && liveArticle(a!)),
+  // design-demo is the noindex route where report design directions are compared; it takes one free segment.
+  reports: ([s, x]) => (s === "design-demo" ? true : (x === undefined || x === "sample") && (s === "thank-you" ? x === undefined : REPORTS.some((r) => r.slug === s))),
   horoscope: ([s, x]) => x === undefined && WORLD_SLUGS.horoscope.includes(s!),
   "zodiac-compatibility": ([s, x]) => x === undefined && WORLD_SLUGS.pair.includes(s!),
   "tarot-card-meanings": ([s, x]) => x === undefined && WORLD_SLUGS.tarot.includes(s!),
@@ -53,5 +56,5 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/hi/:path+","/panchang/:path+", "/rahu-kaal/:path+", "/choghadiya/:path+", "/rashifal/:path+", "/rashifal-2027/:path+", "/rashi/:path+", "/nakshatra/:path+", "/baby-names/:path+", "/grahas/:path+", "/ekadashi/:path+", "/festivals/:path+", "/blog/:path+", "/horoscope/:path+", "/zodiac-compatibility/:path+", "/tarot-card-meanings/:path+", "/angel-numbers/:path+", "/dream-meaning/:path+", "/chinese-zodiac/:path+"],
+    "/hi/:path+","/panchang/:path+", "/rahu-kaal/:path+", "/choghadiya/:path+", "/rashifal/:path+", "/rashifal-2027/:path+", "/rashi/:path+", "/nakshatra/:path+", "/baby-names/:path+", "/grahas/:path+", "/ekadashi/:path+", "/festivals/:path+", "/blog/:path+", "/horoscope/:path+", "/zodiac-compatibility/:path+", "/tarot-card-meanings/:path+", "/angel-numbers/:path+", "/dream-meaning/:path+", "/chinese-zodiac/:path+", "/reports/:path+"],
 };

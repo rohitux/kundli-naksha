@@ -46,6 +46,7 @@ Written 12 Nov 2026. Start here to pick up where we left off. Related docs:
 | # | Task | Why | Status |
 |---|---|---|---|
 | 1 | **Kundli Pro goes live:** Razorpay, sign-in, saved charts, PDF report (₹251) | First revenue; nothing else matters if the site cannot earn | Not started; needs the user's Razorpay account |
+| 1b | **Report store — BUILT 13 Nov 2026** at `/reports`: marriage ₹399, career ₹399, Year Ahead 2027 ₹299, baby name ₹199, wedding muhurat ₹499. Free preview, instant generation in the browser, print to PDF, an SEO landing page and a public sample for each | Reports are the second-biggest revenue line for Indian astrology sites and need no astrologer roster | Built; waiting on Razorpay payment pages |
 | 2 | **Weekly and monthly rashifal** for 12 signs, English and Hindi | Among AstroSage's biggest traffic pages; our engine already has the transits | Not started |
 | 3 | **Hindi blog (`/hi/blog`)** | Hindi search demand is about the size of English, with weaker competition | Not started |
 | 4 | **Deepen guide pages:** 27 nakshatras, 12 rashis, 9 planets (about 230 words now; target 1,200+) | Quick win: the pages are already indexed | Not started |
@@ -79,7 +80,7 @@ Written 12 Nov 2026. Start here to pick up where we left off. Related docs:
 - [ ] Add a **www → apex redirect** in Amplify (Domain management).
 - [ ] Mark **GA4 conversions**: kundli generated, match done, Pro click (property `G-6W588SEJDT`).
 - [ ] Decide the **AI-training bots policy** in `robots.ts`. They are allowed today; search and answer bots stay allowed either way.
-- [ ] Create a **Razorpay** account and complete business KYC. This is needed for Phase 1 #1.
+- [ ] Create a **Razorpay** account and complete business KYC. Needed for Kundli Pro *and* for the five report payment pages (each payment page's success redirect must be `https://kundlinaksha.com/reports/thank-you?r=<report-slug>`; then set `NEXT_PUBLIC_REPORT_CHECKOUT_MARRIAGE`, `_CAREER`, `_YEAR`, `_BABY` and `_WEDDING` in Amplify).
 - [ ] Optional: name a real **Jyotish reviewer** for the editorial policy page.
 - [ ] Later: recruit one or two real astrologers for Phase 3.
 - [ ] Optional: set `ANTHROPIC_API_KEY` in Amplify to switch on the AI palm-photo reading (without it, the guided questions still work).

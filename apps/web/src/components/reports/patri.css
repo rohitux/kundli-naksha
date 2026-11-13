@@ -1,0 +1,450 @@
+/*
+ * The patri variant of the report document. Inert unless
+ * <ReportDoc variant="patri">. Palette and rules:
+ * docs/13-manuscript-design-spec.md
+ */
+
+.report-doc[data-variant="patri"] {
+  /* vermilion, measured on the card it sits on: 6.46:1 light, 5.05:1 dark */
+  --hingul: #b3291e;
+  --violet: var(--hingul);
+  --chart-line: rgb(90 55 25 / 0.32);
+  --fill: rgb(120 70 30 / 0.07);
+  --line: rgb(90 55 25 / 0.16);
+  --line-2: rgb(90 55 25 / 0.26);
+  --viz-1: #e8c6a0;
+  --viz-2: #dda36f;
+  --viz-3: #cf7445;
+  --viz-4: #bf4b2b;
+  --viz-5: #a3251b;
+}
+[data-theme="dark"] .report-doc[data-variant="patri"] {
+  --hingul: #e2593f;
+  --chart-line: rgb(255 196 150 / 0.24);
+  --fill: rgb(255 214 170 / 0.08);
+  --line: rgb(255 214 170 / 0.2);
+  --line-2: rgb(255 214 170 / 0.34);
+  --viz-1: #7a2d1f;
+  --viz-2: #a03d26;
+  --viz-3: #c25a35;
+  --viz-4: #de7d4f;
+  --viz-5: #f2a575;
+}
+
+/* Devanagari terms take the Devanagari face explicitly. Terms only, never
+   running UI: the Hindi routes set lang="hi" on <main>. */
+.report-doc[data-variant="patri"] :is(.rd-deva, .rd-colophon-mark, .rd-name-deva, [lang="sa"], [lang="hi"]) {
+  font-family: var(--font-deva), serif;
+  font-synthesis: none;
+  line-height: 1.75; /* tighter clips the matras */
+}
+.report-doc[data-variant="patri"] .rd-roman {
+  font-family: var(--font-sans);
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: 0.86rem;
+  color: color-mix(in oklab, var(--hingul) 70%, var(--text-3));
+}
+
+/* The cover: the same three gradient stops restruck in the warm range, and
+   the kundli itself as the watermark. The chart is a diagram, not an icon,
+   and it is the one mark no Western astrology site has. */
+/* The cover keeps its layout, type and mark; only the ground is restruck in
+   the warm range — lac, deep maroon, and a near-black that still has red in
+   it — in place of the three indigos. */
+.report-doc[data-variant="patri"] .rd-cover {
+  background:
+    radial-gradient(90% 120% at 100% 0%, color-mix(in oklab, var(--hingul) 72%, #ffd9a8 10%), transparent 60%),
+    radial-gradient(80% 110% at 0% 100%, color-mix(in oklab, var(--hingul) 45%, #3a1008), transparent 65%),
+    linear-gradient(140deg, #3d140c 0%, color-mix(in oklab, var(--hingul) 42%, #4a1a10) 55%, #24090a 100%);
+}
+
+/* The doubled rule — hairline, vermilion, hairline — is the only divider. */
+.report-doc[data-variant="patri"] .rd-head {
+  border-bottom: 0;
+  position: relative;
+}
+.report-doc[data-variant="patri"] .rd-head::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  height: 3px;
+  background: linear-gradient(180deg, var(--line-2) 0 1px, transparent 1px 1.5px, var(--hingul) 1.5px 2.5px, transparent 2.5px 3px);
+}
+.report-doc[data-variant="patri"] .rd-head .rd-num {
+  background: transparent;
+  color: var(--hingul);
+  padding-inline: 0;
+  letter-spacing: 0.1em;
+  font-family: var(--font-deva), serif;
+}
+
+/* Prose runs to a measure; tables, charts, registers and meters stay
+   full-bleed because they need the width. */
+.report-doc[data-variant="patri"] .rd-page > div > p,
+.report-doc[data-variant="patri"] .rd-open > p,
+.report-doc[data-variant="patri"] .rd-remark p,
+.report-doc[data-variant="patri"] .rd-points li {
+  max-width: 68ch;
+}
+
+/* The danda replaces the tick, the bullet and the sparkle. */
+.rd-danda {
+  flex: none;
+  color: var(--hingul);
+  font-family: var(--font-deva), serif;
+  font-size: 0.95em;
+  line-height: 1.35;
+}
+.rd-danda--ink {
+  color: var(--text-3);
+}
+.rd-points {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.rd-points li {
+  display: grid;
+  grid-template-columns: 1.4rem minmax(0, 1fr);
+  align-items: baseline;
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+/* The register: label, value, figure, one hairline per row. */
+.rd-register {
+  border-top: 1px solid var(--line);
+}
+.rd-register .rd-row {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 11rem) minmax(0, 1fr);
+  gap: 0.15rem 1.25rem;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+.rd-register dt {
+  color: var(--text-3);
+  font-size: 0.86rem;
+  letter-spacing: 0.01em;
+}
+/* The date is what the reader is scanning for. */
+.rd-register .rd-row--date > dt {
+  color: var(--text);
+  font-size: 1rem;
+  font-variant-numeric:;
+}
+.rd-register dd {
+  color: var(--text);
+  font-size: 0.98rem;
+  font-weight: 500;
+}
+.rd-register dd small,
+.rd-register dt small {
+  display: block;
+  font-weight: 400;
+  color: var(--text-3);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.rd-register dd strong {
+  display: block;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.rd-register .rd-row--name,
+.rd-register .rd-row--date {
+  grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr) auto auto;
+  gap: 0.15rem 1rem;
+}
+/* On a phone the four-column register has no room: the name or date keeps
+   the first line with its figures, and the detail runs full width beneath. */
+@media (max-width: 34rem) {
+  .rd-register .rd-row--name,
+  .rd-register .rd-row--date {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    column-gap: 0.75rem;
+  }
+  .rd-register :is(.rd-row--name, .rd-row--date) > dt {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .rd-register :is(.rd-row--name, .rd-row--date) > .rd-tally {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .rd-register :is(.rd-row--name, .rd-row--date) > .rd-anka {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .rd-register :is(.rd-row--name, .rd-row--date) > dd {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-block-start: 0.2rem;
+  }
+}
+
+.rd-name-deva {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+.rd-name-en {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-3);
+}
+/* A danda tally in place of star ratings. */
+.rd-tally {
+  color: var(--hingul);
+  font-family: var(--font-deva), serif;
+  letter-spacing: 0.12em;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+.rd-anka {
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+  min-width: 2ch;
+  text-align: end;
+}
+/* Red at row level only, for the best day(s) in the list. */
+.rd-register .rd-row--date[data-best] :is(dt, dd strong, .rd-anka) {
+  color: var(--hingul);
+}
+
+/* A remark is a rule in the margin, not a tinted status panel. */
+/* Vermilion marks a caution, as a scribe marked one; a blessing or a plain
+   note takes the ink rule. Two inks, not a traffic light. */
+.rd-remark {
+  border-inline-start: 2px solid var(--text-3);
+  padding-inline-start: 1rem;
+  padding-block: 0.15rem;
+}
+.rd-remark[data-tone="care"] {
+  border-inline-start-color: var(--hingul);
+}
+.rd-remark p:first-child:not(:last-child) {
+  color: var(--text);
+  font-weight: 500;
+  margin-block-end: 0.15rem;
+}
+.rd-remark p {
+  color: var(--text-2);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* Strength as a figure and a rule length. */
+.rd-gauges {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+.rd-gauge {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.1rem 0.75rem;
+  align-items: baseline;
+}
+.rd-gauge dt {
+  color: var(--text);
+  font-size: 0.98rem;
+}
+.rd-gauge dd {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+/* A bare figure has no scale; the denominator costs four characters. */
+.rd-gauge dd small {
+  color: var(--text-3);
+  font-weight: 400;
+  font-size: 0.78em;
+}
+.rd-gauge-track {
+  grid-column: 1 / -1;
+  height: 3px;
+  background: var(--line);
+  margin-block: 0.3rem 0;
+}
+.rd-gauge-track > span {
+  display: block;
+  height: 100%;
+  background: color-mix(in oklab, var(--text) 55%, transparent);
+}
+.rd-gauge-track[data-top="1"] > span {
+  background: var(--hingul);
+}
+.rd-gauge p {
+  grid-column: 1 / -1;
+  font-size: 0.82rem;
+  color: var(--text-3);
+  line-height: 1.6;
+  margin-block-start: 0.35rem;
+}
+
+/* Mitred joins, square corners, and the page's own red keyline. */
+.report-doc[data-variant="patri"] .rd-chart :is(rect, polygon, line, path) {
+  rx: 0;
+  ry: 0;
+  stroke-linejoin: miter;
+  stroke-linecap: butt;
+}
+.report-doc[data-variant="patri"] .rd-chart > div {
+  background: var(--card);
+  border-radius: 2px;
+  padding: 1.1rem;
+  box-shadow:
+    inset 0 0 0 1px var(--line-2),
+    inset 0 0 0 4px var(--card),
+    inset 0 0 0 5px color-mix(in oklab, var(--hingul) 55%, transparent);
+}
+
+/* The colophon. */
+.report-doc[data-variant="patri"] .rd-foot {
+  line-height: 1.9;
+}
+.rd-colophon-mark {
+  font-size: 1.05rem;
+  color: var(--hingul);
+  margin-block-end: 0.25rem;
+}
+.rd-colophon {
+  color: color-mix(in oklab, var(--hingul) 70%, var(--text-2));
+  margin-block-end: 0.5rem;
+}
+
+/* The panchang register: hairline on every cell edge, tabular numerals,
+   tight leading, no card, no striping. */
+.rd-sheet table {
+  width: 100%;
+  min-width: 460px;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  line-height: 1.38;
+  font-variant-numeric: tabular-nums;
+}
+.rd-sheet :is(th, td) {
+  border: 1px solid var(--line);
+  padding: 5px 9px;
+  text-align: start;
+  vertical-align: top;
+}
+.rd-sheet th {
+  background: var(--fill);
+  font-weight: 500;
+  color: var(--text);
+  border-bottom: 2px solid var(--hingul);
+  letter-spacing: 0.02em;
+}
+.rd-sheet td {
+  color: var(--text-2);
+}
+.rd-sheet td:first-child {
+  color: var(--text);
+}
+/* Red at row level only, for the strong rows. */
+.rd-sheet tr[data-mark="red"] td {
+  color: var(--hingul);
+}
+.rd-sheet-note {
+  font-size: 0.78rem;
+  color: var(--text-3);
+  line-height: 1.6;
+  margin-block-start: 0.55rem;
+}
+
+@media print {
+  /*
+   * The print block in globals.css restates the app tokens for paper but not
+   * the patri inks, so a report printed from the dark site would keep the
+   * dark-theme vermilion and rules.
+   */
+  html.print-report .report-doc[data-variant="patri"] {
+    --hingul: #b3291e;
+    --chart-line: rgb(90 55 25 / 0.45);
+    --fill: rgb(120 70 30 / 0.08);
+    --line: rgb(90 55 25 / 0.22);
+    --line-2: rgb(90 55 25 / 0.34);
+    --viz-1: #e8c6a0;
+    --viz-2: #dda36f;
+    --viz-3: #cf7445;
+    --viz-4: #bf4b2b;
+    --viz-5: #a3251b;
+  }
+  /* Hairlines below about 0.25mm disappear on paper. */
+  html.print-report .report-doc[data-variant="patri"] .rd-sheet :is(th, td) {
+    border-width: 0.25mm;
+  }
+  html.print-report .report-doc[data-variant="patri"] .rd-sheet th {
+    border-bottom-width: 0.4mm;
+  }
+}
+
+/* The folio. Hidden on screen; in print a fixed box repeats on every sheet,
+   so a loose page can be put back with the right report. */
+.rd-folio {
+  display: none;
+}
+@media print {
+  html.print-report .rd-folio {
+    display: block;
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    text-align: center;
+    font-size: 7pt;
+    letter-spacing: 0.04em;
+    color: #7a7265;
+  }
+}
+
+@media print {
+  /* Re-struck in millimetres: the screen rule is a 3px gradient, which a
+     printer renders as a smear or drops entirely. */
+  html.print-report .report-doc[data-variant="patri"] .rd-head::after {
+    height: 0.9mm;
+    background: linear-gradient(
+      180deg,
+      #1c1a16 0 0.25mm,
+      transparent 0.25mm 0.4mm,
+      #b3291e 0.4mm 0.7mm,
+      transparent 0.7mm 0.9mm
+    );
+  }
+}
+
+/* A locked row is quiet: the paywall above it does the selling. The old
+   diagonal hatch over a tinted card read as a placeholder, not a product. */
+.rd-locked {
+  background: var(--card);
+  opacity: 0.72;
+  transition: opacity 160ms ease;
+}
+.rd-locked:hover {
+  opacity: 1;
+}
+.rd-locked .rd-num {
+  background: transparent;
+  color: var(--text-3);
+}
+
+/* The paywall: the one place in the document that asks for the sale. */
+.rd-paywall {
+  color: #fff;
+  background:
+    radial-gradient(90% 130% at 100% 0%, color-mix(in oklab, var(--rt) 70%, #ffd9a8 8%), transparent 62%),
+    linear-gradient(140deg, #3d140c 0%, color-mix(in oklab, var(--rt) 40%, #4a1a10) 55%, #24090a 100%);
+  box-shadow: var(--shadow-lg);
+}
+.report-doc[data-variant="app"] .rd-paywall {
+  background:
+    radial-gradient(90% 130% at 100% 0%, color-mix(in oklab, var(--rt) 78%, white 6%), transparent 60%),
+    linear-gradient(140deg, #1d1140 0%, color-mix(in oklab, var(--rt) 55%, #2b1a55) 55%, #140b2e 100%);
+}

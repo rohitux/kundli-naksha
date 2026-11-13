@@ -138,7 +138,7 @@
   --color-rose: var(--rose);
   --color-now: var(--now);
 
-  --font-sans: var(--font-figtree), var(--font-poppins), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-figtree), var(--font-deva), ui-sans-serif, system-ui, -apple-system, sans-serif;
 
   --shadow-sm: var(--shadow-sm);
   --shadow-md: var(--shadow-md);
@@ -190,7 +190,6 @@ body {
   font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.5;
-  font-feature-settings: "ss01" 1;
 }
 
 h1,
@@ -1190,4 +1189,432 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
   .flip-card .flip-side { transition: none; }
   .card-fan .fan-card, .deck-shuffle .deck-card, .answer-stamp, .meter-fill, .num-medallion, .step-chip, .letter-tile, .animal-medal, .passport-stamp.is-stamped, .loshu-cell, .chart-wheel .wheel-planet, .hd-center, .flip-card.is-flipped .tarot-face { animation: none; }
   .chart-wheel .aspect-line { animation: none; stroke-dashoffset: 0; }
+}
+
+/* ------------------------------------------------------------------ */
+/* Paid reports: document, cover, locked sections, print                 */
+/* ------------------------------------------------------------------ */
+
+.report-doc {
+  --rt: var(--violet);
+}
+.rd-cover {
+  background:
+    radial-gradient(90% 120% at 100% 0%, color-mix(in oklab, var(--rt) 78%, white 6%), transparent 60%),
+    radial-gradient(80% 110% at 0% 100%, color-mix(in oklab, var(--rt) 55%, #1b0f3d), transparent 65%),
+    linear-gradient(140deg, #1d1140 0%, color-mix(in oklab, var(--rt) 55%, #2b1a55) 55%, #140b2e 100%);
+  box-shadow: var(--shadow-lg);
+}
+.rd-cover-glow {
+  position: absolute;
+  inset: -40% -10% auto auto;
+  width: 60%;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--rt) 60%, transparent), transparent);
+  filter: blur(10px);
+  opacity: 0.7;
+}
+.rd-num {
+  background: color-mix(in oklab, var(--rt) 15%, var(--fill));
+  color: color-mix(in oklab, var(--rt) 72%, var(--text));
+}
+.report-spinner {
+  background: conic-gradient(from 0deg, transparent, var(--violet));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 0);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .report-spinner {
+    animation: spin 1s linear infinite;
+  }
+}
+
+/* Print: the report alone, on clean A4 pages.
+   The site is dark by default, so the report subtree is forced to the light
+   token set for paper: every component already reads these variables. */
+@media print {
+  html.print-report .report-doc {
+    --bg: #ffffff;
+    --bg-elev: #ffffff;
+    --card: #ffffff;
+    --card-2: #f4f4f8;
+    --card-3: #ebebf1;
+    --glass-border: rgb(16 17 30 / 0.1);
+    --fill: rgb(16 17 30 / 0.05);
+    --fill-2: rgb(16 17 30 / 0.09);
+    --text: #0d0e16;
+    --text-2: rgb(48 49 66 / 0.86);
+    --text-3: rgb(48 49 66 / 0.7);
+    --line: rgb(16 17 30 / 0.12);
+    --line-2: rgb(16 17 30 / 0.18);
+    --chart-bg: #ffffff;
+    --chart-line: rgb(16 17 30 / 0.3);
+    --orbit-line: rgb(16 17 30 / 0.2);
+    --moon-dark-1: #c9c9d4;
+    --moon-dark-2: #a9a9ba;
+    background: #ffffff;
+    color: #0d0e16;
+  }
+  /* Keep the bars, badges and the cover readable: browsers drop backgrounds otherwise. */
+  html.print-report .report-doc,
+  html.print-report .report-doc * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@media print {
+  /*
+   * The sheet itself. The site is dark by default, and color-scheme: dark on
+   * the root makes the browser paint the page canvas near-black — the report
+   * came out as a white block inside a 14mm black frame on every sheet.
+   * The canvas has to be forced light before anything else.
+   */
+  html.print-report,
+  html.print-report body {
+    color-scheme: light;
+    background: #ffffff !important;
+  }
+
+  /*
+   * Take the site chrome out of the layout, not just out of sight. Hiding it
+   * with visibility left the nav, breadcrumbs and the footer's city lists
+   * occupying their full height, and the sheet count followed the page, not
+   * the report — about 3000px of invisible footer became trailing blank
+   * pages. Everything that is neither the report, an ancestor of it, nor
+   * inside it is removed; where :has() is unsupported the visibility rules
+   * below still apply.
+   */
+  html.print-report body *:not(:has(.report-doc)):not(.report-doc):not(.report-doc *) {
+    display: none !important;
+  }
+  html.print-report body * {
+    visibility: hidden;
+  }
+  html.print-report .report-doc,
+  html.print-report .report-doc * {
+    visibility: visible;
+  }
+  html.print-report .report-doc {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    gap: 0;
+  }
+  html.print-report .no-print {
+    display: none !important;
+  }
+  /* A locked section prints as one line rather than vanishing, so the
+     Contents stays honest and the numbering does not jump. */
+  html.print-report .rd-locked {
+    box-shadow: none;
+    border: 0;
+    padding: 0.35rem 0 !important;
+    break-inside: avoid;
+  }
+  html.print-report .rd-locked::after {
+    display: none;
+  }
+  html.print-report .rd-locked p,
+  html.print-report .rd-locked svg {
+    display: none;
+  }
+  html.print-report .rd-page,
+  html.print-report .rd-cover {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none;
+    border: none;
+  }
+  /* Sections flow. Forcing a page per section left several sheets three
+     lines long; a printed report runs on until it needs a break. */
+  html.print-report .rd-page {
+    break-before: auto;
+    page-break-before: auto;
+    break-inside: auto;
+    padding: 1.5rem 0 0;
+    margin-block-start: 1.5rem;
+    /* Two sections sharing a sheet ran together with nothing between them. */
+    border-top: 0.3mm solid rgb(16 17 30 / 0.25);
+  }
+  html.print-report .rd-cover + .rd-page,
+  html.print-report .rd-page:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+  }
+  /* A heading never ends a page, and no line is left alone. */
+  /* The summary and Contents headings are bare .rd-kicker elements outside
+     any .rd-head, so they stranded at the foot of page 1. */
+  html.print-report :is(.rd-head, .rd-kicker, .rd-sanskrit) {
+    break-after: avoid;
+    page-break-after: avoid;
+    break-inside: avoid;
+  }
+  html.print-report .rd-cover + .rd-page {
+    margin-block-start: 0;
+  }
+  html.print-report nav[aria-label="Contents"] {
+    break-inside: avoid;
+  }
+  /* Heading and first block are one box: break-after: avoid is satisfied by a
+     single following line, which still leaves a heading alone at a page foot. */
+  html.print-report .rd-open {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  html.print-report .report-doc :is(p, li, dd, dt) {
+    orphans: 3;
+    widows: 3;
+  }
+  /* Long registers repeat their head on every sheet. */
+  html.print-report .rd-sheet thead {
+    display: table-header-group;
+  }
+  html.print-report .rd-sheet tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  /* The patri blocks are each a unit: a row, a gauge or a remark that splits
+     across a sheet loses its label. */
+  html.print-report :is(.rd-row, .rd-gauge, .rd-remark, .rd-points li, .rd-facts > div) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  html.print-report .rd-cover {
+    min-height: 92vh;
+    break-after: page;
+    page-break-after: always;
+    border-radius: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  /* Tables are deliberately absent: a register taller than the space left
+     would jump a whole sheet and then split anyway. They flow instead, row
+     by row, with the head repeating (see the thead rule above). */
+  html.print-report :is(.rd-chart, .rd-date, .rd-month, .rd-callout, .rd-name, .rd-timeline, .rd-remark, .rd-gauge) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  /* A scroller cannot be fragmented, so thead repetition could never fire and
+     a table longer than a sheet would lose rows. Unwrap it on paper. */
+  html.print-report :is(.rd-sheet, .overflow-x-auto) {
+    overflow: visible !important;
+  }
+  html.print-report .rd-sheet table {
+    min-width: 0;
+    break-inside: auto;
+  }
+  /* Short tables are still kept whole. */
+  html.print-report .rd-sheet--whole {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  /* The one diagram in the document takes the full column. */
+  html.print-report .rd-chart {
+    max-width: none;
+  }
+  html.print-report .rd-foot {
+    break-before: avoid;
+  }
+  /* The site wrapper adds 32px a side at print width, on top of the page
+     margin; zero it so the column is the page, not the page minus the app. */
+  html.print-report main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+  html.print-report .report-doc {
+    margin: 0 !important;
+  }
+  /* A4 is deliberate: this is an India-first product. Not `auto`. */
+  @page {
+    size: A4;
+    margin: 16mm 15mm 18mm;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Report data visuals                                                   */
+/* Sequential violet ramp, low -> high. Both ends validated against the   */
+/* chart surface with the data-viz palette validator (ordinal mode).      */
+/* ------------------------------------------------------------------ */
+:root {
+  --viz-1: #b3a6ff;
+  --viz-2: #8f7df8;
+  --viz-3: #7a66e8;
+  --viz-4: #6250cd;
+  --viz-5: #4b3aa6;
+  --viz-track: rgb(99 80 205 / 0.14);
+  --viz-grid: rgb(16 17 30 / 0.1);
+}
+[data-theme="dark"] {
+  --viz-1: #4a4296;
+  --viz-2: #6155bf;
+  --viz-3: #7a6ee0;
+  --viz-4: #9589f2;
+  --viz-5: #b6adff;
+  --viz-track: rgb(155 140 255 / 0.16);
+  --viz-grid: rgb(255 255 255 / 0.1);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --viz-1: #4a4296;
+    --viz-2: #6155bf;
+    --viz-3: #7a6ee0;
+    --viz-4: #9589f2;
+    --viz-5: #b6adff;
+    --viz-track: rgb(155 140 255 / 0.16);
+    --viz-grid: rgb(255 255 255 / 0.1);
+  }
+}
+/* Meter: thin mark, rounded data end, square at the baseline. */
+.viz-meter {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--viz-track);
+  overflow: hidden;
+}
+.viz-meter > span {
+  display: block;
+  height: 100%;
+  border-start-end-radius: 4px;
+  border-end-end-radius: 4px;
+}
+/* Gantt: periods positioned on a shared time axis. */
+.viz-gantt-row {
+  display: grid;
+  grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr) 2.75rem;
+  align-items: center;
+  gap: 0.75rem;
+}
+@media (max-width: 640px) {
+  .viz-gantt-row {
+    grid-template-columns: minmax(0, 7rem) minmax(0, 1fr) 2.25rem;
+    gap: 0.5rem;
+  }
+}
+.viz-track-line {
+  position: relative;
+  height: 14px;
+  border-radius: 4px;
+}
+.viz-track-line::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--viz-grid);
+}
+.viz-bar {
+  position: absolute;
+  top: 1px;
+  bottom: 1px;
+  border-radius: 4px;
+  min-width: 3px;
+}
+.viz-axis {
+  position: relative;
+  height: 1.1rem;
+}
+.viz-tick {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  font-size: 0.66rem;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+.viz-rule {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--viz-grid);
+}
+/* Heatmap cells: 2px surface gap does the separating, never a border. */
+.viz-heat {
+  display: grid;
+  gap: 2px;
+}
+.viz-cell {
+  border-radius: 3px;
+  aspect-ratio: 1;
+}
+
+
+/* Report document: editorial typography */
+.rd-kicker {
+  display: flex;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.rd-head .rd-num {
+  color: color-mix(in oklab, var(--rt, var(--violet)) 80%, var(--text));
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+.rd-head {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1.1rem;
+}
+.rd-cover-mark {
+  position: absolute;
+  inset-block-start: -22%;
+  inset-inline-end: -12%;
+  width: clamp(180px, 34%, 300px);
+  height: auto;
+  opacity: 0.1;
+  pointer-events: none;
+  filter: saturate(0.35);
+}
+.rd-toc {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  align-items: baseline;
+  gap: 0.25rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.93rem;
+}
+.rd-toc-n {
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.78rem;
+}
+.rd-toc-t {
+  color: var(--text-2);
+  transition: color 160ms ease;
+}
+
+
+/* Traditional section name, set beside the English title. Refined with the paper theme. */
+.rd-sanskrit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+.rd-deva {
+  font-size: 1rem;
+  color: var(--text-2);
+}
+.report-doc[data-variant="patri"] .rd-deva {
+  font-size: 1.12rem;
+  color: var(--text);
+}
+.rd-roman {
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-3);
 }

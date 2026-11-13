@@ -8,6 +8,8 @@ import { Wordmark } from "@/components/shell/brand";
 import { cx, GlassIcon } from "@/components/ui/primitives";
 import { store } from "@/lib/store";
 import { hiHref, isWorld, type SiteTool, toneOf, TOOLS } from "@/lib/site/tools-data";
+import { REPORTS } from "@/lib/reports/catalog";
+import { WorldIcon } from "@/components/world/world-icon";
 import { ToolGlyph } from "./tool-glyph";
 
 type Lang = "en" | "hi";
@@ -117,6 +119,8 @@ const HI_PAGES = ["/panchang", "/rashifal", "/rashifal-2027", "/rahu-kaal/", "/c
 export function hindiPathFor(path: string): string | null {
   if (path === "/") return "/hi";
   if (path === "/tools") return "/hi";
+  // Only the report samples are in Hindi so far, not the store landings.
+  if (/^\/reports\/[^/]+\/sample$/.test(path)) return `/hi${path}`;
   return HI_PAGES.some((p) => path === p || path.startsWith(p.endsWith("/") ? p : `${p}/`)) ? `/hi${path}` : null;
 }
 const englishPathFor = (path: string) => (path === "/hi" ? "/" : path.replace(/^\/hi(?=\/)/, ""));
@@ -226,6 +230,7 @@ const LINKS: Array<{ href: string; en: string; hi: string; wide?: boolean }> = [
   { href: "/kundli-matching", en: "Kundli Milan", hi: "कुंडली मिलान", wide: true },
   { href: "/panchang", en: "Panchang", hi: "पंचांग" },
   { href: "/rashifal", en: "Rashifal", hi: "राशिफल" },
+  { href: "/reports", en: "Reports", hi: "रिपोर्ट" },
   { href: "/blog", en: "Learn", hi: "सीखें" },
 ];
 
@@ -311,6 +316,21 @@ function ToolsMenu({ lang }: { lang: Lang }) {
               {t(lang, "Try the live demo", "डेमो देखें")} <span aria-hidden>→</span>
             </span>
           </Link>
+        </div>
+        <div className="mt-4 border-t border-line pt-4">
+          <p className="px-2 pb-2 text-micro font-semibold tracking-wide text-ink-3 uppercase">{t(lang, "Personal reports · one-time", "व्यक्तिगत रिपोर्ट")}</p>
+          <ul className="grid grid-cols-5 gap-0.5">
+            {REPORTS.map((x) => (
+              <li key={x.slug}>
+                <Link href={`/reports/${x.slug}`} onClick={() => setOpen(false)} style={{ ["--tone" as string]: x.tone }} className="mega-item flex items-center gap-2 rounded-[14px] px-2 py-1.5 text-body-sm leading-tight font-semibold text-ink-2 hover:text-ink">
+                  <WorldIcon name={x.icon} size={24} className="shrink-0" />
+                  <span className="min-w-0 truncate">
+                    {x.short} <span className="text-caption text-ink-3">₹{x.price}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
         <div className="mt-4 border-t border-line pt-4">
           <p className="px-2 pb-2 text-micro font-semibold tracking-wide text-ink-3 uppercase">{t(lang, "World astrology · tarot · numerology", "विश्व ज्योतिष · टैरो · अंक ज्योतिष")}</p>

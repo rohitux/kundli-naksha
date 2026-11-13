@@ -26,6 +26,12 @@ interface ChartProps {
   className?: string;
   /** Kept for API compatibility; charts follow the app theme. */
   tone?: "paper" | "plate";
+  /**
+   * How a planet is drawn in a house: "orb" is the planet image with its
+   * Latin abbreviation, "deva" the Devanagari abbreviation alone, with वक्री
+   * marked व.
+   */
+  script?: "orb" | "deva";
 }
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
@@ -53,6 +59,9 @@ export function PlanetOrb({ id, size = 40, className, glow }: { id: PlanetId; si
   );
 }
 
+/** Planet abbreviations as written inside a hand-drawn kundli. */
+const DEVA_SHORT: Record<PlanetId, string> = { sun: "सू", moon: "चं", mars: "मं", mercury: "बु", jupiter: "गु", venus: "शु", saturn: "श", rahu: "रा", ketu: "के" };
+
 /* A planet as it sits inside a chart: orb + short label */
 function ChartGlyph({
   p,
@@ -63,6 +72,7 @@ function ChartGlyph({
   mode,
   active,
   onPlanet,
+  script = "orb",
 }: {
   p: Placement;
   x: number;
@@ -72,6 +82,7 @@ function ChartGlyph({
   mode: ExplainMode;
   active: boolean;
   onPlanet?: (id: PlanetId) => void;
+  script?: "orb" | "deva";
 }) {
   const retro = !!p.retrograde && p.id !== "rahu" && p.id !== "ketu";
   const deg = mode === "advanced" && p.longitude !== undefined ? `${Math.floor(p.longitude % 30)}°` : "";
@@ -87,6 +98,22 @@ function ChartGlyph({
     >
       <title>{label}</title>
       {active ? <circle cx={x} cy={y - 4} r={size / 2 + 5} fill="none" stroke="var(--now)" strokeWidth={2} /> : <circle cx={x} cy={y - 4} r={size / 2 + 4} fill="transparent" stroke="transparent" strokeWidth={2} />}
+      {script === "deva" ? (
+        <text x={x} y={y + 4} textAnchor="middle" fontSize={size} fill="var(--text)" style={{ fontFamily: 'var(--font-deva), serif' }}>
+          {DEVA_SHORT[p.id]}
+          {retro ? (
+            <tspan fontSize={size * 0.62} fill="var(--now)" dx={1.5}>
+              व
+            </tspan>
+          ) : null}
+          {deg ? (
+            <tspan fontSize={size * 0.5} fill="var(--text-3)" dx={2}>
+              {deg}
+            </tspan>
+          ) : null}
+        </text>
+      ) : (
+        <>
       <image href={`/planets/${p.id}.png`} x={x - size / 2} y={y - 4 - size / 2} width={size} height={size} preserveAspectRatio="xMidYMid meet" />
       <text x={x} y={y + size / 2 + 8} textAnchor="middle" fontSize={locale === "hi" ? 12 : 10.5} fontWeight={700} fill="var(--text)" letterSpacing={locale === "hi" ? 0 : "0.04em"} style={{ fontFamily: "var(--font-sans)" }}>
         {planetShort(p.id, locale).toUpperCase()}
@@ -101,6 +128,8 @@ function ChartGlyph({
           </tspan>
         ) : null}
       </text>
+        </>
+      )}
     </g>
   );
 }
@@ -146,7 +175,7 @@ const NORTH: Array<{ pts: Array<[number, number]>; planet: [number, number]; sig
   { pts: [[S, 0], P2, T], planet: [300, 38], sign: [300, 84], cols: 3 },
 ];
 
-export function NorthChart({ lagnaSign, fallbackSign, placements, locale, mode, highlight, onPlanet, onHouse, title, className }: ChartProps) {
+export function NorthChart({ lagnaSign, fallbackSign, placements, locale, mode, highlight, onPlanet, onHouse, title, className, script = "orb" }: ChartProps) {
   const first = lagnaSign ?? fallbackSign;
   return (
     <svg viewBox={`-8 -8 ${S + 16} ${S + 16}`} className={className} role="img" aria-label={title ?? "North Indian chart"}>
@@ -160,8 +189,8 @@ export function NorthChart({ lagnaSign, fallbackSign, placements, locale, mode, 
         const house = i + 1;
         const sign = (first + i) % 12;
         const items = placements.filter((p) => p.sign === sign);
-        const size = items.length > 3 ? 18 : 22;
-        const glyphs = layoutGlyphs(items, h.planet[0], h.planet[1], h.cols, size, size + 14);
+        const size = script === "deva" ? (items.length > 3 ? 17 : 21) : items.length > 3 ? 18 : 22;
+        const glyphs = layoutGlyphs(items, h.planet[0], h.planet[1], h.cols, size, size + (script === "deva" ? 9 : 14));
         return (
           <g key={house}>
             <polygon
@@ -179,14 +208,14 @@ export function NorthChart({ lagnaSign, fallbackSign, placements, locale, mode, 
             </text>
             <g pointerEvents={onPlanet ? undefined : "none"}>
               {glyphs.map((g) => (
-                <ChartGlyph key={g.p.id} p={g.p} x={g.x} y={g.y} size={size} locale={locale} mode={mode} active={highlight === g.p.id} onPlanet={onPlanet} />
+                <ChartGlyph key={g.p.id} p={g.p} x={g.x} y={g.y} size={size} locale={locale} mode={mode} active={highlight === g.p.id} onPlanet={onPlanet} script={script} />
               ))}
             </g>
           </g>
         );
       })}
-      <text x={200} y={150} textAnchor="middle" fontSize={9.5} fontWeight={700} letterSpacing="0.12em" fill="var(--violet)" pointerEvents="none" style={{ fontFamily: "var(--font-sans)" }}>
-        {lagnaSign !== null ? (locale === "hi" ? "लग्न" : "ASC") : locale === "hi" ? "चंद्र" : "MOON"}
+      <text x={200} y={150} textAnchor="middle" fontSize={9.5} fontWeight={700} letterSpacing="0.12em" fill="var(--violet)" pointerEvents="none" style={{ fontFamily: script === "deva" ? "var(--font-deva), serif" : "var(--font-sans)" }}>
+        {lagnaSign !== null ? (locale === "hi" || script === "deva" ? "लग्न" : "ASC") : locale === "hi" || script === "deva" ? "चंद्र" : "MOON"}
       </text>
     </svg>
   );

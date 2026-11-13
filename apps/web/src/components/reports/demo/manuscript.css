@@ -1,0 +1,363 @@
+/*
+ * Manuscript treatment for the paid reports — a janam patri transcribed into
+ * HTML rather than a SaaS report. Everything here is scoped to .ms so it can
+ * sit beside the current design while the direction is being chosen.
+ *
+ * Sources behind the numbers (read, not guessed):
+ *  - Penn Ms. Indic 3 (1770 janmapatrika): 30 sheets joined, 11.3 m x 28 cm,
+ *    black and red Devanagari, yellow floral margins down BOTH sides, 29
+ *    painted figures interleaved through the text, never appended.
+ *  - V&A IS.7-1988 horoscope scroll (Mumbai, 1850): 19 cm wide, head panel of
+ *    kalasha, then Ganesha, then Gajalakshmi.
+ *  - V&A Kalpasutra folio: double-ruled red margins, colophon in red, a
+ *    decorated but unpierced central lozenge, folio number at the foot of the
+ *    right margin.
+ * Type is Tiro Devanagari Sanskrit (Fiona Ross / John Hudson, drawn from the
+ * Nirnaya Sagar Press metal types for the Murty Classical Library) with
+ * Castoro, Tiro's own Latin companion, which shares its vertical metrics.
+ */
+
+.ms {
+  /* Paper, the default. Kagazi off-white; #fff is a screen, not a sheet. */
+  --paper: #f6eedf;
+  --paper-2: #efe3ce;
+  --ink: #1c1a16;      /* warm carbon black, 15.07:1 */
+  --ink-2: #4a443a;    /* 8.36:1 */
+  --ink-3: #7a7265;    /* 4.12:1 — 14px+ and furniture only */
+  --hingul: #b3291e;   /* vermilion, 5.60:1 — structure only, never prose */
+  --sindura: #c04a1e;  /* red lead — heading wash and cover title only */
+  --ochre: #d9a520;    /* the margin bands; identical in both modes */
+  --vine: #8a6a33;
+  --rule: #d9c7a7;
+  --gold: #a8812c;
+  --indigo: #233a5e;   /* the one cool ink: transliteration, sign numerals */
+
+  --measure: 40rem;
+  --band: 7.5%;
+
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Castoro, "Tiro Devanagari Sanskrit", Georgia, serif;
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  font-synthesis: none; /* one weight only — a faked bold smears the matras */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Lamp-black mode. Warm in hue, not in saturation, or it turns to mud. */
+.ms[data-ms="lamp"] {
+  --paper: #14110d;
+  --paper-2: #1d1912;
+  --ink: #efe6d4;
+  --ink-2: #bdb19a;
+  --ink-3: #8e856f;
+  --hingul: #e2593f;
+  --sindura: #e8845a;
+  --rule: #3a3124;
+  --gold: #e3b23c;
+  --indigo: #7fa8c9;
+}
+
+.ms :where(h1, h2, h3, p, ul, ol, dl, figure, table, blockquote) { margin: 0; }
+.ms [lang="sa"], .ms [lang="hi"] { font-family: "Tiro Devanagari Sanskrit", serif; }
+
+/* ---------- the roll ---------------------------------------------------- */
+
+.ms-roll { position: relative; }
+
+/*
+ * Two bands that run the whole length and NEVER turn a corner. Closing them
+ * into a four-sided frame with corner flourishes turns a roll into a diploma,
+ * which is the commonest mistake in this category.
+ */
+.ms-roll[data-bands="on"]::before,
+.ms-roll[data-bands="on"]::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  width: var(--band);
+  background-color: var(--ochre);
+  background-image: var(--ms-vine);
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 36px 48px;
+}
+.ms-roll[data-bands="on"]::before { inset-inline-start: 0; }
+.ms-roll[data-bands="on"]::after { inset-inline-end: 0; }
+
+.ms-column {
+  position: relative;
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  padding-block: 3rem 4rem;
+}
+@media (max-width: 40rem) {
+  .ms { --band: 5%; }
+  .ms-column { padding-inline: 1rem; }
+}
+
+/* The vertical margin rules: the doubled rule stood on end. */
+.ms-roll[data-rules="on"] .ms-column {
+  border-inline: 0.75px solid var(--ink);
+  box-shadow: inset 1.2mm 0 0 -0.6mm var(--hingul), inset -1.2mm 0 0 -0.6mm var(--hingul);
+}
+
+/* ---------- the one divider in the system ------------------------------- */
+
+/*
+ * 0.25mm black / gap / 0.35mm vermilion / gap / 0.25mm black. Section breaks,
+ * chart frames and table heads all use this. The moment a second divider style
+ * appears the document stops looking like it came from one hand.
+ */
+.ms-rule {
+  height: 3px;
+  border: 0;
+  background:
+    linear-gradient(180deg,
+      var(--ink) 0 0.5px, transparent 0.5px 1px,
+      var(--hingul) 1px 2px, transparent 2px 2.5px,
+      var(--ink) 2.5px 3px);
+}
+.ms-rule--short { width: 38%; margin-inline: auto; }
+
+/* ---------- head ------------------------------------------------------- */
+
+.ms-head { text-align: center; }
+.ms-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 8px;
+  margin-block-end: 2rem;
+}
+.ms-panel > figure {
+  background: var(--paper-2);
+  border: 0.75px solid var(--hingul);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  padding: 0.9rem 0.5rem;
+  min-height: 9rem;
+}
+.ms-panel figcaption {
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  line-height: 1.3;
+  margin-block-start: 0.5rem;
+}
+
+.ms-invocation {
+  color: var(--hingul);
+  font-size: 1.35rem;
+  line-height: 1.9;
+  text-align: center;
+}
+.ms-invocation small {
+  display: block;
+  font-family: Castoro, serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-block-start: 0.35rem;
+}
+
+.ms-title {
+  font-size: clamp(1.7rem, 4.6vw, 2.4rem);
+  line-height: 1.25;
+  font-weight: 400;
+  color: var(--sindura);
+  letter-spacing: 0;
+}
+.ms-title-deva {
+  font-family: "Tiro Devanagari Sanskrit", serif;
+  display: block;
+  font-size: 0.56em;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+/* The native's block is LEFT-aligned. Centring everything is a
+   wedding-invitation reflex, not a manuscript one. */
+.ms-native {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.15rem 1.25rem;
+  font-size: 0.95rem;
+}
+.ms-native dt { color: var(--ink-3); }
+.ms-native dd { color: var(--ink); }
+
+/* ---------- sections ---------------------------------------------------- */
+
+.ms-section { padding-block: 4.5rem 0; } /* the ~5 cm void above a text block */
+.ms-section:first-of-type { padding-block-start: 2.5rem; }
+
+.ms-lozenge { display: block; margin: 0 auto 1.5rem; }
+
+.ms-section h2 {
+  font-size: 1.6rem;
+  line-height: 1.45;
+  font-weight: 400;
+  color: var(--hingul);
+  border-top: 0.085em solid var(--ink); /* the shirorekha, promoted to page architecture */
+  padding-top: 0.45em;
+  position: relative;
+}
+.ms-section h2 .ms-wash {
+  position: absolute;
+  inset: 0.45em -0.4em 0.1em -0.4em;
+  background: var(--sindura);
+  opacity: 0.12;
+  filter: blur(3px);
+  z-index: -1;
+}
+.ms-section h2 > span { position: relative; }
+.ms-deva {
+  display: block;
+  font-family: "Tiro Devanagari Sanskrit", serif;
+  font-size: 0.95rem;
+  color: var(--ink-2);
+  line-height: 1.9;
+}
+.ms-deva i { font-style: italic; color: var(--indigo); font-family: Castoro, serif; }
+
+.ms-body { display: flex; flex-direction: column; gap: 1.5rem; margin-block-start: 1.75rem; }
+.ms-body p { color: var(--ink-2); }
+.ms-body p strong { font-weight: 400; color: var(--ink); }
+
+/* The flanked numeral — the most diagnostic mark on a manuscript page,
+   and it costs one span. */
+.ms-vnum { white-space: nowrap; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+.ms-vnum b { color: var(--hingul); font-weight: 400; }
+
+/* ---------- blocks ------------------------------------------------------ */
+
+.ms-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.1rem 1.25rem;
+  border-top: 0.75px solid var(--rule);
+  border-bottom: 0.75px solid var(--rule);
+  padding-block: 0.9rem;
+  font-size: 0.95rem;
+}
+.ms-facts dt { color: var(--ink-3); }
+.ms-facts dd { color: var(--ink); }
+.ms-facts dd small { display: block; color: var(--ink-3); font-size: 0.8rem; line-height: 1.5; }
+
+/* No status colour, no pill, no icon circle. A remark is marked by a red
+   vertical rule in the margin, the way a scribe marked one. */
+.ms-note {
+  border-inline-start: 1.2mm solid var(--hingul);
+  padding-inline-start: 1rem;
+}
+.ms-note[data-tone="info"] { border-inline-start-color: var(--ink); }
+.ms-note b { display: block; font-weight: 400; color: var(--ink); }
+.ms-note p { color: var(--ink-2); font-size: 0.95rem; }
+
+.ms-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+.ms-list li { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); align-items: baseline; color: var(--ink-2); }
+.ms-list li::before {
+  content: "॥";
+  color: var(--hingul);
+  font-family: "Tiro Devanagari Sanskrit", serif;
+  font-size: 0.9em;
+}
+
+/* The Panchang register: deliberately the opposite of the prose. Hairlines on
+   every cell edge, no zebra striping, no card, no generous padding. */
+.ms-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; line-height: 1.25; }
+.ms-table th, .ms-table td { border: 0.4px solid var(--ink); padding: 3px 6px; text-align: start; vertical-align: top; }
+.ms-table thead th {
+  background: var(--paper-2);
+  font-weight: 400;
+  color: var(--ink);
+  border-bottom-width: 1.2px;
+  border-bottom-color: var(--hingul);
+  letter-spacing: 0.03em;
+}
+.ms-table td { font-variant-numeric: tabular-nums lining-nums; color: var(--ink-2); }
+.ms-table td:first-child { color: var(--ink); }
+.ms-table tr[data-mark="red"] td { color: var(--hingul); }
+.ms-caption { font-size: 0.78rem; color: var(--ink-3); margin-block-start: 0.5rem; line-height: 1.6; }
+.ms-scroll { overflow-x: auto; }
+
+/* Strength is a figure and a rule length, not a coloured bar. Two inks only. */
+.ms-measure { display: grid; grid-template-columns: 1fr auto; gap: 0.1rem 0.75rem; align-items: baseline; }
+.ms-measure dt { color: var(--ink); font-size: 0.95rem; }
+.ms-measure dd { font-variant-numeric: tabular-nums lining-nums; color: var(--ink); }
+.ms-measure .ms-gauge { grid-column: 1 / -1; height: 3px; background: var(--rule); margin-block: 0.15rem 0.7rem; }
+.ms-measure .ms-gauge span { display: block; height: 100%; background: var(--ink); }
+.ms-measure .ms-gauge[data-top="1"] span { background: var(--hingul); }
+.ms-measure .ms-note-line { grid-column: 1 / -1; font-size: 0.82rem; color: var(--ink-3); margin-block-start: -0.45rem; }
+
+.ms-fig { break-inside: avoid; margin-inline: auto; width: 100%; max-width: 27rem; }
+.ms-fig figcaption { font-size: 0.8rem; color: var(--ink-3); text-align: center; margin-block-start: 0.6rem; }
+
+.ms-kalasha { display: block; margin: 2.5rem auto 0; }
+
+/* ---------- colophon ---------------------------------------------------- */
+
+.ms-colophon {
+  margin-block-start: 4.5rem;
+  color: var(--hingul);
+  font-size: 0.85rem;
+  line-height: 1.9;
+}
+.ms-colophon p { color: var(--hingul); }
+.ms-colophon .ms-shelfmark {
+  color: var(--ink);
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.06em;
+}
+
+/* ---------- print ------------------------------------------------------- */
+
+@media print {
+  .ms { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .ms-no-print { display: none !important; }
+  /* Hairlines re-emitted at print scale, or the vermilion rules and the vine
+     vanish on paper — and the PDF is the artefact being paid for. */
+  .ms-rule { height: 1.05mm; background: linear-gradient(180deg, var(--ink) 0 0.25mm, transparent 0.25mm 0.45mm, var(--hingul) 0.45mm 0.8mm, transparent 0.8mm 1mm, var(--ink) 1mm 1.05mm); }
+  .ms-section { break-inside: auto; padding-block-start: 2.5rem; }
+  .ms-fig, .ms-table { break-inside: avoid; }
+}
+
+
+/* ---------- the three directions ---------------------------------------- */
+
+/*
+ * Pothi — the scholar's book page, after the Murty Classical Library. The red
+ * retreats to the verse numerals and the rules; the headings are black; the
+ * lozenge keeps its outline and loses its disc. Nothing is left that is not
+ * doing a job.
+ */
+.ms[data-v="pothi"] { --measure: 36rem; }
+.ms[data-v="pothi"] .ms-title { color: var(--ink); }
+.ms[data-v="pothi"] .ms-section h2 { color: var(--ink); font-size: 1.4rem; }
+.ms[data-v="pothi"] .ms-roll[data-rules="on"] .ms-column { box-shadow: none; }
+.ms[data-v="pothi"] .ms-lozenge circle { fill: none; stroke: var(--hingul); stroke-width: 1.2; }
+.ms[data-v="pothi"] .ms-invocation { font-size: 1.15rem; }
+
+/*
+ * Panchang — the printed almanac. Heads are small-caps between two rules, the
+ * leading tightens, and the tables carry the page. This is the register
+ * Kalnirnay and every wall panchang are set in.
+ */
+.ms[data-v="panchang"] { --measure: 44rem; line-height: 1.72; }
+.ms[data-v="panchang"] .ms-section { padding-block-start: 3.25rem; }
+.ms[data-v="panchang"] .ms-section h2 {
+  font-size: 1.02rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  border-bottom: 0.75px solid var(--hingul);
+  padding-bottom: 0.3em;
+}
+.ms[data-v="panchang"] .ms-deva { margin-block-start: 0.4rem; }
+.ms[data-v="panchang"] .ms-body { gap: 1.15rem; margin-block-start: 1.1rem; }
+.ms[data-v="panchang"] .ms-table { font-size: 0.76rem; }
+.ms[data-v="panchang"] .ms-title { font-size: clamp(1.5rem, 3.6vw, 1.95rem); }

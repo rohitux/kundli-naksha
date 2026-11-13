@@ -81,7 +81,7 @@ export function CountUp({ to, duration = 900, className }: { to: number; duratio
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
   }, [to, duration, reduce]);
-  return <span className={cx("tabular-nums", className)}>{reduce ? to : v}</span>;
+  return <span className={className}>{reduce ? to : v}</span>;
 }
 
 /** Horizontal score bar. */
@@ -99,16 +99,23 @@ export function Meter({ label, value, tone = "var(--violet)", delay = 0 }: { lab
   );
 }
 
-export function ScoreRing({ value, label, tone = "var(--violet)", size = 132 }: { value: number; label: string; tone?: string; size?: number }) {
+/**
+ * One value against 100. A donut for a single ratio is an anti-pattern, so this
+ * is a stat tile: the figure leads, a thin meter carries the proportion.
+ * Proportional figures (no tabular-nums) at display size.
+ */
+export function ScoreRing({ value, label, tone = "var(--viz-4)", size = 132 }: { value: number; label: string; tone?: string; size?: number }) {
   return (
-    <Ring value={value / 100} size={size} stroke={11} color={tone} label={`${label}: ${value} out of 100`}>
-      <div className="text-center">
-        <p className="text-[2rem] leading-none font-semibold">
-          <CountUp to={value} />
-        </p>
-        <p className="mt-1 text-caption text-ink-3">{label}</p>
+    <div className="flex flex-col gap-2" style={{ minWidth: size }}>
+      <p className="text-micro font-semibold tracking-wide text-ink-3 uppercase">{label}</p>
+      <p className="text-[3rem] leading-none font-semibold tracking-[-0.03em]">
+        <CountUp to={value} />
+        <span className="ms-0.5 text-title-3 font-medium text-ink-3">/100</span>
+      </p>
+      <div className="viz-meter" role="img" aria-label={`${label}: ${value} out of 100`}>
+        <span style={{ width: `${Math.max(1.5, value)}%`, background: tone }} />
       </div>
-    </Ring>
+    </div>
   );
 }
 

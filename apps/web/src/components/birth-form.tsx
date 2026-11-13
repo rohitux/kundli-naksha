@@ -20,7 +20,7 @@ export interface ChosenPlace {
   timeZone: string;
 }
 
-export function PlaceCombobox({ value, onChange, invalid, locale: forced }: { value: ChosenPlace | null; onChange: (p: ChosenPlace | null) => void; invalid?: boolean; locale?: "en" | "hi" }) {
+export function PlaceCombobox({ id, value, onChange, invalid, locale: forced }: { id?: string; value: ChosenPlace | null; onChange: (p: ChosenPlace | null) => void; invalid?: boolean; locale?: "en" | "hi" }) {
   const app = useT();
   const locale = forced ?? app.locale;
   const t = (key: MessageKey) => translate(locale, key);
@@ -30,7 +30,8 @@ export function PlaceCombobox({ value, onChange, invalid, locale: forced }: { va
   const [active, setActive] = useState(0);
   const [loading, setLoading] = useState(false);
   const listId = useId();
-  const inputId = useId();
+  const autoId = useId();
+  const inputId = id ?? autoId;
   const reqId = useRef(0);
 
   useEffect(() => {

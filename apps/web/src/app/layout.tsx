@@ -1,20 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Figtree, Poppins } from "next/font/google";
+import { Figtree, Mukta } from "next/font/google";
 import { Analytics } from "@/components/analytics";
 import { Providers } from "@/components/providers";
 import "./globals.css";
 
 const figtree = Figtree({
   subsets: ["latin", "latin-ext"],
+  style: ["normal", "italic"],
   variable: "--font-figtree",
   display: "swap",
 });
 
-// Devanagari only: shares Figtree's geometric construction.
-const poppins = Poppins({
+/**
+ * One Devanagari face for the whole product: the Hindi routes and the report.
+ * Mukta is by Ek Type, drawn for Devanagari first. Poppins, which it replaces,
+ * had no `cjct` feature, so conjuncts never formed — मङ्गल and पञ्चाङ्ग
+ * printed with a visible halant — and its Devanagari one was drawn as a
+ * Latin "1".
+ */
+const deva = Mukta({
   subsets: ["devanagari"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-poppins",
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-deva",
   display: "swap",
 });
 
@@ -51,11 +58,11 @@ export const viewport: Viewport = {
 };
 
 // Resolve theme and language before first paint so nothing flashes.
-const bootScript = `(function(){try{var d=document.documentElement;var t=localStorage.getItem('naksha-theme')||'system';var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);d.dataset.theme=dark?'dark':'light';var l=localStorage.getItem('naksha-locale');if(l)d.lang=l;}catch(e){}})();`;
+const bootScript = `(function(){var d=document.documentElement;var t='system';try{t=localStorage.getItem('naksha-theme')||'system'}catch(e){}var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);d.dataset.theme=dark?'dark':'light';try{var l=localStorage.getItem('naksha-locale');if(l)d.lang=l}catch(e){}})();`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${figtree.variable} ${poppins.variable}`}>
+    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${figtree.variable} ${deva.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
       </head>

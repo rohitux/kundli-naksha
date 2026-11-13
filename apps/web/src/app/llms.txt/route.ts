@@ -1,5 +1,6 @@
 import { CATEGORIES, liveArticles } from "@/lib/blog";
 import { TOOLS } from "@/lib/site/tools-data";
+import { REPORTS } from "@/lib/reports/catalog";
 import { SITE_URL } from "@/lib/site/seo";
 
 /**
@@ -18,6 +19,10 @@ export async function GET() {
     "- Calculations: sidereal zodiac, Lahiri (Chitrapaksha) ayanamsha by default, whole-sign houses from the Lagna, Vimshottari dasha (120 years), mean lunar node by default. Planet positions tested against Swiss Ephemeris (worst case 0.21 arc-minutes across 80 charts).",
     "- Free tools need no sign-up; birth details stay on the user's device. Kundli Pro is a one-time paid upgrade (₹251) with a full chart reading.",
     "- Astrology is presented as a traditional system of interpretation, not a scientific prediction method. The site does not sell gemstones or remedies.",
+    "",
+    "## Paid reports (one-time, no subscription)",
+    "- Each report is generated from the visitor's own birth chart in their browser, shown as a free preview, then unlocked with a single payment and saved as a PDF. No gemstones or remedies are sold.",
+    ...REPORTS.map((r) => `- [${r.title}](${u(`/reports/${r.slug}`)}): ${r.tagline} ₹${r.price} one-time. Sample: ${u(`/reports/${r.slug}/sample`)}`),
     "",
     "## Free Vedic tools",
     ...TOOLS.filter((t) => !t.art).map((t) => `- [${t.title}](${u(t.href)}): ${t.body}`),

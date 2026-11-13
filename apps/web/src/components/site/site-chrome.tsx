@@ -4,6 +4,7 @@ import { SIGNS } from "@naksha/engine";
 import { AppPromo } from "./promo";
 import { SiteNav } from "./site-nav";
 import { CITIES } from "@/lib/site/cities";
+import { REPORTS } from "@/lib/reports/catalog";
 import { ldJson } from "@/lib/site/seo";
 
 
@@ -172,6 +173,7 @@ export function SiteFooter({ lang = "en" }: { lang?: "en" | "hi" }) {
     { title: L("Daily and dates", "पंचांग और तिथियाँ"), links: TOOLS.filter((t) => t.group === "daily").map(tool) },
     { title: L("Calculators", "कुंडली और गणना"), links: TOOLS.filter((t) => t.group !== "daily" && !t.art).map(tool) },
     ...(hi ? [] : [{ title: "World astrology", links: TOOLS.filter((t) => t.art).map(tool) }]),
+    ...(hi ? [] : [{ title: "Reports", links: [["/reports", "All reports"] as [string, string], ...REPORTS.map((r): [string, string] => [`/reports/${r.slug}`, r.title])] }]),
     { title: L("Panchang by city", "शहरों का पंचांग"), links: [...cities.map((c): [string, string] => [`${hi ? "/hi" : ""}/panchang/${c.slug}`, hi ? `${c.hi} पंचांग` : `${c.name} Panchang`]), [hi ? "/hi/panchang" : "/panchang", L("All cities", "सभी शहर")]] },
     { title: L("Rashifal", "राशिफल"), links: SIGNS.map((s, i): [string, string] => [`${hi ? "/hi" : ""}/rashifal/${SIGN_SLUGS[i]}`, hi ? `${s.hi} राशिफल` : `${s.en} (${s.sa}) rashifal`]) },
     {

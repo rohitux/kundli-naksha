@@ -60,7 +60,7 @@ export default function AboutPage() {
           {[
             "Place data from GeoNames (geonames.org), licensed under Creative Commons Attribution 4.0.",
             "Astronomy Engine by Don Cross, MIT licence.",
-            "Typefaces: Figtree by Erik Kennedy and Poppins by Indian Type Foundry, SIL Open Font License.",
+            "Typefaces: Figtree by Erik Kennedy and Mukta by Ek Type, SIL Open Font License.",
             "Glass icons, zodiac, planet and sky artwork made for Kundli Naksha with AI image generation.",
             "Interface icons: Lucide, ISC licence.",
           ].map((c) => (

@@ -59,3 +59,25 @@ export const slugify = (s: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+
+/** A paid report as a Product with an Offer, for rich results. */
+export function productLd({ name, description, path, price, image, available = true }: { name: string; description: string; path: string; price: number; image?: string; available?: boolean }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name,
+    description,
+    url: `${SITE_URL}${path}`,
+    ...(image ? { image: `${SITE_URL}${image}` } : {}),
+    brand: { "@type": "Brand", name: SITE_NAME },
+    category: "Astrology report",
+    offers: {
+      "@type": "Offer",
+      price: String(price),
+      priceCurrency: "INR",
+      availability: available ? "https://schema.org/InStock" : "https://schema.org/PreOrder",
+      url: `${SITE_URL}${path}`,
+      seller: { "@type": "Organization", name: SITE_NAME },
+    },
+  };
+}

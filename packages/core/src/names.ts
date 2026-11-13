@@ -5,6 +5,8 @@
  * short and long vowels alike (कि = की) and the inherent "a" like "aa" (क = का).
  */
 
+import { EXTRA_ROWS } from "./names-extra";
+
 export const NAMAKSHAR: ReadonlyArray<ReadonlyArray<readonly [hi: string, en: string]>> = [
   [["चू", "Chu"], ["चे", "Che"], ["चो", "Cho"], ["ला", "La"]],
   [["ली", "Li"], ["लू", "Lu"], ["ले", "Le"], ["लो", "Lo"]],
@@ -477,7 +479,9 @@ const MEANING_HI: Record<string, string> = {
   "गीत": "गीत",
 };
 
-export const NAMES: readonly NameEntry[] = ROWS.map(([hi, en, gender, meaning]) => ({ hi, en, gender, meaning, meaningHi: MEANING_HI[hi] ?? meaning }));
+/** Core list plus the extended list, without duplicates (same Hindi spelling and gender). */
+const ALL_ROWS = [...ROWS, ...EXTRA_ROWS].filter((r, i, arr) => arr.findIndex((x) => x[0] === r[0] && x[2] === r[2]) === i);
+export const NAMES: readonly NameEntry[] = ALL_ROWS.map(([hi, en, gender, meaning]) => ({ hi, en, gender, meaning, meaningHi: MEANING_HI[hi] ?? meaning }));
 
 const MATRA_NORMAL: Record<string, string> = { "ि": "ी", "ी": "ी", "ु": "ू", "ू": "ू", "े": "े", "ै": "े", "ो": "ो", "ौ": "ो", "ा": "", "ृ": "ी", "ॉ": "ो" };
 const VOWEL_NORMAL: Record<string, string> = { "अ": "अ", "आ": "अ", "इ": "इ", "ई": "इ", "उ": "उ", "ऊ": "उ", "ए": "ए", "ऐ": "ए", "ओ": "ओ", "औ": "ओ", "ऋ": "इ" };
