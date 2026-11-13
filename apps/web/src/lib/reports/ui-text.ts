@@ -36,6 +36,12 @@ export interface ReportUi {
   namesNote: string;
   strengthOf: (n: number) => string;
   outOf: string;
+  score: string;
+  /** The muhurta grade a date carries; the value itself stays machine-readable. */
+  grade: Record<string, string>;
+  timelineAria: (label: string, from: string, to: string, score: number) => string;
+  timelineNote: string;
+  strongest: string;
   method: string;
   era: string;
   foot: string;
@@ -72,6 +78,11 @@ const EN: ReportUi = {
   namesNote: "Names formed on the birth nakshatra's syllables. The marks show how well each one fits.",
   strengthOf: (n) => `strength ${n} of 5`,
   outOf: "/100",
+  score: "score",
+  grade: { excellent: "excellent", good: "good", fair: "fair" },
+  timelineAria: (label, from, to, score) => `${label}, ${from} to ${to}, score ${score} out of 100`,
+  timelineNote: "Bars sit on one shared timeline; a darker bar is a stronger period.",
+  strongest: "strongest",
   method: "Lahiri ayanamsha, whole-sign houses, North Indian chart",
   era: "CE",
   foot: "Kundli Naksha · kundlinaksha.com · Calculated with the Naksha engine (Lahiri ayanamsha). For reflection and planning; not a substitute for professional advice.",
@@ -108,6 +119,11 @@ const HI: ReportUi = {
   namesNote: "जन्म नक्षत्र के नामाक्षरों से बने नाम। चिह्न बताते हैं कि नाम कितना अनुकूल है।",
   strengthOf: (n) => `अनुकूलता ${n} / 5`,
   outOf: "/100",
+  score: "अंक",
+  grade: { excellent: "उत्तम", good: "शुभ", fair: "सामान्य" },
+  timelineAria: (label, from, to, score) => `${label}, ${from} से ${to} तक, अंक ${score} में से 100`,
+  timelineNote: "सभी पट्टियाँ एक ही समय-रेखा पर हैं; गहरी पट्टी अधिक प्रबल काल है।",
+  strongest: "सबसे प्रबल",
   method: "लाहिड़ी अयनांश, पूर्ण राशि भाव, उत्तर भारतीय चक्र",
   era: "ई.",
   foot: "कुंडली नक्शा · kundlinaksha.com · नक्शा इंजन से गणना (लाहिड़ी अयनांश)। चिंतन और योजना के लिए; किसी पेशेवर सलाह का विकल्प नहीं।",

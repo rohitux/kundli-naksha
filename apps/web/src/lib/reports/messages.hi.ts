@@ -407,13 +407,15 @@ export const PATTERNS_HI_2: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
   [/^January to December (\d{4})$/, (m) => `जनवरी से दिसम्बर ${m[1]}`],
   [/^Your top (\d+) wedding dates$/, (m) => `आपकी ${m[1]} सर्वोत्तम विवाह तिथियाँ`],
   [/^Compatibility with (.+)$/, (m) => `${m[1]} के साथ गुण मिलान`],
-  [/^Wedding in (.+)$/, (m) => `विवाह, ${m[1]} में`],
+  [/^Wedding in (.+)$/, (m) => `${m[1]} में विवाह`],
   [/^(.+): Moon sign$/, (m) => `${m[1]}: चन्द्र राशि`],
+  [/^Top pick: (.+?) \((.+?)\)\.$/, (m) => `सर्वोत्तम चुनाव: ${m[1]} (${MESSAGES_HI_EXTRA[m[2]!] ?? m[2]})।`],
   [/^Top pick: (.+)$/, (m) => `सर्वोत्तम चुनाव: ${m[1]}`],
   [/^Rashi: (.+)\.$/, (m) => `राशि: ${m[1]}।`],
+  [/^In the (.+?) house, (.+)$/, (m) => `${m[1]} भाव में, ${m[2]}`],
   [/^In (.+)$/, (m) => `${m[1]} में`],
-  [/^Go gently in (.+) and (.+)\.$/, (m) => `${m[1]} और ${m[2]} में सम्हलकर चलिए।`],
-  [/^Best months: (.+)\.$/, (m) => `सर्वोत्तम महीने: ${m[1]}।`],
+  [/^Go gently in (.+) and (.+)\.$/, (m) => `${mn(m[1]!)} और ${mn(m[2]!)} में सँभलकर चलिए।`],
+  [/^Best months: (.+)\.$/, (m) => `सर्वोत्तम महीने: ${monthList(m[1]!)}।`],
 ];
 
 const MONTH_HI: Record<string, string> = {
@@ -652,3 +654,388 @@ Object.assign(MESSAGES_HI_EXTRA, {
 export const PATTERNS_HI_4: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
   [/^Pada (\d+)$/, (m) => `${m[1]} पाद`],
 ];
+
+/* ------------------------------------------------------------------ */
+/* The sentences each report assembles around its own computed values.   */
+/* The values arriving here are already Hindi (signs, planets, houses,   */
+/* dates); only the English frame around them is left to replace.        */
+/* ------------------------------------------------------------------ */
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  /* marriage */
+  "Present: how to read it calmly.": "उपस्थित है: इसे शांत मन से कैसे पढ़ें।",
+  "Rahu in the 5th or 7th house favours an unconventional or self-chosen match.": "पंचम या सप्तम भाव में राहु अपरंपरागत या स्वयं चुने हुए संबंध का संकेत देता है।",
+  "A strong Venus: affection and harmony come naturally.": "शुक्र बली है: स्नेह और सामंजस्य सहज आते हैं।",
+  "A balanced Venus: love grows with attention and shared experiences.": "शुक्र संतुलित है: ध्यान और साझा अनुभवों से प्रेम बढ़ता है।",
+  "A strong Venus brings affection, charm and the capacity for a warm, lasting bond.": "बली शुक्र स्नेह, आकर्षण और एक गर्मजोशी भरे, टिकाऊ बंधन की क्षमता देता है।",
+  "Venus needs conscious care: express affection openly and do not take the relationship for granted.": "शुक्र को सचेत देखभाल चाहिए: स्नेह खुलकर व्यक्त कीजिए और रिश्ते को हल्के में मत लीजिए।",
+  "Without a birth time the D9 Lagna cannot be fixed, so read planet signs only.": "जन्म समय के बिना नवांश लग्न निश्चित नहीं हो सकता, इसलिए केवल ग्रहों की राशियाँ पढ़िए।",
+  "Venus is exalted in the Navamsa (Pisces): a classic sign of a loving, devoted marriage.": "नवांश में शुक्र उच्च का है (मीन): प्रेमपूर्ण और समर्पित विवाह का शास्त्रीय संकेत।",
+  "Venus is debilitated in the Navamsa (Virgo): relationships ask for patience and realistic expectations; Venus's sign in D1 still matters most.": "नवांश में शुक्र नीच का है (कन्या): संबंधों में धैर्य और यथार्थ अपेक्षाएँ चाहिए; फिर भी जन्मकुंडली में शुक्र की राशि सबसे अधिक महत्व रखती है।",
+
+  /* career */
+  "Your chart leans towards employment.": "आपकी कुंडली नौकरी की ओर झुकी है।",
+  "Your chart leans towards business.": "आपकी कुंडली व्यापार की ओर झुकी है।",
+  "Your chart leans evenly.": "आपकी कुंडली दोनों ओर समान रूप से झुकी है।",
+  "A strong 7th lord supports partnerships and trade.": "बली सप्तमेश साझेदारी और व्यापार को बल देता है।",
+  "A strong Mercury favours business sense.": "बली बुध व्यापार-बुद्धि को बढ़ाता है।",
+  "Mars in an initiative house adds entrepreneurial drive.": "पहल के भाव में मंगल उद्यम की प्रेरणा जोड़ता है।",
+  "The 10th lord in the 7th links career with partnerships.": "सप्तम भाव में दशमेश आजीविका को साझेदारी से जोड़ता है।",
+  "A strong 3rd lord gives self-starting courage.": "बली तृतीयेश स्वयं आरंभ करने का साहस देता है।",
+  "The 6th–10th link favours service and employment.": "षष्ठ–दशम का संबंध सेवा और नौकरी के अनुकूल है।",
+  "A strong Saturn suits structured organisations.": "बली शनि व्यवस्थित संस्थानों के लिए उपयुक्त है।",
+  "A strong Sun suits authority within institutions or government.": "बली सूर्य संस्था या शासन में अधिकार के लिए उपयुक्त है।",
+  "Sun or Saturn in the 10th favours positions of responsibility.": "दशम भाव में सूर्य या शनि उत्तरदायित्व के पदों के अनुकूल है।",
+  "No strong pull either way: you can succeed in a role or in your own venture; let opportunity and temperament decide.": "किसी एक ओर प्रबल खिंचाव नहीं: आप नौकरी में भी सफल हो सकते हैं और अपने उद्यम में भी; अवसर और स्वभाव को निर्णय करने दीजिए।",
+  "A sensible path is often to gain experience in a job first, then build your own venture during a strong dasha period.": "समझदारी का रास्ता प्रायः यह है कि पहले नौकरी में अनुभव लीजिए, फिर किसी बली दशा में अपना उद्यम खड़ा कीजिए।",
+  "You may do best within an organisation where your skills grow with responsibility; consulting or a side venture can come later.": "आप किसी संस्था में सबसे अच्छा कर सकते हैं, जहाँ उत्तरदायित्व के साथ आपका कौशल बढ़े; परामर्श या अपना कोई उद्यम बाद में भी हो सकता है।",
+  "Mars as Yogakaraka": "मंगल योगकारक",
+  "Saturn as Yogakaraka": "शनि योगकारक",
+  "Venus as Yogakaraka": "शुक्र योगकारक",
+
+  /* year */
+  "A Saturn phase is active for you in this year.": "इस वर्ष आपके लिए एक शनि-चरण चल रहा है।",
+  "Sade Sati, rising": "साढ़े साती, आरंभिक चरण",
+  "Sade Sati, peak": "साढ़े साती, चरम",
+  "Sade Sati, setting": "साढ़े साती, अंतिम चरण",
+  "Ashtama Shani": "अष्टम शनि",
+  "Kantaka Shani": "कंटक शनि",
+  "A strong month, especially for money.": "प्रबल महीना, विशेषकर धन के लिए।",
+  "A strong month, especially for love.": "प्रबल महीना, विशेषकर प्रेम के लिए।",
+  "A strong month, especially for career.": "प्रबल महीना, विशेषकर आजीविका के लिए।",
+  "A strong month, especially for health.": "प्रबल महीना, विशेषकर स्वास्थ्य के लिए।",
+  "A steady month: career is your best area; go gently with health.": "स्थिर महीना: आजीविका आपका सबसे अच्छा क्षेत्र है; स्वास्थ्य में सँभलकर चलिए।",
+  "A steady month: career is your best area; go gently with love.": "स्थिर महीना: आजीविका आपका सबसे अच्छा क्षेत्र है; प्रेम में सँभलकर चलिए।",
+  "A steady month: career is your best area; go gently with money.": "स्थिर महीना: आजीविका आपका सबसे अच्छा क्षेत्र है; धन में सँभलकर चलिए।",
+  "A steady month: money is your best area; go gently with health.": "स्थिर महीना: धन आपका सबसे अच्छा क्षेत्र है; स्वास्थ्य में सँभलकर चलिए।",
+  "A steady month: money is your best area; go gently with love.": "स्थिर महीना: धन आपका सबसे अच्छा क्षेत्र है; प्रेम में सँभलकर चलिए।",
+  "A steady month: money is your best area; go gently with career.": "स्थिर महीना: धन आपका सबसे अच्छा क्षेत्र है; आजीविका में सँभलकर चलिए।",
+  "A steady month: love is your best area; go gently with career.": "स्थिर महीना: प्रेम आपका सबसे अच्छा क्षेत्र है; आजीविका में सँभलकर चलिए।",
+  "A steady month: love is your best area; go gently with health.": "स्थिर महीना: प्रेम आपका सबसे अच्छा क्षेत्र है; स्वास्थ्य में सँभलकर चलिए।",
+  "A steady month: love is your best area; go gently with money.": "स्थिर महीना: प्रेम आपका सबसे अच्छा क्षेत्र है; धन में सँभलकर चलिए।",
+  "A steady month: health is your best area; go gently with career.": "स्थिर महीना: स्वास्थ्य आपका सबसे अच्छा क्षेत्र है; आजीविका में सँभलकर चलिए।",
+  "A steady month: health is your best area; go gently with love.": "स्थिर महीना: स्वास्थ्य आपका सबसे अच्छा क्षेत्र है; प्रेम में सँभलकर चलिए।",
+  "A steady month: health is your best area; go gently with money.": "स्थिर महीना: स्वास्थ्य आपका सबसे अच्छा क्षेत्र है; धन में सँभलकर चलिए।",
+  "A month to consolidate: protect love and avoid big risks.": "सँभालने का महीना: प्रेम को सुरक्षित रखिए और बड़े जोखिम से बचिए।",
+  "A month to consolidate: protect career and avoid big risks.": "सँभालने का महीना: आजीविका को सुरक्षित रखिए और बड़े जोखिम से बचिए।",
+  "A month to consolidate: protect money and avoid big risks.": "सँभालने का महीना: धन को सुरक्षित रखिए और बड़े जोखिम से बचिए।",
+  "A month to consolidate: protect health and avoid big risks.": "सँभालने का महीना: स्वास्थ्य को सुरक्षित रखिए और बड़े जोखिम से बचिए।",
+  "Saturn rewards discipline, honesty and steady work; it is not a time of punishment.": "शनि अनुशासन, ईमानदारी और निरंतर परिश्रम का फल देता है; यह दंड का काल नहीं है।",
+  "Both charts show Mangal dosha. Many traditions consider this mutually balancing.": "दोनों कुंडलियों में मंगल दोष है। कई परंपराएँ इसे परस्पर संतुलित मानती हैं।",
+  "Nava-panchama (5/9)": "नव-पंचम (5/9)",
+
+  /* baby: the nakshatra symbols, as printed beside the birth star */
+  "Horse's head": "अश्व का मस्तक", "Yoni (womb)": "योनि", "Razor or flame": "छुरा अथवा ज्वाला",
+  "Ox cart": "बैलगाड़ी", "Deer's head": "मृग का मस्तक", "Teardrop": "अश्रु",
+  "Quiver of arrows": "तूणीर", "Cow's udder": "गौ का थन", "Coiled serpent": "कुंडलित सर्प",
+  "Royal throne": "राजसिंहासन", "Front legs of a bed": "खाट के अगले पाए", "Back legs of a bed": "खाट के पिछले पाए",
+  "Hand": "हस्त", "Bright jewel": "देदीप्यमान रत्न", "Young sprout in the wind": "वायु में हिलता नवांकुर",
+  "Triumphal arch": "तोरण", "Lotus": "कमल", "Circular amulet": "गोल कवच",
+  "Bundle of roots": "जड़ों का गुच्छा", "Winnowing fan": "सूप", "Elephant tusk": "गज-दंत",
+  "Ear": "कर्ण", "Drum (mridanga)": "मृदंग", "Empty circle": "रिक्त वृत्त",
+  "Front legs of a funeral cot": "अर्थी के अगले पाए", "Back legs of a funeral cot": "अर्थी के पिछले पाए", "Fish": "मीन",
+});
+
+/** The dignity words, as copy.ts prints them, for matching inside a sentence. */
+const DIG = "उच्च का|मूलत्रिकोण में|स्वराशि में|मित्र राशि में|सम राशि में|शत्रु राशि में|नीच का";
+const VEN: Record<string, string> = { strong: "बली", balanced: "संतुलित", sensitive: "संवेदनशील" };
+/** Why a planet is a career signature; the builder joins these with a comma. */
+const WHY10: Array<[RegExp, string]> = [
+  [/^in your 10th house$/, "आपके दशम भाव में"],
+  [/^lord of your 10th house$/, "आपके दशम भाव का स्वामी"],
+  [/^your Amatyakaraka$/, "आपका अमात्यकारक"],
+  [/^lord of the 10th from your Moon$/, "चन्द्र से दशम का स्वामी"],
+  [/^aspects your 10th house$/, "आपके दशम भाव पर दृष्टि"],
+];
+const why10List = (s: string) => s.split(", ").map((p) => WHY10.find(([re]) => re.test(p))?.[1] ?? p).join(" · ");
+/** Gochara benefits, as the career and year reports name them. */
+const GAIN: Record<string, string> = {
+  "gains and income": "लाभ और आय", "wealth and family": "धन और कुटुंब", work: "कार्य",
+  "growth and opportunity": "वृद्धि और अवसर", "career and standing": "आजीविका और प्रतिष्ठा",
+  gains: "लाभ", resources: "संसाधन",
+};
+/** Classical yoga descriptions, which the engine composes from English parts. */
+const yogaWhy = (s: string) =>
+  s
+    .split("; ")
+    .map((part) =>
+      part
+        .replace(/\b(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu)\b/g, (x) => pl(x))
+        .replace(/\b(Aries|Taurus|Gemini|Cancer|Leo|Virgo|Libra|Scorpio|Sagittarius|Capricorn|Aquarius|Pisces)\b/g, (x) => sg(x))
+        .replace(/\(lord of (\d+)\)/g, (_, n) => `(${n} का स्वामी)`)
+        .replace(/ in mutual aspect/, " परस्पर दृष्ट")
+        .replace(/ exchanging signs/, " राशि-परिवर्तन में")
+        .replace(/ together in /, " एक साथ ")
+        .replace(/ and /g, " और ")
+        .replace(/\.$/, ""),
+    )
+    .join("; ") + "।";
+
+export const PATTERNS_HI_5: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
+  /* ---- marriage ---- */
+  [/^Partnership in your chart is shaped by (.+?) on the 7th house and a (strong|balanced|sensitive) Venus\.$/,
+    (m) => `आपकी कुंडली में साझेदारी ${m[1]} के सप्तम भाव और ${VEN[m[2]!]} शुक्र से बनती है।`],
+  [/^7th house in (.+?), ruled by (.+?) in the (.+?) house\.$/,
+    (m) => `सप्तम भाव ${m[1]} में, स्वामी ${m[2]} ${m[3]} भाव में।`],
+  [new RegExp(`^Venus (?:in (.+?)|(${DIG})); Darakaraka (.+?)\\.$`),
+    (m) => `शुक्र ${m[1] ? `${m[1]} में` : m[2]}; दाराकारक ${m[3]}।`],
+  [/^Strongest window begins (.+?)\.$/, (m) => `सबसे प्रबल काल ${m[1]} से आरंभ।`],
+  [new RegExp(`^Venus is (?:in )?(${DIG}|.+?): what that means for love\\.$`),
+    (m) => `शुक्र ${new RegExp(`^(?:${DIG})$`).test(m[1]!) ? m[1] : `${m[1]} में`}: प्रेम के लिए इसका अर्थ।`],
+  [new RegExp(`^Venus is the natural significator \\(karaka\\) of love, marriage and harmony for everyone\\. Yours is in (.+?), in the (.+?) house of (.+?)(?:, and it is (${DIG}))?\\. (.+)$`),
+    (m) => `शुक्र सबके लिए प्रेम, विवाह और सामंजस्य का नैसर्गिक कारक है। आपका शुक्र ${m[1]} राशि में, ${m[3]} के ${m[2]} भाव में है${m[4] ? `, और वह ${m[4]} है` : ""}। ${MESSAGES_HI_EXTRA[m[5]!] ?? m[5]}`],
+  [new RegExp(`^Classical texts also read Jupiter as the significator of the husband in a woman's chart and of wisdom and blessing for all\\. Your Jupiter is in (.+?) in the (.+?) house(?:, (${DIG}))?\\.$`),
+    (m) => `शास्त्रों में गुरु को स्त्री की कुंडली में पति का कारक और सबके लिए ज्ञान तथा आशीर्वाद का कारक कहा गया है। आपका गुरु ${m[1]} राशि में, ${m[2]} भाव में है${m[3] ? `, ${m[3]}` : ""}।`],
+  [/^Your Darakaraka is (.+?): the planet that describes your spouse\.$/,
+    (m) => `आपका दाराकारक ${m[1]} है: वह ग्रह जो आपके जीवनसाथी का वर्णन करता है।`],
+  [/^The 7th lord in (.+?) adds emphasis to these qualities\.$/,
+    (m) => `सप्तमेश ${m[1]} में होकर इन्हीं गुणों को और प्रबल करता है।`],
+  [/^The 7th lord in (.+?) adds (.+?) qualities\.$/,
+    (m) => `सप्तमेश ${m[1]} में होकर ${m[2]} के गुण जोड़ता है।`],
+  [/^(\d+) vargottama planets? strengthens? your D9\.$/,
+    (m) => `${m[1]} वर्गोत्तम ग्रह आपके नवांश को बल देते हैं।`],
+  [/^The Navamsa divides each sign into nine parts and is read for marriage, inner strength and the second half of life\. Your D9 Lagna is (.+?) and its 7th house is (.+?), ruled by (.+?)\.$/,
+    (m) => `नवांश हर राशि को नौ भागों में बाँटता है और विवाह, भीतरी बल तथा जीवन के उत्तरार्ध के लिए पढ़ा जाता है। आपका नवांश लग्न ${m[1]} है और उसका सप्तम भाव ${m[2]}, जिसका स्वामी ${m[3]} है।`],
+  [/^The Navamsa divides each sign into nine parts and is read for marriage, inner strength and the second half of life\. (.+)$/,
+    (m) => `नवांश हर राशि को नौ भागों में बाँटता है और विवाह, भीतरी बल तथा जीवन के उत्तरार्ध के लिए पढ़ा जाता है। ${MESSAGES_HI_EXTRA[m[1]!] ?? m[1]}`],
+  [/^Venus in (.+?) in the D9 colours the inner tone of your marriage\.$/,
+    (m) => `नवांश में शुक्र ${m[1]} राशि में है, जो आपके विवाह की भीतरी रंगत तय करता है।`],
+  [/^(\d+) strong windows? found, the first from (.+?)\.$/,
+    (m) => `${m[1]} प्रबल काल मिले, पहला ${m[2]} से।`],
+  [/^Marriage tends to happen in the dasha or sub-period of planets connected with the 7th house \(here (.+?), the 7th lord\), Venus, the Darakaraka \((.+?)\) and planets in the 7th, especially when Jupiter's transit touches the 7th house, its lord or the Lagna\. Each sub-period below is scored on those links\.$/,
+    (m) => `विवाह प्रायः उन ग्रहों की दशा या अंतर्दशा में होता है जो सप्तम भाव से जुड़े हों — यहाँ सप्तमेश ${m[1]}, शुक्र, दाराकारक ${m[2]} और सप्तम भाव के ग्रह — विशेषकर जब गुरु का गोचर सप्तम भाव, उसके स्वामी या लग्न को स्पर्श करे। नीचे हर अंतर्दशा इन्हीं संबंधों पर आँकी गई है।`],
+  [/^(.+?) to (.+?): (.+?)–(.+?) period \(score (\d+)\)(, with Jupiter's transit supporting)?\.$/,
+    (m) => `${m[1]} से ${m[2]}: ${m[3]}–${m[4]} की दशा (अंक ${m[5]})${m[6] ? ", गुरु के गोचर के सहयोग के साथ" : ""}।`],
+  [/^The 5th and 7th lords are together in (.+?)\.$/,
+    (m) => `पंचमेश और सप्तमेश दोनों ${m[1]} में हैं।`],
+  [/^For Guna Milan, the Moon signs that avoid Bhakoot dosha with yours \((.+?)\) and so tend to score well are: (.+?)\. A 5\/9 \(nava-pancham\) pair feels harmonious in many ways but scores 0 of 7 on Bhakoot, so it needs the other kootas to be strong\. Add your partner's details to this report for the full 36-guna comparison\.$/,
+    (m) => `गुण मिलान में, आपकी चन्द्र राशि (${m[1]}) के साथ भकूट दोष से बचने वाली और इसलिए अच्छे अंक लाने वाली राशियाँ हैं: ${m[2]}। 5/9 (नव-पंचम) जोड़ी कई तरह से सामंजस्यपूर्ण लगती है, पर भकूट में 7 में से 0 अंक लाती है, इसलिए उसमें बाकी कूटों का बली होना ज़रूरी है। पूरे 36 गुण के मिलान के लिए इस रिपोर्ट में अपने साथी का विवरण जोड़िए।`],
+  [/^(\d+) strengths? and (\d+) care points? for your marriage\.$/,
+    (m) => `आपके विवाह के लिए ${m[1]} बल और ${m[2]} सावधानी के बिंदु।`],
+  [/^A strong 7th lord \((.+?)\): partnership is well supported\.$/,
+    (m) => `बली सप्तमेश (${m[1]}): साझेदारी को अच्छा सहारा है।`],
+
+  /* ---- career ---- */
+  [/^Your career is shaped by (.+?) on the 10th house and its lord (.+?) in the (.+?) house\.$/,
+    (m) => `आपकी आजीविका ${m[1]} के दशम भाव और उसके स्वामी ${m[2]} से बनती है, जो ${m[3]} भाव में है।`],
+  [/^Strongest period from (.+?)\.$/, (m) => `सबसे प्रबल काल ${m[1]} से।`],
+  [/^Your strongest career signature: (.+?)\.$/, (m) => `आपकी आजीविका का सबसे प्रबल संकेत: ${m[1]}।`],
+  [/^(\d+) wealth or power yogas? in your chart\.$/, (m) => `आपकी कुंडली में ${m[1]} धन अथवा राजयोग।`],
+  [/^(\d+) wealth or power yogas?\.$/, (m) => `${m[1]} धन अथवा राजयोग।`],
+  [/^(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu), lord of the (\d+)(?:st|nd|rd|th), is in house (\d+)\.$/,
+    (m) => `${pl(m[1]!)}, ${m[2]} भाव का स्वामी, ${m[3]} भाव में है।`],
+  [/^(.+?) to (.+?): (.+?) \(score (\d+)\), a strong period for (.+?)\.$/,
+    (m) => `${m[1]} से ${m[2]}: ${m[3]} (अंक ${m[4]}), ${m[5]} के लिए प्रबल काल।`],
+  [/^Saturn phases ahead from (.+?)\.$/, (m) => `${m[1]} से आगे शनि के चरण।`],
+  [/^(.+?): Jupiter enters (.+?), the (.+?) from your Moon: a classically favourable transit for (.+?)\.$/,
+    (m) => `${m[1]}: गुरु ${m[2]} में प्रवेश करता है, चन्द्र से ${m[3]} — ${GAIN[m[4]!] ?? m[4]} के लिए शास्त्रीय रूप से शुभ गोचर।`],
+  [/^(.+?): Jupiter enters (.+?), the (.+?) from your Lagna: supportive for (.+?)\.$/,
+    (m) => `${m[1]}: गुरु ${m[2]} में प्रवेश करता है, लग्न से ${m[3]} — ${GAIN[m[4]!] ?? m[4]} के लिए सहायक।`],
+  [/^Explore (.+?) and (.+?): your chart supports them most\.$/,
+    (m) => `${m[1]} और ${m[2]} की ओर देखिए: आपकी कुंडली इन्हें सबसे अधिक बल देती है।`],
+  [/^Plan major moves for (.+?)\.$/, (m) => `बड़े कदम ${m[1]} के लिए योजना में रखिए।`],
+  [/^(.+?) is ((?:in your 10th house|lord of your 10th house|your Amatyakaraka|lord of the 10th from your Moon|aspects your 10th house)(?:, .+)*)$/,
+    (m) => `${m[1]}: ${why10List(m[2]!)}`],
+  [/^(.+?) \(lord of \d+\) and .+$/, (m) => yogaWhy(m[0])],
+
+  /* ---- year ---- */
+  [/^(\d{4}) centres on (.+?) \(Muntha in the (.+?)\), with ([A-Za-z]+) as your strongest month\.$/,
+    (m) => `${m[1]} का केंद्र ${m[2]} है (मुन्था ${m[3]} भाव में), और ${mn(m[4]!)} आपका सबसे प्रबल महीना।`],
+  [/^(.+?)–(.+?) sets the tone of your year\.$/, (m) => `${m[1]}–${m[2]} आपके वर्ष का स्वर तय करती है।`],
+  [/^(.+?) from your Moon · (.+?) from Lagna$/, (m) => `चन्द्र से ${m[1]} · लग्न से ${m[2]}`],
+  [/^(.+?) from your Moon$/, (m) => `चन्द्र से ${m[1]}`],
+  [/^(.+?) turns direct in (.+)$/, (m) => `${m[1]} ${m[2]} में मार्गी होता है`],
+  [/^(.+?) turns retrograde in (.+)$/, (m) => `${m[1]} ${m[2]} में वक्री होता है`],
+  [/^(.+?) enters (.+)$/, (m) => `${m[1]} ${m[2]} में प्रवेश करता है`],
+  [/^(.+?) house \(favourable\)$/, (m) => `${m[1]} भाव (शुभ)`],
+  [/^You are in (.+?)\. Saturn rewards discipline, honesty and steady work; it is not a time of punishment\.$/,
+    (m) => `आप ${m[1]} में हैं। शनि अनुशासन, ईमानदारी और निरंतर परिश्रम का फल देता है; यह दंड का काल नहीं है।`],
+  [/^From (.+?) you enter (.+?)\. Saturn rewards discipline, honesty and steady work; it is not a time of punishment\.$/,
+    (m) => `${m[1]} से आप ${m[2]} में प्रवेश करते हैं। शनि अनुशासन, ईमानदारी और निरंतर परिश्रम का फल देता है; यह दंड का काल नहीं है।`],
+  [/^Saturn is not in the 12th, 1st, 2nd, 4th or 8th from your Moon \((.+?)\) in (\d{4})\.$/,
+    (m) => `${m[2]} में शनि आपकी चन्द्र राशि (${m[1]}) से द्वादश, प्रथम, द्वितीय, चतुर्थ या अष्टम भाव में नहीं है।`],
+  [/^([A-Za-z]+) (\d{4}): (.+)$/, (m) => `${mn(m[1]!)} ${m[2]}: ${MESSAGES_HI_EXTRA[m[3]!] ?? m[3]}`],
+
+  /* ---- baby names ---- */
+  [/^Born under (.+?) pada (\d+): names beginning with (.+?) are traditionally lucky\.$/,
+    (m) => `${NAK_HI[m[1]!] ?? m[1]} नक्षत्र, ${m[2]} पाद में जन्म: ${m[3]} से आरंभ होने वाले नाम परंपरा में शुभ माने जाते हैं।`],
+  [/^First Namkaran date: (.+?)\.$/, (m) => `पहला नामकरण मुहूर्त: ${m[1]}।`],
+  [/^Your baby's syllable: (.+)$/, (m) => `आपके शिशु का नामाक्षर: ${m[1]}`],
+  [/^By tradition, a name beginning with (.+?) matches (.+?) pada (\d+)\.$/,
+    (m) => `परंपरा के अनुसार ${m[1]} से आरंभ होने वाला नाम ${NAK_HI[m[2]!] ?? m[2]} नक्षत्र के ${m[3]} पाद से मेल खाता है।`],
+  [/^(\d+) picks from your baby's nakshatra and rashi letters, in numerological harmony\.$/,
+    (m) => `आपके शिशु के नक्षत्र और राशि अक्षरों से चुने ${m[1]} नाम, अंक-सामंजस्य के साथ।`],
+  [/^Some families choose a name by rashi rather than pada\. For (.+?) the traditional syllables are: (.+?)\.$/,
+    (m) => `कुछ परिवार पाद के बजाय राशि से नाम चुनते हैं। ${m[1]} के लिए परंपरागत अक्षर हैं: ${m[2]}।`],
+  [/^(\d+) good dates, the first on (.+?)\.$/, (m) => `${m[1]} शुभ तिथियाँ, पहली ${m[2]} को।`],
+  [/^Top pick: (.+?) \((.+?)\)\.$/, (m) => `सर्वोत्तम चयन: ${m[1]} (${MESSAGES_HI_EXTRA[m[2]!] ?? m[2]})।`],
+
+  /* ---- wedding muhurat ---- */
+  [/^(\d+) good dates for both of you; the best is (.+?)\.$/,
+    (m) => `आप दोनों के लिए ${m[1]} शुभ तिथियाँ; सर्वोत्तम ${m[2]}।`],
+  [/^(\d+) usable dates across (\d+) months\.$/, (m) => `${m[2]} महीनों में ${m[1]} उपयोगी तिथियाँ।`],
+  [/^(\d+) traditional no-wedding periods in your window\.$/, (m) => `आपकी अवधि में ${m[1]} परंपरागत विवाह-वर्जित काल।`],
+];
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  "Plan major moves for your higher-rated periods.": "बड़े कदम अपने उच्च अंक वाले कालों के लिए योजना में रखिए।",
+  "Lean into your strongest planets' qualities.": "अपने सबसे बली ग्रहों के गुणों का सहारा लीजिए।",
+  "Invest in skills during quieter periods; they compound in strong ones.": "शांत कालों में कौशल में निवेश कीजिए; प्रबल कालों में उसी का फल मिलता है।",
+  "Astrology shows tendencies. Your skills, network and choices do the rest.": "ज्योतिष प्रवृत्ति दिखाता है। बाकी आपका कौशल, संपर्क और आपके निर्णय करते हैं।",
+  "Jupiter's growth transits fall outside this window.": "गुरु के वृद्धिदायक गोचर इस अवधि के बाहर पड़ते हैं।",
+  "Timing windows ranked inside.": "समय-काल भीतर क्रम से दिए हैं।",
+  "15-year timeline inside.": "पंद्रह वर्ष की समय-रेखा भीतर है।",
+  "Your best fields, ranked.": "आपके सर्वोत्तम क्षेत्र, क्रम से।",
+  "Top picks inside.": "सर्वोत्तम चयन भीतर हैं।",
+  "Naming dates inside.": "नामकरण की तिथियाँ भीतर हैं।",
+  "Top dates inside.": "सर्वोत्तम तिथियाँ भीतर हैं।",
+  "Dashas inside.": "दशाएँ भीतर हैं।",
+  "Fields ranked inside.": "क्षेत्र क्रम से भीतर हैं।",
+  "Every sub-period rated.": "हर अंतर्दशा का मूल्यांकन।",
+  "Your window has few dates good for both; consider other months.": "आपकी अवधि में दोनों के लिए शुभ तिथियाँ कम हैं; अन्य महीनों पर भी विचार कीजिए।",
+  "No sub-period stands out strongly in this window; marriage can still happen in any period when the wider chart and your circumstances support it.": "इस अवधि में कोई अंतर्दशा विशेष रूप से प्रबल नहीं है; फिर भी विवाह किसी भी काल में हो सकता है, जब पूरी कुंडली और परिस्थितियाँ साथ दें।",
+  "Your dasha and transit windows, ranked.": "आपकी दशा और गोचर की अवधियाँ, क्रम से।",
+  "Venus, the 7th lord and Jupiter in your marriage chart.": "आपकी विवाह कुंडली में शुक्र, सप्तमेश और गुरु।",
+  "No Sade Sati this year.": "इस वर्ष साढ़े साती नहीं है।",
+  "A Saturn phase is active for your Moon.": "आपकी चन्द्र राशि पर एक शनि-चरण चल रहा है।",
+});
+
+/** The Nadi and Bhakoot verdicts, which the report prints as one paragraph. */
+const NADI_HI: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
+  [/^Nadi dosha is present: both charts fall in the same nadi, the constitutional group counted from the birth star, which tradition reads as a caution about health and children\. It is cancelled here by: (.+?)\.$/,
+    (m) => `नाड़ी दोष है: दोनों कुंडलियाँ एक ही नाड़ी में पड़ती हैं — जन्म नक्षत्र से गिना जाने वाला प्रकृति-वर्ग — जिसे परंपरा स्वास्थ्य और संतान के विषय में सावधानी के रूप में पढ़ती है। यहाँ यह इन कारणों से निरस्त है: ${excList(m[1]!)}।`],
+  [/^Nadi dosha is present: both charts fall in the same nadi, the constitutional group counted from the birth star, which tradition reads as a caution about health and children\. Classical texts cancel it when the Moon signs differ, the birth stars differ or the rashi lords are the same, and many families weigh the whole chart rather than this one factor\.$/,
+    () => "नाड़ी दोष है: दोनों कुंडलियाँ एक ही नाड़ी में पड़ती हैं — जन्म नक्षत्र से गिना जाने वाला प्रकृति-वर्ग — जिसे परंपरा स्वास्थ्य और संतान के विषय में सावधानी के रूप में पढ़ती है। शास्त्र इसे तब निरस्त मानते हैं जब चन्द्र राशियाँ भिन्न हों, जन्म नक्षत्र भिन्न हों अथवा राशि-स्वामी एक ही हो; और बहुत से परिवार इस एक कारक के बजाय पूरी कुंडली को तौलते हैं।"],
+  [/^No Nadi dosha: the two charts fall in different nadis, which is what tradition looks for\.$/,
+    () => "नाड़ी दोष नहीं है: दोनों कुंडलियाँ भिन्न नाड़ियों में पड़ती हैं, जो परंपरा में अपेक्षित है।"],
+  [/^Bhakoot dosha \((.+?)\) is present: the distance between the two Moon signs is one tradition reads as a strain on harmony\. It is relaxed by: (.+?)\.$/,
+    (m) => `भकूट दोष (${MESSAGES_HI_EXTRA[m[1]!] ?? m[1]}) है: दोनों चन्द्र राशियों के बीच की दूरी ऐसी है जिसे परंपरा सामंजस्य पर दबाव मानती है। यह इन कारणों से शिथिल हो जाता है: ${excList(m[2]!)}।`],
+  [/^Bhakoot dosha \((.+?)\) is present: the distance between the two Moon signs is one tradition reads as a strain on harmony\.$/,
+    (m) => `भकूट दोष (${MESSAGES_HI_EXTRA[m[1]!] ?? m[1]}) है: दोनों चन्द्र राशियों के बीच की दूरी ऐसी है जिसे परंपरा सामंजस्य पर दबाव मानती है।`],
+  [/^No Bhakoot dosha: the Moon signs sit at a distance tradition considers harmonious\.$/,
+    () => "भकूट दोष नहीं है: दोनों चन्द्र राशियों की दूरी वह है जिसे परंपरा सामंजस्यपूर्ण मानती है।"],
+];
+const nadiBhakoot = (s: string) => {
+  const cut = s.search(/(?:No Bhakoot dosha|Bhakoot dosha \()/);
+  const parts = cut > 0 ? [s.slice(0, cut).trim(), s.slice(cut).trim()] : [s];
+  return parts
+    .map((part) => {
+      for (const [re, out] of NADI_HI) {
+        const m = part.match(re);
+        if (m) return out(m);
+      }
+      return part;
+    })
+    .join(" ");
+};
+
+PATTERNS_HI_5.push(
+  [/^(?:Nadi dosha is present|No Nadi dosha):.*Bhakoot dosha.*$/, (m) => nadiBhakoot(m[0])],
+  [/^(?:No Nadi dosha|Nadi dosha is present)(?:, with exceptions \(.+?\))?\. (?:No Bhakoot dosha|Bhakoot dosha(?: is relaxed by classical exceptions| is present))\. (.+)$/,
+    (m) => {
+      const s = m[0]!;
+      const nadi = /^No Nadi dosha/.test(s)
+        ? "नाड़ी दोष नहीं है"
+        : `नाड़ी दोष है${/with exceptions \((.+?)\)/.exec(s) ? `, अपवादों सहित (${excList(/with exceptions \((.+?)\)/.exec(s)![1]!)})` : ""}`;
+      const bh = /No Bhakoot dosha/.test(s)
+        ? "भकूट दोष नहीं है"
+        : /relaxed by classical exceptions/.test(s)
+          ? "भकूट दोष शास्त्रीय अपवादों से शिथिल है"
+          : "भकूट दोष है";
+      return `${nadi}। ${bh}। ${MESSAGES_HI_EXTRA[m[1]!] ?? m[1]}`;
+    }],
+  [/^South Indian Porutham: (\d+) of 10 matched(, with Rajju and Vedha clear|; Rajju or Vedha needs attention)\. Mangal: (.+)$/,
+    (m) => `दक्षिण भारतीय पोरुत्तम: 10 में से ${m[1]} मिले${m[2]!.includes("clear") ? ", रज्जु और वेध निर्दोष" : "; रज्जु अथवा वेध पर ध्यान चाहिए"}। मंगल: ${MESSAGES_HI_EXTRA[m[3]!] ?? m[3]}`],
+  [/^Guna Milan: (\d+) of 36\.$/, (m) => `गुण मिलान: 36 में से ${m[1]}।`],
+  [/^Guna Milan (\d+) of 36\.$/, (m) => `गुण मिलान: 36 में से ${m[1]}।`],
+  [/^Guna Milan (\d+)\/36$/, (m) => `गुण मिलान ${m[1]}/36`],
+  [/^(\d+) months with usable dates\.$/, (m) => `${m[1]} महीनों में उपयोगी तिथियाँ।`],
+  [/^(\d+) periods to avoid\.$/, (m) => `${m[1]} वर्जित काल।`],
+);
+
+/** Dosha exceptions and cancellations, which the engine composes from names. */
+const EXC_HI: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
+  [/^Same nakshatra but different padas\.$/, () => "नक्षत्र एक है पर पाद भिन्न हैं"],
+  [/^Same Moon sign but different nakshatras\.$/, () => "चन्द्र राशि एक है पर नक्षत्र भिन्न हैं"],
+  [/^Same nakshatra but different Moon signs\.$/, () => "नक्षत्र एक है पर चन्द्र राशियाँ भिन्न हैं"],
+  [/^Both Moon signs are ruled by (\w+)\.$/, (m) => `दोनों चन्द्र राशियों का स्वामी ${pl(m[1]!)} है`],
+  [/^The sign lords (\w+) and (\w+) are natural friends\.$/, (m) => `राशि-स्वामी ${pl(m[1]!)} और ${pl(m[2]!)} नैसर्गिक मित्र हैं`],
+  [/^Mars is in its own sign \(Aries or Scorpio\)\.$/, () => "मंगल अपनी ही राशि में है (मेष अथवा वृश्चिक)"],
+  [/^Mars is exalted in Capricorn\.$/, () => "मंगल मकर में उच्च का है"],
+];
+/** A "; "-joined list of them, as the report prints it. */
+const excList = (s: string) =>
+  s
+    .split("; ")
+    .map((part) => {
+      const one = part.replace(/\.$/, "") + ".";
+      for (const [re, out] of EXC_HI) {
+        const m = one.match(re);
+        if (m) return out(m);
+      }
+      return part;
+    })
+    .join("; ");
+
+PATTERNS_HI_5.push(
+  [/^Classical cancellations apply: (.+?)\.$/, (m) => `शास्त्रीय निरसन लागू होते हैं: ${excList(m[1]!)}।`],
+  [/^It is cancelled here by: (.+?)\.$/, (m) => `यहाँ यह इन कारणों से निरस्त है: ${excList(m[1]!)}।`],
+);
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  /* table heads and short cells the reports print as they are */
+  From: "से", To: "तक", Yes: "हाँ", No: "नहीं", Age: "आयु",
+  /* yoga names, as the engine composes them */
+  "Sunapha Yoga": "सुनफा योग", "Anapha Yoga": "अनफा योग", "Durudhara Yoga": "दुरुधरा योग",
+  "Kemadruma Yoga": "केमद्रुम योग", "Gajakesari Yoga": "गजकेसरी योग", "Budhaditya Yoga": "बुधादित्य योग",
+  "Chandra-Mangala Yoga": "चन्द्र-मंगल योग", "Dhana Yoga": "धन योग",
+  "Parivartana Yoga (sign exchange)": "परिवर्तन योग (राशि-परिवर्तन)",
+  "Raja Yoga (kendra–trikona)": "राज योग (केन्द्र–त्रिकोण)",
+  "Harsha Yoga (Viparita Raja)": "हर्ष योग (विपरीत राज)",
+  "Sarala Yoga (Viparita Raja)": "सरल योग (विपरीत राज)",
+  "Vimala Yoga (Viparita Raja)": "विमल योग (विपरीत राज)",
+  /* nakshatra deities, printed beside the birth star */
+  "Ashwini Kumaras": "अश्विनी कुमार", Yama: "यम", Agni: "अग्नि", "Brahma (Prajapati)": "ब्रह्मा (प्रजापति)",
+  Soma: "सोम", Rudra: "रुद्र", Aditi: "अदिति", Brihaspati: "बृहस्पति", Nagas: "नाग",
+  "Pitris (ancestors)": "पितर", Bhaga: "भग", Aryaman: "अर्यमा", Savitr: "सविता",
+  "Tvashtr (Vishvakarma)": "त्वष्टा (विश्वकर्मा)", Vayu: "वायु", "Indra and Agni": "इन्द्र और अग्नि",
+  Mitra: "मित्र", Indra: "इन्द्र", Nirriti: "निऋति", "Apas (waters)": "आपः (जल)",
+  Vishvedevas: "विश्वेदेवा", Vishnu: "विष्णु", "Eight Vasus": "अष्ट वसु", Varuna: "वरुण",
+  "Aja Ekapada": "अज एकपाद", "Ahir Budhnya": "अहिर्बुध्न्य", Pushan: "पूषा",
+});
+
+PATTERNS_HI_5.push(
+  [new RegExp(`^(\\S+) is (${DIG})$`), (m) => `${m[1]} ${m[2]} है`],
+  [/^Age (\d+)$/, (m) => `आयु ${m[1]}`],
+  [/^Age (\d+) · Jupiter's transit supports$/, (m) => `आयु ${m[1]} · गुरु का गोचर सहायक`],
+  [/^Top fields: (.+)\.$/, (m) => `सर्वोत्तम क्षेत्र: ${m[1]}।`],
+  [/^D10 Lagna (.+)\.$/, (m) => `दशमांश लग्न ${m[1]}।`],
+  [/^Strongest period: (.+?) from (.+?)\.$/, (m) => `सबसे प्रबल काल: ${m[1]}, ${m[2]} से।`],
+  [/^Year Ahead (\d{4}) Report$/, (m) => `वर्षफल ${m[1]} रिपोर्ट`],
+  [/^Dasha: (.+?), then (.+?) from (.+?)\.$/, (m) => `दशा: ${m[1]}, फिर ${m[3]} से ${m[2]}।`],
+  [/^Dasha: (.+?)\.$/, (m) => `दशा: ${m[1]}।`],
+  [/^Annual chart \(Tajik\) · (.+)$/, (m) => `वार्षिक कुंडली (ताजिक) · ${m[1]}`],
+  [/^Varshphal, (.+)$/, (m) => `वर्षफल, ${m[1]}`],
+  [/^Tajik · (.+)$/, (m) => `ताजिक · ${m[1]}`],
+  [/^Lord (.+)$/, (m) => `स्वामी ${m[1]}`],
+  [/^Ruled by (.+)$/, (m) => `स्वामी ${m[1]}`],
+  [/^(.+?) on 1 January$/, (m) => `${m[1]}, 1 जनवरी को`],
+  [/^Moolank (\d+), Bhagyank (\d+)\.$/, (m) => `मूलांक ${m[1]}, भाग्यांक ${m[2]}।`],
+  [/^Best date: (.+?)\.$/, (m) => `सर्वोत्तम तिथि: ${m[1]}।`],
+  [/^([\d.]+) of 36 gunas\.$/, (m) => `36 में से ${m[1]} गुण।`],
+  [/^([\d.]+) of 36$/, (m) => `36 में से ${m[1]}`],
+  [/^Guna Milan: ([\d.]+) of 36\.$/, (m) => `गुण मिलान: 36 में से ${m[1]}।`],
+  [/^Guna Milan ([\d.]+) of 36\.$/, (m) => `गुण मिलान: 36 में से ${m[1]}।`],
+  [/^Guna Milan ([\d.]+)\/36$/, (m) => `गुण मिलान ${m[1]}/36`],
+  [/^(\d+) months from (.+)$/, (m) => `${m[2]} से ${m[1]} महीने`],
+  [/^(.+?) onwards, (\d+) months$/, (m) => `${m[1]} से, ${m[2]} महीने`],
+  /* "Purva Phalguni (पूर्व फाल्गुनी)", "Ta (टा)": Devanagari leads in Hindi. */
+  [/^([A-Za-z][A-Za-z ]*) \(([ऀ-ॿ][ऀ-ॿ ‍]*)\)$/, (m) => `${m[2]} (${m[1]})`],
+  /* "नवम house", "मेष, पंचम house" */
+  [/^(.+?) house$/, (m) => `${m[1]} भाव`],
+);
+
+PATTERNS_HI_5.push(
+  [/^स्वामी (.+?) · देवता (.+)$/, (m) => `स्वामी ${m[1]} · देवता ${MESSAGES_HI_EXTRA[m[2]!] ?? m[2]}`],
+  [/^This varsha runs (.+)$/, (m) => `यह वर्ष ${m[1]} चलता है`],
+);

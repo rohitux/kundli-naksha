@@ -20,7 +20,6 @@ import "./patri.css";
 const fmtIn = (locale: string, iso: string, o: Intl.DateTimeFormatOptions = { day: "numeric", month: "short", year: "numeric" }) =>
   new Intl.DateTimeFormat(locale === "hi" ? "hi-IN" : "en-IN", { ...o, timeZone: "Asia/Kolkata" }).format(new Date(iso));
 /** English fallback for the few places outside the document tree. */
-const fmt = (iso: string, o?: Intl.DateTimeFormatOptions) => fmtIn("en", iso, o);
 /**
  * How the report is set. "app" is the product document; "patri" is the janam
  * patri register. Only the block treatments differ, so this is a setting on
@@ -126,6 +125,8 @@ function Meters({ items }: { items: Extract<Block, { t: "meters" }>["items"] }) 
  * The sequential fill carries the score; the figure at the row end prints it.
  */
 function Timeline({ items }: { items: Extract<Block, { t: "timeline" }>["items"] }) {
+  const ui = useUi();
+  const loc = useHi() ? "hi" : "en";
   if (!items.length) return null;
   const t0 = Math.min(...items.map((i) => Date.parse(i.start)));
   const t1 = Math.max(...items.map((i) => Date.parse(i.end)));
@@ -157,7 +158,7 @@ function Timeline({ items }: { items: Extract<Block, { t: "timeline" }>["items"]
               <p className="truncate text-body-sm font-medium text-ink">{it.label}</p>
               <p className="truncate text-[0.68rem] text-ink-3">{it.note}</p>
             </div>
-            <div className="viz-track-line" role="img" aria-label={`${it.label}, ${fmt(it.start)} to ${fmt(it.end)}, score ${it.score} out of 100`}>
+            <div className="viz-track-line" role="img" aria-label={ui.timelineAria(it.label, fmtIn(loc, it.start), fmtIn(loc, it.end), it.score)}>
               {ticks.map((y) => (
                 <span key={y} className="viz-rule" style={{ insetInlineStart: `${pct(Date.UTC(y, 0, 1))}%` }} aria-hidden />
               ))}
@@ -176,10 +177,10 @@ function Timeline({ items }: { items: Extract<Block, { t: "timeline" }>["items"]
         ))}
       </div>
       <figcaption className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-caption text-ink-3">
-        <span>Bars sit on one shared timeline; a darker bar is a stronger period.</span>
+        <span>{ui.timelineNote}</span>
         <span className="flex items-center gap-1.5">
           <span className="inline-block size-2.5 rounded-[3px]" style={{ background: "var(--viz-5)" }} aria-hidden />
-          strongest: {best.label}, {fmt(best.start, { month: "short", year: "numeric" })}
+          {ui.strongest}: {best.label}, {fmtIn(loc, best.start, { month: "short", year: "numeric" })}
         </span>
       </figcaption>
     </figure>
@@ -412,7 +413,7 @@ function BlockView({ b }: { b: Block }) {
               <div key={d.date} className="rd-row rd-row--date" data-best={d.score === best ? "1" : undefined}>
                 <dt>
                   {fmtIn(loc, `${d.date}T12:00:00Z`, { day: "numeric", month: "short", year: "numeric" })}
-                  <small>{d.weekday.slice(0, 3)}</small>
+                  <small>{hi ? d.weekday : d.weekday.slice(0, 3)}</small>
                 </dt>
                 <dd>
                   {d.windows.length ? <strong>{d.windows.join(" · ")}</strong> : null}
@@ -434,17 +435,17 @@ function BlockView({ b }: { b: Block }) {
             return (
               <div key={d.date} className="rd-date grid grid-cols-[4.5rem_minmax(0,1fr)] gap-4 rounded-[18px] bg-fill p-3.5">
                 <div className={cx("grid place-items-center rounded-[14px] py-2 text-center", d.grade === "excellent" ? "bg-mint/15 text-mint" : "bg-sun/15 text-sun")}>
-                  <span className="text-micro font-semibold uppercase">{new Intl.DateTimeFormat("en-IN", { month: "short", timeZone: "UTC" }).format(dt)}</span>
+                  <span className="text-micro font-semibold uppercase">{new Intl.DateTimeFormat(hi ? "hi-IN" : "en-IN", { month: "short", timeZone: "UTC" }).format(dt)}</span>
                   <span className="text-[1.6rem] leading-none font-semibold">{dt.getUTCDate()}</span>
-                  <span className="text-[0.65rem] font-semibold">{d.weekday.slice(0, 3)}</span>
+                  <span className="text-[0.65rem] font-semibold">{hi ? d.weekday : d.weekday.slice(0, 3)}</span>
                 </div>
                 <div className="min-w-0">
                   <p className="text-body font-semibold">
-                    {fmt(`${d.date}T12:00:00Z`, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}
-                    <span className={cx("ms-2 rounded-full px-2 py-0.5 text-micro font-bold uppercase", d.grade === "excellent" ? "bg-mint/15 text-mint" : "bg-sun/15 text-sun")}>{d.grade}</span>
+                    {fmtIn(hi ? "hi" : "en", `${d.date}T12:00:00Z`, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}
+                    <span className={cx("ms-2 rounded-full px-2 py-0.5 text-micro font-bold uppercase", d.grade === "excellent" ? "bg-mint/15 text-mint" : "bg-sun/15 text-sun")}>{ui.grade[d.grade] ?? d.grade}</span>
                   </p>
                   <p className="text-caption text-ink-2">
-                    {d.tithi} · {d.nakshatra} · score {d.score}
+                    {d.tithi} · {d.nakshatra} · {ui.score} {d.score}
                   </p>
                   {d.windows.length ? <p className="mt-1 text-body-sm font-semibold">{d.windows.join(" · ")}</p> : null}
                   {d.why.length ? <p className="mt-1 text-caption text-ink-3">{d.why.join(" · ")}</p> : null}

@@ -13,7 +13,7 @@ import { NUMBER_INFO, numerology } from "@naksha/core/numerology";
 import type { ReportKind } from "./catalog";
 import { interp } from "./interp";
 import { copyFor, type Copy } from "./copy";
-import { MESSAGES_HI, MESSAGES_HI_EXTRA, PATTERNS_HI, PATTERNS_HI_2, PATTERNS_HI_3, PATTERNS_HI_4 } from "./messages.hi";
+import { MESSAGES_HI, MESSAGES_HI_EXTRA, PATTERNS_HI, PATTERNS_HI_2, PATTERNS_HI_3, PATTERNS_HI_4, PATTERNS_HI_5 } from "./messages.hi";
 
 /* ------------------------------------------------------------------ */
 /* Model                                                                 */
@@ -66,7 +66,8 @@ export interface PersonInput {
 /* ------------------------------------------------------------------ */
 
 const sign = (i: number, locale: "en" | "hi" = "en") => (locale === "hi" ? `${SIGNS[i]!.hi} (${SIGNS[i]!.sa})` : `${SIGNS[i]!.sa} (${SIGNS[i]!.en})`);
-const DIGNITY: Record<string, string> = { exalted: "exalted", moolatrikona: "in moolatrikona", own: "in its own sign", friendly: "in a friendly sign", neutral: "in a neutral sign", enemy: "in an enemy sign", debilitated: "debilitated" };
+/** The sign name alone, for labels and for sentences that already name the house. */
+const signEn = (i: number, locale: "en" | "hi" = "en") => (locale === "hi" ? SIGNS[i]!.hi : SIGNS[i]!.en);
 const DIGNITY_SCORE: Record<string, number> = { exalted: 95, moolatrikona: 88, own: 84, friendly: 70, neutral: 58, enemy: 42, debilitated: 28 };
 let dateLocale: "en" | "hi" = "en";
 const fmt = (iso: string, o: Intl.DateTimeFormatOptions = { day: "numeric", month: "short", year: "numeric" }) =>
@@ -87,16 +88,19 @@ function localise<T>(value: T, locale: "en" | "hi"): T {
   const tr = (x: string): string => {
     const direct = MESSAGES_HI[x] ?? MESSAGES_HI_EXTRA[x];
     if (direct) return direct;
-    for (const [re, out] of [...PATTERNS_HI_2, ...PATTERNS_HI_3, ...PATTERNS_HI_4, ...PATTERNS_HI]) {
+    for (const [re, out] of [...PATTERNS_HI_2, ...PATTERNS_HI_3, ...PATTERNS_HI_4, ...PATTERNS_HI_5, ...PATTERNS_HI]) {
       const m = x.match(re);
       if (m) return out(m);
     }
     return x;
   };
+  /* Keys whose values the renderer switches on, or that are machine data:
+     translating them would change behaviour, not language. */
+  const KEEP = new Set(["t", "tone", "style", "id", "kind", "grade", "start", "end", "date", "generated"]);
   const walk = (v: unknown): unknown => {
     if (typeof v === "string") return tr(v);
     if (Array.isArray(v)) return v.map(walk);
-    if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
+    if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, KEEP.has(k) ? x : walk(x)]));
     return v;
   };
   return walk(value) as T;
@@ -212,6 +216,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
   dateLocale = locale;
   const T = interp(locale);
   const pn = (id: PlanetId) => T.PLANET_NAME[id];
+  const DIGNITY = copyFor(locale).dignity;
 
   const c = chartOf(me);
   const h7 = c.houses[6]!;
@@ -310,7 +315,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     ],
   });
 
-  const portrait = [T.SEVENTH_SIGN[h7.sign]!.split(": ")[1] ?? "", `The 7th lord in ${sign(l7.sign, locale)} adds ${SIGNS[l7.sign]!.en === SIGNS[h7.sign]!.en ? "emphasis to these qualities" : `${SIGNS[l7.sign]!.en} qualities`}.`, T.DARAKARAKA[dk]];
+  const portrait = [T.SEVENTH_SIGN[h7.sign]!.split(": ")[1] ?? "", `The 7th lord in ${sign(l7.sign, locale)} adds ${signEn(l7.sign, locale) === signEn(h7.sign, locale) ? "emphasis to these qualities" : `${signEn(l7.sign, locale)} qualities`}.`, T.DARAKARAKA[dk]];
   sections.push({
     id: "partner",
     title: "A portrait of your future partner",
@@ -318,10 +323,10 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     teaser: `Your Darakaraka is ${pn(dk)}: the planet that describes your spouse.`,
     blocks: [
       { t: "facts", items: [
-        { label: "7th sign", value: SIGNS[h7.sign]!.en },
-        { label: "7th lord's sign", value: SIGNS[l7.sign]!.en },
-        { label: "Darakaraka (Jaimini)", value: pn(dk), sub: `In ${sign(planet(c, dk).sign)}` },
-        { label: "D9 7th sign", value: d9h7 === null ? "Needs birth time" : SIGNS[d9h7]!.en },
+        { label: "7th sign", value: signEn(h7.sign, locale) },
+        { label: "7th lord's sign", value: signEn(l7.sign, locale) },
+        { label: "Darakaraka (Jaimini)", value: pn(dk), sub: `In ${sign(planet(c, dk).sign, locale)}` },
+        { label: "D9 7th sign", value: d9h7 === null ? "Needs birth time" : signEn(d9h7, locale) },
       ] },
       { t: "list", style: "check", items: portrait },
       { t: "p", text: "These are traditional indications of temperament, not a description of looks or a guarantee. The most reliable signs of a good partner are shared values, kindness and communication." },
@@ -342,7 +347,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
         { label: "Jupiter in D9", value: sign(d9Sign("jupiter"), locale) },
         { label: "Vargottama planets", value: vargottama.length ? vargottama.map(pn).join(", ") : "None", sub: "Same sign in D1 and D9: extra strength" },
       ] },
-      { t: "p", text: d9Sign("venus") === 11 ? "Venus is exalted in the Navamsa (Pisces): a classic sign of a loving, devoted marriage." : d9Sign("venus") === 5 ? "Venus is debilitated in the Navamsa (Virgo): relationships ask for patience and realistic expectations; Venus's sign in D1 still matters most." : `Venus in ${SIGNS[d9Sign("venus")]!.en} in the D9 colours the inner tone of your marriage.` },
+      { t: "p", text: d9Sign("venus") === 11 ? "Venus is exalted in the Navamsa (Pisces): a classic sign of a loving, devoted marriage." : d9Sign("venus") === 5 ? "Venus is debilitated in the Navamsa (Virgo): relationships ask for patience and realistic expectations; Venus's sign in D1 still matters most." : `Venus in ${signEn(d9Sign("venus"), locale)} in the D9 colours the inner tone of your marriage.` },
     ],
   });
 
@@ -415,14 +420,14 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
   } else {
     const moonSign = planet(c, "moon").sign;
     // Bhakoot-friendly offsets (1/7, 3/11, 4/10): a 5/9 pair scores 0 of 7 in our own Ashtakoota.
-    const good = [6, 2, 10, 3, 9].map((d) => SIGNS[(moonSign + d) % 12]!.en);
+    const good = [6, 2, 10, 3, 9].map((d) => signEn((moonSign + d) % 12, locale));
     sections.push({
       id: "match",
       title: "What to look for in a partner's chart",
       kicker: "Compatibility guide",
       teaser: "The Moon signs and stars that suit you best.",
       blocks: [
-        { t: "p", text: `For Guna Milan, the Moon signs that avoid Bhakoot dosha with yours (${SIGNS[moonSign]!.en}) and so tend to score well are: ${good.slice(0, 4).join(", ")}. A 5/9 (nava-pancham) pair feels harmonious in many ways but scores 0 of 7 on Bhakoot, so it needs the other kootas to be strong. Add your partner's details to this report for the full 36-guna comparison.` },
+        { t: "p", text: `For Guna Milan, the Moon signs that avoid Bhakoot dosha with yours (${signEn(moonSign, locale)}) and so tend to score well are: ${good.slice(0, 4).join(", ")}. A 5/9 (nava-pancham) pair feels harmonious in many ways but scores 0 of 7 on Bhakoot, so it needs the other kootas to be strong. Add your partner's details to this report for the full 36-guna comparison.` },
         { t: "list", style: "dot", items: ["Compare both Moon nakshatras for Nadi, Gana and Yoni.", "Check both charts for Mangal dosha together.", "Look at both 7th houses and Venus, not only the score."] },
       ],
     });
@@ -454,8 +459,8 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
   sections.push(method([], locale));
 
   const bullets = [
-    `7th house in ${SIGNS[h7.sign]!.en}, ruled by ${pn(lord7)} in the ${T.ORD[l7.house - 1]} house.`,
-    `Venus ${venus.dignity ? DIGNITY[venus.dignity] : `in ${SIGNS[venus.sign]!.en}`}; Darakaraka ${pn(dk)}.`,
+    `7th house in ${signEn(h7.sign, locale)}, ruled by ${pn(lord7)} in the ${T.ORD[l7.house - 1]} house.`,
+    `Venus ${venus.dignity ? DIGNITY[venus.dignity] : `in ${signEn(venus.sign, locale)}`}; Darakaraka ${pn(dk)}.`,
     mangal.present ? (mangal.effective ? "Mangal dosha present (read calmly inside)." : "Mangal dosha present but cancelled.") : "No Mangal dosha.",
     strong.length ? `Strongest window begins ${monthYear(strong[0]!.a.start)}.` : "Timing windows ranked inside.",
   ];
@@ -464,7 +469,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     title: "Marriage and Compatibility Report",
     subject: { name: me.name || "Your report", lines: personLines(me) },
     generated: now.toISOString(),
-    summary: { headline: `Partnership in your chart is shaped by ${SIGNS[h7.sign]!.en} on the 7th house and a ${strength(c, "venus") >= 70 ? "strong" : strength(c, "venus") >= 50 ? "balanced" : "sensitive"} Venus.`, bullets },
+    summary: { headline: `Partnership in your chart is shaped by ${signEn(h7.sign, locale)} on the 7th house and a ${strength(c, "venus") >= 70 ? "strong" : strength(c, "venus") >= 50 ? "balanced" : "sensitive"} Venus.`, bullets },
     sections,
   }, locale);
 }
@@ -657,7 +662,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
     id: "d10",
     title: "Dashamsha (D10): the career chart",
     kicker: "Divisional chart",
-    teaser: d10.lagnaSign === null ? "Needs birth time." : `D10 Lagna ${SIGNS[d10.lagnaSign]!.en}.`,
+    teaser: d10.lagnaSign === null ? "Needs birth time." : `D10 Lagna ${signEn(d10.lagnaSign, locale)}.`,
     blocks: [
       { t: "chart", title: "Dashamsha (D10)", lagnaSign: d10.lagnaSign, fallbackSign: d10Sign("sun"), placements: d10.placements, caption: d10.lagnaSign === null ? "The D10 Lagna needs an accurate birth time." : `The D10 Lagna moves about every ${Math.round(d10.minutesPerDivision)} minutes, so it is time-sensitive.` },
       { t: "facts", items: [
@@ -710,8 +715,8 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
             style: "check",
             items: growth.map((g) =>
               g.fromMoonOk
-                ? `${fmt(g.e.at)}: Jupiter enters ${SIGNS[g.e.sign]!.en}, the ${T.ORD[g.hm - 1]} from your Moon: a classically favourable transit for ${g.hm === 11 ? "gains and income" : g.hm === 2 ? "wealth and family" : g.hm === 10 ? "work" : "growth and opportunity"}.`
-                : `${fmt(g.e.at)}: Jupiter enters ${SIGNS[g.e.sign]!.en}, the ${T.ORD[g.hl! - 1]} from your Lagna: supportive for ${g.hl === 10 ? "career and standing" : g.hl === 11 ? "gains" : "resources"}.`,
+                ? `${fmt(g.e.at)}: Jupiter enters ${signEn(g.e.sign, locale)}, the ${T.ORD[g.hm - 1]} from your Moon: a classically favourable transit for ${g.hm === 11 ? "gains and income" : g.hm === 2 ? "wealth and family" : g.hm === 10 ? "work" : "growth and opportunity"}.`
+                : `${fmt(g.e.at)}: Jupiter enters ${signEn(g.e.sign, locale)}, the ${T.ORD[g.hl! - 1]} from your Lagna: supportive for ${g.hl === 10 ? "career and standing" : g.hl === 11 ? "gains" : "resources"}.`,
             ),
           } : { t: "p", text: "Jupiter's growth transits fall outside this window." },
     ],
@@ -737,7 +742,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
     subject: { name: me.name || "Your report", lines: personLines(me) },
     generated: now.toISOString(),
     summary: {
-      headline: `Your career is shaped by ${SIGNS[h10.sign]!.en} on the 10th house and its lord ${pn(lord10)} in the ${T.ORD[l10.house - 1]} house.`,
+      headline: `Your career is shaped by ${signEn(h10.sign, locale)} on the 10th house and its lord ${pn(lord10)} in the ${T.ORD[l10.house - 1]} house.`,
       bullets: [
         fields[0] ? `Top fields: ${fields.slice(0, 3).map((f) => f[0]).join(", ")}.` : "Fields ranked inside.",
         `Leaning: ${bizPct >= 55 ? "business" : bizPct <= 45 ? "employment" : "balanced"}.`,
@@ -774,7 +779,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
   // calendar year is usually the previous one. Pick whichever overlaps it more.
   const overlap = (v: ReturnType<typeof varshaphal>) => Math.min(Date.parse(v.mudda.at(-1)!.end), ye) - Math.max(Date.parse(v.returnUtc), ys);
   const vp = [varshaphal(c, year - 1, where), varshaphal(c, year, where)].sort((a, b) => overlap(b) - overlap(a))[0]!;
-  const varshaSpan = `${fmt(vp.returnUtc)} to ${fmt(vp.mudda.at(-1)!.end)}`;
+  const varshaSpan = locale === "hi" ? `${fmt(vp.returnUtc)} से ${fmt(vp.mudda.at(-1)!.end)} तक` : `${fmt(vp.returnUtc)} to ${fmt(vp.mudda.at(-1)!.end)}`;
   const vim = vimshottari(moon.longitude, new Date(c.utc), 365.25, 3);
   const ads = vim.mahadashas.flatMap((m) => m.children ?? []).filter((a) => Date.parse(a.end) > ys && Date.parse(a.start) < ye);
   const pds = ads.flatMap((a) => a.children ?? []).filter((p) => Date.parse(p.end) > ys && Date.parse(p.start) < ye);
@@ -815,9 +820,9 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
     blocks: [
       { t: "chart", title: `Varshphal, ${varshaSpan}`, lagnaSign: vp.chart.lagna?.sign ?? null, fallbackSign: planet(vp.chart, "moon").sign, placements: vp.chart.planets.map((p) => ({ id: p.id, sign: p.sign, retrograde: p.retrograde })) },
       { t: "facts", items: [
-        { label: "Solar return", value: fmt(vp.returnUtc, { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit" }), sub: `This varsha runs ${varshaSpan}` },
+        { label: "Solar return", value: `${fmt(vp.returnUtc)}, ${clockTime(vp.returnUtc, me.place.timeZone, locale)}`, sub: `This varsha runs ${varshaSpan}` },
         { label: "Year Lagna", value: vp.chart.lagna ? sign(vp.chart.lagna.sign, locale) : "Needs birth time" },
-        { label: "Muntha", value: `${SIGNS[vp.muntha.sign]!.en}, ${T.ORD[vp.muntha.house - 1]} house`, sub: `Lord ${pn(vp.muntha.lord)}` },
+        { label: "Muntha", value: `${signEn(vp.muntha.sign, locale)}, ${T.ORD[vp.muntha.house - 1]} house`, sub: `Lord ${pn(vp.muntha.lord)}` },
         { label: "Lord of the year Lagna", value: pn(vp.yearLagnaLord) },
       ] },
       { t: "p", text: T.MUNTHA_HOUSE[vp.muntha.house - 1]! },
@@ -840,8 +845,8 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
     kicker: "Saturn, Jupiter, Rahu",
     teaser: "Saturn into Aries and Jupiter's moves, counted from your Moon and Lagna.",
     blocks: [
-      { t: "facts", items: (["saturn", "jupiter", "rahu", "ketu"] as PlanetId[]).map((id) => { const p = jan1.find((x) => x.id === id)!; return { label: `${pn(id)} on 1 January`, value: SIGNS[p.sign]!.en, sub: `${T.ORD[fromMoon(p.sign) - 1]} from your Moon${fromLagna(p.sign) ? ` · ${T.ORD[fromLagna(p.sign)! - 1]} from Lagna` : ""}` }; }) },
-      { t: "table", head: ["Date", "Event", "From your Moon", "From your Lagna"], rows: events.map((e) => [fmt(e.at), `${pn(e.planet)} ${e.kind === "ingress" ? `enters ${SIGNS[e.sign]!.en}` : e.kind === "retrograde" ? `turns retrograde in ${SIGNS[e.sign]!.en}` : `turns direct in ${SIGNS[e.sign]!.en}`}`, `${T.ORD[fromMoon(e.sign) - 1]} house${GOCHARA_GOOD[e.planet].includes(fromMoon(e.sign)) ? " (favourable)" : ""}`, fromLagna(e.sign) ? `${T.ORD[fromLagna(e.sign)! - 1]} house` : "—"]) },
+      { t: "facts", items: (["saturn", "jupiter", "rahu", "ketu"] as PlanetId[]).map((id) => { const p = jan1.find((x) => x.id === id)!; return { label: `${pn(id)} on 1 January`, value: signEn(p.sign, locale), sub: `${T.ORD[fromMoon(p.sign) - 1]} from your Moon${fromLagna(p.sign) ? ` · ${T.ORD[fromLagna(p.sign)! - 1]} from Lagna` : ""}` }; }) },
+      { t: "table", head: ["Date", "Event", "From your Moon", "From your Lagna"], rows: events.map((e) => [fmt(e.at), `${pn(e.planet)} ${e.kind === "ingress" ? `enters ${signEn(e.sign, locale)}` : e.kind === "retrograde" ? `turns retrograde in ${signEn(e.sign, locale)}` : `turns direct in ${signEn(e.sign, locale)}`}`, `${T.ORD[fromMoon(e.sign) - 1]} house${GOCHARA_GOOD[e.planet].includes(fromMoon(e.sign)) ? " (favourable)" : ""}`, fromLagna(e.sign) ? `${T.ORD[fromLagna(e.sign)! - 1]} house` : "—"]) },
       { t: "p", text: "Transits are read from the Moon (classical gochara) and, for timing life areas, from the Lagna. A favourable transit opens doors; a challenging one asks for patience in that house's matters." },
     ],
   });
@@ -870,7 +875,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
             return [{ t: "p" as const, text: `${startsLater ? `From ${fmt(ph?.start ?? s0.start)} you enter` : "You are in"} ${T.SATURN_PHASE[key]}. Saturn rewards discipline, honesty and steady work; it is not a time of punishment.` }];
           })(),
         ]
-      : [{ t: "callout", tone: "good", text: `Saturn is not in the 12th, 1st, 2nd, 4th or 8th from your Moon (${SIGNS[moon.sign]!.en}) in ${year}.` }],
+      : [{ t: "callout", tone: "good", text: `Saturn is not in the 12th, 1st, 2nd, 4th or 8th from your Moon (${signEn(moon.sign, locale)}) in ${year}.` }],
   });
   sections.push({
     id: "months",
@@ -941,6 +946,9 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
   const moon = planet(c, "moon");
   const nak = NAKSHATRAS[moon.nakshatra]!;
   const syl = namaksharFor(moon.nakshatra, moon.pada);
+  /* A naming syllable, with the Devanagari leading in Hindi. */
+  const sylOf = (roman: string, deva: string) => (locale === "hi" ? `${deva} (${roman})` : `${roman} (${deva})`);
+  const sylPair = sylOf(syl.en, syl.hi);
   const g = gender === "any" ? undefined : gender;
   const base = numerology(baby.date);
   const scoreName = (en: string) => {
@@ -1004,8 +1012,8 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
       free: true,
       teaser: "",
       blocks: [
-        { t: "callout", tone: "good", title: `Your baby's syllable: ${syl.en} (${syl.hi})`, text: `By tradition, a name beginning with ${syl.en} (${syl.hi}) matches ${nak.sa} pada ${moon.pada}.` },
-        { t: "table", head: ["Pada", "Syllable", ""], rows: [1, 2, 3, 4].map((p) => [String(p), `${NAMAKSHAR[moon.nakshatra]![p - 1]![1]} (${NAMAKSHAR[moon.nakshatra]![p - 1]![0]})`, p === moon.pada ? "Your baby's pada" : ""]) },
+        { t: "callout", tone: "good", title: `Your baby's syllable: ${sylPair}`, text: `By tradition, a name beginning with ${sylPair} matches ${nak.sa} pada ${moon.pada}.` },
+        { t: "table", head: ["Pada", "Syllable", ""], rows: [1, 2, 3, 4].map((p) => [String(p), sylOf(NAMAKSHAR[moon.nakshatra]![p - 1]![1]!, NAMAKSHAR[moon.nakshatra]![p - 1]![0]!), p === moon.pada ? "Your baby's pada" : ""]) },
       ],
     },
     {
@@ -1028,9 +1036,9 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
     {
       id: "rashi",
       title: "Rashi letters",
-      kicker: `${SIGNS[rashi]!.en} (${SIGNS[rashi]!.sa})`,
+      kicker: `${signEn(rashi, locale)} (${SIGNS[rashi]!.sa})`,
       teaser: "Name letters for families who follow the rashi.",
-      blocks: [{ t: "p", text: `Some families choose a name by rashi rather than pada. For ${sign(rashi, locale)} the traditional syllables are: ${[...new Set(rashiSyllables.map((s) => `${s[1]} (${s[0]})`))].join(", ")}.` }],
+      blocks: [{ t: "p", text: `Some families choose a name by rashi rather than pada. For ${sign(rashi, locale)} the traditional syllables are: ${[...new Set(rashiSyllables.map((s) => sylOf(s[1]!, s[0]!)))].join(", ")}.` }],
     },
     {
       id: "numerology",
@@ -1073,8 +1081,8 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
     subject: { name: baby.name || "Your baby", lines: personLines(baby) },
     generated: now.toISOString(),
     summary: {
-      headline: `Born under ${nak.sa} pada ${moon.pada}: names beginning with ${syl.en} (${syl.hi}) are traditionally lucky.`,
-      bullets: [`Rashi: ${SIGNS[rashi]!.en}.`, `${all.length} names with meanings and numbers.`, top[0] ? `Top pick: ${top[0].en} (${top[0].meaning}).` : "Top picks inside.", muhurats[0] ? `First Namkaran date: ${fmt(muhurats[0].date + "T12:00:00Z")}.` : "Naming dates inside."],
+      headline: `Born under ${nak.sa} pada ${moon.pada}: names beginning with ${sylPair} are traditionally lucky.`,
+      bullets: [`Rashi: ${signEn(rashi, locale)}.`, `${all.length} names with meanings and numbers.`, top[0] ? `Top pick: ${top[0].en} (${top[0].meaning}).` : "Top picks inside.", muhurats[0] ? `First Namkaran date: ${fmt(muhurats[0].date + "T12:00:00Z")}.` : "Naming dates inside."],
     },
     sections,
   }, locale);
