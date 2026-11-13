@@ -248,3 +248,233 @@ export const MESSAGES_HI: Record<string, string> = {
   "Calm and practical": "शांत और व्यावहारिक",
   "Love and family": "प्रेम और परिवार",
 };
+
+/* ------------------------------------------------------------------ */
+/* Names the engine composes its reasons from                           */
+/* ------------------------------------------------------------------ */
+
+const TITHI_HI: Record<string, string> = {
+  Pratipada: "प्रतिपदा", Dwitiya: "द्वितीया", Tritiya: "तृतीया", Chaturthi: "चतुर्थी", Panchami: "पंचमी",
+  Shashthi: "षष्ठी", Saptami: "सप्तमी", Ashtami: "अष्टमी", Navami: "नवमी", Dashami: "दशमी",
+  Ekadashi: "एकादशी", Dwadashi: "द्वादशी", Trayodashi: "त्रयोदशी", Chaturdashi: "चतुर्दशी",
+  Purnima: "पूर्णिमा", Amavasya: "अमावस्या",
+};
+const PAKSHA_HI: Record<string, string> = { Shukla: "शुक्ल", Krishna: "कृष्ण" };
+const WEEKDAY_HI: Record<string, string> = {
+  Sunday: "रविवार", Monday: "सोमवार", Tuesday: "मंगलवार", Wednesday: "बुधवार", Thursday: "गुरुवार", Friday: "शुक्रवार", Saturday: "शनिवार",
+};
+const TARA_HI: Record<string, string> = {
+  Janma: "जन्म", Sampat: "सम्पत्", Vipat: "विपत्", Kshema: "क्षेम", Pratyari: "प्रत्यरि",
+  Sadhaka: "साधक", Vadha: "वध", Mitra: "मित्र", "Ati-mitra": "अति-मित्र",
+};
+const YOGA_HI: Record<string, string> = {
+  Vishkambha: "विष्कम्भ", Priti: "प्रीति", Ayushman: "आयुष्मान", Saubhagya: "सौभाग्य", Shobhana: "शोभन",
+  Atiganda: "अतिगण्ड", Sukarma: "सुकर्मा", Dhriti: "धृति", Shula: "शूल", Ganda: "गण्ड", Vriddhi: "वृद्धि",
+  Dhruva: "ध्रुव", Vyaghata: "व्याघात", Harshana: "हर्षण", Vajra: "वज्र", Siddhi: "सिद्धि",
+  Vyatipata: "व्यतीपात", Variyana: "वरीयान", Parigha: "परिघ", Shiva: "शिव", Siddha: "सिद्ध",
+  Sadhya: "साध्य", Shubha: "शुभ", Shukla: "शुक्ल", Brahma: "ब्रह्म", Indra: "इन्द्र", Vaidhriti: "वैधृति",
+};
+const NAK_HI: Record<string, string> = {
+  Ashwini: "अश्विनी", Bharani: "भरणी", Krittika: "कृत्तिका", Rohini: "रोहिणी", Mrigashira: "मृगशिरा",
+  Ardra: "आर्द्रा", Punarvasu: "पुनर्वसु", Pushya: "पुष्य", Ashlesha: "आश्लेषा", Magha: "मघा",
+  "Purva Phalguni": "पूर्वा फाल्गुनी", "Uttara Phalguni": "उत्तरा फाल्गुनी", Hasta: "हस्त", Chitra: "चित्रा",
+  Swati: "स्वाति", Vishakha: "विशाखा", Anuradha: "अनुराधा", Jyeshtha: "ज्येष्ठा", Mula: "मूल",
+  "Purva Ashadha": "पूर्वाषाढ़ा", "Uttara Ashadha": "उत्तराषाढ़ा", Shravana: "श्रवण", Dhanishta: "धनिष्ठा",
+  Shatabhisha: "शतभिषा", "Purva Bhadrapada": "पूर्वा भाद्रपद", "Uttara Bhadrapada": "उत्तरा भाद्रपद", Revati: "रेवती",
+};
+
+const tithi = (paksha: string, name: string) => `${PAKSHA_HI[paksha] ?? paksha} ${TITHI_HI[name] ?? name}`;
+const ordHi = (n: number) => `${n}वें`;
+
+/**
+ * The engine composes its reasons from a name and a frame ("Hasta nakshatra
+ * is recommended"). Translating the frame and looking the name up keeps the
+ * engine untouched, so the free muhurat and matching tools are unaffected.
+ */
+export const PATTERNS_HI: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
+  [/^(Shukla|Krishna) ([A-Za-z]+) is a usable tithi$/, (m) => `${tithi(m[1]!, m[2]!)} तिथि इस कार्य के लिए उपयुक्त है`],
+  [/^(Shukla|Krishna) ([A-Za-z]+) is a Rikta \(empty\) tithi$/, (m) => `${tithi(m[1]!, m[2]!)} रिक्ता तिथि है`],
+  [/^(Shukla|Krishna) ([A-Za-z]+)$/, (m) => tithi(m[1]!, m[2]!)],
+  [/^(Purnima|Amavasya)$/, (m) => TITHI_HI[m[1]!]!],
+  [/^([A-Za-z]+day) suits this$/, (m) => `${WEEKDAY_HI[m[1]!] ?? m[1]} इस कार्य के लिए अनुकूल है`],
+  [/^([A-Za-z]+day) is not preferred for this$/, (m) => `${WEEKDAY_HI[m[1]!] ?? m[1]} इस कार्य के लिए उपयुक्त नहीं`],
+  [/^([A-Za-z]+(?: [A-Za-z]+)?) nakshatra is recommended$/, (m) => `${NAK_HI[m[1]!] ?? m[1]} नक्षत्र अनुशंसित है`],
+  [/^([A-Za-z]+(?: [A-Za-z]+)?) nakshatra is not among the recommended ones$/, (m) => `${NAK_HI[m[1]!] ?? m[1]} नक्षत्र अनुशंसित नक्षत्रों में नहीं है`],
+  [/^([A-Za-z-]+) tara for you$/, (m) => `आपके लिए ${TARA_HI[m[1]!] ?? m[1]} तारा`],
+  [/^Chandrabala: the Moon in your (\d+)(?:st|nd|rd|th)$/, (m) => `चन्द्रबल: चन्द्रमा आपके ${ordHi(Number(m[1]))} भाव में`],
+  [/^Chandrashtama: the Moon transits your 8th$/, () => "चन्द्राष्टम: चन्द्रमा आपके अष्टम भाव से जा रहा है"],
+  [/^([A-Za-z]+) yoga$/, (m) => `${YOGA_HI[m[1]!] ?? m[1]} योग`],
+  [/^([A-Za-z]+(?: [A-Za-z]+)?)$/, (m) => NAK_HI[m[1]!] ?? m[1]!],
+];
+
+/** Fixed muhurta and matching strings that carry no name. */
+export const MESSAGES_HI_EXTRA: Record<string, string> = {
+  "Amavasya (new moon)": "अमावस्या",
+  "Late Krishna paksha (waning Moon)": "कृष्ण पक्ष का उत्तरार्ध (क्षीण चन्द्रमा)",
+  "Vishti (Bhadra) karana at sunrise": "सूर्योदय पर विष्टि (भद्रा) करण",
+  "Adhika (Purushottam) maas": "अधिक (पुरुषोत्तम) मास",
+  Kharmas: "खरमास",
+  Chaturmas: "चातुर्मास",
+  "Above average": "औसत से ऊपर",
+  "Jupiter's transit supports": "गुरु का गोचर साथ देता है",
+  "Close sound": "मिलता-जुलता स्वर",
+  "Lucky syllable": "शुभ अक्षर",
+  "Rashi letter": "राशि अक्षर",
+  "Same nakshatra": "वही नक्षत्र",
+  Varna: "वर्ण",
+  Vashya: "वश्य",
+  Tara: "तारा",
+  Yoni: "योनि",
+  "Graha Maitri": "ग्रह मैत्री",
+  Gana: "गण",
+  Bhakoot: "भकूट",
+  Nadi: "नाड़ी",
+  "Kantaka Shani": "कंटक शनि",
+  "Ashtama Shani": "अष्टम शनि",
+  "Sade Sati": "साढ़ेसाती",
+};
+
+/* The koota descriptions the matcher writes, and the rest of the fixed copy. */
+Object.assign(MESSAGES_HI_EXTRA, {
+  "Temperament and approach to work, from the Moon sign's element.": "स्वभाव और काम का ढंग, चन्द्र राशि के तत्व से।",
+  "Mutual influence and attraction, from the Moon sign's nature.": "आपसी प्रभाव और आकर्षण, चन्द्र राशि के स्वभाव से।",
+  "Wellbeing and fortune, by counting nakshatras from each person to the other.": "कुशल और भाग्य, एक-दूसरे के नक्षत्रों की गिनती से।",
+  "Physical and instinctive compatibility, from each nakshatra's animal symbol.": "शारीरिक और सहज अनुकूलता, हर नक्षत्र की योनि से।",
+  "Mental affinity and friendship, from the lords of the two Moon signs.": "मानसिक मेल और मित्रता, दोनों चन्द्र राशियों के स्वामियों से।",
+  "Temperament, from each nakshatra's gana: Deva, Manushya or Rakshasa.": "स्वभाव, हर नक्षत्र के गण से: देव, मनुष्य या राक्षस।",
+  "Family welfare and shared prosperity, from the distance between the two Moon signs.": "कुल की कुशलता और साझा समृद्धि, दोनों चन्द्र राशियों की दूरी से।",
+  "Constitution (Adi, Madhya, Antya nadi), from the nakshatras.": "प्रकृति (आदि, मध्य, अन्त्य नाड़ी), नक्षत्रों से।",
+
+  "An empty 7th is common and neutral": "सप्तम भाव का खाली होना सामान्य है और तटस्थ भी",
+  "Same sign in D1 and D9: extra strength": "लग्न और नवांश में एक ही राशि: अतिरिक्त बल",
+  "Mars in an initiative house adds entrepreneurial drive.": "पहल के भाव में मंगल उद्यमशीलता बढ़ाता है।",
+  "A sensible path is often to gain experience in a job first, then build your own venture during a strong dasha period.":
+    "प्रायः समझदारी इसी में है कि पहले नौकरी में अनुभव लें, फिर किसी प्रबल दशा में अपना उद्यम खड़ा करें।",
+  "Invest in skills during quieter periods; they compound in strong ones.": "शांत कालों में कौशल बढ़ाइए; प्रबल कालों में उसी का फल मिलता है।",
+  "Astrology shows tendencies. Your skills, network and choices do the rest.": "ज्योतिष प्रवृत्ति बताता है। आगे का काम आपके कौशल, संपर्क और निर्णय करते हैं।",
+  "Mars energy in partnership: agree on how you handle disagreements before they arise.":
+    "साझेदारी में मंगल की ऊर्जा: मतभेद आने से पहले ही तय कर लीजिए कि उन्हें कैसे सुलझाएँगे।",
+  "Jupiter blesses the 7th house.": "गुरु सप्तम भाव को आशीर्वाद देता है।",
+  "Mangal dosha present (read calmly inside).": "मंगल दोष है (भीतर शांत मन से पढ़िए)।",
+  "Mangal dosha is present": "मंगल दोष है",
+  "Within the traditional range": "परंपरागत सीमा के भीतर",
+  "Mars sits in one of the traditional houses. In matching, the classical advice is simply to prefer a partner who also has Mangal dosha, or a chart where the same houses are strong. It is a matching factor, not a flaw in you.":
+    "मंगल उन्हीं भावों में से एक में बैठा है जिन्हें परंपरा गिनती है। मिलान में शास्त्रीय सलाह बस इतनी है कि ऐसा साथी चुनें जिसकी कुंडली में भी मंगल दोष हो, या जिसमें वही भाव बलवान हों। यह मिलान का एक कारक है, आप में कोई कमी नहीं।",
+  "One of three temperament groups every nakshatra belongs to. Despite the name, it means forthright and strong-willed, not malevolent; it is used only for matching, never as a judgement on a child.":
+    "हर नक्षत्र तीन गणों में से किसी एक का होता है। नाम से भ्रम न हो — इसका अर्थ है स्पष्टवादी और दृढ़ निश्चय वाला, दुष्ट नहीं; इसका उपयोग केवल मिलान में होता है, किसी बच्चे पर निर्णय के लिए कभी नहीं।",
+  "One of three temperament groups every nakshatra belongs to: gentle and cooperative by nature.":
+    "हर नक्षत्र तीन गणों में से किसी एक का होता है: यह गण स्वभाव से कोमल और सहयोगी है।",
+  "One of three temperament groups every nakshatra belongs to: a balance of warmth and self-interest, the most common group.":
+    "हर नक्षत्र तीन गणों में से किसी एक का होता है: यह गण स्नेह और अपने हित के बीच संतुलन रखता है, और सबसे सामान्य है।",
+  "Acceptable. 18 of 36 is the traditional threshold.": "स्वीकार्य। परंपरा में 36 में से 18 की सीमा मानी जाती है।",
+  "Very good. 18 of 36 is the traditional threshold.": "बहुत अच्छा। परंपरा में 36 में से 18 की सीमा मानी जाती है।",
+  "· The D10 Lagna moves about every 12 minutes, so it is time-sensitive.": "· दशमांश लग्न लगभग हर 12 मिनट में बदलता है, इसलिए यह समय के प्रति संवेदनशील है।",
+  "A Saturn phase is active for your Moon.": "आपके चन्द्रमा पर शनि का एक चरण चल रहा है।",
+  "Griha pravesh": "गृह प्रवेश",
+  "Griha pravesh, alternative": "गृह प्रवेश, वैकल्पिक",
+  "Engagement / roka": "सगाई / रोका",
+  "Engagement, alternative": "सगाई, वैकल्पिक",
+  "Venus as Yogakaraka": "योगकारक शुक्र",
+  "Raja Yoga (kendra–trikona)": "राजयोग (केन्द्र–त्रिकोण)",
+  "Jupiter combust (asta)": "गुरु अस्त",
+  "Venus combust (asta)": "शुक्र अस्त",
+  "Coiled serpent": "कुंडली मारे सर्प",
+  Career: "आजीविका",
+  Health: "स्वास्थ्य",
+  "Leaning: business.": "झुकाव: व्यापार।",
+  "Leaning: employment.": "झुकाव: सेवा।",
+});
+
+/** A second pass of patterns, for sentences built around a figure or a month. */
+export const PATTERNS_HI_2: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
+  [/^Guna Milan ([\d.]+) of 36\.$/, (m) => `गुण मिलान ${m[1]} / 36।`],
+  [/^Guna Milan ([\d.]+)\/36$/, (m) => `गुण मिलान ${m[1]}/36`],
+  [/^(\d+) names with meanings and numbers\.$/, (m) => `${m[1]} नाम, अर्थ और अंक सहित।`],
+  [/^(\d+) names for your baby$/, (m) => `आपके शिशु के लिए ${m[1]} नाम`],
+  [/^(\d+) periods to avoid\.$/, (m) => `${m[1]} वर्जित काल।`],
+  [/^(\d+) months with usable dates\.$/, (m) => `${m[1]} महीनों में उपयुक्त तिथियाँ।`],
+  [/^(\d+) wealth or power yogas\.$/, (m) => `${m[1]} धन या राजयोग।`],
+  [/^(\d+) bindus$/, (m) => `${m[1]} बिंदु`],
+  [/^Age (\d+)$/, (m) => `आयु ${m[1]}`],
+  [/^Age (\d+) · Jupiter's transit supports$/, (m) => `आयु ${m[1]} · गुरु का गोचर साथ देता है`],
+  [/^Your dashas in (\d{4})$/, (m) => `${m[1]} की आपकी दशाएँ`],
+  [/^Your Varshphal chart for (\d{4})$/, (m) => `${m[1]} की आपकी वर्ष कुंडली`],
+  [/^Your (\d{4}) planner$/, (m) => `${m[1]} की योजना`],
+  [/^Kantaka Shani in (\d{4})$/, (m) => `${m[1]} में कंटक शनि`],
+  [/^Ashtama Shani in (\d{4})$/, (m) => `${m[1]} में अष्टम शनि`],
+  [/^Sade Sati in (\d{4})$/, (m) => `${m[1]} में साढ़ेसाती`],
+  [/^Saturn and your Moon in (\d{4})$/, (m) => `${m[1]} में शनि और आपका चन्द्रमा`],
+  [/^January to December (\d{4})$/, (m) => `जनवरी से दिसम्बर ${m[1]}`],
+  [/^Your top (\d+) wedding dates$/, (m) => `आपकी ${m[1]} सर्वोत्तम विवाह तिथियाँ`],
+  [/^Compatibility with (.+)$/, (m) => `${m[1]} के साथ गुण मिलान`],
+  [/^Wedding in (.+)$/, (m) => `विवाह, ${m[1]} में`],
+  [/^(.+): Moon sign$/, (m) => `${m[1]}: चन्द्र राशि`],
+  [/^Top pick: (.+)$/, (m) => `सर्वोत्तम चुनाव: ${m[1]}`],
+  [/^Rashi: (.+)\.$/, (m) => `राशि: ${m[1]}।`],
+  [/^In (.+)$/, (m) => `${m[1]} में`],
+  [/^Go gently in (.+) and (.+)\.$/, (m) => `${m[1]} और ${m[2]} में सम्हलकर चलिए।`],
+  [/^Best months: (.+)\.$/, (m) => `सर्वोत्तम महीने: ${m[1]}।`],
+];
+
+const MONTH_HI: Record<string, string> = {
+  January: "जनवरी", February: "फ़रवरी", March: "मार्च", April: "अप्रैल", May: "मई", June: "जून",
+  July: "जुलाई", August: "अगस्त", September: "सितम्बर", October: "अक्टूबर", November: "नवम्बर", December: "दिसम्बर",
+};
+const SIGN_EN_HI: Record<string, string> = {
+  Aries: "मेष", Taurus: "वृषभ", Gemini: "मिथुन", Cancer: "कर्क", Leo: "सिंह", Virgo: "कन्या",
+  Libra: "तुला", Scorpio: "वृश्चिक", Sagittarius: "धनु", Capricorn: "मकर", Aquarius: "कुम्भ", Pisces: "मीन",
+};
+const PLANET_EN_HI: Record<string, string> = {
+  Sun: "सूर्य", Moon: "चन्द्र", Mars: "मंगल", Mercury: "बुध", Jupiter: "गुरु", Venus: "शुक्र", Saturn: "शनि", Rahu: "राहु", Ketu: "केतु",
+};
+const sg = (x: string) => SIGN_EN_HI[x] ?? x;
+const pl = (x: string) => PLANET_EN_HI[x] ?? x;
+const mn = (x: string) => MONTH_HI[x] ?? x;
+const monthList = (s: string) => s.split(/,\s*/).map(mn).join(", ");
+
+/** The last pass: sentences the builders assemble from several values. */
+const COLOUR_HI: Record<string, string> = {
+  Gold: "सुनहरा", orange: "नारंगी", yellow: "पीला", White: "सफ़ेद", cream: "क्रीम", "light green": "हल्का हरा",
+  Yellow: "पीला", purple: "बैंगनी", Blue: "नीला", grey: "धूसर", Green: "हरा", "light grey": "हल्का धूसर",
+  Pink: "गुलाबी", white: "सफ़ेद", "light blue": "हल्का नीला", "Dark blue": "गहरा नीला", black: "काला",
+  Red: "लाल", coral: "मूँगा",
+};
+const colourList = (s: string) => s.split(/,\s*/).map((c) => COLOUR_HI[c] ?? c).join(", ");
+const dayList = (s: string) => s.split(/,\s*/).map((d) => WEEKDAY_HI[d] ?? d).join(", ");
+
+export const PATTERNS_HI_3: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
+  [/^The D10 Lagna moves about every (\d+) minutes, so it is time-sensitive\.$/, (m) => `दशमांश लग्न लगभग हर ${m[1]} मिनट में बदलता है, इसलिए यह समय के प्रति संवेदनशील है।`],
+  [/^The D10 Lagna needs an accurate birth time\.$/, () => "दशमांश लग्न के लिए सही जन्म समय चाहिए।"],
+  [/^((?:Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)(?:, (?:Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday))*)$/, (m) => dayList(m[1]!)],
+  [/^((?:Gold|White|Yellow|Blue|Green|Pink|Red|Dark blue)[A-Za-z ,]*)$/, (m) => colourList(m[1]!)],
+  [/^Mars sits in one of the traditional houses\. In matching, the classical advice is simply to prefer a partner who also has Mangal dosha, or a chart where it is cancelled\. It is not a curse; a large share of all charts meet this condition\.$/,
+    () => "मंगल उन्हीं भावों में से एक में बैठा है जिन्हें परंपरा गिनती है। मिलान में शास्त्रीय सलाह बस इतनी है कि ऐसा साथी चुनें जिसकी कुंडली में भी मंगल दोष हो, या जिसमें वह निरस्त हो जाता हो। यह कोई श्राप नहीं; बहुत बड़ी संख्या में कुंडलियाँ इस स्थिति में आती हैं।"],
+  [/^Every day in your window has been scored for vivah muhurat and checked against both birth stars \(Tarabala and Chandrabala\)\. (\d+) days qualify as good or excellent for both of you\.$/,
+    (m) => `आपकी चुनी हुई अवधि का हर दिन विवाह मुहूर्त के लिए आँका गया है और दोनों के जन्म नक्षत्रों (ताराबल और चन्द्रबल) से जाँचा गया है। इनमें ${m[1]} दिन दोनों के लिए शुभ या अत्यंत शुभ निकले।`],
+  [/^South Indian Porutham: (\d+) of 10 matched(.*?)\. Mangal: (.+)$/,
+    (m) => `दक्षिण भारतीय पोरुथम: 10 में से ${m[1]} मिले${m[2]!.includes("Rajju") ? "; रज्जु या वेध पर ध्यान चाहिए" : ", रज्जु और वेध स्पष्ट"}। मंगल: ${m[3]!.replace("Both charts show Mangal dosha.", "दोनों कुंडलियों में मंगल दोष है।").replace("Many traditions consider this mutually balancing.", "कई परंपराएँ इसे परस्पर संतुलित मानती हैं।")}`],
+  [/^Nadi dosha is present\. No Bhakoot dosha\. (.+)$/,
+    (m) => `नाड़ी दोष है। भकूट दोष नहीं है। ${m[1]!.replace("Both charts show Mangal dosha.", "दोनों कुंडलियों में मंगल दोष है।").replace("Many traditions consider this mutually balancing.", "कई परंपराएँ इसे परस्पर संतुलित मानती हैं।")}`],
+  [/^Houses with more than 28 Sarvashtakavarga bindus give stronger results\. Your 2nd house has (\d+) and your 11th (\d+): (.+)$/,
+    (m) => `जिन भावों में सर्वाष्टकवर्ग के 28 से अधिक बिंदु हों, वे अधिक बल देते हैं। आपके द्वितीय भाव में ${m[1]} और एकादश में ${m[2]} बिंदु हैं: ${m[3]!.replace("gains come relatively easily.", "लाभ अपेक्षाकृत सहज मिलता है।").replace("gains need steady effort.", "लाभ के लिए निरंतर प्रयास चाहिए।")}`],
+  [/^Partnership in your chart is shaped by ([A-Za-z]+) on the 7th house and an? (.+) Venus\.$/,
+    (m) => `आपकी कुंडली में साझेदारी सप्तम भाव की ${sg(m[1]!)} राशि और ${m[2]!.replace("balanced", "संतुलित").replace("strong", "बलवान").replace("weak", "क्षीण")} शुक्र से बनती है।`],
+  [/^Venus in ([A-Za-z]+) in the D9 colours the inner tone of your marriage\.$/,
+    (m) => `नवांश में ${sg(m[1]!)} राशि का शुक्र आपके विवाह का भीतरी रंग तय करता है।`],
+  [/^([A-Za-z]+) rules houses (\d+) and (\d+) for an? ([A-Za-z]+) Lagna\.$/,
+    (m) => `${sg(m[4]!)} लग्न के लिए ${pl(m[1]!)} ${m[2]} और ${m[3]} भावों का स्वामी है।`],
+  [/^([A-Za-z]+) \(lord of (\d+)\) and ([A-Za-z]+) \(lord of (\d+)\) together in ([A-Za-z]+)(.*)$/,
+    (m) => `${pl(m[1]!)} (${m[2]} का स्वामी) और ${pl(m[3]!)} (${m[4]} का स्वामी) ${sg(m[5]!)} में साथ${m[6]!.replace(/;\s*/, "; ").replace(/\.$/, "।")}`],
+  [/^([A-Za-z]+) (\d{4}): A strong month, especially for (money|career|both)\.$/,
+    (m) => `${mn(m[1]!)} ${m[2]}: प्रबल महीना, विशेषकर ${m[3] === "money" ? "धन" : m[3] === "career" ? "आजीविका" : "दोनों"} के लिए।`],
+  [/^([A-Za-z]+) (\d{4}): A month to consolidate: protect (money|career|both) and avoid big risks\.$/,
+    (m) => `${mn(m[1]!)} ${m[2]}: सम्हलने का महीना: ${m[3] === "money" ? "धन" : m[3] === "career" ? "आजीविका" : "दोनों"} की रक्षा कीजिए और बड़े जोखिम से बचिए।`],
+  [/^([A-Za-z]+) (\d{4})$/, (m) => `${mn(m[1]!)} ${m[2]}`],
+  [/^([A-Za-z]+(?: [A-Za-z]+)?), pada (\d+)$/, (m) => `${NAK_HI[m[1]!] ?? m[1]}, ${m[2]} पाद`],
+  [/^(\d{1,2}:\d{2}) local time$/, (m) => `${m[1]} स्थानीय समय`],
+  [/^([A-Za-z]+) \(([A-Za-z]+)\)$/, (m) => (SIGN_EN_HI[m[1]!] ? `${sg(m[1]!)} (${m[2]})` : m[0]!)],
+  [/^(January|February|March|April|May|June|July|August|September|October|November|December)(, (?:January|February|March|April|May|June|July|August|September|October|November|December))+$/,
+    (m) => monthList(m[0]!)],
+  [/^Your baby's pada$/, () => "आपके शिशु का पाद"],
+  [/^([A-Za-z]+)$/, (m) => SIGN_EN_HI[m[1]!] ?? NAK_HI[m[1]!] ?? m[1]!],
+];

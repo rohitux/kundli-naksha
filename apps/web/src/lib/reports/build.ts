@@ -13,7 +13,7 @@ import { NUMBER_INFO, numerology } from "@naksha/core/numerology";
 import type { ReportKind } from "./catalog";
 import { interp } from "./interp";
 import { copyFor, type Copy } from "./copy";
-import { MESSAGES_HI } from "./messages.hi";
+import { MESSAGES_HI, MESSAGES_HI_EXTRA, PATTERNS_HI, PATTERNS_HI_2, PATTERNS_HI_3 } from "./messages.hi";
 
 /* ------------------------------------------------------------------ */
 /* Model                                                                 */
@@ -68,7 +68,9 @@ export interface PersonInput {
 const sign = (i: number, locale: "en" | "hi" = "en") => (locale === "hi" ? `${SIGNS[i]!.hi} (${SIGNS[i]!.sa})` : `${SIGNS[i]!.sa} (${SIGNS[i]!.en})`);
 const DIGNITY: Record<string, string> = { exalted: "exalted", moolatrikona: "in moolatrikona", own: "in its own sign", friendly: "in a friendly sign", neutral: "in a neutral sign", enemy: "in an enemy sign", debilitated: "debilitated" };
 const DIGNITY_SCORE: Record<string, number> = { exalted: 95, moolatrikona: 88, own: 84, friendly: 70, neutral: 58, enemy: 42, debilitated: 28 };
-const fmt = (iso: string, o: Intl.DateTimeFormatOptions = { day: "numeric", month: "short", year: "numeric" }) => new Intl.DateTimeFormat("en-IN", { ...o, timeZone: "Asia/Kolkata" }).format(new Date(iso));
+let dateLocale: "en" | "hi" = "en";
+const fmt = (iso: string, o: Intl.DateTimeFormatOptions = { day: "numeric", month: "short", year: "numeric" }) =>
+  new Intl.DateTimeFormat(dateLocale === "hi" ? "hi-IN" : "en-IN", { ...o, timeZone: "Asia/Kolkata" }).format(new Date(iso));
 const monthYear = (iso: string) => fmt(iso, { month: "short", year: "numeric" });
 const clamp = (n: number, a = 5, b = 98) => Math.max(a, Math.min(b, Math.round(n)));
 const YEAR = 365.25 * 86400000;
@@ -82,8 +84,17 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
  */
 function localise<T>(value: T, locale: "en" | "hi"): T {
   if (locale !== "hi") return value;
+  const tr = (x: string): string => {
+    const direct = MESSAGES_HI[x] ?? MESSAGES_HI_EXTRA[x];
+    if (direct) return direct;
+    for (const [re, out] of [...PATTERNS_HI_2, ...PATTERNS_HI_3, ...PATTERNS_HI]) {
+      const m = x.match(re);
+      if (m) return out(m);
+    }
+    return x;
+  };
   const walk = (v: unknown): unknown => {
-    if (typeof v === "string") return MESSAGES_HI[v] ?? v;
+    if (typeof v === "string") return tr(v);
     if (Array.isArray(v)) return v.map(walk);
     if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
     return v;
@@ -174,6 +185,19 @@ function method(extra: string[] = [], locale: "en" | "hi" = "en"): Section {
   };
 }
 
+/**
+ * A clock time. Node's hi-IN data still prints "pm" in Latin, so Hindi gets
+ * the day-part written out the way a panchang does.
+ */
+function clockTime(iso: string, tz: string, locale: "en" | "hi") {
+  const d = new Date(iso);
+  const hm = new Intl.DateTimeFormat("en-IN", { hour: "numeric", minute: "2-digit", hour12: true, timeZone: tz }).format(d);
+  if (locale !== "hi") return hm;
+  const h = Number(new Intl.DateTimeFormat("en-GB", { hour: "2-digit", hour12: false, timeZone: tz }).format(d));
+  const part = h < 12 ? "सुबह" : h < 16 ? "दोपहर" : h < 19 ? "शाम" : "रात";
+  return `${part} ${hm.replace(/\s*(am|pm|AM|PM)$/, "")}`;
+}
+
 const jupiterSignAt = (t: number) => skyAt(new Date(t)).find((p) => p.id === "jupiter")!.sign;
 
 /* ------------------------------------------------------------------ */
@@ -182,7 +206,10 @@ const jupiterSignAt = (t: number) => skyAt(new Date(t)).find((p) => p.id === "ju
 
 export function marriageReport(me: PersonInput, partner: PersonInput | null, now = new Date(), locale: "en" | "hi" = "en"): Report {
   /* The interpretation tables for this report's language. `pn` shadows the
-     module-level helper so every planet name inside follows suit. */
+     module-level helper so every planet name inside follows suit.
+     dateLocale is module state read by fmt(); each builder runs start to
+     finish synchronously, so there is nothing to interleave with it. */
+  dateLocale = locale;
   const T = interp(locale);
   const pn = (id: PlanetId) => T.PLANET_NAME[id];
 
@@ -452,7 +479,10 @@ function personLines(p: PersonInput) {
 
 export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "hi" = "en"): Report {
   /* The interpretation tables for this report's language. `pn` shadows the
-     module-level helper so every planet name inside follows suit. */
+     module-level helper so every planet name inside follows suit.
+     dateLocale is module state read by fmt(); each builder runs start to
+     finish synchronously, so there is nothing to interleave with it. */
+  dateLocale = locale;
   const T = interp(locale);
   const pn = (id: PlanetId) => T.PLANET_NAME[id];
 
@@ -728,7 +758,10 @@ const AREAS: Record<string, PlanetId[]> = { Career: ["sun", "saturn", "mercury"]
 
 export function yearReport(me: PersonInput, year = 2027, now = new Date(), locale: "en" | "hi" = "en"): Report {
   /* The interpretation tables for this report's language. `pn` shadows the
-     module-level helper so every planet name inside follows suit. */
+     module-level helper so every planet name inside follows suit.
+     dateLocale is module state read by fmt(); each builder runs start to
+     finish synchronously, so there is nothing to interleave with it. */
+  dateLocale = locale;
   const T = interp(locale);
   const pn = (id: PlanetId) => T.PLANET_NAME[id];
 
@@ -897,7 +930,10 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
 
 export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now = new Date(), locale: "en" | "hi" = "en"): Report {
   /* The interpretation tables for this report's language. `pn` shadows the
-     module-level helper so every planet name inside follows suit. */
+     module-level helper so every planet name inside follows suit.
+     dateLocale is module state read by fmt(); each builder runs start to
+     finish synchronously, so there is nothing to interleave with it. */
+  dateLocale = locale;
   const T = interp(locale);
   const pn = (id: PlanetId) => T.PLANET_NAME[id];
 
@@ -931,7 +967,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
   const start = new Date(Math.max(now.getTime(), Date.parse(`${baby.date}T00:00:00Z`) + 10 * 86400000)).toISOString().slice(0, 10);
   const days = Array.from({ length: 45 }, (_, i) => new Date(Date.parse(start + "T00:00:00Z") + i * 86400000).toISOString().slice(0, 10)).map((d) => scoreMuhurtaDay("naming", dayDetails(d, baby.place.latitude, baby.place.longitude, baby.place.timeZone), { birthNakshatra: moon.nakshatra, birthMoonSign: moon.sign }));
   const muhurats = days.filter((d) => d.grade === "excellent" || d.grade === "good").sort((a, b) => b.score - a.score).slice(0, 6).sort((a, b) => a.date.localeCompare(b.date));
-  const timeFmt = (iso: string) => new Intl.DateTimeFormat("en-IN", { hour: "numeric", minute: "2-digit", timeZone: baby.place.timeZone }).format(new Date(iso));
+  const timeFmt = (iso: string) => clockTime(iso, baby.place.timeZone, locale);
 
   const sections: Section[] = [
     {
@@ -1008,7 +1044,13 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
           { label: "Lucky days", value: NUMBER_INFO[base.bhagyank]!.days },
           { label: "Lucky colours", value: NUMBER_INFO[base.bhagyank]!.colours },
         ] },
-        { t: "p", text: `${NUMBER_INFO[base.moolank]!.traits.en} Friendly numbers for names: ${NUMBER_INFO[base.moolank]!.friends.join(", ")}.` },
+        {
+          t: "p",
+          text:
+            locale === "hi"
+              ? `${NUMBER_INFO[base.moolank]!.traits.hi} नाम के लिए अनुकूल अंक: ${NUMBER_INFO[base.moolank]!.friends.join(", ")}।`
+              : `${NUMBER_INFO[base.moolank]!.traits.en} Friendly numbers for names: ${NUMBER_INFO[base.moolank]!.friends.join(", ")}.`,
+        },
       ],
     },
     {
@@ -1018,7 +1060,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
       teaser: muhurats.length ? `${muhurats.length} good dates, the first on ${fmt(muhurats[0]!.date + "T12:00:00Z")}.` : "The best dates for the ceremony.",
       blocks: [
         muhurats.length
-          ? { t: "dates", items: muhurats.map((d) => ({ date: d.date, weekday: d.weekday, grade: d.grade, score: d.score, windows: d.windows.map((w) => `${timeFmt(w.start)} – ${timeFmt(w.end)}${w.abhijit ? " (Abhijit)" : ""}`), tithi: d.tithi, nakshatra: d.nakshatra, why: d.good.slice(0, 4) })) }
+          ? { t: "dates", items: muhurats.map((d) => ({ date: d.date, weekday: d.weekday, grade: d.grade, score: d.score, windows: d.windows.map((w) => `${timeFmt(w.start)} – ${timeFmt(w.end)}${w.abhijit ? (locale === "hi" ? " (अभिजित)" : " (Abhijit)") : ""}`), tithi: d.tithi, nakshatra: d.nakshatra, why: d.good.slice(0, 4) })) }
           : { t: "callout", tone: "info", text: "No strongly favourable naming dates fall in this window; consult the free Muhurat tool for later dates." },
         { t: "p", text: "Traditionally Namkaran is held on the 11th or 12th day after birth, or on an auspicious day soon after. Dates are checked for tithi, nakshatra, weekday and the baby's Tarabala and Chandrabala, in the birth city." },
       ],
@@ -1045,7 +1087,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
 export function weddingReport(bride: PersonInput, groom: PersonInput, city: PersonInput["place"], startMonth: string, months: number, now = new Date(), locale: "en" | "hi" = "en"): Report {
   /* The wedding report's prose is built from dates and muhurta scoring, not
      from the interpretation tables, so it has no table set of its own. */
-  void locale;
+  dateLocale = locale;
 
   const bc = chartOf(bride);
   const gc = chartOf(groom);
@@ -1054,7 +1096,7 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
   const match = matchCharts(bc, gc);
   const start = `${startMonth}-01`;
   const total = Math.round(months * 30.44);
-  const timeFmt = (iso: string) => new Intl.DateTimeFormat("en-IN", { hour: "numeric", minute: "2-digit", timeZone: city.timeZone }).format(new Date(iso));
+  const timeFmt = (iso: string) => clockTime(iso, city.timeZone, locale);
   const days = Array.from({ length: total }, (_, i) => new Date(Date.parse(start + "T00:00:00Z") + i * 86400000).toISOString().slice(0, 10)).map((date) => {
     const d = dayDetails(date, city.latitude, city.longitude, city.timeZone);
     const b = scoreMuhurtaDay("marriage", d, { birthNakshatra: bm.nakshatra, birthMoonSign: bm.sign });
@@ -1066,7 +1108,7 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
   const today = now.toISOString().slice(0, 10);
   const usable = days.filter((d) => d.date >= today && (d.grade === "excellent" || d.grade === "good"));
   const top = [...usable].sort((a, b) => b.score - a.score).slice(0, 10).sort((a, b) => a.date.localeCompare(b.date));
-  const toItem = (d: (typeof days)[number]) => ({ date: d.date, weekday: d.b.weekday, grade: d.grade, score: d.score, windows: d.b.windows.map((w) => `${timeFmt(w.start)} – ${timeFmt(w.end)}${w.abhijit ? " (Abhijit)" : ""}`), tithi: d.b.tithi, nakshatra: d.b.nakshatra, why: d.good.slice(0, 4) });
+  const toItem = (d: (typeof days)[number]) => ({ date: d.date, weekday: d.b.weekday, grade: d.grade, score: d.score, windows: d.b.windows.map((w) => `${timeFmt(w.start)} – ${timeFmt(w.end)}${w.abhijit ? (locale === "hi" ? " (अभिजित)" : " (Abhijit)") : ""}`), tithi: d.b.tithi, nakshatra: d.b.nakshatra, why: d.good.slice(0, 4) });
 
   // Seasonal bars as date ranges.
   const BARS = ["Kharmas", "Chaturmas", "Adhika", "Venus is combust", "Jupiter is combust"];
