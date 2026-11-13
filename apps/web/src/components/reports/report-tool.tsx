@@ -163,7 +163,7 @@ export function UnlockButton({ kind, className, hidePrice = false }: { kind: Rep
               <Sparkles className="size-4" aria-hidden /> Email me when it opens
             </a>
             <Link href={`/reports/${info.slug}/sample`} className="pressable inline-flex h-12 items-center justify-center rounded-full bg-fill-2 text-body font-semibold hover:bg-hover">
-              See a full sample report
+              Read a full sample free
             </Link>
           </div>
         </div>
