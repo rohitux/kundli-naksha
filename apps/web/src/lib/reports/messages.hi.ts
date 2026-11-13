@@ -1132,3 +1132,25 @@ Object.assign(MESSAGES_HI_EXTRA, {
   "What it classically promises": "शास्त्र में इसका फल",
   "In your chart": "आपकी कुंडली में",
 });
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  "What each koota is measuring": "हर कूट क्या माप रहा है",
+  "The dasha your baby is born into": "वह दशा जिसमें आपके शिशु का जन्म हुआ",
+  "Yoni (animal)": "योनि (पशु)",
+  "What a date is judged on": "तिथि किन बातों पर परखी जाती है",
+  "A muhurta is the five limbs of the panchang checked together, and then checked again against each of you. A date has to pass both.":
+    "मुहूर्त पंचांग के पाँचों अंगों को एक साथ जाँचना है, और फिर उन्हें आप दोनों के विरुद्ध दोबारा जाँचना। तिथि को दोनों परीक्षाओं में खरा उतरना होता है।",
+  "Tarabala and Chandrabala": "ताराबल और चन्द्रबल",
+  /* the yoni animals, as the birth-star panel names them */
+  Horse: "अश्व", Elephant: "गज", Sheep: "मेष", Serpent: "सर्प", Dog: "श्वान", Cat: "मार्जार",
+  Rat: "मूषक", Cow: "गौ", Buffalo: "महिष", Tiger: "व्याघ्र", Deer: "मृग", Monkey: "वानर",
+  Mongoose: "नकुल", Lion: "सिंह",
+});
+
+PATTERNS_HI_5.push(
+  [/^(.+?) · ([\d.]+) of (\d+)$/, (m) => `${MESSAGES_HI[m[1]!] ?? MESSAGES_HI_EXTRA[m[1]!] ?? m[1]} · ${m[3]} में से ${m[2]}`],
+  [/^(.+?) Mahadasha$/, (m) => `${m[1]} महादशा`],
+  [/^(\d+) years (\d+) months$/, (m) => `${m[1]} वर्ष ${m[2]} माह`],
+  [/^Vimshottari counts from the birth star, so the chapter a child begins life in is decided by the nakshatra lord\. (.+?) starts in the (.+?) mahadasha with (.+?) of it still to run\.$/,
+    (m) => `विंशोत्तरी की गणना जन्म नक्षत्र से होती है, इसलिए बच्चा जीवन का आरंभ किस अध्याय से करेगा यह नक्षत्र के स्वामी से तय होता है। ${m[1]} ${m[2]} महादशा में आरंभ कर रहे हैं, जिसमें ${m[3]} अभी शेष है।`],
+);

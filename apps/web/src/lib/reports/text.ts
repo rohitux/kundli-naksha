@@ -249,3 +249,62 @@ export const YOGA_MEANING: Record<string, string> = {
   yogakaraka: "One planet ruling both a pillar house and a house of fortune, so its periods carry unusual weight.",
   viparita: "Gain through difficulty: the lords of the hard houses placed in each other's ground, which classical texts read as the reverse raja yoga.",
 };
+
+/**
+ * What each koota actually measures, why tradition weighted it the way it
+ * did, and one fact about the koota itself. Keyed by the engine's name.
+ */
+export const KOOTA_LORE: Record<string, string> = {
+  Varna: "Compares the two Moon signs by element, grouped as four varnas, and asks whether each can respect how the other works. Classical texts give it a single point, the fewest of all eight, because they expected this to be the easiest difference to live with.",
+  Vashya: "Mutual attraction and influence, from whether each Moon sign is counted as four-footed, human, watery or wild. It measures who draws whom. The grouping is older than the sign names themselves, which is why a few pairings look odd until you know the categories.",
+  Tara: "Wellbeing and fortune, counted by stepping from one birth star to the other and then back the other way. The same nine-tara count is used to pick an auspicious day, so this is the one koota you meet outside matching as well as inside it.",
+  Yoni: "Physical and instinctive compatibility, from the animal each nakshatra is given. Pairs are scored on whether those two animals are natural friends, indifferent or enemies — which makes Yoni the only koota that can fall to zero from enmity alone, however well the rest reads.",
+  "Graha Maitri": "Mental affinity, from the friendship between the lords of the two Moon signs. Classical texts weight it above Yoni at five points to four, on the reasoning that agreement of mind outlasts attraction of body.",
+  Gana: "Temperament, from each nakshatra's group: deva, manushya or rakshasa. It measures how each person handles a disagreement. Rakshasa does not mean malevolent — it means forthright and strong-willed, and two rakshasa nakshatras together score full marks.",
+  Bhakoot: "Family welfare and shared prosperity, from the distance between the two Moon signs. At seven points it is the second heaviest koota, and the pairing it penalises most often is 5/9, which many families find harmonious in every other respect.",
+  Nadi: "Constitution, from the nakshatra's nadi: adi, madhya or antya. It carries eight points, more than any other koota, and it is also the one classical texts cancel most readily. Both facts together tell you how seriously, and how carefully, tradition treated it.",
+};
+
+/**
+ * The Vimshottari mahadashas: what the chapter is about, how long it runs,
+ * and a fact about where it sits in the cycle. The nine add to 120 years.
+ */
+export const DASHA_LORE: Record<PlanetId, string> = {
+  sun: "Six years, the shortest of the nine. A chapter about standing, recognition, health and dealings with your father and with seniors. The nine mahadashas add to exactly 120 years, the full span classical texts assume for a human life, and the Sun's is the smallest share of it.",
+  moon: "Ten years. A chapter about the mind, home, the mother and anything the public touches. Which dasha you are born into is decided by your birth star's lord, so no two people enter the 120-year cycle at the same point.",
+  mars: "Seven years. A chapter about energy, property, courage and decisions taken quickly. Mars and Ketu are given the same seven years, and classical texts read the pair as the two grahas that cut — one outwardly, one inwardly.",
+  mercury: "Seventeen years. A chapter about learning, trade, communication and skill. Budha is neutral by nature and takes the character of whoever he sits with, so a Mercury dasha is read less from Mercury than from his company.",
+  jupiter: "Sixteen years. A chapter about wisdom, wealth, teachers and children. Jupiter's dasha always follows Rahu's eighteen in the sequence, which classical texts read as relief arriving after a long stretch of striving.",
+  venus: "Twenty years, the longest of the nine and a full sixth of the cycle. A chapter about comfort, relationship, art and the pleasant things. Because it is so long, most people live through only four or five mahadashas in all.",
+  saturn: "Nineteen years, the second longest. A chapter about labour, service, structure and whatever has been put off. It follows Jupiter in the sequence, so a long generous period is often followed directly by a long demanding one.",
+  rahu: "Eighteen years. A chapter about ambition, the foreign and the unprecedented. Rahu owns no sign of his own, so his dasha is read entirely through the house and sign he is sitting in — which is why no two Rahu periods look alike.",
+  ketu: "Seven years. A chapter about detachment, expertise and letting go of what no longer fits. It is the shortest period after the Sun's, and classically the most inward: results tend to arrive as understanding rather than as events.",
+};
+
+/** The limbs of the panchang a muhurta is checked against, and why. */
+export const MUHURTA_FACTOR: Record<string, string> = {
+  tithi: "The lunar day: the Moon's distance from the Sun, counted in steps of twelve degrees, thirty to a lunar month. The fourth, ninth and fourteenth are the rikta or empty tithis, avoided for anything you want to last.",
+  nakshatra: "The star the Moon occupies that day. Marriage has its own short list of favoured nakshatras, and a date is checked against that list before anything else about it is considered.",
+  vara: "The weekday, each ruled by one of the seven grahas. It is the oldest of the five limbs and the only one that survives unchanged in the week the whole world now keeps.",
+  yoga: "One of twenty-seven yogas, from the Sun's and the Moon's longitudes added together. Most are neutral; a few, such as Vyatipata and Vaidhriti, are set aside for auspicious work.",
+  karana: "Half a tithi, so two to a lunar day. Eleven karanas rotate through the month, four of them fixed and appearing once each — which is the only part of the panchang that does not repeat on a simple cycle.",
+  bala: "Tarabala and Chandrabala are counted separately for each person, from their own birth star and Moon sign. This is why a day can be excellent in the almanac and still be wrong for one of the two people marrying on it.",
+};
+
+/** The nakshatra's animal, for the Yoni koota and for the birth star page. */
+export const YONI_LORE: Record<string, string> = {
+  horse: "The horse: forward motion and stamina, restless when held still.",
+  elephant: "The elephant: patient strength and long memory, slow to move and slower to forget.",
+  sheep: "The sheep: gentleness and a liking for company, happiest within a group.",
+  serpent: "The serpent: watchfulness and a long still patience before a quick decision.",
+  dog: "The dog: loyalty and alertness, attached to its people and quick to defend them.",
+  cat: "The cat: independence and timing, affectionate on its own terms.",
+  rat: "The rat: resourcefulness and quickness, finding the way through rather than over.",
+  cow: "The cow: steadiness and generosity, classically the gentlest of the yonis.",
+  buffalo: "The buffalo: endurance and calm bulk, hard to hurry and hard to stop.",
+  tiger: "The tiger: self-possession and a wide territory, uneasy under supervision.",
+  deer: "The deer: sensitivity and speed, alert to atmosphere before anyone speaks.",
+  monkey: "The monkey: curiosity and mischief, learning by trying rather than by being told.",
+  mongoose: "The mongoose: nerve out of proportion to size, and no fear of what it should fear.",
+  lion: "The lion: presence and authority, assuming the centre without asking for it.",
+};

@@ -81,6 +81,8 @@ const monthYear = (iso: string) => fmt(iso, { month: "short", year: "numeric" })
 const clamp = (n: number, a = 5, b = 98) => Math.max(a, Math.min(b, Math.round(n)));
 const YEAR = 365.25 * 86400000;
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+/** The five limbs of the panchang, plus the pair of personal strengths. */
+const MUHURTA_LIMB = { tithi: "Tithi", nakshatra: "Nakshatra", vara: "Vara", yoga: "Yoga", karana: "Karana", bala: "Tarabala and Chandrabala" } as const;
 /** Viparita and Yogakaraka are one meaning each, under many ids. */
 const yogaMeaning = (T: ReturnType<typeof interp>, id: string) =>
   T.YOGA_MEANING[id] ?? T.YOGA_MEANING[id.split("-")[0]!] ?? "";
@@ -426,6 +428,8 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
               : "No Bhakoot dosha: the Moon signs sit at a distance tradition considers harmonious."
           }`,
         },
+        { t: "h3", text: "What each koota is measuring" },
+        ...m.kootas.flatMap((k): Block[] => (T.KOOTA_LORE[k.name] ? [{ t: "h3", text: `${k.name} · ${k.score} of ${k.max}` }, { t: "p", text: T.KOOTA_LORE[k.name]! }] : [])),
         { t: "h3", text: "Porutham and Mangal" },
         { t: "p", text: `South Indian Porutham: ${por.matched} of 10 matched${por.essentialsOk ? ", with Rajju and Vedha clear" : "; Rajju or Vedha needs attention"}. Mangal: ${m.mangal.note}` },
       ],
@@ -857,6 +861,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
     blocks: [
       { t: "table", head: ["Period", "From", "To", "Themes"], rows: ads.map((a) => [`${pn(a.path[0]!)} – ${pn(a.lord)}`, fmt(a.start), fmt(a.end), T.DASHA_THEME[a.lord]]) },
       { t: "timeline", items: pds.map((p) => ({ label: `${pn(p.path[1]!)} – ${pn(p.lord)}`, start: p.start, end: p.end, score: clamp(40 + (strength(c, p.lord) - 40)), note: T.DASHA_THEME[p.lord].split(",")[0]! })) },
+      ...(ads[0] ? [{ t: "h3" as const, text: `${pn(ads[0].path[0]!)} Mahadasha` }, { t: "p" as const, text: T.DASHA_LORE[ads[0].path[0]!] }] : []),
       { t: "p", text: "The Mahadasha sets the chapter, the Antardasha the theme of the season and the Pratyantardasha (shown above) the flavour of each few weeks. Stronger planets in your chart give smoother periods." },
     ],
   });
@@ -967,6 +972,10 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
   const c = chartOf(baby);
   const moon = planet(c, "moon");
   const nak = NAKSHATRAS[moon.nakshatra]!;
+  const birthVim = vimshottari(moon.longitude, new Date(c.utc), 365.25, 1);
+  const birthDasha = birthVim.mahadashas[0]!;
+  const balMs = Math.max(0, Date.parse(birthDasha.end) - Date.parse(c.utc));
+  const balance = `${Math.floor(balMs / YEAR)} years ${Math.round((balMs % YEAR) / (YEAR / 12))} months`;
   const syl = namaksharFor(moon.nakshatra, moon.pada);
   /* A naming syllable, with the Devanagari leading in Hindi. */
   const sylOf = (roman: string, deva: string) => (locale === "hi" ? `${deva} (${roman})` : `${roman} (${deva})`);
@@ -1012,6 +1021,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
           { label: "Rashi (Moon sign)", value: sign(rashi, locale) },
           { label: "Nakshatra lord", value: pn(nak.lord) },
           { label: "Deity and symbol", value: nak.deity, sub: nak.symbol },
+          { label: "Yoni (animal)", value: nak.yoni.charAt(0).toUpperCase() + nak.yoni.slice(1), sub: T.YONI_LORE[nak.yoni] },
           {
             label: "Gana",
             value: nak.gana.charAt(0).toUpperCase() + nak.gana.slice(1),
@@ -1025,6 +1035,9 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
           { label: "Lagna", value: c.lagna ? sign(c.lagna.sign, locale) : "Needs birth time" },
         ] },
         { t: "p", text: T.NAKSHATRA_NATURE[moon.nakshatra]! },
+        { t: "h3", text: "The dasha your baby is born into" },
+        { t: "p", text: `Vimshottari counts from the birth star, so the chapter a child begins life in is decided by the nakshatra lord. ${baby.name || "Your baby"} starts in the ${pn(birthDasha.lord)} mahadasha with ${balance} of it still to run.` },
+        { t: "p", text: T.DASHA_LORE[birthDasha.lord] },
       ],
     },
     {
@@ -1116,8 +1129,10 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
 
 export function weddingReport(bride: PersonInput, groom: PersonInput, city: PersonInput["place"], startMonth: string, months: number, now = new Date(), locale: "en" | "hi" = "en"): Report {
   /* The wedding report's prose is built from dates and muhurta scoring, not
-     from the interpretation tables, so it has no table set of its own. */
+     from the interpretation tables. It needs one of them now: the panchang
+     limbs a date is judged on. */
   dateLocale = locale;
+  const T = interp(locale);
 
   const bc = chartOf(bride);
   const gc = chartOf(groom);
@@ -1201,7 +1216,14 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
       title: "Every good date, month by month",
       kicker: "Calendar",
       teaser: `${usable.length} usable dates across ${byMonth.size} months.`,
-      blocks: [{ t: "table", head: ["Month", "Good dates for both", "Count"], rows: [...byMonth.entries()].map(([m, ds]) => [fmt(m + "-15T12:00:00Z", { month: "long", year: "numeric" }), ds.map((d) => `${Number(d.date.slice(8))}${d.grade === "excellent" ? "★" : ""}`).join(", "), String(ds.length)]), caption: "★ marks excellent dates." }],
+      blocks: [{ t: "table", head: ["Month", "Good dates for both", "Count"], rows: [...byMonth.entries()].map(([m, ds]) => [fmt(m + "-15T12:00:00Z", { month: "long", year: "numeric" }), ds.map((d) => `${Number(d.date.slice(8))}${d.grade === "excellent" ? "★" : ""}`).join(", "), String(ds.length)]), caption: "★ marks excellent dates." },
+        { t: "h3", text: "What a date is judged on" },
+        { t: "p", text: "A muhurta is the five limbs of the panchang checked together, and then checked again against each of you. A date has to pass both." },
+        ...(["tithi", "nakshatra", "vara", "yoga", "karana", "bala"] as const).flatMap((k): Block[] => [
+          { t: "h3", text: MUHURTA_LIMB[k] },
+          { t: "p", text: T.MUHURTA_FACTOR[k]! },
+        ]),
+      ],
     },
     {
       id: "avoid",
