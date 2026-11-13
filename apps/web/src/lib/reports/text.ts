@@ -214,3 +214,38 @@ export const GUIDANCE_MARRIAGE = [
   "When comparing a prospective partner, look at the whole picture: values, communication and family fit matter more than any single score.",
   "Kundli Naksha never sells remedies. If your family follows devotional practices, treat them as personal faith, not as requirements.",
 ];
+
+/**
+ * What each graha means for working life: the karakatva classical texts
+ * give it, the conditions it works best under, and one fact about the
+ * planet itself that explains why it is read that way. The last sentence
+ * is the part readers remember, so it is drawn from the classical court
+ * of the grahas or from the planet's own motion, never invented.
+ */
+export const CAREER_PROFILE: Record<PlanetId, string> = {
+  sun: "Surya is the karaka of the soul, of authority and of the father, and the king of the classical court of grahas. Work ruled by him goes best where your own name is on the decision and you answer to nobody for long; it goes worst where credit is shared and diffuse. The Sun is one of only two grahas that never turn retrograde, which is why the texts read him as the fixed point the others move around.",
+  moon: "Chandra is the karaka of the mind and of the public, the queen of the classical court. Work ruled by her needs people and rhythm: she does well in anything the public touches and badly in long isolation. The Moon crosses a sign in about two and a quarter days, faster than any other graha, which is why the classical texts read the mind as the quickest-changing thing in a chart.",
+  mars: "Mangala is the karaka of courage, of land and of the brother, and the commander of the classical court. Work ruled by him needs a problem to attack and a result you can point at; routine without a target wastes him. Mars owns both the first sign of the zodiac and the eighth — the beginning of things and the depth of them — which is why surgeons and engineers are read from the same planet.",
+  mercury: "Budha is the karaka of speech, calculation and trade, the prince of the classical court. Work ruled by him should change often and reward quickness; repetition bores him into carelessness. Budha is the one graha the texts call neutral by nature: he takes on the character of whoever he sits with, which is why the same Mercury can make a merchant, a mathematician or a comedian.",
+  jupiter: "Guru is the karaka of wisdom, of wealth and of the teacher, and the counsellor of the classical court. Work ruled by him pays for judgement rather than for hours, which is why advisers, teachers and lawyers are read from him. Jupiter's aspect reaches the 5th, 7th and 9th houses from wherever he sits — the widest reach of any graha — and that reach is why his influence is read as protection.",
+  venus: "Shukra is the karaka of pleasure, of art and of the partner, the minister of the classical court. Work ruled by him has to be beautiful, or comfortable, or it will not be done well; he is also the planet of the deal, because taste and persuasion are the same skill to him. Shukra is the only graha who teaches the asuras rather than the devas, and the texts give him negotiation for exactly that reason.",
+  saturn: "Shani is the karaka of labour, of service and of time, the servant of the classical court. Work ruled by him rewards whoever is still there in year ten: structure, patience and a trade learned properly. Saturn takes about two and a half years to cross a single sign, slower than any other graha, which is why his results are read as late in arriving and long in lasting.",
+  rahu: "Rahu is the karaka of ambition and of everything foreign or unprecedented. Work ruled by him does best where there is no established way of doing it yet — a new technology, a new market, a country not your own. Rahu has no body of his own: the texts call him a chhaya graha, a shadow, and read him entirely through the sign and house he borrows, which is why his career shows up in whatever field is new at the time.",
+  ketu: "Ketu is the karaka of detachment and of expertise won by letting other things go. Work ruled by him goes deep rather than wide: research, diagnosis, the one specialism nobody else has bothered to master. Ketu sits always exactly opposite Rahu and moves backwards through the zodiac with him, so the pair are read as one axis — and a strong Ketu more often means a quiet reputation among those who know than a public one.",
+};
+
+/** What a yoga classically promises, by the engine's id for it. */
+export const YOGA_MEANING: Record<string, string> = {
+  sunapha: "Wealth you make yourself, rather than wealth you are given.",
+  anapha: "Standing, health and a name that travels ahead of you.",
+  durudhara: "Both at once: earnings of your own and a good reputation.",
+  kemadruma: "A mind that works alone. Classical texts list many cancellations for it, and most charts meet one.",
+  gajakesari: "Judgement that others defer to, and help from people with influence.",
+  budhaditya: "Intelligence that shows in how you speak and write.",
+  "chandra-mangala": "Earnings through enterprise and nerve rather than through salary.",
+  dhana: "The houses of money are linked to each other, which is the plainest wealth combination there is.",
+  parivartana: "Two areas of life trading places, so each one feeds the other.",
+  "raja-kendra-trikona": "A rise in standing: the lord of a pillar house joined to the lord of a house of fortune.",
+  yogakaraka: "One planet ruling both a pillar house and a house of fortune, so its periods carry unusual weight.",
+  viparita: "Gain through difficulty: the lords of the hard houses placed in each other's ground, which classical texts read as the reverse raja yoga.",
+};

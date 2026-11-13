@@ -81,6 +81,9 @@ const monthYear = (iso: string) => fmt(iso, { month: "short", year: "numeric" })
 const clamp = (n: number, a = 5, b = 98) => Math.max(a, Math.min(b, Math.round(n)));
 const YEAR = 365.25 * 86400000;
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+/** Viparita and Yogakaraka are one meaning each, under many ids. */
+const yogaMeaning = (T: ReturnType<typeof interp>, id: string) =>
+  T.YOGA_MEANING[id] ?? T.YOGA_MEANING[id.split("-")[0]!] ?? "";
 /** A fragment lifted out of a longer line still opens a sentence. */
 const upper = (x: string) => (x ? x[0]!.toLocaleUpperCase() + x.slice(1) : x);
 
@@ -653,9 +656,13 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
     kicker: "Ranked from your chart",
     teaser: signatures[0] ? `Your strongest career signature: ${pn(signatures[0].id)}.` : "Your best fields, ranked.",
     blocks: [
-      { t: "meters", items: signatures.map((g) => ({ label: `${pn(g.id)}: ${T.CAREER_FIELDS[g.id].slice(0, 3).join(", ")}`, value: clamp(35 + (g.score / topSig) * 60), note: `${pn(g.id)} is ${[...new Set(reasons[g.id] ?? [])].join(", ")}` })) },
-      { t: "table", head: ["Career signature", "Fields to explore"], rows: signatures.map((g) => [pn(g.id), T.CAREER_FIELDS[g.id].join(", ")]) },
-      { t: "p", text: "Each career signature is a planet that rules or influences your 10th house, weighted by how strong it is in your chart. The strongest signature describes the work that comes most naturally; combine it with what you enjoy and are good at." },
+      { t: "meters", items: signatures.map((g) => ({ label: pn(g.id), value: clamp(35 + (g.score / topSig) * 60), note: `${pn(g.id)} is ${[...new Set(reasons[g.id] ?? [])].join(", ")}` })) },
+      { t: "p", text: "Each career signature below is a planet that rules or influences your 10th house, weighted by how strong it is in your chart. The fields under it are the ones classical texts give that planet; read them as the shape of the work, not as a job title." },
+      ...signatures.flatMap((g): Block[] => [
+        { t: "h3", text: pn(g.id) },
+        { t: "p", text: T.CAREER_PROFILE[g.id] },
+        { t: "list", style: "dot", items: T.CAREER_FIELDS[g.id] },
+      ]),
     ],
   });
   sections.push({
@@ -700,7 +707,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
         { label: "Ashtakavarga, 10th house", value: `${sav(10)} bindus`, sub: sav(10) >= 28 ? "Above average" : "Below average (28)" },
         { label: "Ashtakavarga, 11th house", value: `${sav(11)} bindus`, sub: sav(11) >= 28 ? "Above average" : "Below average (28)" },
       ] },
-      yogas.length ? { t: "table", head: ["Yoga", "Planets", "In your chart"], rows: yogas.slice(0, 8).map((y) => [y.name, y.planets.map(pn).join(", "), y.evidence]) } : { t: "p", text: "No classical Raja or Dhana yoga forms strictly in your chart. That is common: wealth also comes from well-placed house lords and good dasha periods." },
+      yogas.length ? { t: "table", head: ["Yoga", "In your chart", "What it classically promises"], rows: yogas.slice(0, 8).map((y) => [y.name, y.evidence, yogaMeaning(T, y.id)]) } : { t: "p", text: "No classical Raja or Dhana yoga forms strictly in your chart. That is common: wealth also comes from well-placed house lords and good dasha periods." },
       { t: "p", text: `Houses with more than 28 Sarvashtakavarga bindus give stronger results. Your 2nd house has ${sav(2)} and your 11th ${sav(11)}: ${sav(11) >= 28 ? "gains come relatively easily" : "gains grow through steady, planned effort"}.` },
     ],
   });

@@ -1125,3 +1125,10 @@ Object.assign(MESSAGES_HI_EXTRA, {
   "Why the chart leans this way": "कुंडली इस ओर क्यों झुकती है",
   "The major transits, in order": "मुख्य गोचर, क्रम से",
 });
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  "Each career signature below is a planet that rules or influences your 10th house, weighted by how strong it is in your chart. The fields under it are the ones classical texts give that planet; read them as the shape of the work, not as a job title.":
+    "नीचे दिया हर आजीविका-संकेत वह ग्रह है जो आपके दशम भाव का स्वामी है या उस पर प्रभाव रखता है, और उसका क्रम कुंडली में उसके बल से तय हुआ है। उसके नीचे दिए क्षेत्र वही हैं जो शास्त्र उस ग्रह को देते हैं; इन्हें पद का नाम नहीं, काम का स्वरूप मानकर पढ़िए।",
+  "What it classically promises": "शास्त्र में इसका फल",
+  "In your chart": "आपकी कुंडली में",
+});
