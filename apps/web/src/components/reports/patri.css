@@ -704,3 +704,33 @@
   line-height: 1.55;
   color: var(--text-3);
 }
+
+/* The plain-words lead. It opens every section, so it has to read as the
+   way in rather than as an interruption: the measure of a paragraph, a
+   rule down the side instead of a box, and a shade off the body ink so
+   the eye knows it is the editor speaking and not the reading itself. */
+.rd-plain {
+  max-width: 62ch;
+  margin-block: -0.4rem 0;
+  padding-inline-start: 0.95rem;
+  border-inline-start: 2px solid color-mix(in oklab, var(--hingul, currentColor) 45%, transparent);
+  font-size: 1rem;
+  line-height: 1.72;
+  color: var(--text-2);
+}
+.report-doc[data-variant="patri"] .rd-plain + * {
+  margin-block-start: 1.6rem;
+}
+/* In the pair layout the lead belongs under the heading, across both
+   columns, not squeezed into the chart's column. */
+@media (min-width: 900px) {
+  .report-doc[data-variant="patri"] .rd-open--pair > .rd-plain {
+    grid-column: 1 / -1;
+    margin-block-end: 1.3rem;
+  }
+}
+@media print {
+  .rd-plain {
+    break-inside: avoid;
+  }
+}

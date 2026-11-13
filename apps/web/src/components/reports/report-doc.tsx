@@ -661,6 +661,8 @@ function SectionView({ s, n, kind }: { s: Section; n: number; kind: string }) {
           </p>
         ) : null}
       </header>
+        {/* The section in plain words, before any of its figures. */}
+        {s.plain ? <p className="rd-plain">{s.plain}</p> : null}
         {lead.map((b, i) => (
           <BlockView key={i} b={b} />
         ))}

@@ -42,6 +42,8 @@ export type Block =
 
 export interface Section {
   id: string;
+  /** The section in plain words, for a reader who does not know the terms. */
+  plain?: string;
   title: string;
   kicker: string;
   free?: boolean;
@@ -81,6 +83,15 @@ const monthYear = (iso: string) => fmt(iso, { month: "short", year: "numeric" })
 const clamp = (n: number, a = 5, b = 98) => Math.max(a, Math.min(b, Math.round(n)));
 const YEAR = 365.25 * 86400000;
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+/**
+ * Every section gets its plain-words lead from one table, keyed by id, so a
+ * new section is a single entry rather than an edit in five builders.
+ */
+function withPlain(kind: ReportKind, sections: Section[], locale: "en" | "hi"): Section[] {
+  const T = interp(locale);
+  return sections.map((s) => ({ ...s, plain: T.KIND_SECTION_PLAIN[kind]?.[s.id] ?? T.SECTION_PLAIN[s.id] }));
+}
+
 /** The five limbs of the panchang, plus the pair of personal strengths. */
 const MUHURTA_LIMB = { tithi: "Tithi", nakshatra: "Nakshatra", vara: "Vara", yoga: "Yoga", karana: "Karana", bala: "Tarabala and Chandrabala" } as const;
 /** Viparita and Yogakaraka are one meaning each, under many ids. */
@@ -490,7 +501,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     subject: { name: me.name || "Your report", lines: personLines(me) },
     generated: now.toISOString(),
     summary: { headline: `Partnership in your chart is shaped by ${signEn(h7.sign, locale)} on the 7th house and a ${strength(c, "venus") >= 70 ? "strong" : strength(c, "venus") >= 50 ? "balanced" : "sensitive"} Venus.`, bullets },
-    sections,
+    sections: withPlain("marriage", sections, locale),
   }, locale);
 }
 
@@ -775,7 +786,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
         best[0] ? `Strongest period from ${monthYear(best[0].start)}.` : "15-year timeline inside.",
       ],
     },
-    sections,
+    sections: withPlain("career", sections, locale),
   }, locale);
 }
 
@@ -952,7 +963,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
         `Go gently in ${quiet.map((m) => m.month.split(" ")[0]).join(" and ")}.`,
       ],
     },
-    sections,
+    sections: withPlain("year-2027", sections, locale),
   }, locale);
 }
 
@@ -1119,7 +1130,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
       headline: `Born under ${nak.sa} pada ${moon.pada}: names beginning with ${sylPair} are traditionally lucky.`,
       bullets: [`Rashi: ${signEn(rashi, locale)}.`, `${all.length} names with meanings and numbers.`, top[0] ? `Top pick: ${top[0].en} (${top[0].meaning}).` : "Top picks inside.", muhurats[0] ? `First Namkaran date: ${fmt(muhurats[0].date + "T12:00:00Z")}.` : "Naming dates inside."],
     },
-    sections,
+    sections: withPlain("baby-name", sections, locale),
   }, locale);
 }
 
@@ -1290,6 +1301,6 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
       headline: top[0] ? `${usable.length} good dates for both of you; the best is ${fmtD(top[0].date)}.` : "Your window has few dates good for both; consider other months.",
       bullets: [top.slice(0, 3).map((d) => fmtD(d.date)).join(" · ") || "Top dates inside.", `${byMonth.size} months with usable dates.`, `${ranges.length} periods to avoid.`, `Guna Milan ${match.total} of 36.`],
     },
-    sections,
+    sections: withPlain("wedding-muhurat", sections, locale),
   }, locale);
 }

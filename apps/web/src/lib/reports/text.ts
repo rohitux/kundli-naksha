@@ -308,3 +308,57 @@ export const YONI_LORE: Record<string, string> = {
   mongoose: "The mongoose: nerve out of proportion to size, and no fear of what it should fear.",
   lion: "The lion: presence and authority, assuming the centre without asking for it.",
 };
+
+/**
+ * What each section is, for a reader who does not know the vocabulary.
+ * Plain words, no term used without being explained in the same breath,
+ * and no claim the section itself does not make. Keyed by section id.
+ */
+export const SECTION_PLAIN: Record<string, string> = {
+  glance: "The basics of your chart in one place: the sign that was rising when you were born, where the Moon was, and which planetary period you are running now. Everything later in this report is built on these four facts.",
+  seventh: "A chart is divided into twelve parts called houses. The seventh is the one tradition reads for marriage and partnership, so what sits in it, and which planet rules it, is where any reading of your marriage begins.",
+  venus: "Venus and Jupiter are the two planets tradition treats as the natural indicators of love and of blessing — in everyone's chart, not just yours. This section is about what your two are doing.",
+  partner: "A traditional sketch of the kind of person your chart points towards. It describes temperament, not appearance, and it is a leaning rather than a description of someone real.",
+  navamsa: "A second chart made by cutting each sign into nine parts. Tradition reads it specifically for marriage and for the second half of life, which is why it is looked at separately from your main chart.",
+  mangal: "Mangal dosha, also called Manglik, is the single most worried-about thing in Indian matchmaking. This section says plainly whether your chart has it, whether the classical rules cancel it, and how much weight it actually deserves.",
+  timing: "The years when the planetary periods in your chart line up with marriage. These are stretches when the subject tends to come up, not dates on which something has to happen.",
+  love: "Whether your chart leans towards meeting someone on your own or being introduced through family. Both work. This is only about which tends to come more easily to you.",
+  match: "Guna Milan is the points system most Indian families use to compare two charts, scored out of 36. This section gives your score, and then breaks it into the eight parts it is made of.",
+  strengths: "The practical part of the report: what your chart supports, what it asks you to pay attention to, and what to do about each.",
+  tenth: "Of the twelve houses in a chart, the tenth is the one read for work and public standing. What sits in it, and which planet rules it, shapes the kind of career that suits you.",
+  planets: "How well placed each planet is in your chart, scored out of 100. Strength here means how comfortably a planet sits where it is — not whether it is good or bad for you.",
+  fields: "The kinds of work your chart leans towards, strongest first. Read them as the shape of the work rather than as job titles; the same planet can point at a trade, a profession or a craft.",
+  job: "Whether your chart leans towards working for someone or working for yourself. Most charts lean one way without ruling out the other, and the score shows how strong the lean is.",
+  d10: "A second chart made by cutting each sign into ten parts. Tradition reads it specifically for career, which is why it is looked at apart from your main chart.",
+  wealth: "The houses tradition reads for savings and for income, and any of the classical wealth combinations your chart happens to form.",
+  timeline: "Your life divided into planetary periods, each one with its own character. The bars show roughly when each falls; the table under them gives the exact dates.",
+  transits: "Where the slow-moving planets are travelling over the period covered, and which parts of your life they pass across on the way.",
+  guidance: "What to actually do with everything above.",
+  varshphal: "A chart cast for the exact moment the Sun returns to the position it held at your birth, which happens once a year near your birthday. Tradition reads it for that one year only.",
+  dashas: "Which planetary periods you are running during this year, and what each of them is about.",
+  sadesati: "Sade Sati is the seven and a half years Saturn spends crossing the three signs around your Moon. It has a fearsome reputation. This section says what is actually happening and when it ends.",
+  months: "The year scored month by month across career, money, love and health, so you can see at a glance where the easier and the harder stretches fall.",
+  mudda: "The year has its own smaller periods, dividing the twelve months between the nine planets. These are shorter than the periods in your main chart and only apply to this year.",
+  planner: "The practical calendar: which months suit which kind of decision, and which to leave alone.",
+  star: "The sky is divided into twenty-seven nakshatras, or birth stars. Yours is the one the Moon was sitting in at the moment of birth, and Indian naming tradition starts from it.",
+  syllable: "Each birth star is divided into four quarters, and tradition gives every quarter a syllable. A name beginning with that syllable is considered to suit the child. This is the one for your baby.",
+  top: "Our ten best names for this birth star, chosen on three things at once: the syllable tradition gives, the meaning of the name, and how its number sits with the birth date.",
+  names: "The full list, with the meaning of each name and the number it works out to.",
+  rashi: "Some families name a child by the Moon sign rather than by the birth star. If yours does, these are the letters to choose from.",
+  numerology: "The numbers worked out from the birth date, using the Chaldean system most Indian numerologists use. They are a second opinion on a name, not the main one.",
+  namkaran: "Namkaran is the naming ceremony. These are the dates in the months ahead that tradition considers auspicious for it.",
+  couple: "Both charts side by side, with the details every date in this report is checked against.",
+  calendar: "Every date in your window that works for both of you, laid out month by month so you can see where the clusters are.",
+  avoid: "Stretches that tradition sets aside for weddings. These are seasonal or calendrical — they apply to everyone, not to you in particular.",
+  compat: "How the two charts score against each other on the traditional 36-point system, and which parts of that score the points came from.",
+  related: "The other ceremonies usually scheduled around a wedding, and when they fall.",
+  checklist: "What to do with these dates, in the order to do it.",
+  method: "How every number in this report was worked out, and what this kind of reading can and cannot tell you.",
+};
+
+/** Where two reports share a section id but not its subject. */
+export const KIND_SECTION_PLAIN: Record<string, Record<string, string>> = {
+  "wedding-muhurat": {
+    top: "The best wedding dates in the window you gave, ranked. Each one has been checked against the almanac and against both of your charts.",
+  },
+};
