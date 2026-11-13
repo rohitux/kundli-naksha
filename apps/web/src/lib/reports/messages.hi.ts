@@ -429,6 +429,14 @@ const SIGN_EN_HI: Record<string, string> = {
 const PLANET_EN_HI: Record<string, string> = {
   Sun: "सूर्य", Moon: "चन्द्र", Mars: "मंगल", Mercury: "बुध", Jupiter: "गुरु", Venus: "शुक्र", Saturn: "शनि", Rahu: "राहु", Ketu: "केतु",
 };
+/** A clause the engine or a builder appends whole; looked up with or without
+ *  its full stop, so a pattern can hand the tail straight to it. */
+const tail = (x: string) => {
+  const direct = MESSAGES_HI_EXTRA[x];
+  if (direct) return direct;
+  const hit = MESSAGES_HI_EXTRA[x.replace(/\.$/, "")];
+  return hit ? `${hit}।` : x;
+};
 const sg = (x: string) => SIGN_EN_HI[x] ?? x;
 const pl = (x: string) => PLANET_EN_HI[x] ?? x;
 const mn = (x: string) => MONTH_HI[x] ?? x;
@@ -454,19 +462,19 @@ export const PATTERNS_HI_3: Array<[RegExp, (m: RegExpMatchArray) => string]> = [
   [/^Every day in your window has been scored for vivah muhurat and checked against both birth stars \(Tarabala and Chandrabala\)\. (\d+) days qualify as good or excellent for both of you\.$/,
     (m) => `आपकी चुनी हुई अवधि का हर दिन विवाह मुहूर्त के लिए आँका गया है और दोनों के जन्म नक्षत्रों (ताराबल और चन्द्रबल) से जाँचा गया है। इनमें ${m[1]} दिन दोनों के लिए शुभ या अत्यंत शुभ निकले।`],
   [/^South Indian Porutham: (\d+) of 10 matched(.*?)\. Mangal: (.+)$/,
-    (m) => `दक्षिण भारतीय पोरुथम: 10 में से ${m[1]} मिले${m[2]!.includes("Rajju") ? "; रज्जु या वेध पर ध्यान चाहिए" : ", रज्जु और वेध स्पष्ट"}। मंगल: ${m[3]!.replace("Both charts show Mangal dosha.", "दोनों कुंडलियों में मंगल दोष है।").replace("Many traditions consider this mutually balancing.", "कई परंपराएँ इसे परस्पर संतुलित मानती हैं।")}`],
+    (m) => `दक्षिण भारतीय पोरुथम: 10 में से ${m[1]} मिले${m[2]!.includes("Rajju") ? "; रज्जु या वेध पर ध्यान चाहिए" : ", रज्जु और वेध स्पष्ट"}। मंगल: ${tail(m[3]!)}`],
   [/^Nadi dosha is present\. No Bhakoot dosha\. (.+)$/,
-    (m) => `नाड़ी दोष है। भकूट दोष नहीं है। ${m[1]!.replace("Both charts show Mangal dosha.", "दोनों कुंडलियों में मंगल दोष है।").replace("Many traditions consider this mutually balancing.", "कई परंपराएँ इसे परस्पर संतुलित मानती हैं।")}`],
+    (m) => `नाड़ी दोष है। भकूट दोष नहीं है। ${tail(m[1]!)}`],
   [/^Houses with more than 28 Sarvashtakavarga bindus give stronger results\. Your 2nd house has (\d+) and your 11th (\d+): (.+)$/,
-    (m) => `जिन भावों में सर्वाष्टकवर्ग के 28 से अधिक बिंदु हों, वे अधिक बल देते हैं। आपके द्वितीय भाव में ${m[1]} और एकादश में ${m[2]} बिंदु हैं: ${m[3]!.replace("gains come relatively easily.", "लाभ अपेक्षाकृत सहज मिलता है।").replace("gains need steady effort.", "लाभ के लिए निरंतर प्रयास चाहिए।")}`],
+    (m) => `जिन भावों में सर्वाष्टकवर्ग के 28 से अधिक बिंदु हों, वे अधिक बल देते हैं। आपके द्वितीय भाव में ${m[1]} और एकादश में ${m[2]} बिंदु हैं: ${tail(m[3]!)}`],
   [/^Partnership in your chart is shaped by ([A-Za-z]+) on the 7th house and an? (.+) Venus\.$/,
     (m) => `आपकी कुंडली में साझेदारी सप्तम भाव की ${sg(m[1]!)} राशि और ${m[2]!.replace("balanced", "संतुलित").replace("strong", "बलवान").replace("weak", "क्षीण")} शुक्र से बनती है।`],
   [/^Venus in ([A-Za-z]+) in the D9 colours the inner tone of your marriage\.$/,
     (m) => `नवांश में ${sg(m[1]!)} राशि का शुक्र आपके विवाह का भीतरी रंग तय करता है।`],
   [/^([A-Za-z]+) rules houses (\d+) and (\d+) for an? ([A-Za-z]+) Lagna\.$/,
     (m) => `${sg(m[4]!)} लग्न के लिए ${pl(m[1]!)} ${m[2]} और ${m[3]} भावों का स्वामी है।`],
-  [/^([A-Za-z]+) \(lord of (\d+)\) and ([A-Za-z]+) \(lord of (\d+)\) together in ([A-Za-z]+)(.*)$/,
-    (m) => `${pl(m[1]!)} (${m[2]} का स्वामी) और ${pl(m[3]!)} (${m[4]} का स्वामी) ${sg(m[5]!)} में साथ${m[6]!.replace(/;\s*/, "; ").replace(/\.$/, "।")}`],
+  /* Yoga evidence is a "; "-joined list of clauses; yogaWhy translates each. */
+  [/^([A-Za-z]+) \(lord of (\d+)\)/, (m) => yogaWhy(m.input!)],
   [/^([A-Za-z]+) (\d{4}): A strong month, especially for (money|career|both)\.$/,
     (m) => `${mn(m[1]!)} ${m[2]}: प्रबल महीना, विशेषकर ${m[3] === "money" ? "धन" : m[3] === "career" ? "आजीविका" : "दोनों"} के लिए।`],
   [/^([A-Za-z]+) (\d{4}): A month to consolidate: protect (money|career|both) and avoid big risks\.$/,
@@ -765,7 +773,9 @@ const yogaWhy = (s: string) =>
         .replace(/\(lord of (\d+)\)/g, (_, n) => `(${n} का स्वामी)`)
         .replace(/ in mutual aspect/, " परस्पर दृष्ट")
         .replace(/ exchanging signs/, " राशि-परिवर्तन में")
-        .replace(/ together in /, " एक साथ ")
+        .replace(/ with the Moon/, " चन्द्रमा के साथ")
+        .replace(/\) with /, ") के साथ ")
+        .replace(/^(.*) together in (.+)$/, "$1 $2 में साथ")
         .replace(/ and /g, " और ")
         .replace(/\.$/, ""),
     )
@@ -944,8 +954,6 @@ PATTERNS_HI_5.push(
           : "भकूट दोष है";
       return `${nadi}। ${bh}। ${MESSAGES_HI_EXTRA[m[1]!] ?? m[1]}`;
     }],
-  [/^South Indian Porutham: (\d+) of 10 matched(, with Rajju and Vedha clear|; Rajju or Vedha needs attention)\. Mangal: (.+)$/,
-    (m) => `दक्षिण भारतीय पोरुत्तम: 10 में से ${m[1]} मिले${m[2]!.includes("clear") ? ", रज्जु और वेध निर्दोष" : "; रज्जु अथवा वेध पर ध्यान चाहिए"}। मंगल: ${MESSAGES_HI_EXTRA[m[3]!] ?? m[3]}`],
   [/^Guna Milan: (\d+) of 36\.$/, (m) => `गुण मिलान: 36 में से ${m[1]}।`],
   [/^Guna Milan (\d+) of 36\.$/, (m) => `गुण मिलान: 36 में से ${m[1]}।`],
   [/^Guna Milan (\d+)\/36$/, (m) => `गुण मिलान ${m[1]}/36`],
@@ -1039,3 +1047,70 @@ PATTERNS_HI_5.push(
   [/^स्वामी (.+?) · देवता (.+)$/, (m) => `स्वामी ${m[1]} · देवता ${MESSAGES_HI_EXTRA[m[2]!] ?? m[2]}`],
   [/^This varsha runs (.+)$/, (m) => `यह वर्ष ${m[1]} चलता है`],
 );
+
+/* The branch-specific lines: verdicts and notes that only some charts reach. */
+Object.assign(MESSAGES_HI_EXTRA, {
+  "Mangal dosha present but cancelled.": "मंगल दोष है पर निरस्त हो गया।",
+  "Mangal dosha present (read calmly inside).": "मंगल दोष है (भीतर शांत मन से पढ़िए)।",
+  "Mangal dosha is present but cancelled": "मंगल दोष है पर निरस्त हो गया",
+  "Present but cancelled by classical rules.": "है, पर शास्त्रीय नियमों से निरस्त।",
+  "Not present in your chart.": "आपकी कुंडली में नहीं है।",
+  "No Mangal dosha.": "मंगल दोष नहीं है।",
+  "No Mangal dosha": "मंगल दोष नहीं",
+  "Birth time not known": "जन्म समय ज्ञात नहीं",
+  "Needs birth time": "जन्म समय चाहिए",
+  "Needs birth time.": "जन्म समय चाहिए।",
+  "Saturn's influence: build trust patiently; maturity is your marriage's strength.": "शनि का प्रभाव: विश्वास धैर्य से बनाइए; परिपक्वता ही आपके विवाह का बल है।",
+  "Venus is vargottama: love is a stable strength.": "शुक्र वर्गोत्तम है: प्रेम आपकी स्थिर शक्ति है।",
+  "A node on the 7th axis: keep expectations realistic and communication very clear.": "सप्तम अक्ष पर राहु-केतु: अपेक्षाएँ यथार्थ रखिए और संवाद बिलकुल स्पष्ट।",
+  "A balanced 7th house: steady effort brings a steady marriage.": "संतुलित सप्तम भाव: निरंतर प्रयास से विवाह भी स्थिर रहता है।",
+  "No major stress factors on the 7th house: keep nurturing the bond.": "सप्तम भाव पर कोई बड़ा दबाव नहीं: बस संबंध को सींचते रहिए।",
+  "Combust Venus: plan time for romance deliberately.": "अस्त शुक्र: प्रेम के लिए समय सोच-समझकर निकालिए।",
+  "No Saturn phase for your Moon this year.": "इस वर्ष आपकी चन्द्र राशि पर कोई शनि-चरण नहीं है।",
+  "Below the traditional threshold of 18 of 36. Tradition weighs Nadi, Bhakoot and Mangal alongside the total, so read the rows below before drawing a conclusion.":
+    "36 में से 18 की परंपरागत सीमा से नीचे। परंपरा कुल अंक के साथ नाड़ी, भकूट और मंगल को भी तौलती है, इसलिए कोई निष्कर्ष निकालने से पहले नीचे की पंक्तियाँ पढ़िए।",
+  "Very good. 18 of 36 is the traditional threshold.": "बहुत अच्छा। 36 में से 18 परंपरागत सीमा है।",
+  "Acceptable. 18 of 36 is the traditional threshold.": "स्वीकार्य। 36 में से 18 परंपरागत सीमा है।",
+  "Within the traditional range": "परंपरागत सीमा के भीतर",
+  "Below the traditional 18": "परंपरागत 18 से नीचे",
+  "Neither chart shows Mangal dosha after commonly cited cancellations.": "सामान्यतः उद्धृत निरसनों के बाद किसी भी कुंडली में मंगल दोष नहीं रहता।",
+  "One chart shows Mangal dosha and the other does not. Traditions differ on how much weight to give this; discuss it with an astrologer you trust if it matters to your family.":
+    "एक कुंडली में मंगल दोष है, दूसरी में नहीं। इसे कितना महत्व देना है, इस पर परंपराएँ अलग-अलग हैं; यदि यह आपके परिवार के लिए मायने रखता है तो किसी विश्वसनीय ज्योतिषी से चर्चा कीजिए।",
+  "gains come relatively easily": "लाभ अपेक्षाकृत सहज आते हैं",
+  "gains grow through steady, planned effort": "लाभ निरंतर और सुनियोजित परिश्रम से बढ़ते हैं",
+  /* the houses Mangal dosha is counted from */
+  Lagna: "लग्न", Moon: "चन्द्र", Venus: "शुक्र",
+  /* dignity, as the engine's yoga evidence names it */
+  unassessed: "अनाँका",
+});
+
+/** The points Mangal dosha is counted from, as the report joins them. */
+const FROM_HI: Record<string, string> = { Lagna: "लग्न", Moon: "चन्द्र", Venus: "शुक्र" };
+const fromList = (s: string) => s.split(/,\s*/).map((x) => FROM_HI[x] ?? x).join(", ");
+const DIG_KEY_HI: Record<string, string> = {
+  exalted: "उच्च का", moolatrikona: "मूलत्रिकोण", own: "स्वराशि", friendly: "मित्र राशि",
+  neutral: "सम राशि", enemy: "शत्रु राशि", debilitated: "नीच का", unassessed: "अनाँका",
+};
+
+PATTERNS_HI_5.push(
+  [/^Venus occupies the (.+?) house\.$/, (m) => `शुक्र ${m[1]} भाव में है।`],
+  [/^The (\d+)(?:st|nd|rd|th) lord \((.+?)\) sits in the (\d+)(?:st|nd|rd|th) house\.$/,
+    (m) => `${m[1]} भाव का स्वामी (${m[2]}) ${m[3]} भाव में बैठा है।`],
+  [/^(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu) is in ([A-Za-z]+) \((.+?)\), house (\d+)\.$/,
+    (m) => `${pl(m[1]!)} ${sg(m[2]!)} में है (${DIG_KEY_HI[m[3]!] ?? m[3]}), ${m[4]} भाव।`],
+  [/^One of these (\d+) picks starts with (.+?); the rest come from the same nakshatra and rashi\.$/,
+    (m) => `इन ${m[1]} नामों में से एक ${m[2]} से आरंभ होता है; बाकी उसी नक्षत्र और राशि के अक्षरों से हैं।`],
+  [/^(\d+) of these (\d+) picks start with (.+?); the rest come from the same nakshatra and rashi\.$/,
+    (m) => `इन ${m[2]} नामों में से ${m[1]} ${m[3]} से आरंभ होते हैं; बाकी उसी नक्षत्र और राशि के अक्षरों से हैं।`],
+  [/^Mars is not in the 1st, 2nd, 4th, 7th, 8th or 12th house from your (.+?)\.( Without a birth time the Lagna cannot be checked\.)?$/,
+    (m) => `मंगल आपके ${fromList(m[1]!)} से प्रथम, द्वितीय, चतुर्थ, सप्तम, अष्टम या द्वादश भाव में नहीं है।${m[2] ? " जन्म समय न होने के कारण लग्न की जाँच नहीं हो सकी।" : ""}`],
+);
+
+Object.assign(MESSAGES_HI_EXTRA, {
+  "Dwi-dwadasha (2/12)": "द्वि-द्वादश (2/12)",
+  "Shadashtaka (6/8)": "षडाष्टक (6/8)",
+  "Above average": "औसत से ऊपर",
+  "Below average (28)": "औसत (28) से नीचे",
+});
+
+PATTERNS_HI_5.push([/^(\d+) bindus$/, (m) => `${m[1]} बिंदु`]);
