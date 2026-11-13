@@ -8,6 +8,7 @@ import { cx, Field, Input } from "@/components/ui/primitives";
 import { type Birth, BirthInput, birthReady, Chip, EMPTY_BIRTH, WPanel } from "@/components/world/kit";
 import { WorldIcon } from "@/components/world/world-icon";
 import { babyNameReport, careerReport, marriageReport, type PersonInput, type Report, weddingReport, yearReport } from "@/lib/reports/build";
+import { useT } from "@/lib/i18n";
 import { type ReportKind, reportByKind } from "@/lib/reports/catalog";
 import { useNow } from "@/lib/use-now";
 import { ReportDoc } from "./report-doc";
@@ -192,6 +193,9 @@ export function ReportBuilder({ kind }: { kind: ReportKind }) {
 
 function BuilderForm({ kind, initial }: { kind: ReportKind; initial: Saved | null }) {
   const id = useId();
+  /* The report is written in whichever language the site is switched to. */
+  const { locale } = useT();
+  const loc: "en" | "hi" = locale === "hi" ? "hi" : "en";
   const info = reportByKind(kind);
   const unlocked = useUnlocked(kind);
   const clock = useNow();
@@ -226,14 +230,14 @@ function BuilderForm({ kind, initial }: { kind: ReportKind; initial: Saved | nul
         const me = toPerson(name, birth, city);
         const r =
           kind === "marriage"
-            ? marriageReport(me, withPartner ? toPerson(pName, pBirth) : null, now)
+            ? marriageReport(me, withPartner ? toPerson(pName, pBirth) : null, now, loc)
             : kind === "career"
-              ? careerReport(me, now)
+              ? careerReport(me, now, loc)
               : kind === "year-2027"
-                ? yearReport(me, 2027, now)
+                ? yearReport(me, 2027, now, loc)
                 : kind === "baby-name"
-                  ? babyNameReport(me, gender, now)
-                  : weddingReport(toPerson(name || "Bride", birth, city), toPerson(pName || "Groom", pBirth, city), { name: city!.name, latitude: city!.latitude, longitude: city!.longitude, timeZone: city!.timeZone }, startMonth, months, now);
+                  ? babyNameReport(me, gender, now, loc)
+                  : weddingReport(toPerson(name || "Bride", birth, city), toPerson(pName || "Groom", pBirth, city), { name: city!.name, latitude: city!.latitude, longitude: city!.longitude, timeZone: city!.timeZone }, startMonth, months, now, loc);
         setReport(r);
         window.setTimeout(() => docRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
       } catch (e) {

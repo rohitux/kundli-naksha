@@ -313,7 +313,7 @@ const SAMPLE_UI = {
 export async function ReportSamplePage({ slug, locale = "en" }: { slug: string; locale?: "en" | "hi" }) {
   const r = reportBySlug(slug);
   if (!r) notFound();
-  const report = await sampleReport(r.kind);
+  const report = await sampleReport(r.kind, locale);
   const t = SAMPLE_UI[locale];
   const base = locale === "hi" ? "/hi" : "";
   const short = locale === "hi" ? (r.shortHi ?? r.short) : r.short;

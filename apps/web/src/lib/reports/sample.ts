@@ -19,23 +19,23 @@ export const SAMPLE_B: PersonInput = { name: "Rahul Verma", date: "1993-09-02", 
 export const SAMPLE_BABY: PersonInput = { name: "Baby Mehta", date: "2026-11-02", time: "10:15", place: PUNE };
 
 /** Build a sample report for a given day. Pure: the same date gives the same report. */
-export function buildSample(kind: ReportKind, now: Date): Report {
-  if (kind === "marriage") return marriageReport(SAMPLE_A, SAMPLE_B, now);
-  if (kind === "career") return careerReport(SAMPLE_A, now);
-  if (kind === "year-2027") return yearReport(SAMPLE_A, 2027, now);
-  if (kind === "baby-name") return babyNameReport(SAMPLE_BABY, "f", now);
+export function buildSample(kind: ReportKind, now: Date, locale: "en" | "hi" = "en"): Report {
+  if (kind === "marriage") return marriageReport(SAMPLE_A, SAMPLE_B, now, locale);
+  if (kind === "career") return careerReport(SAMPLE_A, now, locale);
+  if (kind === "year-2027") return yearReport(SAMPLE_A, 2027, now, locale);
+  if (kind === "baby-name") return babyNameReport(SAMPLE_BABY, "f", now, locale);
   const first = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1)).toISOString().slice(0, 7);
-  return weddingReport(SAMPLE_A, SAMPLE_B, DELHI, first, 12, now);
+  return weddingReport(SAMPLE_A, SAMPLE_B, DELHI, first, 12, now, locale);
 }
 
-async function sampleOn(kind: ReportKind, date: string): Promise<Report> {
+async function sampleOn(kind: ReportKind, date: string, locale: "en" | "hi"): Promise<Report> {
   "use cache";
   cacheLife("days");
-  return buildSample(kind, new Date(`${date}T06:30:00Z`));
+  return buildSample(kind, new Date(`${date}T06:30:00Z`), locale);
 }
 
 /** Today's sample, cached per IST date so the page is fully server-rendered. */
-export async function sampleReport(kind: ReportKind): Promise<Report> {
+export async function sampleReport(kind: ReportKind, locale: "en" | "hi" = "en"): Promise<Report> {
   await connection();
-  return sampleOn(kind, localDateString(new Date(), "Asia/Kolkata"));
+  return sampleOn(kind, localDateString(new Date(), "Asia/Kolkata"), locale);
 }
