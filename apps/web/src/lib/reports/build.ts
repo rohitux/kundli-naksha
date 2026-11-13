@@ -13,6 +13,7 @@ import { NUMBER_INFO, numerology } from "@naksha/core/numerology";
 import type { ReportKind } from "./catalog";
 import { interp } from "./interp";
 import { copyFor, type Copy } from "./copy";
+import { MESSAGES_HI } from "./messages.hi";
 
 /* ------------------------------------------------------------------ */
 /* Model                                                                 */
@@ -72,6 +73,23 @@ const monthYear = (iso: string) => fmt(iso, { month: "short", year: "numeric" })
 const clamp = (n: number, a = 5, b = 98) => Math.max(a, Math.min(b, Math.round(n)));
 const YEAR = 365.25 * 86400000;
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+/**
+ * Swap the report's fixed strings for their Hindi, by exact English match.
+ * Walks the finished Report, so build.ts keeps writing one language and no
+ * call site has to change. Computed values never match a key, and a string
+ * with no entry simply stays as it is.
+ */
+function localise<T>(value: T, locale: "en" | "hi"): T {
+  if (locale !== "hi") return value;
+  const walk = (v: unknown): unknown => {
+    if (typeof v === "string") return MESSAGES_HI[v] ?? v;
+    if (Array.isArray(v)) return v.map(walk);
+    if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
+    return v;
+  };
+  return walk(value) as T;
+}
 
 export function chartOf(p: PersonInput): Chart {
   const birth: BirthDetails = {
@@ -414,14 +432,14 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     mangal.present ? (mangal.effective ? "Mangal dosha present (read calmly inside)." : "Mangal dosha present but cancelled.") : "No Mangal dosha.",
     strong.length ? `Strongest window begins ${monthYear(strong[0]!.a.start)}.` : "Timing windows ranked inside.",
   ];
-  return {
+  return localise({
     kind: "marriage",
     title: "Marriage and Compatibility Report",
     subject: { name: me.name || "Your report", lines: personLines(me) },
     generated: now.toISOString(),
     summary: { headline: `Partnership in your chart is shaped by ${SIGNS[h7.sign]!.en} on the 7th house and a ${strength(c, "venus") >= 70 ? "strong" : strength(c, "venus") >= 50 ? "balanced" : "sensitive"} Venus.`, bullets },
     sections,
-  };
+  }, locale);
 }
 
 function personLines(p: PersonInput) {
@@ -683,7 +701,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
     ],
   });
   sections.push(method(copyFor(locale).methodExtra.career, locale));
-  return {
+  return localise({
     kind: "career",
     title: "Career and Money Report",
     subject: { name: me.name || "Your report", lines: personLines(me) },
@@ -698,7 +716,7 @@ export function careerReport(me: PersonInput, now = new Date(), locale: "en" | "
       ],
     },
     sections,
-  };
+  }, locale);
 }
 
 /* ------------------------------------------------------------------ */
@@ -855,7 +873,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
     ],
   });
   sections.push(method(copyFor(locale).methodExtra.year, locale));
-  return {
+  return localise({
     kind: "year-2027",
     title: `Year Ahead ${year} Report`,
     subject: { name: me.name || "Your report", lines: personLines(me) },
@@ -870,7 +888,7 @@ export function yearReport(me: PersonInput, year = 2027, now = new Date(), local
       ],
     },
     sections,
-  };
+  }, locale);
 }
 
 /* ------------------------------------------------------------------ */
@@ -1007,7 +1025,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
     },
     method(copyFor(locale).methodExtra.baby, locale),
   ];
-  return {
+  return localise({
     kind: "baby-name",
     title: "Baby Name Report",
     subject: { name: baby.name || "Your baby", lines: personLines(baby) },
@@ -1017,7 +1035,7 @@ export function babyNameReport(baby: PersonInput, gender: "m" | "f" | "any", now
       bullets: [`Rashi: ${SIGNS[rashi]!.en}.`, `${all.length} names with meanings and numbers.`, top[0] ? `Top pick: ${top[0].en} (${top[0].meaning}).` : "Top picks inside.", muhurats[0] ? `First Namkaran date: ${fmt(muhurats[0].date + "T12:00:00Z")}.` : "Naming dates inside."],
     },
     sections,
-  };
+  }, locale);
 }
 
 /* ------------------------------------------------------------------ */
@@ -1168,7 +1186,7 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
     },
     method(copyFor(locale).methodExtra.wedding, locale),
   ];
-  return {
+  return localise({
     kind: "wedding-muhurat",
     title: "Wedding Muhurat Report",
     subject: { name: `${bride.name || "Bride"} & ${groom.name || "Groom"}`, lines: [`Wedding in ${city.name}`, `${fmt(start + "T12:00:00Z", { month: "long", year: "numeric" })} onwards, ${months} months`, `Guna Milan ${match.total}/36`] },
@@ -1178,5 +1196,5 @@ export function weddingReport(bride: PersonInput, groom: PersonInput, city: Pers
       bullets: [top.slice(0, 3).map((d) => fmtD(d.date)).join(" · ") || "Top dates inside.", `${byMonth.size} months with usable dates.`, `${ranges.length} periods to avoid.`, `Guna Milan ${match.total} of 36.`],
     },
     sections,
-  };
+  }, locale);
 }
