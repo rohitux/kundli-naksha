@@ -559,7 +559,7 @@ function SectionView({ s, n, kind }: { s: Section; n: number; kind: string }) {
         {term ? (
           <p className="rd-sanskrit">
             {hi ? <span className="rd-deva">{s.title}</span> : <span className="rd-deva" lang="sa">{term.hi}</span>}
-            <span className="rd-roman">{term.roman}</span>
+            {hi ? null : <span className="rd-roman">{term.roman}</span>}
           </p>
         ) : null}
       </header>
