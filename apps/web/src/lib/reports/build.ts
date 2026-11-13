@@ -76,6 +76,8 @@ const monthYear = (iso: string) => fmt(iso, { month: "short", year: "numeric" })
 const clamp = (n: number, a = 5, b = 98) => Math.max(a, Math.min(b, Math.round(n)));
 const YEAR = 365.25 * 86400000;
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+/** A fragment lifted out of a longer line still opens a sentence. */
+const upper = (x: string) => (x ? x[0]!.toLocaleUpperCase() + x.slice(1) : x);
 
 /**
  * Swap the report's fixed strings for their Hindi, by exact English match.
@@ -315,7 +317,7 @@ export function marriageReport(me: PersonInput, partner: PersonInput | null, now
     ],
   });
 
-  const portrait = [T.SEVENTH_SIGN[h7.sign]!.split(": ")[1] ?? "", `The 7th lord in ${sign(l7.sign, locale)} adds ${signEn(l7.sign, locale) === signEn(h7.sign, locale) ? "emphasis to these qualities" : `${signEn(l7.sign, locale)} qualities`}.`, T.DARAKARAKA[dk]];
+  const portrait = [upper(T.SEVENTH_SIGN[h7.sign]!.split(": ")[1] ?? ""), `The 7th lord in ${sign(l7.sign, locale)} adds ${signEn(l7.sign, locale) === signEn(h7.sign, locale) ? "emphasis to these qualities" : `${signEn(l7.sign, locale)} qualities`}.`, T.DARAKARAKA[dk]];
   sections.push({
     id: "partner",
     title: "A portrait of your future partner",

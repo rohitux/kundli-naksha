@@ -6,7 +6,7 @@
  * report is unlocked. The same markup prints as a clean A4 PDF.
  */
 import { AlertCircle, Check, Download, Lock, Sparkles, Star } from "lucide-react";
-import { createContext, Fragment, type ReactNode, useContext, useEffect } from "react";
+import { createContext, type CSSProperties, Fragment, type ReactNode, useContext, useEffect } from "react";
 import { NorthChart } from "@/components/charts/charts";
 import { cx } from "@/components/ui/primitives";
 import { WorldIcon } from "@/components/world/world-icon";
@@ -333,7 +333,7 @@ function BlockView({ b }: { b: Block }) {
       return (
         <figure className={cx("rd-chart mx-auto w-full", patri ? "max-w-[440px]" : "max-w-[360px]")}>
           <div className="rounded-[20px] bg-fill p-3">
-            <NorthChart lagnaSign={b.lagnaSign} fallbackSign={b.fallbackSign} placements={b.placements} locale={loc} mode="simple" title={b.title} className="w-full" />
+            <NorthChart lagnaSign={b.lagnaSign} fallbackSign={b.fallbackSign} placements={b.placements} locale={loc} script={patri ? (hi ? "deva" : "mark") : "orb"} mode="simple" title={b.title} className="w-full" />
           </div>
           <figcaption className="mt-2 text-center text-caption text-ink-3">
             {b.title}
@@ -344,8 +344,8 @@ function BlockView({ b }: { b: Block }) {
           {patri ? (
             <ul className="rd-chart-key">
               <li>{hi ? "सबसे ऊपर बीच वाला खाना पहला भाव (लग्न) है; भाव वहाँ से वामावर्त चलते हैं।" : "The top-centre compartment is the 1st house (Lagna); houses run anticlockwise from there."}</li>
-              <li>{hi ? "छोटा नीला अंक उस भाव की राशि है, 1 मेष से 12 मीन तक।" : "The small blue number in each compartment is its sign, 1 for Aries through 12 for Pisces."}</li>
-              <li>{hi ? "चिह्न ग्रह हैं; भाव वही है जहाँ ग्रह बैठा है।" : "The marks are the planets, each sitting in the house it occupies."}</li>
+              <li>{hi ? "हर खाने में लिखा छोटा अंक उस भाव की राशि है, 1 मेष से 12 मीन तक।" : "The small number in each compartment is its sign, 1 for Aries through 12 for Pisces."}</li>
+              <li>{hi ? "अक्षर ग्रहों के संक्षिप्त नाम हैं; हर ग्रह उसी भाव में बैठा है जहाँ लिखा है।" : "The letters are the planets, abbreviated; each sits in the house it occupies."}</li>
             </ul>
           ) : null}
         </figure>
@@ -539,17 +539,37 @@ function BlockView({ b }: { b: Block }) {
   }
 }
 
+/**
+ * A chart followed by the facts that read it is one unit: the pair shares a
+ * row on a wide screen and stacks everywhere else. Everything else stands
+ * alone, so the rest of the stack is unchanged.
+ */
+function pairs(blocks: Block[]): Block[][] {
+  const out: Block[][] = [];
+  for (let i = 0; i < blocks.length; i++) {
+    if (blocks[i]!.t === "chart" && blocks[i + 1]?.t === "facts") {
+      out.push([blocks[i]!, blocks[i + 1]!]);
+      i++;
+    } else out.push([blocks[i]!]);
+  }
+  return out;
+}
+
 function SectionView({ s, n, kind }: { s: Section; n: number; kind: string }) {
   const term = sectionTerm(kind, s.id);
   const patri = usePatri();
   const hi = useHi();
+  /* A chart opening a section takes its register with it. */
+  const leadLen = s.blocks[0]?.t === "chart" && s.blocks[1]?.t === "facts" ? 2 : 1;
+  const lead = s.blocks.slice(0, leadLen);
+  const rest = s.blocks.slice(leadLen);
   return (
     <section id={`r-${s.id}`} className="rd-page surface rounded-[28px] p-6 sm:p-9">
-      <div className="rd-open">
+      <div className={cx("rd-open", leadLen === 2 && "rd-open--pair")}>
       <header className="rd-head mb-7">
         <p className="rd-kicker">
           {/* Flanked numeral in place of a numbered chip. */}
-          <span className="rd-num">{patri ? `॥ ${n} ॥` : String(n).padStart(2, "0")}</span>
+          <span className="rd-num">{String(n).padStart(2, "0")}</span>
           {s.kicker}
         </p>
         {/* In Hindi the traditional name leads and the English title follows;
@@ -564,13 +584,22 @@ function SectionView({ s, n, kind }: { s: Section; n: number; kind: string }) {
           </p>
         ) : null}
       </header>
-        {s.blocks[0] ? <BlockView b={s.blocks[0]} /> : null}
+        {lead.map((b, i) => (
+          <BlockView key={i} b={b} />
+        ))}
       </div>
-      {s.blocks.length > 1 ? (
+      {rest.length ? (
         <div className="mt-6 flex flex-col gap-6">
-          {s.blocks.slice(1).map((b, i) => (
-            <BlockView key={i} b={b} />
-          ))}
+          {pairs(rest).map((group, i) =>
+            group.length === 2 ? (
+              <div key={i} className="rd-pair flex flex-col gap-6">
+                <BlockView b={group[0]!} />
+                <BlockView b={group[1]!} />
+              </div>
+            ) : (
+              <BlockView key={i} b={group[0]!} />
+            ),
+          )}
         </div>
       ) : null}
     </section>
@@ -707,8 +736,15 @@ export function ReportDoc({ report, unlocked, cta, sample = false, variant = "ap
           ))}
         </ul>
         <nav aria-label={ui.contents} className="mt-8 border-t border-line pt-6">
-          <p className="rd-kicker">{ui.contents}</p>
-          <ol className="mt-3 grid gap-x-10 sm:grid-cols-2">
+          <div className="flex items-center justify-between gap-4">
+            <p className="rd-kicker">{ui.contents}</p>
+            {unlocked ? (
+              <button type="button" onClick={print} className="no-print pressable inline-flex h-9 shrink-0 items-center gap-2 rounded-full border border-line px-4 text-caption font-semibold text-ink-2 hover:text-ink">
+                <Download className="size-3.5" aria-hidden /> {ui.download}
+              </button>
+            ) : null}
+          </div>
+          <ol className="rd-toc-list mt-3" style={{ "--toc-rows": Math.ceil(report.sections.length / 2) } as CSSProperties}>
             {report.sections.map((s, i) => (
               <li key={s.id} className="rd-toc">
                 <span className="rd-toc-n">{String(i + 1).padStart(2, "0")}</span>
@@ -725,13 +761,6 @@ export function ReportDoc({ report, unlocked, cta, sample = false, variant = "ap
             ))}
           </ol>
         </nav>
-        {unlocked ? (
-          <div className="no-print mt-6 flex justify-end">
-            <button type="button" onClick={print} className="pressable inline-flex h-11 items-center gap-2 rounded-full bg-primary px-5 text-body-sm font-semibold text-on-primary">
-              <Download className="size-4" aria-hidden /> {ui.download}
-            </button>
-          </div>
-        ) : null}
       </section>
 
       {report.sections.map((s, i) =>

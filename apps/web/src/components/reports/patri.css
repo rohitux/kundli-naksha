@@ -473,3 +473,220 @@
   content: "।";
   color: var(--hingul);
 }
+
+/* ------------------------------------------------------------------ */
+/* Printer's corrections                                               */
+/*                                                                     */
+/* What follows undoes the habits of a product interface. A document    */
+/* is not a dashboard: display type is not tracked tight, a strength is  */
+/* not a progress bar, a transliteration is not an accent, and a list    */
+/* of contents is read down a column, not across a grid.                */
+/* ------------------------------------------------------------------ */
+
+/* Display sizes are set at their natural width. Negative tracking is a
+   screen-interface habit; at 30px in a document it reads as compression. */
+.report-doc[data-variant="patri"] .rd-head h2 {
+  font-weight: 500;
+  letter-spacing: -0.004em;
+}
+.report-doc[data-variant="patri"] .rd-lede {
+  font-weight: 450;
+  letter-spacing: 0;
+}
+
+/* The flanked numeral is a mark, not a label: it leaves the kicker's
+   uppercase tracking behind and is set at a size where the dandas read
+   as dandas rather than as two pipes. */
+.report-doc[data-variant="patri"] .rd-head .rd-num {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+}
+
+/* The transliteration is an aid to pronunciation, not an ornament:
+   quiet, upright, and the same colour as every other caption. */
+.report-doc[data-variant="patri"] .rd-roman {
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-size: 0.68rem;
+  color: var(--text-3);
+}
+
+/* A strength is a figure struck against a scale. The rail is a hairline
+   the full measure; the reading is a heavier segment sitting on it, the
+   way a printed scale marks a value. */
+.report-doc[data-variant="patri"] .rd-gauge dd {
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.report-doc[data-variant="patri"] .rd-gauge dd small {
+  font-size: 0.58em;
+  letter-spacing: 0.02em;
+}
+.report-doc[data-variant="patri"] .rd-gauge dt {
+  font-size: 1rem;
+  align-self: center;
+}
+.report-doc[data-variant="patri"] .rd-gauge-track {
+  height: 1px;
+  background: var(--line);
+  margin-block: 0.5rem 0;
+  overflow: visible;
+}
+.report-doc[data-variant="patri"] .rd-gauge-track > span {
+  height: 3px;
+  margin-block-start: -1px;
+  background: color-mix(in oklab, var(--text) 42%, transparent);
+}
+.report-doc[data-variant="patri"] .rd-gauge-track[data-top="1"] > span {
+  background: var(--hingul);
+}
+
+/* Contents is read down a column and back up to the top of the next, and
+   a leader carries the eye to the folio. Rules under every line make a
+   table; a document uses one rule above the whole list. */
+.rd-toc-list {
+  display: grid;
+  gap: 0.1rem 2.75rem;
+}
+@media (min-width: 640px) {
+  .rd-toc-list {
+    grid-auto-flow: column;
+    grid-template-rows: repeat(var(--toc-rows, 6), auto);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.report-doc[data-variant="patri"] .rd-toc {
+  border-bottom: 0;
+  padding-block: 0.34rem;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  align-items: baseline;
+}
+.report-doc[data-variant="patri"] .rd-toc-t {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+/* The leader stops short of the descenders on either side. */
+.report-doc[data-variant="patri"] .rd-toc-t::after {
+  content: "";
+  flex: 1 1 auto;
+  min-width: 1.5rem;
+  border-block-end: 1px dotted var(--line);
+  transform: translateY(-0.3em);
+}
+
+/* The chart and its register stand side by side once there is room for
+   both: a reader checks a placement against the square, not a page away. */
+@media (min-width: 900px) {
+  .report-doc[data-variant="patri"] .rd-pair {
+    display: grid;
+    grid-template-columns: minmax(0, 23rem) minmax(0, 1fr);
+    gap: 2.25rem;
+    align-items: start;
+  }
+  .report-doc[data-variant="patri"] .rd-pair > :first-child {
+    margin: 0;
+  }
+}
+
+/* A sub-head inside a long section: the same family, held apart by space
+   and a rule rather than by size, so it never competes with the title. */
+.rd-subhead {
+  margin-block-start: 0.5rem;
+  padding-block-start: 0.85rem;
+  border-block-start: 1px solid var(--line);
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--text);
+}
+.report-doc[data-variant="patri"] .rd-subhead {
+  font-weight: 500;
+  font-size: 1rem;
+}
+.report-doc[data-variant="patri"] .rd-subhead::before {
+  content: "॥ ";
+  font-family: var(--font-deva), serif;
+  color: var(--hingul);
+}
+
+/* A strength is a figure with a short scale beside it, the way a register
+   prints a reading. A rail the full measure of the page is a progress bar,
+   whatever its height, because the eye reads the length as the subject. */
+.report-doc[data-variant="patri"] .rd-gauge {
+  grid-template-columns: minmax(0, 1fr) 6.5rem 3.9rem;
+  column-gap: 1.1rem;
+  align-items: center;
+}
+.report-doc[data-variant="patri"] .rd-gauge-track {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  align-self: center;
+}
+.report-doc[data-variant="patri"] .rd-gauge dd {
+  grid-column: 3;
+  grid-row: 1;
+  text-align: end;
+}
+.report-doc[data-variant="patri"] .rd-gauge p {
+  grid-column: 1 / -1;
+}
+@media (max-width: 520px) {
+  .report-doc[data-variant="patri"] .rd-gauge {
+    grid-template-columns: minmax(0, 1fr) 3.9rem;
+  }
+  .report-doc[data-variant="patri"] .rd-gauge-track {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-block-start: 0.4rem;
+  }
+  .report-doc[data-variant="patri"] .rd-gauge dd {
+    grid-column: 2;
+  }
+}
+
+/* The opening block of a section can itself be a chart and its register. */
+@media (min-width: 900px) {
+  .report-doc[data-variant="patri"] .rd-open--pair {
+    display: grid;
+    grid-template-columns: minmax(0, 23rem) minmax(0, 1fr);
+    gap: 0 2.25rem;
+    align-items: start;
+  }
+  .report-doc[data-variant="patri"] .rd-open--pair > .rd-head {
+    grid-column: 1 / -1;
+  }
+}
+
+/* On a phone there is no room for two columns: 11rem of label leaves a
+   measure of about twenty characters, which breaks "Purva Ashadha, pada 2"
+   over three lines. The register stacks instead, label above value, and
+   the label carries the caption size so the value still leads. */
+@media (max-width: 560px) {
+  .rd-register .rd-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.1rem;
+    padding-block: 0.7rem;
+  }
+  .rd-register dt {
+    font-size: 0.74rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .rd-register .rd-row--date > dt {
+    font-size: 0.95rem;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .rd-register dd {
+    font-size: 1.02rem;
+  }
+  /* A leader that stops at the end of a wrapped line points at nothing. */
+  .report-doc[data-variant="patri"] .rd-toc-t::after {
+    display: none;
+  }
+}

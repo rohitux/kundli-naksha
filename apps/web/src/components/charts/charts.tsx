@@ -31,7 +31,7 @@ interface ChartProps {
    * Latin abbreviation, "deva" the Devanagari abbreviation alone, with वक्री
    * marked व.
    */
-  script?: "orb" | "deva";
+  script?: "orb" | "deva" | "mark";
 }
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
@@ -82,7 +82,7 @@ function ChartGlyph({
   mode: ExplainMode;
   active: boolean;
   onPlanet?: (id: PlanetId) => void;
-  script?: "orb" | "deva";
+  script?: "orb" | "deva" | "mark";
 }) {
   const retro = !!p.retrograde && p.id !== "rahu" && p.id !== "ketu";
   const deg = mode === "advanced" && p.longitude !== undefined ? `${Math.floor(p.longitude % 30)}°` : "";
@@ -98,7 +98,21 @@ function ChartGlyph({
     >
       <title>{label}</title>
       {active ? <circle cx={x} cy={y - 4} r={size / 2 + 5} fill="none" stroke="var(--now)" strokeWidth={2} /> : <circle cx={x} cy={y - 4} r={size / 2 + 4} fill="transparent" stroke="transparent" strokeWidth={2} />}
-      {script === "deva" ? (
+      {script === "mark" ? (
+        <text x={x} y={y + 2} textAnchor="middle" fontSize={13} fontWeight={700} letterSpacing="0.06em" fill="var(--text)" style={{ fontFamily: "var(--font-sans)" }}>
+          {planetShort(p.id, locale).toUpperCase()}
+          {deg ? (
+            <tspan fontSize={9} fontWeight={500} fill="var(--text-3)" dx={2.5}>
+              {deg}
+            </tspan>
+          ) : null}
+          {retro ? (
+            <tspan fontSize={8.5} fontWeight={800} fill="var(--now)" dx={1.5} dy={-4}>
+              R
+            </tspan>
+          ) : null}
+        </text>
+      ) : script === "deva" ? (
         <text x={x} y={y + 4} textAnchor="middle" fontSize={size} fill="var(--text)" style={{ fontFamily: 'var(--font-deva), serif' }}>
           {DEVA_SHORT[p.id]}
           {retro ? (
@@ -189,8 +203,10 @@ export function NorthChart({ lagnaSign, fallbackSign, placements, locale, mode, 
         const house = i + 1;
         const sign = (first + i) % 12;
         const items = placements.filter((p) => p.sign === sign);
-        const size = script === "deva" ? (items.length > 3 ? 17 : 21) : items.length > 3 ? 18 : 22;
-        const glyphs = layoutGlyphs(items, h.planet[0], h.planet[1], h.cols, size, size + (script === "deva" ? 9 : 14));
+        /* Only the orb needs room under it for a separate label. */
+        const compact = script !== "orb";
+        const size = compact ? (items.length > 3 ? 17 : 21) : items.length > 3 ? 18 : 22;
+        const glyphs = layoutGlyphs(items, h.planet[0], h.planet[1], h.cols, size, size + (compact ? 9 : 14));
         return (
           <g key={house}>
             <polygon
