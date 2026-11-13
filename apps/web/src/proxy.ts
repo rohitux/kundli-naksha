@@ -25,8 +25,7 @@ const VALID: Record<string, (parts: string[]) => boolean> = {
   grahas: ([p]) => PLANET_SLUG_LIST.includes(p!),
   ekadashi: ([y]) => YEAR_LIST.includes(y!),
   blog: ([a, b]) => (a === "category" ? b !== undefined && CATEGORY.has(b) : b === undefined && liveArticle(a!)),
-  // design-demo is the noindex route where report design directions are compared; it takes one free segment.
-  reports: ([s, x]) => (s === "design-demo" ? true : (x === undefined || x === "sample") && (s === "thank-you" ? x === undefined : REPORTS.some((r) => r.slug === s))),
+  reports: ([s, x]) => (x === undefined || x === "sample") && (s === "thank-you" ? x === undefined : REPORTS.some((r) => r.slug === s)),
   horoscope: ([s, x]) => x === undefined && WORLD_SLUGS.horoscope.includes(s!),
   "zodiac-compatibility": ([s, x]) => x === undefined && WORLD_SLUGS.pair.includes(s!),
   "tarot-card-meanings": ([s, x]) => x === undefined && WORLD_SLUGS.tarot.includes(s!),
