@@ -3,6 +3,653 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "budhaditya-yoga",
+  "title": "Budhaditya Yoga: Sun and Mercury Together",
+  "seoTitle": "Budhaditya Yoga: What Sun and Mercury Together Give",
+  "description": "Budhaditya forms when Sun and Mercury share a sign. Why it is extremely common, what combustion does to it, and what it actually indicates.",
+  "category": "yogas-and-doshas",
+  "primaryKeyword": "budhaditya yoga",
+  "secondaryKeywords": [
+   "budhaditya yoga meaning",
+   "sun mercury conjunction vedic",
+   "budh aditya yoga effects",
+   "mercury combust"
+  ],
+  "intent": "informational",
+  "audience": "Readers told they have Budhaditya and wanting the real picture",
+  "answer": "**Budhaditya Yoga** forms when **Mercury (Budha) and the Sun (Aditya) occupy the same sign**. It is read for **intelligence that shows in speech and writing**, and for success in work requiring analysis, communication or trade. It is also **one of the most common combinations in astrology** — Mercury never strays more than 28° from the Sun, so the two share a sign in roughly one chart in three. The real question is **combustion**: a Mercury too close to the Sun is burnt, and most texts hold the yoga works best when Mercury is a comfortable distance away rather than right beside it.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/budhaditya-yoga.webp",
+  "coverAlt": "A radiant golden sun sphere with a smaller bright green-gold sphere beside it above a glass pedestal in a violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "gajakesari-yoga",
+   "raj-yoga-in-kundli",
+   "education-in-kundli",
+   "sun-mahadasha"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See the yogas in your chart",
+   "text": "Every classical combination your chart forms, free"
+  },
+  "words": 650,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What is Budhaditya Yoga?",
+    "a": "The Sun and Mercury occupying the same sign. It is read for intelligence that shows in speech and writing, and for success in analytical and communicative work."
+   },
+   {
+    "q": "Is Budhaditya Yoga rare?",
+    "a": "No — it is one of the most common combinations. Mercury never appears more than about 28° from the Sun, so the two share a sign in roughly one chart in three."
+   },
+   {
+    "q": "Does combustion cancel Budhaditya Yoga?",
+    "a": "It substantially weakens it. Mercury within about 14° of the Sun is combust, and a combust Mercury forms the yoga nominally while losing its own strength. The separation in degrees is the thing to check."
+   },
+   {
+    "q": "How do I know if my Mercury is combust?",
+    "a": "Compare the degrees of the Sun and Mercury in your chart. Inside roughly 14° is combust; outside it, clear. Most chart tools flag it directly."
+   },
+   {
+    "q": "When does Budhaditya give results?",
+    "a": "During the mahadasha or antardasha of Mercury or the Sun. Mercury's period runs seventeen years and the Sun's six."
+   }
+  ],
+  "references": [
+   {
+    "title": "Budha",
+    "url": "https://en.wikipedia.org/wiki/Budha",
+    "note": "Wikipedia, on Mercury as a graha."
+   },
+   {
+    "title": "Mercury (planet)",
+    "url": "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+    "note": "Wikipedia, on the orbit and maximum elongation."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on combustion and planetary dignity."
+   }
+  ],
+  "body": "Budhaditya is announced more often than almost any other yoga, for a reason that is astronomical rather than astrological.\n\n## The condition\n\n**Sun and Mercury in the same sign.** That is the whole of it in the common formulation. Some texts require them within a certain number of degrees; most do not.\n\n## Why nearly everyone has it\n\nMercury orbits closer to the Sun than Earth does, so from here it never appears far from it — its **maximum elongation is about 28°**, slightly less than one sign.\n\nThe consequence: Mercury is *always* in the Sun's sign, the one before, or the one after. Three possibilities, so **Sun and Mercury share a sign in roughly one chart in three**.\n\nThat is worth stating plainly, because Budhaditya is frequently presented as a mark of exceptional intelligence. It is a genuine classical combination that about a third of people have.\n\n## Combustion: the part that matters\n\nHere is the complication, and it is a real one.\n\nA planet too close to the Sun is **combust** — *asta*, burnt — and considered weakened. For Mercury the usual limit is about **14° from the Sun** (some texts say 12°, and less when Mercury is retrograde).\n\nSo the same closeness that creates Budhaditya also risks destroying Mercury's strength. A Mercury 3° from the Sun forms the yoga on paper and is deeply combust; a Mercury 20° away is in the same sign, well clear of combustion, and much better placed.\n\nThis is why two charts both described as having Budhaditya can be very different. The reading that holds up:\n\n- **Mercury 14° or more from the Sun, same sign** — the yoga at its best.\n- **Mercury inside 14°** — combust; the yoga is nominal and Mercury's own matters suffer.\n- **Mercury retrograde and combust** — some texts treat a retrograde Mercury as resisting combustion; others do not. Practitioners disagree.\n\nAny decent chart tool reports the exact separation, and it is the first thing to check. Ours flags combustion on each placement.\n\n## What it is read for\n\nWhere Mercury is clear of combustion:\n\n- **Intelligence that shows outwardly** — in speech, writing and argument rather than only in private understanding.\n- **Analytical work.** Mathematics, accountancy, software, law, research.\n- **Trade and negotiation**, Mercury being the karaka of commerce.\n- **Standing through communication** — teaching, journalism, advocacy.\n\nThe Sun gives the position and the visibility; Mercury gives the faculty. Together they describe someone whose mind is part of their public identity.\n\n## What it does not promise\n\nNot wealth, which is read from the [2nd and 11th](/blog/wealth-in-kundli). Not high office, which is a [raj yoga](/blog/raj-yoga-in-kundli) question. And not results on its own schedule — like every combination, it surfaces during the **dasha of its participants**, so a Mercury or Sun period is when it is felt.\n\nMercury's mahadasha runs seventeen years and the [Sun's six](/blog/sun-mahadasha)."
+ },
+ {
+  "slug": "children-in-kundli",
+  "title": "Children in a Kundli: The 5th House and D7",
+  "seoTitle": "Children in a Kundli: The 5th House and the D7 Chart",
+  "description": "Children are read from the 5th house, Jupiter and the Saptamsha. What each shows, what Putra dosha claims, and the limits of reading this at all.",
+  "category": "life-questions",
+  "primaryKeyword": "children in kundli",
+  "secondaryKeywords": [
+   "5th house children astrology",
+   "saptamsha d7 chart",
+   "putra dosha",
+   "santan yoga in kundli",
+   "jupiter karaka children"
+  ],
+  "intent": "informational",
+  "audience": "Couples looking at what a chart says about children",
+  "answer": "Children are read from the **5th house** and its lord, from **Jupiter** as the natural karaka of progeny, and from the **Saptamsha (D7)**, the divisional chart made by cutting each sign into seven. A supportive picture is the 5th lord strong and well placed, Jupiter unafflicted, and the D7 agreeing with the birth chart. **Timing** comes from the dasha, not the placement. This is one subject where the honest limits matter: a chart describes tendencies, and anyone presenting it as a diagnosis — or selling a remedy against one — has gone past what the tradition supports.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/children-in-kundli.webp",
+  "coverAlt": "A small glowing glass sapling in a golden pot on a lit pedestal under a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "education-in-kundli",
+   "wealth-in-kundli",
+   "navamsa-chart",
+   "d10-chart"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your 5th house",
+   "text": "Your chart with every house, lord and divisional chart, free"
+  },
+  "words": 718,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "Which house is for children in a kundli?",
+    "a": "The 5th, along with its lord. Jupiter is the natural karaka of children for everyone, and the Saptamsha (D7) is the divisional chart read specifically for progeny."
+   },
+   {
+    "q": "What is the D7 chart?",
+    "a": "The Saptamsha — each sign divided into seven parts and mapped to full signs. It is read for children in the way the Navamsa is read for marriage."
+   },
+   {
+    "q": "What is Putra dosha?",
+    "a": "A loose term for several configurations affecting the 5th house or Jupiter. It is not a single defined condition in classical literature, and the placements it names are read as delay rather than impossibility."
+   },
+   {
+    "q": "Can a kundli predict how many children I will have?",
+    "a": "No, and claims to that effect go well past what the tradition supports. A chart describes tendencies and periods, not counts or dates."
+   },
+   {
+    "q": "Should a chart reading replace a doctor?",
+    "a": "Never. Fertility is a medical matter. A chart is not a diagnosis and no reading should delay a clinical appointment."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and the varga system."
+   },
+   {
+    "title": "Brihaspati",
+    "url": "https://en.wikipedia.org/wiki/Brihaspati",
+    "note": "Wikipedia, on Jupiter as the karaka of progeny."
+   },
+   {
+    "title": "Navamsa (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Navamsa_%28astrology%29",
+    "note": "Wikipedia, on divisional charts and how they are cast."
+   }
+  ],
+  "body": "This is the most sensitive question people bring to a chart, and the one where the gap between what tradition says and what gets sold is widest. Here is the actual reading, with its limits stated.\n\n## The three things read\n\n**The 5th house.** The primary house for children — *santana* — as well as for intelligence, creativity and purva punya. Its sign, its occupants, the aspects on it and above all the placement and strength of its **lord**.\n\n**Jupiter.** The natural karaka of progeny for everyone, whatever the chart. A strong, unafflicted Jupiter is the single most quoted supportive indication, and Jupiter's aspect on the 5th is held to be among the most protective placements there is.\n\n**The Saptamsha (D7).** Each sign divided into **seven parts of 4°17'8\"** each, mapped to full signs. It is read specifically for children, the way the [Navamsa](/blog/navamsa-chart) is read for marriage and the [D10](/blog/d10-chart) for career. The D7 Lagna, its lord, and the 5th from it are the points examined.\n\nTwo supporting houses: the **9th**, read as the 5th from the 5th and so for grandchildren and continuation, and the **11th**, read for the eldest child in some traditions.\n\n## What a supportive picture looks like\n\n- The **5th lord** strong, dignified and free of affliction.\n- **Jupiter** unafflicted, and ideally aspecting the 5th house or its lord.\n- The **D7** agreeing with the birth chart rather than contradicting it.\n- Benefics in or aspecting the 5th.\n\nAnd the difficulties, stated plainly and without alarm: the 5th lord in the 6th, 8th or 12th; Saturn, Rahu or Ketu heavily afflicting the 5th or Jupiter; a weak D7. These describe friction or delay in the traditional reading — not an outcome.\n\n## On \"Putra dosha\"\n\nYou will meet the term. It is applied loosely to several different configurations — malefics in the 5th, an afflicted 5th lord, Rahu or Ketu on the 5th axis — and it is not a single defined condition in classical literature the way Mangal dosha is.\n\nTwo things worth knowing. The configurations it refers to are read as **delay or difficulty**, not impossibility. And it is, with Rajju and Nadi, among the most heavily monetised ideas in Indian astrology: a worrying name attached to a common placement, with a priced solution. We do not sell remedies for it or for anything else.\n\n## Timing\n\nA chart shows capacity; the **dasha** shows when. The periods usually watched are those of the **5th lord**, of **Jupiter**, and of planets sitting in the 5th. Jupiter's transit over the 5th house or its lord is read as supportive.\n\nOur [dasha calculator](/dasha-calculator) gives the sequence with dates.\n\n## The limits, stated plainly\n\nThis needs saying rather than implying.\n\nFertility is medical. A birth chart is not a diagnosis, it cannot replace a doctor, and nobody should delay seeing one because of something read in a chart. Where there is difficulty conceiving, the useful appointment is with a clinician.\n\nWhat astrology can honestly offer here is a frame for patience and a sense of timing — and tradition itself is more modest on this subject than the market around it suggests. Every classical text that discusses progeny also discusses adoption, which tells you the tradition never treated the chart as the last word."
+ },
+ {
+  "slug": "divisional-charts-in-vedic-astrology",
+  "title": "Divisional Charts (Vargas) Explained: D1 to D60",
+  "seoTitle": "Divisional Charts Explained: D1 to D60 in Vedic Astrology",
+  "description": "The sixteen vargas, what each divisional chart is read for, how they are built, and the birth-time accuracy each one actually needs.",
+  "category": "kundli-basics",
+  "primaryKeyword": "divisional charts in vedic astrology",
+  "secondaryKeywords": [
+   "varga charts explained",
+   "shodasavarga",
+   "d9 d10 d7 charts",
+   "shashtiamsa d60",
+   "which divisional chart for what"
+  ],
+  "intent": "informational",
+  "audience": "Readers who have seen a page of small squares in a kundli and want to know what they are",
+  "answer": "A **divisional chart** or **varga** is made by cutting each 30° sign into equal parts and mapping each part to a full sign. The classical set is the **Shodasavarga**, sixteen of them, and each is read for one department of life: the **D9 Navamsa** for marriage and general strength, the **D10 Dashamsha** for career, the **D7 Saptamsha** for children, the **D4** for property, the **D24** for education. They **magnify**, so each one demands more birth-time accuracy than the last — the **D60** divides a sign into half-degree slices, finer than the disagreement between two ayanamshas.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/divisional-charts-in-vedic-astrology.webp",
+  "coverAlt": "A set of nested glass discs of decreasing size glowing above one another on a golden stand in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "navamsa-chart",
+   "d10-chart",
+   "children-in-kundli",
+   "lahiri-ayanamsha"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your divisional charts",
+   "text": "D1, D9 and D10 side by side, free and on your device"
+  },
+  "words": 917,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is a divisional chart?",
+    "a": "A chart made by dividing each 30° sign into equal parts and mapping each part to a full sign. Each division is read for one department of life."
+   },
+   {
+    "q": "How many divisional charts are there?",
+    "a": "The classical Shodasavarga set is sixteen, from D1 to D60. In practice most reading uses four: D1, D9, D10 and D7."
+   },
+   {
+    "q": "Which divisional chart is for marriage?",
+    "a": "The D9, or Navamsa. It is also used as the general test of whether a planet is as strong as the birth chart suggests."
+   },
+   {
+    "q": "Do divisional charts override the birth chart?",
+    "a": "No. They qualify it. Where a varga and the birth chart disagree, that disagreement is itself the finding, usually that a promise is weaker than it looks."
+   },
+   {
+    "q": "How accurate must my birth time be for a D60?",
+    "a": "To within a minute or two. Each D60 division is half a degree, which is finer than the difference between two commonly used ayanamshas — so a D60 from an approximate birth time is not meaningful."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the varga system."
+   },
+   {
+    "title": "Navamsa (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Navamsa_%28astrology%29",
+    "note": "Wikipedia, on the best-known division."
+   },
+   {
+    "title": "Ayanamsa",
+    "url": "https://en.wikipedia.org/wiki/Ayanamsa",
+    "note": "Wikipedia, on the offset that limits the finest divisions."
+   }
+  ],
+  "body": "Open a detailed janam patri and past the first page there are rows of small squares labelled D2, D3, D7, D9, D10. They are not alternative horoscopes. Here is what they are.\n\n## What a varga is\n\nA sign is 30°. Divide it into **N** equal parts, and each part is a *varga* — a division. Each part is then assigned a full sign by a rule specific to that chart, and the resulting map of planets into signs is the **D-N chart**.\n\nThe D1 is the birth chart itself, undivided. The D9 divides each sign into nine parts of 3°20'. The D60 divides it into sixty parts of 30' — half a degree each.\n\nTwo consequences follow from the arithmetic and govern everything else:\n\n**They magnify.** The higher the number, the more a small change in position moves a planet. This is the point: a varga distinguishes between charts that look identical in D1.\n\n**They demand birth-time accuracy.** A planet that is safely mid-sign in D1 can sit on a boundary in D9, and on several boundaries in D60. The higher the division, the more exact the birth time has to be.\n\n## The Shodasavarga: all sixteen\n\n| Chart | Divisions | Read for |\n|---|---|---|\n| D1 Rashi | 1 | The whole life; everything else checks against it |\n| D2 Hora | 2 | Wealth |\n| D3 Drekkana | 3 | Siblings, courage |\n| D4 Chaturthamsha | 4 | Property, home, fortune |\n| D7 Saptamsha | 7 | Children and progeny |\n| D9 Navamsa | 9 | Marriage, dharma, overall strength |\n| D10 Dashamsha | 10 | Career and public standing |\n| D12 Dvadashamsha | 12 | Parents |\n| D16 Shodashamsha | 16 | Vehicles, comforts, happiness |\n| D20 Vimshamsha | 20 | Spiritual practice |\n| D24 Chaturvimshamsha | 24 | Education and learning |\n| D27 Bhamsha | 27 | Strengths and weaknesses, stamina |\n| D30 Trimshamsha | 30 | Misfortunes and difficulties |\n| D40 Khavedamsha | 40 | Maternal legacy |\n| D45 Akshavedamsha | 45 | Paternal legacy |\n| D60 Shashtiamsha | 60 | The finest reading; past-life merit |\n\nIn practice almost all reading happens in **four** of these: D1, D9, D10 and D7. The rest appear when a specific question calls for them.\n\n## The three that matter most\n\n**D9 — Navamsa.** The one used after the birth chart itself. Read for marriage, for the second half of life, and as the **general strength test**: a planet strong in D1 but collapsed in D9 is weaker than it looks. [Full detail here](/blog/navamsa-chart).\n\n**D10 — Dashamsha.** Career. Does the promise of the 10th house actually convert? [Full detail here](/blog/d10-chart).\n\n**D7 — Saptamsha.** [Children](/blog/children-in-kundli).\n\n## Vargottama, and the cross-check\n\nA planet in the **same sign in D1 and in a varga** is **vargottama** in that chart — \"best in the division\". It is read as unusually consistent: what it promises in the birth chart it confirms in the division.\n\nThe reverse is the more useful finding. A planet **exalted in D1 and debilitated in D9** is the classic picture of a promise that does not survive scrutiny. Checking for that is the main reason a Jyotishi opens a varga at all.\n\nTwo rules of practice worth holding:\n\n- **A varga never overrules the D1.** It qualifies it. Where they disagree, the disagreement is the finding.\n- **No varga carries its own timing.** When anything happens comes from the dashas and gochara, never from a divisional chart.\n\n## How accurate does your birth time need to be?\n\nThis is where most varga reading goes wrong, and it is worth being concrete. The Ascendant moves through the zodiac at roughly 1° every four minutes.\n\n| Chart | Division width | Ascendant moves a division in about |\n|---|---|---|\n| D1 | 30° | 2 hours |\n| D9 | 3°20' | 13 minutes |\n| D10 | 3° | 12 minutes |\n| D24 | 1°15' | 5 minutes |\n| D60 | 0°30' | 2 minutes |\n\nSo: a birth time good to the nearest hour supports the D1 and nothing else. To the nearest ten minutes supports the D9 and D10. **The D60 needs a time accurate to a minute or two**, which almost nobody has — and the division is finer than the gap between the [Lahiri and Raman ayanamshas](/blog/lahiri-ayanamsha), meaning two astrologers using different settings will produce different D60s from identical data.\n\nAnyone reading a D60 from a time written down as \"about 7 in the morning\" is reading noise.\n\n## A sensible way to use them\n\n1. Read the **birth chart** properly first.\n2. Open the **varga for your question** — D9 for marriage, D10 for career, D7 for children.\n3. Check whether the relevant planets **hold up** there.\n4. Note anything **vargottama** as dependable.\n5. Stop at the division your birth time can actually support."
+ },
+ {
+  "slug": "ganesh-mantra-meaning",
+  "title": "Ganesh Mantras: Vakratunda Mahakaya and Others Explained",
+  "seoTitle": "Ganesh Mantras: Vakratunda Mahakaya, Explained",
+  "description": "The main Ganesh mantras word by word — Vakratunda Mahakaya, Om Gam Ganapataye Namaha and the Ganesha Gayatri — and why he is invoked first.",
+  "category": "mantras",
+  "primaryKeyword": "ganesh mantra meaning",
+  "secondaryKeywords": [
+   "vakratunda mahakaya meaning",
+   "om gam ganapataye namaha",
+   "ganesha gayatri mantra",
+   "ganpati mantra lyrics meaning"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who chants these or wants to understand the words",
+  "answer": "The three most used Ganesh mantras are **Vakratunda Mahakaya**, a four-line shloka asking for obstacles to be removed from every undertaking; **Om Gam Ganapataye Namaha**, the bija mantra built on the seed syllable **gam**; and the **Ganesha Gayatri**. Ganesha is invoked **first, before any other deity and any new work**, which is the single most consistent rule in Hindu household practice. He is **Vighnaharta**, the remover of obstacles — and, less often mentioned, **Vighnakarta**, the one who places them where they are needed.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/ganesh-mantra-meaning.webp",
+  "coverAlt": "A golden modak and a strand of beads beside a glass lamp on dark stone, warm amber light in a violet night",
+  "tools": [
+   "/panchang",
+   "/festivals/2027"
+  ],
+  "related": [
+   "hanuman-chalisa-meaning",
+   "om-namo-bhagavate-vasudevaya-meaning",
+   "hare-krishna-mantra-meaning",
+   "shani-mantra"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's panchang",
+   "text": "Tithi, nakshatra and the day's timings for your city"
+  },
+  "words": 670,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What does Vakratunda Mahakaya mean?",
+    "a": "\"O curved-trunked, great-bodied one, radiant as ten million suns — make all my undertakings free of obstacles, always.\" It is a request made before beginning work."
+   },
+   {
+    "q": "What does Om Gam Ganapataye Namaha mean?",
+    "a": "Om, the primordial sound; gam, Ganesha's seed syllable; Ganapataye, to the lord of the ganas; namaha, I bow."
+   },
+   {
+    "q": "What is a bija mantra?",
+    "a": "A seed syllable with no dictionary meaning, held to carry a deity's energy in compressed form. Gam is Ganesha's."
+   },
+   {
+    "q": "Why is Ganesha worshipped first?",
+    "a": "He is Vighnaharta, the remover of obstacles, and by tradition stands at the threshold of any undertaking. He is also called Vighnakarta, the one who places obstacles — both titles are traditional."
+   },
+   {
+    "q": "Which day is best for Ganesh mantras?",
+    "a": "Wednesday is traditionally his day and Chaturthi his tithi, though no source makes either a requirement."
+   }
+  ],
+  "references": [
+   {
+    "title": "Ganesha",
+    "url": "https://en.wikipedia.org/wiki/Ganesha",
+    "note": "Wikipedia, on the deity, his names and his role."
+   },
+   {
+    "title": "Gayatri Mantra",
+    "url": "https://en.wikipedia.org/wiki/Gayatri_Mantra",
+    "note": "Wikipedia, on the metre the deity Gayatris follow."
+   },
+   {
+    "title": "Bīja",
+    "url": "https://en.wikipedia.org/wiki/B%C4%ABja",
+    "note": "Wikipedia, on seed syllables."
+   }
+  ],
+  "body": "Every puja in a Hindu household opens with Ganesha, without exception. Here are the words that do it, and what they mean.\n\n## Vakratunda Mahakaya\n\n> वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\n> निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥\n\n*Vakratunda Mahakaya Suryakoti Samaprabha*\n*Nirvighnam kuru me deva sarvakaryeshu sarvada*\n\nWord by word:\n\n- **Vakratunda** — *vakra*, curved; *tunda*, trunk. The curved-trunk one.\n- **Mahakaya** — *maha*, great; *kaya*, body. The large-bodied one.\n- **Suryakoti samaprabha** — *surya*, sun; *koti*, ten million; *sama*, equal; *prabha*, radiance. Of a brilliance equal to ten million suns.\n- **Nirvighnam kuru me deva** — *nir-vighnam*, without obstacles; *kuru me*, make for me; *deva*, O god. Make me free of obstacles.\n- **Sarvakaryeshu sarvada** — *sarva karyeshu*, in all undertakings; *sarvada*, always.\n\nTogether: *O curved-trunked, great-bodied one, radiant as ten million suns — make all my undertakings free of obstacles, always.*\n\nTwo things worth noticing. The verse is a **request before work**, not praise for its own sake, which is why it opens exams, journeys and new ventures. And the request is for obstacles to be removed from *all* undertakings and *always* — it is deliberately unspecific.\n\n## Om Gam Ganapataye Namaha\n\n> ॐ गं गणपतये नमः\n\n- **Om** — the primordial sound.\n- **Gam** — his **bija**, or seed syllable. A bija has no dictionary meaning; it is a sound held to carry the deity's energy in compressed form, the way a seed carries a tree.\n- **Ganapataye** — to **Ganapati**: *gana*, the hosts or categories of beings; *pati*, lord. Lord of the ganas, in the dative.\n- **Namaha** — I bow.\n\n*Om, gam, I bow to the lord of the ganas.* This is the common japa mantra, chanted on a 108-bead mala.\n\n## The Ganesha Gayatri\n\n> ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि।\n> तन्नो दन्ती प्रचोदयात्॥\n\n*Om Ekadantaya vidmahe, Vakratundaya dhimahi, Tanno danti prachodayat*\n\nIt follows the Gayatri pattern exactly: *may we know* (vidmahe) the **one-tusked**, *may we meditate on* (dhimahi) the **curved-trunked**, *may that tusked one impel us* (prachodayat).\n\nEach deity has a Gayatri in this form, built on the same three verbs — know, meditate, be impelled.\n\n## Why Ganesha comes first\n\nThe rule is absolute in practice: Ganesha before any other deity, and before any new work. He is **Vighnaharta**, the remover of obstacles.\n\nThe part usually left out is that he is also **Vighnakarta** — the *placer* of obstacles. Both titles are traditional, and together they say something more interesting than a simple petition: obstacles are his to put there as well as to take away, and the ones in your path may be his too.\n\nThat is why he is at the threshold. The oldest stories have him made by Parvati to guard a door.\n\n## How they are chanted\n\n**Japa on a mala.** 108 beads, one repetition per bead, turning back at the head bead rather than crossing it. Wednesday is traditionally his day and Chaturthi his tithi.\n\nNo initiation is needed, nothing must be bought, and a mantra is not a transaction. Kundli Naksha does not sell remedies, and no mantra on this page is one."
+ },
+ {
+  "slug": "goddess-saraswati-story",
+  "title": "Goddess Saraswati: Symbolism and Stories",
+  "seoTitle": "Goddess Saraswati: Her Symbols, River and Stories",
+  "description": "Why Saraswati holds a veena and not a weapon, what the swan and the white sari mean, the lost river she is named for, and her Vedic origins.",
+  "category": "deities-and-stories",
+  "primaryKeyword": "goddess saraswati story",
+  "secondaryKeywords": [
+   "saraswati symbolism veena",
+   "saraswati swan meaning",
+   "saraswati river vedic",
+   "why saraswati wears white",
+   "saraswati and brahma"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who keeps Saraswati at home or marks Vasant Panchami",
+  "answer": "**Saraswati** is the goddess of **knowledge, speech, music and the arts**. She is shown in **white**, seated on a **white lotus** or a **swan**, holding a **veena**, a **mala** and a **book** — and, uniquely among the major goddesses, **no weapon**. She is named for the **Saraswati river** of the Rig Veda, a river praised as the greatest of the seven and now generally identified with the dried Ghaggar-Hakra system. Her festival is **Vasant Panchami**, which in 2027 falls on **Thursday 11 February**.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/goddess-saraswati-story.webp",
+  "coverAlt": "A glass veena resting on a white lotus beside an open book and a swan, in pale gold light under a violet sky",
+  "tools": [
+   "/festivals/2027",
+   "/panchang"
+  ],
+  "related": [
+   "goddess-lakshmi-story",
+   "durga-mahishasura-story",
+   "hanuman-stories",
+   "education-in-kundli"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Vasant Panchami and every date for your city"
+  },
+  "words": 766,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "Why does Saraswati carry no weapon?",
+    "a": "She is the goddess of knowledge, which persuades rather than compels. She holds a veena, a book and a mala instead — the only major Hindu goddess shown unarmed."
+   },
+   {
+    "q": "What does the swan mean?",
+    "a": "The hamsa is held to separate milk from water and drink only the milk. It stands for viveka, discrimination — the ability to tell what nourishes from what is merely mixed in."
+   },
+   {
+    "q": "Why is Saraswati dressed in white?",
+    "a": "White is the absence of colouring, standing for knowledge undistorted by preference. Lakshmi is gold and Durga red; Saraswati is deliberately without hue."
+   },
+   {
+    "q": "Was Saraswati a real river?",
+    "a": "The Rig Veda describes her as a great river, and modern scholarship generally identifies her with the Ghaggar-Hakra palaeochannel in northwest India, which dried as its feeders were captured."
+   },
+   {
+    "q": "When is Vasant Panchami 2027?",
+    "a": "Thursday 11 February 2027. Yellow is worn, books and instruments are placed before her and left unused for the day, and children are traditionally taught their first letters."
+   }
+  ],
+  "references": [
+   {
+    "title": "Saraswati",
+    "url": "https://en.wikipedia.org/wiki/Saraswati",
+    "note": "Wikipedia, on the goddess, her iconography and her forms."
+   },
+   {
+    "title": "Sarasvati River",
+    "url": "https://en.wikipedia.org/wiki/Sarasvati_River",
+    "note": "Wikipedia, on the Rigvedic river and its identification."
+   },
+   {
+    "title": "Vasant Panchami",
+    "url": "https://en.wikipedia.org/wiki/Vasant_Panchami",
+    "note": "Wikipedia, on the festival kept for her."
+   }
+  ],
+  "body": "Saraswati is the one major goddess in the Hindu pantheon who carries no weapon. That absence is the key to the whole image.\n\n## The white\n\nShe is shown in **white** — the sari, the lotus, the swan, often the entire palette.\n\nWhite here is not blankness but the absence of colouring: knowledge undistorted by preference. Where Lakshmi is gold and Durga is red, Saraswati is deliberately without hue, and the reading that travels with it is that learning should not be tinted by what the learner wants to be true.\n\n## The veena, and the empty hands\n\nShe holds a **veena**, the stringed instrument, usually across her lap and mid-play.\n\nThat she holds an instrument rather than a weapon is the most commented-on fact about her iconography. Durga carries a trident, Lakshmi a lotus and coins, Kali a sword. Saraswati has music — knowledge that persuades rather than compels.\n\nHer four hands commonly hold:\n\n- the **veena**, for music and the arts\n- a **mala** of rudraksha or crystal, for meditation and the inward side of learning\n- a **pustaka**, a palm-leaf book, for the Vedas and all written knowledge\n- a vessel of **water**, or a hand raised in blessing\n\nLearning, practice, text and grace: the four parts of an education.\n\n## The swan\n\nThe **hamsa** — swan or goose — is her vahana, and it carries a specific idea. Tradition holds that a hamsa offered a mixture of milk and water can **separate the two and drink only the milk**.\n\nThat is *viveka*, discrimination: the faculty of telling what is nourishing from what is merely mixed in with it. A goddess of knowledge rides discrimination, not knowledge itself. In some depictions she sits instead on a **peacock**, and the usual reading is that she has mastered vanity rather than displaying it.\n\n## The river\n\nSaraswati is first a **river**. The Rig Veda praises her as *ambitame, naditame, devitame* — best of mothers, best of rivers, best of goddesses — and its hymns place a whole civilisation along her banks.\n\nThe river later dried. Modern scholarship generally identifies it with the **Ghaggar-Hakra** system in northwest India and Pakistan, a palaeochannel traceable by satellite, which lost its flow as its feeders were captured by neighbouring rivers.\n\nThe theological move that followed is remarkable: as the physical river vanished, Saraswati became the goddess of **speech and knowledge** — an invisible current running underneath, which is also how the tradition explains her presence at the Triveni Sangam at Prayagraj, where Ganga and Yamuna meet a third river nobody can see.\n\n## In the Vedas and after\n\nIn the Rig Veda she is both the river and **Vak**, the goddess of speech. The two merge: a river and a language are both things that flow, carry and nourish.\n\nLater texts pair her with **Brahma** the creator, as knowledge accompanying creation — nothing can be made without first being conceived. She is counted with Lakshmi and Parvati as the **Tridevi**.\n\n## Vasant Panchami\n\nHer festival is **Vasant Panchami**, the fifth tithi of the bright fortnight of Magha, which in 2027 falls on **Thursday 11 February**. It opens spring.\n\nYellow is worn, yellow food is eaten, and books and instruments are placed before her — and, by custom, **not used that day**, the tools resting while their patron is honoured. Children are traditionally taught to write their first letters on this day, the *vidyarambham*.\n\nThe practice costs nothing. A book, a pen and a yellow flower are the whole of what is needed."
+ },
+ {
+  "slug": "pongal-significance",
+  "title": "Pongal: The Four Days and What Each Means",
+  "seoTitle": "Pongal: The Four Days and What Each One Means",
+  "description": "Pongal 2027 runs 14 to 17 January. Bhogi, Thai Pongal, Mattu Pongal and Kaanum Pongal, what each day is for, and why the pot is allowed to boil over.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "pongal significance",
+  "secondaryKeywords": [
+   "pongal 2027 date",
+   "thai pongal meaning",
+   "mattu pongal",
+   "bhogi festival",
+   "four days of pongal"
+  ],
+  "intent": "informational",
+  "audience": "Anyone keeping Pongal or curious what the four days are",
+  "answer": "**Pongal** is the Tamil harvest festival, kept over **four days** from the eve of the Sun's entry into Capricorn. In 2027 it runs **Thursday 14 January to Sunday 17 January**, with **Thai Pongal — the main day — on Friday 15 January**. The four are **Bhogi** (discarding the old), **Thai Pongal** (the offering to the Sun), **Mattu Pongal** (honouring cattle) and **Kaanum Pongal** (visiting family). The word *pongal* means **to boil over**, and the rice is deliberately allowed to do so — the overflow is the blessing, not an accident.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/pongal-significance.webp",
+  "coverAlt": "A clay pot of rice boiling over on a low fire with sugarcane and a golden sun rising behind, in a warm violet dawn",
+  "tools": [
+   "/festivals/2027",
+   "/panchang"
+  ],
+  "related": [
+   "makar-sankranti-significance",
+   "lohri-story",
+   "kharmas-2026",
+   "amavasya-2027"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Every date, calculated for your city"
+  },
+  "words": 707,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "When is Pongal 2027?",
+    "a": "Thursday 14 to Sunday 17 January 2027, with Thai Pongal, the main day, on Friday 15 January."
+   },
+   {
+    "q": "What does the word pongal mean?",
+    "a": "It is from the Tamil verb meaning to boil over or swell. It names both the dish and the moment the rice rises over the rim of the pot, which is the central act of the festival."
+   },
+   {
+    "q": "Why is the pot allowed to boil over?",
+    "a": "The overflow is the blessing. It is the image of abundance arriving faster than the vessel can hold, and the family calls out \"Pongalo Pongal!\" as it happens."
+   },
+   {
+    "q": "What are the four days of Pongal?",
+    "a": "Bhogi, the clearing out; Thai Pongal, the offering to the Sun; Mattu Pongal, honouring the cattle; and Kaanum Pongal, visiting family."
+   },
+   {
+    "q": "Is Pongal the same as Makar Sankranti?",
+    "a": "They mark the same event — the Sun entering Capricorn. Pongal is the Tamil observance, kept over four days; Makar Sankranti is the North and West Indian one, kept on the day itself."
+   }
+  ],
+  "references": [
+   {
+    "title": "Pongal (festival)",
+    "url": "https://en.wikipedia.org/wiki/Pongal_%28festival%29",
+    "note": "Wikipedia, on the four days and their customs."
+   },
+   {
+    "title": "Thai (month)",
+    "url": "https://en.wikipedia.org/wiki/Thai_%28month%29",
+    "note": "Wikipedia, on the Tamil month the festival opens."
+   },
+   {
+    "title": "Makar Sankranti",
+    "url": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+    "note": "Wikipedia, on the solar turn kept across India."
+   }
+  ],
+  "body": "Pongal is the same solar turn as [Makar Sankranti](/blog/makar-sankranti-significance), kept over four days instead of one. Here is what each day is for.\n\n## Pongal 2027: the four days\n\n| Day | Date | What it is |\n|---|---|---|\n| Bhogi | Thursday 14 January 2027 | Discarding the old |\n| **Thai Pongal** | **Friday 15 January 2027** | The offering to the Sun |\n| Mattu Pongal | Saturday 16 January 2027 | Honouring the cattle |\n| Kaanum Pongal | Sunday 17 January 2027 | Visiting family |\n\nThe festival opens the Tamil month of **Thai**, and the proverb everyone quotes is *Thai pirandhal vazhi pirakkum* — when Thai is born, a way is born. It is the month in which things are begun.\n\n## Day one: Bhogi\n\nThe day of clearing out. Old mats, worn clothes and broken things are gathered and burned on a bonfire before dawn, houses are cleaned and often whitewashed, and new kolam is drawn at the threshold.\n\nThe logic is the same as the clearing before Diwali: you do not invite abundance into a house full of what you have finished with. In recent years the bonfires have become a genuine air-quality problem in Chennai, and many families now keep the clearing without the burning.\n\n## Day two: Thai Pongal\n\nThe main day, and the one the festival is named for.\n\nRice is boiled with milk and jaggery in a new clay pot, outdoors, in the morning sun — traditionally in a spot marked with kolam, with a tied bunch of fresh ginger and turmeric at the pot. When the mixture rises and spills over the rim, everyone present calls out **\"Pongalo Pongal!\"**\n\n**The boiling over is the point.** *Pongal* is from the Tamil verb meaning to boil over, to swell, to overflow. The overflow is the image of abundance arriving faster than the vessel can hold it, and the cook's job is to let it happen rather than prevent it.\n\nThe first serving goes to **Surya**, the Sun, on a banana leaf. This is a harvest thanksgiving offered directly to the star that grew the crop, with no temple required.\n\n## Day three: Mattu Pongal\n\nFor the cattle. Oxen and cows are washed, their horns painted and sometimes capped with brass, garlands and bells put on, and they are fed a portion of the pongal.\n\nAn agricultural society thanking the animals that pulled the plough is a straightforward thing, and Mattu Pongal is one of the clearest surviving examples of it. In parts of Tamil Nadu this is also when **Jallikattu** is held.\n\n## Day four: Kaanum Pongal\n\n*Kaanum* means to see or to visit. Families travel, married daughters return to their parents, and the leftover pongal is eaten outdoors on a leaf.\n\nSisters traditionally place coloured rice on a leaf for their brothers' wellbeing. The day is the social close of the festival — the harvest gathered, the Sun thanked, the cattle honoured, and now the people.\n\n## The same turn, under other names\n\n| Region | Name |\n|---|---|\n| Tamil Nadu | Pongal |\n| Punjab | Lohri, on the eve |\n| North and West | Makar Sankranti |\n| Assam | Magh Bihu |\n| Gujarat | Uttarayan |\n\nAll of them mark the Sun entering Capricorn and beginning its northward journey. In 2027 that crossing is at 3:40 pm on 14 January, which is why the main day falls on the 15th."
+ },
+ {
+  "slug": "purnima-2027",
+  "title": "Purnima Dates 2027: All 12 Full Moons",
+  "seoTitle": "Purnima 2027: All 12 Full Moon Dates and Their Names",
+  "description": "Every Purnima in 2027 with weekdays and the festival each one carries, from Magha Purnima to Guru Purnima, Sharad Purnima and Kartik Purnima.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "purnima 2027",
+  "secondaryKeywords": [
+   "purnima dates 2027",
+   "full moon dates 2027 hindu",
+   "guru purnima 2027",
+   "sharad purnima 2027",
+   "kartik purnima 2027"
+  ],
+  "intent": "informational",
+  "audience": "Anyone keeping the full-moon fast or planning around it",
+  "answer": "**Purnima** is the full moon, the fifteenth tithi of the bright fortnight, when the Moon and Sun are opposite and the disc is fully lit. There are **12 Purnimas in 2027**, from **Friday 22 January** to **Monday 13 December**. Most carry a name and a festival: **Holika Dahan** falls on the March Purnima, **Buddha Purnima** on May's, **Guru Purnima** on July's, **Raksha Bandhan** on August's, **Sharad Purnima** on October's and **Kartik Purnima** on November's. Unlike [Amavasya](/blog/amavasya-2027), Purnima is considered auspicious for beginnings.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/purnima-2027.webp",
+  "coverAlt": "A full silver moon above still water with a glass pedestal and a lit lamp beside it in a violet night sky",
+  "tools": [
+   "/panchang",
+   "/muhurat",
+   "/festivals/2027"
+  ],
+  "related": [
+   "amavasya-2027",
+   "masik-shivaratri-2027",
+   "makar-sankranti-significance",
+   "pongal-significance"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "Check the tithi for your city",
+   "text": "Sunrise, tithi and the day's timings wherever you are"
+  },
+  "words": 596,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "How many Purnimas are there in 2027?",
+    "a": "Twelve, from Friday 22 January to Monday 13 December. There is one per lunar month."
+   },
+   {
+    "q": "Which Purnima is the brightest?",
+    "a": "Sharad Purnima, on Friday 15 October 2027, is traditionally held to be the brightest of the year, falling at the close of the monsoon when the sky has cleared."
+   },
+   {
+    "q": "When is Guru Purnima 2027?",
+    "a": "Sunday 18 July 2027. It is kept for teachers and traditionally for Vyasa, the compiler of the Vedas."
+   },
+   {
+    "q": "Is Purnima good for starting new work?",
+    "a": "Yes — unlike Amavasya, the full moon is considered favourable for beginnings, the Moon being at its fullest."
+   },
+   {
+    "q": "Why are there 12 Purnimas but 13 Amavasyas in 2027?",
+    "a": "Only because of where the calendar year cuts the lunar cycle. Both occur once per lunar month; August 2027 happens to contain two new moons and no month contains two full moons."
+   }
+  ],
+  "references": [
+   {
+    "title": "Purnima",
+    "url": "https://en.wikipedia.org/wiki/Purnima",
+    "note": "Wikipedia, on the full-moon tithi and its observances."
+   },
+   {
+    "title": "Tithi",
+    "url": "https://en.wikipedia.org/wiki/Tithi",
+    "note": "Wikipedia, on how a lunar day is measured."
+   },
+   {
+    "title": "Guru Purnima",
+    "url": "https://en.wikipedia.org/wiki/Guru_Purnima",
+    "note": "Wikipedia, on the full moon kept for teachers."
+   }
+  ],
+  "body": "The full moon is the brightest tithi of the month and the busiest in the festival calendar. Here are all twelve of 2027 and what each one carries.\n\n## Purnima 2027: all dates\n\n| Month | Date | Day | Also known as |\n|---|---|---|---|\n| January | 22 January | Friday | Paush Purnima |\n| February | 20 February | Saturday | Magha Purnima |\n| March | 22 March | Monday | Holika Dahan · Holi Purnima |\n| April | 20 April | Tuesday | Hanuman Jayanti · Chaitra Purnima |\n| May | 20 May | Thursday | Buddha Purnima · Vaishakha Purnima |\n| June | 18 June | Friday | Jyeshtha Purnima |\n| July | 18 July | Sunday | Guru Purnima |\n| August | 17 August | Tuesday | Raksha Bandhan · Shravan Purnima |\n| September | 15 September | Wednesday | Bhadrapada Purnima |\n| October | 15 October | Friday | Sharad Purnima |\n| November | 14 November | Sunday | Kartik Purnima · Dev Deepawali |\n| December | 13 December | Monday | Margashirsha Purnima |\n\nCalculated for Delhi, counting the tithi running at sunrise. A tithi can begin or end at any hour, so a date may shift by one for cities well east or south.\n\n## Twelve, not thirteen\n\n[Amavasya has thirteen](/blog/amavasya-2027) in 2027 and Purnima has twelve. Both are once per lunar month, so the difference is only where the year's boundaries fall — August happens to hold two new moons and no month holds two full moons. Over a longer run the two even out.\n\n## The ones with their own names\n\n**Guru Purnima** (18 July) is kept for teachers, and traditionally for Vyasa, who is held to have compiled the Vedas. Students honour their teachers; in many households it is simply the day you call the person who taught you something.\n\n**Sharad Purnima** (15 October) is held to be the brightest full moon of the year, at the close of the monsoon. Kheer is left out overnight under the moonlight and eaten in the morning, the moonlight being considered to carry *amrita*.\n\n**Kartik Purnima** (14 November) is **Dev Deepawali**, the Diwali of the gods, when the ghats at Varanasi are lit with lamps. It is also Guru Nanak Jayanti in many years.\n\n**Buddha Purnima** (20 May) marks the Buddha's birth, enlightenment and passing, all held to have fallen on the same tithi.\n\n**Holika Dahan** falls on the March Purnima (22 March), with Holi played the next day.\n\n## What is done on a Purnima\n\n- A **fast**, kept by many through the day and broken after sighting the moon.\n- **Satyanarayan Puja**, which is most commonly performed on a Purnima.\n- A **bath in a river** before sunrise where one is reachable.\n- **Daan**, giving food or cloth.\n\nUnlike the new moon, Purnima is considered **favourable for beginnings** — the Moon is at its fullest and the light is at maximum. Several traditions avoid starting work on Amavasya and prefer the bright fortnight for it."
+ },
+ {
+  "slug": "rajju-dosha",
+  "title": "Rajju Dosha in Porutham: Meaning and Exceptions",
+  "seoTitle": "Rajju Dosha: Meaning, the Five Groups and Exceptions",
+  "description": "Rajju is the most serious of the ten poruthams. The five groups, why the same rajju is avoided, which part of the body is gravest, and the exceptions.",
+  "category": "kundli-matching",
+  "primaryKeyword": "rajju dosha",
+  "secondaryKeywords": [
+   "rajju porutham",
+   "rajju dosha exceptions",
+   "siro rajju",
+   "rajju dosha cancellation",
+   "same rajju marriage"
+  ],
+  "intent": "informational",
+  "audience": "Families told two charts share a rajju",
+  "answer": "**Rajju** sorts the 27 nakshatras into **five groups** mapped onto parts of the body — **head, neck, stomach, thigh and foot** — and the rule is that bride and groom **should not fall in the same group**. It is the most serious of the [ten poruthams](/blog/porutham) in South Indian matching and is read for the husband's longevity. Severity is graded by the part: **siro (head) rajju is gravest**, pada (foot) mildest. The main exception is that the two stars being in the **same rajju but on opposite sides of the cycle** — one ascending, one descending — is held by many practitioners not to apply.",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/rajju-dosha.webp",
+  "coverAlt": "A vertical golden cord divided into five glowing segments above a glass pedestal in a starry violet sky",
+  "tools": [
+   "/kundli-matching",
+   "/nakshatra-calculator"
+  ],
+  "related": [
+   "porutham",
+   "mangal-dosha-cancellation",
+   "bhakoot-dosha",
+   "varna-koota"
+  ],
+  "cta": {
+   "href": "/kundli-matching",
+   "label": "Match two charts free",
+   "text": "All ten poruthams and the eight kootas, with the doshas read in full"
+  },
+  "words": 680,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What is Rajju dosha?",
+    "a": "Both partners' birth stars falling in the same rajju group, of the five the 27 nakshatras are sorted into. It is the most serious of the ten poruthams in South Indian matching."
+   },
+   {
+    "q": "Which rajju is the most serious?",
+    "a": "Siro, the head group — Mrigashira, Chitra and Dhanishta. It is read for longevity. Pada, the foot group, is the mildest."
+   },
+   {
+    "q": "Can Rajju dosha be cancelled?",
+    "a": "The main exception is the two stars sitting on opposite legs of the up-and-down assignment, in which case many practitioners hold it does not apply. A mild shared rajju with an otherwise strong match is also commonly passed over."
+   },
+   {
+    "q": "Is Rajju checked in North Indian matching?",
+    "a": "No. Rajju belongs to the South Indian porutham system. The eight kootas of Guna Milan do not include it."
+   },
+   {
+    "q": "Does Rajju dosha mean we cannot marry?",
+    "a": "No tradition says that. It is a caution read for longevity, with recognised exceptions, and it is one test of ten. Where it is mild or the exception applies, families commonly proceed."
+   }
+  ],
+  "references": [
+   {
+    "title": "Kundali matching",
+    "url": "https://en.wikipedia.org/wiki/Kundali_matching",
+    "note": "Wikipedia, on chart matching and its regional systems."
+   },
+   {
+    "title": "Nakshatra",
+    "url": "https://en.wikipedia.org/wiki/Nakshatra",
+    "note": "Wikipedia, on the 27 lunar mansions the groups are drawn from."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the Moon's central role in matching."
+   }
+  ],
+  "body": "Of the ten poruthams, Rajju is the one that stops a match. Here is what it actually checks.\n\n## The five groups\n\n*Rajju* means a rope or a cord. The 27 nakshatras are strung along it and sorted into five groups, each mapped to a part of the body:\n\n| Rajju | Part | Nakshatras |\n|---|---|---|\n| **Siro** | Head | Mrigashira, Chitra, Dhanishta |\n| **Kantha** | Neck | Rohini, Ardra, Hasta, Swati, Shravana, Shatabhisha |\n| **Udara** | Stomach | Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha, Purva Bhadrapada |\n| **Uru** | Thigh | Bharani, Pushya, Purva Phalguni, Anuradha, Purva Ashadha, Uttara Bhadrapada |\n| **Pada** | Foot | Ashwini, Ashlesha, Magha, Jyeshtha, Mula, Revati |\n\nThe nakshatras are assigned by running up and down the list, which is why each group except Siro has six and they are not in simple blocks.\n\n## The rule\n\n**The bride's and groom's birth stars should fall in different rajjus.** If they share one, Rajju dosha is counted.\n\nThe reasoning given is that the two are then tied at the same point on the cord rather than at different points, and the body-part mapping is read as the area of life affected. Classical practice connects the dosha chiefly with the **husband's longevity**, which is why it is treated as grave in a way that a low koota score is not.\n\n## Severity by part\n\nNot all shared rajjus are weighed the same:\n\n| Rajju shared | Traditionally read as affecting |\n|---|---|\n| **Siro** (head) | The gravest — longevity |\n| **Kantha** (neck) | Serious |\n| **Udara** (stomach) | Children |\n| **Uru** (thigh) | Wealth and comfort |\n| **Pada** (foot) | The mildest — travel, wandering |\n\nA shared **pada** rajju is often passed over entirely. A shared **siro** rajju is the one that stops conversations.\n\n## The exceptions\n\nThree are commonly applied, and a family being told a match is impossible deserves to hear them.\n\n**Opposite directions.** The nakshatras are assigned by running up the list and back down. Two stars can share a rajju while sitting on **opposite legs** of that run — one on the ascending pass, one on the descending. Many practitioners hold the dosha does not apply when the two are on opposite sides, and only applies when both are on the same side.\n\n**The rest of the match.** Rajju is one of ten. Where the other nine match well and the shared rajju is pada or uru, practitioners frequently proceed.\n\n**Regional practice.** Rajju is a **South Indian** test. North Indian [Guna Milan](/blog/varna-koota) does not include it at all, and a chart that fails Rajju may be matched perfectly well under the eight kootas. Where two families follow different traditions, this is often the point of disagreement.\n\n## Reading it honestly\n\nRajju is a traditional test worked out from two Moon positions, and it concerns health and longevity — the subjects families are most anxious about. That combination makes it the single most effective lever for anyone selling a remedy, and it is worth being alert to.\n\nWhat the tradition itself offers for a shared rajju is the exceptions above and the weighing of the whole match. It does not offer a priced cure, and Kundli Naksha does not sell one."
+ },
+ {
   "slug": "gajakesari-yoga",
   "title": "Gajakesari Yoga: Meaning, Conditions and Myths",
   "seoTitle": "Gajakesari Yoga: The Real Conditions, and the Myths",
