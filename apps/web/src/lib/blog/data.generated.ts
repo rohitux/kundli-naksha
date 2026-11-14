@@ -3,6 +3,655 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "d10-chart",
+  "title": "D10 Dashamsha Chart: How to Read Your Career Chart",
+  "seoTitle": "D10 Dashamsha Chart: How to Read It for Career",
+  "description": "The Dashamsha divides each sign into ten and is read for career. How the D10 is built, what its Lagna and 10th house say, and how it checks the birth chart.",
+  "category": "kundli-basics",
+  "primaryKeyword": "d10 chart",
+  "secondaryKeywords": [
+   "dashamsha chart",
+   "d10 chart reading",
+   "dashamsha lagna",
+   "d10 chart career",
+   "how to read d10"
+  ],
+  "intent": "informational",
+  "audience": "Readers who want to go past the 10th house for a career reading",
+  "answer": "The **Dashamsha** or **D10** is a divisional chart made by cutting each sign into **ten parts of 3° each** and mapping each part to a full sign. It is read specifically for **career, profession and public standing** — the matters of the 10th house — and it is used to test whether what the birth chart promises about work actually holds up. A planet strong in the birth chart but weak in the D10 tends to give talent without a career built on it; the reverse gives a career that outgrows its apparent beginnings.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/d10-chart.webp",
+  "coverAlt": "A glass disc cut into ten glowing segments hovering above a golden pillared platform in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "navamsa-chart",
+   "career-astrology",
+   "business-or-job-in-kundli",
+   "12-houses-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your D10 free",
+   "text": "Birth chart and divisional charts, calculated on your device"
+  },
+  "words": 844,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is the D10 chart used for?",
+    "a": "Career, profession and public standing. It is used alongside the birth chart's 10th house to test whether the career potential in the birth chart actually holds up."
+   },
+   {
+    "q": "How is the Dashamsha calculated?",
+    "a": "Each sign is divided into ten parts of 3°. For odd signs the parts count from the sign itself; for even signs they count from the ninth sign from it."
+   },
+   {
+    "q": "How accurate does my birth time need to be?",
+    "a": "More accurate than for the birth chart or even the D9. Each division is 3° wide, so a quarter of an hour of uncertainty can change the D10 Lagna. With an uncertain time, read the planet placements and ignore the Lagna."
+   },
+   {
+    "q": "Is the D10 more important than the 10th house?",
+    "a": "No. The 10th house of the birth chart is the primary reading; the D10 corroborates or qualifies it. Where the two disagree, that is the finding rather than a reason to pick one."
+   },
+   {
+    "q": "Can the D10 tell me which job to take?",
+    "a": "Not directly. It describes the manner and the shape of a career, not job titles, and it carries no timing of its own. Timing comes from the dashas."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the varga system and divisional charts."
+   },
+   {
+    "title": "Navamsa (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Navamsa_%28astrology%29",
+    "note": "Wikipedia, on the best-known divisional chart and the method the others follow."
+   },
+   {
+    "title": "Astrological aspect",
+    "url": "https://en.wikipedia.org/wiki/Astrological_aspect",
+    "note": "Wikipedia, on how placements are read in relation to one another."
+   }
+  ],
+  "body": "The 10th house tells you what kind of work suits you. The **D10** tells you whether it is going to happen. That is the plainest way to put the difference, and it is why a career reading that stops at the birth chart is only half done.\n\n## How the D10 is built\n\nEach sign is 30° wide. Divide it into ten and each part is **3°** — a *dashamsha*. There are 120 of them in the zodiac.\n\nThe counting rule depends on whether the sign is odd or even:\n\n- **Odd signs** (Aries, Gemini, Leo, Libra, Sagittarius, Aquarius): the ten parts count from the sign itself.\n- **Even signs** (Taurus, Cancer, Virgo, Scorpio, Capricorn, Pisces): the ten parts count from the **ninth sign** from it.\n\nSo a planet at 2° Aries falls in the first dashamsha of Aries, which is Aries. A planet at 2° Taurus falls in the first dashamsha of Taurus, counting from Capricorn — so Capricorn.\n\nBecause each division is only 3° wide, the D10 is **very** sensitive to birth time. A planet moves through a dashamsha boundary roughly every twelve minutes of birth time for the Ascendant. If your birth time is uncertain by even a quarter of an hour, the D10 Lagna is not reliable and should be left alone.\n\n## What to read in it\n\n**The D10 Lagna.** This is the single most used point. It describes how you operate at work — the manner, not the field. A Capricorn D10 Lagna works through structure and patience; an Aries one through initiative and speed.\n\n**The 10th house of the D10**, and its lord. This is the career within the career chart, and it is read for the shape the profession actually takes.\n\n**Where your birth chart's 10th lord lands in the D10.** This is the test. A 10th lord that is dignified in D1 and falls into a difficult D10 placement is the classic signature of good career potential that struggles to convert.\n\n**Planets in the D10 regardless of the birth chart.** A graha that is weak in D1 but strong in the Dashamsha often describes a career that grows beyond what the early life suggested.\n\n## What the D10 is not\n\nIt is not a second birth chart and it does not predict job titles. It has no independent timing of its own — **when** anything happens comes from the dashas and gochara, not from a divisional chart.\n\nIt also does not override the birth chart. The relationship is one of corroboration. A Jyotishi reads the 10th house, the 10th lord, the Amatyakaraka and the 10th from the Moon in the birth chart first, and then checks each of those against the D10. Where they agree, the reading is confident. Where they disagree, that disagreement is the finding.\n\n## A workable order\n\n1. **Read the birth chart's 10th house first** — its sign, occupants, lord and the aspects on it.\n2. **Find your D10 Lagna**, if your birth time is accurate enough to trust it.\n3. **Check your strongest career planet from D1** in the D10. Does it hold up?\n4. **Look at the D10's own 10th house** for the shape of the profession.\n5. **Note anything vargottama** — the same sign in D1 and D10 — as a dependable element.\n\nOur [free kundli](/free-kundli) draws the D1, D9 and D10 together with the placements listed, which is enough for steps 2 to 5.\n\n## D10 and D9 are read for different things\n\nThe two most used divisional charts answer different questions. The [Navamsa](/blog/navamsa-chart) is read for marriage, inner strength and the second half of life, and it is the general-purpose strength test. The Dashamsha is read for career specifically.\n\nWhere they are alike: both magnify, both demand an accurate birth time, and both are used to check the birth chart rather than to replace it."
+ },
+ {
+  "slug": "lohri-story",
+  "title": "Lohri: The Story of Dulla Bhatti and the Bonfire",
+  "seoTitle": "Lohri: The Dulla Bhatti Story and Why the Fire Is Lit",
+  "description": "Lohri marks the end of the long nights. The story of Dulla Bhatti, why rewri and til go into the fire, and what the festival is actually counting.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "lohri story",
+  "secondaryKeywords": [
+   "dulla bhatti story",
+   "lohri 2027 date",
+   "why is lohri celebrated",
+   "lohri festival meaning",
+   "sunder mundriye meaning"
+  ],
+  "intent": "informational",
+  "audience": "Anyone celebrating Lohri or curious about the story behind the songs",
+  "answer": "**Lohri** is the Punjabi midwinter festival marking the end of the longest nights, kept on the eve of **Makar Sankranti** — in 2027 it falls on **Wednesday 13 January**. A bonfire is lit after sunset and **til, gur, rewri, popcorn and peanuts** are offered into it. The songs sung around it are about **Dulla Bhatti**, a sixteenth-century Punjabi figure remembered for rescuing girls from being sold and arranging their marriages himself. The festival is agricultural at root: it marks the end of the sowing season and the turn of the Sun northward.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/lohri-story.webp",
+  "coverAlt": "A warm bonfire of glass and gold light on a dark field at dusk, with til and rewri scattered on a cloth beside it under a violet sky",
+  "tools": [
+   "/festivals/2027",
+   "/panchang"
+  ],
+  "related": [
+   "kharmas-2026",
+   "gita-jayanti-significance",
+   "durga-mahishasura-story",
+   "hanuman-stories"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Every date, calculated for your city"
+  },
+  "words": 800,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When is Lohri in 2027?",
+    "a": "Wednesday 13 January 2027. Lohri is kept on the eve of Makar Sankranti, which is fixed to the solar calendar, so the date barely changes from year to year."
+   },
+   {
+    "q": "Who was Dulla Bhatti?",
+    "a": "A sixteenth-century Punjabi figure from the Sandal Bar region, remembered in folk tradition for robbing the wealthy to help the poor and for rescuing girls from being sold, arranging and paying for their marriages himself. The main Lohri song is about him."
+   },
+   {
+    "q": "What is the meaning of \"Sunder mundriye\"?",
+    "a": "It opens the best-known Lohri song and addresses a girl — roughly \"beautiful girl, who will think of you?\" The answer the song gives is Dulla Bhatti, who gave her away in marriage as his own daughter."
+   },
+   {
+    "q": "Why are til and gur offered in the Lohri fire?",
+    "a": "They are the season's crops and they are warming foods eaten across North India in midwinter. Offering them to the fire returns the season's own produce as the long nights end."
+   },
+   {
+    "q": "Is Lohri a religious festival?",
+    "a": "It is a seasonal and agricultural one more than a devotional one. There is no temple ritual at its centre — the fire, the songs and the shared food are the observance."
+   }
+  ],
+  "references": [
+   {
+    "title": "Lohri",
+    "url": "https://en.wikipedia.org/wiki/Lohri",
+    "note": "Wikipedia, on the festival, its songs and its regional spread."
+   },
+   {
+    "title": "Dulla Bhatti",
+    "url": "https://en.wikipedia.org/wiki/Dulla_Bhatti",
+    "note": "Wikipedia, on the historical and folk accounts of the figure."
+   },
+   {
+    "title": "Makar Sankranti",
+    "url": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+    "note": "Wikipedia, on the solar festival Lohri precedes."
+   }
+  ],
+  "body": "Of all the North Indian winter festivals, Lohri is the one with a named human being at the centre of its songs rather than a deity. Here is who he was, why the fire is lit, and what the festival is actually marking.\n\n## When Lohri falls\n\nLohri is kept on the **eve of Makar Sankranti**, the day the Sun begins its northward journey. Makar Sankranti is one of the few Hindu festivals fixed to the solar calendar rather than the lunar one, which is why it barely moves: it is almost always 14 January, occasionally the 15th.\n\n**Lohri 2027 falls on Wednesday 13 January.**\n\nBecause it is solar, Lohri does not drift the way Diwali or Holi do. Your grandparents kept it on the same date you will.\n\n## The story of Dulla Bhatti\n\nThe songs sung around the Lohri fire are not about a god. They are about **Dulla Bhatti**, a Punjabi Rajput from the Sandal Bar region near present-day Pindi Bhattian, who lived during the reign of Akbar in the sixteenth century.\n\nThe tradition remembers him as a man who robbed the wealthy and gave to the poor, and — the part Lohri keeps alive — who intervened when poor girls were being abducted and sold. The story holds that he rescued two girls, Sundri and Mundri, raised the money for their dowries himself, and gave them away in marriage beside a fire, with grain as the only offering available.\n\nThat is what the best-known Lohri song is about:\n\n> *Sunder mundriye ho! / Tera kaun vichara ho!*\n> *Dulla Bhatti walla ho! / Dullhe di dhee vyayee ho!*\n\nRoughly: *Beautiful girl — who will think of you? Dulla Bhatti will. He gave his own daughter away in marriage.* The children who sing it going door to door are re-enacting the collection he made for the dowries, and the sweets they are given stand in for it.\n\nIt is worth saying plainly that Dulla Bhatti is a figure of folk memory. The historical record is thin and the ballads grew over centuries. What is not in doubt is that Punjab chose, for its midwinter festival, to remember a man for protecting girls — and sings it every January.\n\n## Why the fire, and what goes into it\n\nThe bonfire is lit after sunset and the gathering circles it clockwise. Into it go **til** (sesame), **gur** (jaggery), **rewri**, **phuliyan** (popcorn) and peanuts, with the words *Aadar aye dilather jaye* — may honour come and poverty leave.\n\nEach of these is a winter crop or a winter food. Sesame and jaggery are warming and are eaten across North India at this time of year for that plain reason. The fire marks the end of the long nights, and the offering is the season's own produce going back into it.\n\nLohri is also kept with particular warmth for a **first child** or a **newly married couple** in the household — their first Lohri is a family occasion, with the extended family invited.\n\n## What the festival is counting\n\nUnder the story and the songs, Lohri is an agricultural marker. The rabi crop has been sown and is in the ground; the hardest part of the winter is ending; the Sun is about to turn north at Makar Sankranti and the days will lengthen.\n\nThe same turn is kept across India under different names on the same days — **Makar Sankranti** in much of the north and west, **Pongal** in Tamil Nadu, **Magh Bihu** in Assam, **Uttarayan** in Gujarat. Lohri is Punjab's eve of it."
+ },
+ {
+  "slug": "mangal-dosha-cancellation",
+  "title": "Mangal Dosha Cancellation Rules: What Classical Texts Say",
+  "seoTitle": "Mangal Dosha Cancellation: The Rules, Plainly Stated",
+  "description": "Most charts called Manglik meet a cancellation. The classical rules for Mangal dosha cancellation, which houses count, and how often it applies at all.",
+  "category": "kundli-matching",
+  "primaryKeyword": "mangal dosha cancellation",
+  "secondaryKeywords": [
+   "manglik dosha cancellation rules",
+   "mangal dosha nivaran",
+   "is my mangal dosha cancelled",
+   "manglik marriage rules",
+   "kuja dosha cancellation"
+  ],
+  "intent": "informational",
+  "audience": "Families told a chart is Manglik and wanting the actual rules",
+  "answer": "**Mangal dosha** is counted when Mars sits in the **1st, 2nd, 4th, 7th, 8th or 12th** house, traditionally from the Lagna and also checked from the Moon and from Venus. Because that is six houses of twelve, a large share of all charts qualify before any cancellation is applied. Classical texts then give a long list of **cancellations** — Mars in its own or exalted sign, Mars aspected by Jupiter, both charts Manglik, Mars in certain signs in certain houses, and age. The practical position most astrologers reach is that **the dosha matters far less than families fear**, and that two Manglik charts are traditionally considered to balance each other.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/mangal-dosha-cancellation.webp",
+  "coverAlt": "A deep red glossy sphere behind a protective arc of golden light above a glass pedestal in a starry violet sky",
+  "tools": [
+   "/kundli-matching",
+   "/mangal-dosha-calculator"
+  ],
+  "related": [
+   "bhakoot-dosha",
+   "varna-koota",
+   "graha-maitri",
+   "tara-koota"
+  ],
+  "cta": {
+   "href": "/mangal-dosha-calculator",
+   "label": "Check a chart free",
+   "text": "Mars counted from Lagna, Moon and Venus, with cancellations applied"
+  },
+  "words": 790,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Which houses cause Mangal dosha?",
+    "a": "Mars in the 1st, 2nd, 4th, 7th, 8th or 12th. Most traditions count from the Lagna, many also from the Moon, and South Indian practice often from Venus as well."
+   },
+   {
+    "q": "What cancels Mangal dosha?",
+    "a": "The most widely accepted are Mars in its own sign or exalted, Mars aspected by Jupiter, and both partners' charts carrying the dosha. Several traditions also hold it weakens after about 28."
+   },
+   {
+    "q": "If both partners are Manglik, is it fine?",
+    "a": "That is the oldest practical position in the literature — two Manglik charts are considered to balance each other. It is the cancellation families most often rely on."
+   },
+   {
+    "q": "Does Mangal dosha mean I should not marry?",
+    "a": "No, and no classical text says so. It is read as a caution about friction, with a long list of conditions under which it does not apply at all."
+   },
+   {
+    "q": "Is Mangal dosha part of the 36 gunas?",
+    "a": "No. The 36 points come from the eight kootas. Mangal dosha is checked separately, which is why it is discussed even when a score is high."
+   }
+  ],
+  "references": [
+   {
+    "title": "Mangala Dosha",
+    "url": "https://en.wikipedia.org/wiki/Mangala_Dosha",
+    "note": "Wikipedia, on the condition and the cancellations claimed for it."
+   },
+   {
+    "title": "Kundali matching",
+    "url": "https://en.wikipedia.org/wiki/Kundali_matching",
+    "note": "Wikipedia, on the eight kootas and what sits outside them."
+   },
+   {
+    "title": "Mangala",
+    "url": "https://en.wikipedia.org/wiki/Mangala",
+    "note": "Wikipedia, on Mars as a graha."
+   }
+  ],
+  "body": "No single idea causes more worry in Indian matchmaking than Mangal dosha. It is also the idea most surrounded by cancellation rules — which tells you something about how the tradition itself regarded it. Here are the rules, stated plainly.\n\n## What the dosha is\n\nMangal dosha, also called Manglik or Kuja dosha, is counted when **Mars occupies the 1st, 2nd, 4th, 7th, 8th or 12th house**.\n\nThose six houses touch the body, the family, the home, the marriage itself, longevity and loss. The reasoning is that Mars — the graha of heat, haste and conflict — placed in any of them brings friction into married life.\n\nThree things are worth noticing immediately:\n\n- **Six of twelve houses qualify.** Before any other rule, roughly half of all charts are candidates.\n- **It is counted from more than one point.** Most traditions check from the **Lagna**; many also check from the **Moon**, and South Indian practice commonly checks from **Venus** too. A chart can be Manglik from one and not another.\n- **The 2nd house is not universal.** Some traditions omit it, which alone changes the answer for a great many people.\n\n## The cancellation rules\n\nClassical texts give these. Not every tradition uses all of them, and that is itself part of the honest picture.\n\n**By dignity.** Mars in its own sign (Aries or Scorpio) or exalted (Capricorn) is held to cancel the dosha — the reasoning being that a comfortable Mars does not act destructively.\n\n**By aspect.** Mars aspected by **Jupiter** is the most widely accepted cancellation of all. Jupiter's aspect is read as the strongest protective influence in the chart.\n\n**By mutual dosha.** If **both** charts carry Mangal dosha, tradition considers them to balance. This is the oldest practical remedy in the literature and the one most families actually use.\n\n**By sign and house.** A long list exists of specific placements held not to count — Mars in Leo or Aquarius in the 2nd, in Sagittarius or Pisces in the 12th, in Cancer or Capricorn in the 4th, in Aries or Scorpio in the 7th, and so on. The lists vary between texts.\n\n**By age.** Several traditions hold the dosha weakens or lapses after about 28, on the reasoning that Mars matures by then.\n\n**By the Moon's placement.** A strong Moon, or Mars conjunct the Moon, is held by some to neutralise it.\n\n## How to read all this honestly\n\nPut the two facts together. Six houses of twelve qualify, and then a long list of cancellations applies. The result is that a very large number of people are told they are Manglik, and a very large share of those meet at least one cancellation.\n\nThat is not a reason to dismiss the tradition. It is a reason to **finish the calculation** rather than stopping at the word. A chart is Manglik or not only after the cancellations have been checked — and our [Mangal dosha calculator](/mangal-dosha-calculator) applies them rather than only reporting the house.\n\nIt is also worth saying what the tradition does not say. Nothing in the classical literature supports refusing a match outright, and nothing supports the trade in expensive remedies that has grown around the idea. Where a dosha stands uncancelled, the oldest advice in the texts is simply to prefer a partner whose chart carries it too.\n\n## In the 36-point score\n\nMangal dosha is **not one of the eight kootas** and carries none of the 36 points. It is checked separately, alongside [Nadi and Bhakoot](/blog/bhakoot-dosha), which is why a match can score 30 of 36 and still be discussed at length — the conversation is about the doshas, not the score."
+ },
+ {
+  "slug": "mars-mahadasha",
+  "title": "Mars Mahadasha: Seven Years of Energy, Property and Courage",
+  "seoTitle": "Mars Mahadasha: What the 7 Years Actually Bring",
+  "description": "Mars Mahadasha runs seven years. What the period is read for, how its antardashas divide, which are demanding, and how placement changes everything.",
+  "category": "dasha",
+  "primaryKeyword": "mars mahadasha",
+  "secondaryKeywords": [
+   "mangal mahadasha effects",
+   "mars dasha 7 years",
+   "mars mahadasha antardasha",
+   "mars dasha good or bad",
+   "mangal dasha period"
+  ],
+  "intent": "informational",
+  "audience": "Anyone running a Mars period or about to enter one",
+  "answer": "**Mars Mahadasha** runs **seven years** and is read for **energy, property, courage, competition and decisions taken quickly**. Classical texts make Mars the commander of the graha court — the period tends to produce visible action rather than quiet accumulation, and it suits anyone with something to build or to fight for. Its costs are haste, accidents and conflict that could have waited. Mars shares its seven years with **Ketu**, and the two are read as the pair that cut: one outwardly, one inwardly.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/mars-mahadasha.webp",
+  "coverAlt": "A deep red glossy planet above a golden spear resting on a dark stone pedestal, lit in warm amber under a starry violet sky",
+  "tools": [
+   "/dasha-calculator",
+   "/free-kundli"
+  ],
+  "related": [
+   "ketu-mahadasha",
+   "venus-mahadasha",
+   "jupiter-mahadasha",
+   "mars-retrograde-2027"
+  ],
+  "cta": {
+   "href": "/dasha-calculator",
+   "label": "See your dasha sequence",
+   "text": "Every mahadasha and antardasha with exact dates, free"
+  },
+  "words": 819,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How long is Mars Mahadasha?",
+    "a": "Seven years. It shares that length with Ketu, and the two are the shortest periods after the Sun's six."
+   },
+   {
+    "q": "What comes after Mars Mahadasha?",
+    "a": "Rahu, for eighteen years. Seven decisive years running into eighteen ambitious ones is why people often date a whole phase of life from the start of a Mars period."
+   },
+   {
+    "q": "Which Mars antardasha is hardest?",
+    "a": "Mars–Saturn is most often reported as difficult, because the two are natural enemies and the mix of haste and delay is frustrating. Mars–Venus and Mars–Jupiter are usually easier."
+   },
+   {
+    "q": "Is Mars Mahadasha good for buying property?",
+    "a": "Mars is the karaka of land, so property matters are active in this period. Whether buying goes well depends on Mars's dignity and the houses it rules in your chart, not on the dasha alone."
+   },
+   {
+    "q": "What if my Mars is debilitated?",
+    "a": "Mars is debilitated in Cancer. The period is not a disaster, but it tends to ask for patience and cooperation — the two things a Mars period least naturally supplies. Check whether anything cancels the debilitation before concluding much."
+   }
+  ],
+  "references": [
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on the Vimshottari system and its 120-year cycle."
+   },
+   {
+    "title": "Mangala",
+    "url": "https://en.wikipedia.org/wiki/Mangala",
+    "note": "Wikipedia, on Mars as a graha and its significations."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on dignity, rulership and the houses."
+   }
+  ],
+  "body": "A Mars period is the one people describe afterwards as the stretch when things happened. Whether they happened well is a different question, and it depends almost entirely on where Mars sits. Here is what the seven years are actually read for.\n\n## Seven years, and where they sit\n\nThe nine Vimshottari mahadashas add to 120 years:\n\n| Graha | Years |\n|---|---|\n| Ketu | 7 |\n| Venus | 20 |\n| Sun | 6 |\n| Moon | 10 |\n| Mars | 7 |\n| Rahu | 18 |\n| Jupiter | 16 |\n| Saturn | 19 |\n| Mercury | 17 |\n\nMars sits fifth in the order, between the Moon's ten and Rahu's eighteen. That handover matters: seven decisive years running into eighteen ambitious ones is a long stretch of forward motion, and people often date a whole phase of their life from the start of the Mars period.\n\nIt also shares its seven years with **Ketu**, the only other graha given that span. Classical texts treat the pair as the two that cut — Mars outwardly through action and conflict, Ketu inwardly through detachment.\n\n## What the period is read for\n\n- **Property and land.** Mars is the karaka of land. Buying, building and disputes over property cluster in this period more than any other.\n- **Courage and initiative.** The push to start something, leave something, or say the thing that has gone unsaid.\n- **Competition.** Sport, litigation, tenders, anything with an opponent. Mars does well where there is one.\n- **Siblings**, particularly younger ones, which Mars also signifies.\n- **Physical work and physical risk.** Energy with somewhere to go is productive; energy without an outlet becomes accidents and arguments.\n\nThe costs are the same qualities unsupervised: haste, injury, burnt bridges, and legal fights entered because they felt righteous at the time.\n\n## It depends on where Mars sits\n\nA dasha name tells you the subject; the chart tells you the result. For Mars, check:\n\n1. **The houses Mars rules** in your chart — that is what the period will actually be about. Mars rules two signs, Aries and Scorpio, so for most Ascendants it governs two quite different areas.\n2. **The house Mars occupies.** Mars in the 10th gives a career-shaped seven years; in the 4th, property and home; in the 6th, competition and disputes, which Mars handles well.\n3. **Its dignity.** Mars is exalted in Capricorn, debilitated in Cancer, and in its own signs in Aries and Scorpio. A debilitated Mars dasha is not a disaster but it asks for more patience than the native usually has.\n4. **Whether Mars is a Yogakaraka.** For Cancer and Leo Ascendants, Mars rules both a kendra and a trikona, which makes its period unusually constructive.\n\n## The antardashas inside it\n\nThe seven years divide between all nine grahas in Vimshottari order, starting from Mars:\n\n| Antardasha | Approx. duration |\n|---|---|\n| Mars–Mars | 4 months 27 days |\n| Mars–Rahu | 1 year 18 days |\n| Mars–Jupiter | 11 months 6 days |\n| Mars–Saturn | 1 year 1 month 9 days |\n| Mars–Mercury | 11 months 27 days |\n| Mars–Ketu | 4 months 27 days |\n| Mars–Venus | 1 year 2 months |\n| Mars–Sun | 4 months 6 days |\n| Mars–Moon | 7 months |\n\n**Mars–Saturn** is the one most often reported as difficult: the two are natural enemies, and the combination of haste and delay tends to produce frustration. **Mars–Venus** and **Mars–Jupiter** are generally the easier stretches.\n\n## Is Mars Mahadasha bad?\n\nNo. It is among the more productive periods for anyone with something concrete to do — a business to start, a property to buy, a qualification to fight for. What makes it hard is having no outlet: Mars without a task turns on whatever is nearest, which is usually a relationship or a colleague.\n\nThe practical advice classical texts give amounts to **give it somewhere to go**. Physical training, a demanding project, a competitive field. We do not sell remedies, and this placement needs none.\n\nIf a [Mars retrograde](/blog/mars-retrograde-2027) falls inside your Mars period, the usual reading applies more strongly: that stretch favours finishing and repairing over starting."
+ },
+ {
+  "slug": "mars-retrograde-2027",
+  "title": "Mars Retrograde in Leo, January 2027: Effects by Moon Sign",
+  "seoTitle": "Mars Retrograde 2027: Dates and Effects by Moon Sign",
+  "description": "Mars turns retrograde in Leo on 10 January 2027 and direct in Cancer on 1 April. The exact dates, what the 81 days ask for, and a note for each Moon sign.",
+  "category": "dasha",
+  "primaryKeyword": "mars retrograde 2027",
+  "secondaryKeywords": [
+   "mars retrograde january 2027",
+   "mangal vakri 2027",
+   "mars retrograde in leo",
+   "mars retrograde effects moon sign",
+   "mars direct april 2027"
+  ],
+  "intent": "informational",
+  "audience": "Readers planning launches, purchases or disputes in early 2027",
+  "answer": "**Mars turns retrograde on Sunday 10 January 2027 in Leo** and stays retrograde for **81 days**, turning **direct on Thursday 1 April 2027 in Cancer**. It backs across the sign boundary into Cancer on **Tuesday 9 March** and does not return to Leo until **Monday 26 April**. A retrograde Mars is not a stop sign; classical texts read it as **energy turned inward** — the period favours finishing, repairing and reconsidering over starting, buying and confronting.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/mars-retrograde-2027.webp",
+  "coverAlt": "A deep red glossy planet Mars with a faint reversed arc of light behind it, above a glass pedestal in a starry violet sky",
+  "tools": [
+   "/gochar",
+   "/free-kundli",
+   "/panchang"
+  ],
+  "related": [
+   "transits-2027-vedic-astrology",
+   "mars-mahadasha",
+   "rahu-in-7th-house",
+   "saturn-in-12th-house"
+  ],
+  "cta": {
+   "href": "/gochar",
+   "label": "See the 2027 transits",
+   "text": "Every sign change and station, counted from your own Moon"
+  },
+  "words": 891,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When is Mars retrograde in 2027?",
+    "a": "Mars turns retrograde on Sunday 10 January 2027 in Leo and turns direct on Thursday 1 April 2027 in Cancer — 81 days."
+   },
+   {
+    "q": "Which signs does Mars retrograde through?",
+    "a": "It begins in Leo, backs into Cancer on 9 March, and turns direct there on 1 April. It re-enters Leo on 26 April, so the same stretch of zodiac is crossed three times."
+   },
+   {
+    "q": "What should I avoid during Mars retrograde?",
+    "a": "Launching ventures, buying property or vehicles, elective surgery that can wait, and starting disputes. Repairs, finishing stalled work and resolving old disagreements are well placed instead."
+   },
+   {
+    "q": "Is Mars retrograde bad for everyone?",
+    "a": "No. It is read from your Moon sign, so the house it falls in differs for each person, and a strong natal Mars handles it easily. Capricorn and Leo Moons tend to feel this one most."
+   },
+   {
+    "q": "Does Mars retrograde cause Mangal dosha?",
+    "a": "No. Mangal dosha depends on where Mars was at your birth. A transit, retrograde or not, does not create or remove it."
+   }
+  ],
+  "references": [
+   {
+    "title": "Apparent retrograde motion",
+    "url": "https://en.wikipedia.org/wiki/Apparent_retrograde_motion",
+    "note": "Wikipedia, on why an outer planet appears to move backwards."
+   },
+   {
+    "title": "Mars",
+    "url": "https://en.wikipedia.org/wiki/Mars",
+    "note": "Wikipedia, on the planet's orbit and synodic period."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on gochara and reading transits from the Moon."
+   }
+  ],
+  "body": "Mars spends about one year in nine moving backwards against the stars, and 2027 opens inside one of those stretches. Here are the exact dates, what a retrograde Mars actually changes, and a short note for each Moon sign.\n\n## The dates\n\n| Event | Date |\n|---|---|\n| Mars enters Leo | Thursday 12 November 2026 |\n| **Mars turns retrograde in Leo** | **Sunday 10 January 2027** |\n| Mars backs into Cancer | Tuesday 9 March 2027 |\n| **Mars turns direct in Cancer** | **Thursday 1 April 2027** |\n| Mars re-enters Leo | Monday 26 April 2027 |\n| Mars leaves Leo for Virgo | Sunday 4 July 2027 |\n\nEighty-one days retrograde. Note the shape of it: Mars goes backwards far enough to leave Leo entirely, spends three and a half weeks of the retrograde in Cancer, and then has to cover the same ground twice more. Anything in your chart between late Cancer and mid Leo gets visited three times before July.\n\n## What retrograde actually means\n\nMars does not reverse. The apparent backward motion is a trick of perspective: Earth is on a faster inner orbit and overtakes Mars, so against the far background of stars Mars appears to slide backwards for a while. The same effect makes a slower car seem to drift backwards as you pass it.\n\nWhat classical Jyotisha does with this is treat the planet's significations as **turned inward**. Mars is the graha of action, courage, property and confrontation. Retrograde, those do not stop; they stop pointing outward:\n\n- **Starting becomes finishing.** The energy is there, but it attaches to what is already begun.\n- **Confrontation becomes rumination.** Arguments get rehearsed rather than had — and then had anyway, later, with more force.\n- **Buying becomes reviewing.** Property and vehicle decisions taken now tend to get revisited.\n\nThe practical reading that holds up: **this is a good quarter to repair, revisit and complete, and a poor one to launch, sign or escalate.**\n\n## What tradition suggests for the 81 days\n\nFavoured — finishing stalled work, repairs to property or vehicle, returning to an old skill, physical training with care, resolving an old dispute quietly.\n\nNot favoured — launching a venture, buying property or a vehicle, elective surgery that can wait, starting a legal fight, confronting someone while angry.\n\nNone of this is a prohibition. A retrograde Mars is a headwind, not a wall, and plenty of businesses have opened under one.\n\n## By Moon sign\n\nCount from your **Moon sign**, which is how gochara is read in Indian astrology — not from your Sun sign. Mars is retrograde in Leo, then Cancer.\n\n- **Aries** — Mars in your 5th, then 4th. Creative work and children's matters come back round; home repairs are well placed.\n- **Taurus** — 4th, then 3rd. Property and the home hold the attention. Hold off on buying; fix what you have.\n- **Gemini** — 3rd, then 2nd. Courage and communication; be careful with words and with spending.\n- **Cancer** — 2nd, then 1st. Family finances, then yourself. The last three weeks are the ones to pace.\n- **Leo** — 1st, then 12th. Mars on your own sign: energy with nowhere to put it. Train, do not argue.\n- **Virgo** — 12th, then 11th. Expense and rest, then gains. A quiet start and a better finish.\n- **Libra** — 11th, then 10th. Income and then career; good for consolidating, not for jumping.\n- **Scorpio** — 10th, then 9th. Your own lord in the career house. Visible pressure at work; avoid ultimatums.\n- **Sagittarius** — 9th, then 8th. Travel and beliefs, then a more inward stretch. Watch the handover in March.\n- **Capricorn** — 8th, then 7th. The most demanding placement of the set. Partnerships need patience.\n- **Aquarius** — 7th, then 6th. Partnership friction that eases once Mars moves on. Let disputes cool.\n- **Pisces** — 6th, then 5th. Good for clearing debts and competitive work; children's matters later.\n\nThese are leanings, not forecasts. A transit is read against the whole chart, and a strong natal Mars carries a retrograde far more easily than a weak one. Our [gochar page](/gochar) counts the 2027 transits from your own Moon.\n\n## Mars retrograde and Mangal dosha\n\nThey are unrelated. [Mangal dosha](/kundli-matching) is about where Mars sat **at birth**; a retrograde now does not create it, worsen it or cancel it. Anyone told that a current transit has given them Mangal dosha has been told something the tradition does not say."
+ },
+ {
+  "slug": "rahu-in-1st-house",
+  "title": "Rahu in the 1st House: Personality, Presence and Health",
+  "seoTitle": "Rahu in the 1st House: Personality, Presence, Health",
+  "description": "Rahu in the 1st house shapes how you come across before you speak. What it gives, the health note worth knowing, and why the sign matters more than Rahu.",
+  "category": "planets-and-houses",
+  "primaryKeyword": "rahu in 1st house",
+  "secondaryKeywords": [
+   "rahu in first house",
+   "rahu in lagna",
+   "rahu in ascendant effects",
+   "rahu 1st house personality",
+   "ketu in 7th house"
+  ],
+  "intent": "informational",
+  "audience": "Readers with Rahu on the Ascendant who want a measured reading",
+  "answer": "**Rahu in the 1st house** sits on the Ascendant, the point that describes the body, the temperament and the impression a person makes before they say anything. It is read for **an unusual or magnetic presence**, **strong ambition**, and **a self that is built rather than inherited** — people with this placement often look or live quite differently from their family. The cost side is restlessness and a tendency to be read wrongly by others. Because Rahu owns no sign, the **rising sign and its lord** decide far more than Rahu's presence alone.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/rahu-in-1st-house.webp",
+  "coverAlt": "A dark smoky orb haloed in violet light hovering at the centre of a glass archway on a lit stone platform under a starry sky",
+  "tools": [
+   "/free-kundli",
+   "/ascendant-calculator"
+  ],
+  "related": [
+   "rahu-in-7th-house",
+   "rahu-in-10th-house",
+   "saturn-in-12th-house",
+   "chandra-kundli"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Find your Ascendant",
+   "text": "Your rising sign and every placement, free and on your device"
+  },
+  "words": 847,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Rahu in the 1st house good or bad?",
+    "a": "Both, in a specific way: it gives a noticeable presence and strong drive, and costs restlessness and being misread. Its comfort depends heavily on the rising sign — it sits more easily in Aquarius or Virgo than in Leo or Scorpio."
+   },
+   {
+    "q": "Does Rahu in the 1st house affect appearance?",
+    "a": "Classical texts associate it with an unusual or striking appearance rather than a conventional one, and with people who change how they present themselves over their life. It is a description of impression, not of beauty."
+   },
+   {
+    "q": "What does Rahu in the 1st mean for health?",
+    "a": "Texts connect it with conditions that are hard to diagnose rather than with a specific illness, and with the head — headaches or disturbed sleep. It is a reason to get odd symptoms checked, not a prediction of anything."
+   },
+   {
+    "q": "Why does Ketu in the 7th matter here?",
+    "a": "The nodes are always exactly opposite, so Rahu in the 1st always means Ketu in the 7th. It is read as a certain detachment in close partnership, which is the cost side of a strongly built self."
+   },
+   {
+    "q": "Are remedies needed for Rahu in the 1st house?",
+    "a": "No. It is a tendency, not a defect. Finishing what you start and tending the relationships at the other end of the axis does more than anything that can be bought."
+   }
+  ],
+  "references": [
+   {
+    "title": "Rahu",
+    "url": "https://en.wikipedia.org/wiki/Rahu",
+    "note": "Wikipedia, on the ascending lunar node as a shadow graha."
+   },
+   {
+    "title": "Ascendant",
+    "url": "https://en.wikipedia.org/wiki/Ascendant",
+    "note": "Wikipedia, on the rising sign and the 1st house."
+   },
+   {
+    "title": "Lunar node",
+    "url": "https://en.wikipedia.org/wiki/Lunar_node",
+    "note": "Wikipedia, on why Rahu and Ketu are always opposite."
+   }
+  ],
+  "body": "The 1st house is the one people meet first. Rahu placed there produces one of the most commented-on signatures in a chart — and one of the most over-dramatised. Here is a measured reading.\n\n## What the 1st house is\n\nThe Lagna or Ascendant is the sign rising on the eastern horizon at birth. The 1st house that begins there is read for the **body, the constitution, the temperament and the impression you make** — the self as it presents, before anything else about you is known.\n\nIt is also a kendra, one of the four pillar houses, and the most personal point in the chart. Anything sitting there colours everything else.\n\n## What Rahu does there\n\nRahu is a **chhaya graha**, a shadow with no body of its own, read for ambition, the foreign and the unprecedented. On the Ascendant that tends to give:\n\n- **A presence people notice.** Not necessarily conventional attractiveness — something harder to place. The word that recurs in classical descriptions is magnetic.\n- **A self that is constructed.** People with this placement frequently end up living a life their family did not model: a different city, a different language, a different trade.\n- **Ambition pointed at the self.** Not only career, but reinvention — appearance, name, accent, body.\n- **Being misread.** The impression made is strong but not accurate, so first impressions often need correcting.\n\nAnd the plainer costs: restlessness, a difficulty settling, and a tendency to chase the next version of oneself rather than inhabit the current one.\n\n## The health note\n\nClassical texts connect Rahu in the 1st with conditions that are **hard to diagnose** rather than with any particular illness — something intermittent, or something that takes a while to get a name. The sensible reading of that is not fear; it is a nudge to get odd symptoms looked at properly rather than waiting.\n\nRahu is also associated with the head in the body, which is where some texts place headaches or disturbed sleep for this placement.\n\nNone of this is a prediction, and nothing in a chart should be used in place of a doctor.\n\n## The sign matters more than the placement\n\nRahu owns no sign, so it has no nature of its own to express. It borrows. A reading that says \"Rahu in the 1st\" and stops has barely started. What to look at:\n\n1. **The rising sign itself.** Rahu rising in Aquarius or Virgo — signs where it is traditionally comfortable — behaves very differently from Rahu rising in Leo or Scorpio.\n2. **The Lagna lord: where it sits and how strong it is.** This is the real subject of the reading. Rahu amplifies whatever the Lagna lord is doing.\n3. **Ketu in the 7th**, always, because the nodes are one axis. Rahu's reach for a self in the 1st is paid for by Ketu's detachment in the house of partnership — which is why this placement is often read alongside a certain distance in close relationships. [Ketu in the 7th](/blog/rahu-in-7th-house) is the other end of the same story.\n4. **Any aspect on the Ascendant**, particularly Jupiter's, which steadies this placement more than anything else.\n\n## Reading it without fear\n\nThe honest summary: Rahu in the 1st gives presence and drive, and charges for them in restlessness. It is strongly associated with people who build something from a standing start, and with people who are never quite finished rebuilding themselves.\n\nWhat helps is nothing bought. It is finishing things before starting the next, and treating the 7th-house end of the axis — the people close to you — as deliberately as the 1st-house end. We do not sell remedies for this or any placement."
+ },
+ {
+  "slug": "raj-yoga-in-kundli",
+  "title": "Raj Yoga in Kundli: Kendra-Trikona Combinations Explained",
+  "seoTitle": "Raj Yoga in Kundli: Kendra-Trikona, Explained Simply",
+  "description": "Raj Yoga forms when a kendra lord joins a trikona lord. How it is actually counted, why Yogakaraka planets matter, and what a raj yoga does not promise.",
+  "category": "yogas-and-doshas",
+  "primaryKeyword": "raj yoga in kundli",
+  "secondaryKeywords": [
+   "kendra trikona raj yoga",
+   "yogakaraka planet",
+   "raj yoga meaning astrology",
+   "viparita raj yoga",
+   "how many raj yogas in my kundli"
+  ],
+  "intent": "informational",
+  "audience": "Readers who have been told they have a raj yoga and want to know what it means",
+  "answer": "A **Raj Yoga** forms when the lord of a **kendra** (1st, 4th, 7th, 10th) and the lord of a **trikona** (1st, 5th, 9th) are connected — by conjunction, by mutual aspect, or by exchanging signs. The kendras are the pillars of a chart and the trikonas its houses of fortune, so the combination is read as **capability joined to luck**. A single planet that rules both at once is a **Yogakaraka**, the strongest form of it. Raj yogas are **common**, they are not a promise of wealth or power, and their results arrive in the **dasha** of the planets that form them.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/raj-yoga-in-kundli.webp",
+  "coverAlt": "Two glowing golden spheres joined by an arc of light above a glass throne-like pedestal in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "wealth-in-kundli",
+   "career-astrology",
+   "d10-chart",
+   "12-houses-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See the yogas in your chart",
+   "text": "Every classical combination your chart forms, free"
+  },
+  "words": 932,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is a Raj Yoga in a kundli?",
+    "a": "A connection between the lord of a kendra (1st, 4th, 7th, 10th) and the lord of a trikona (1st, 5th, 9th) — by conjunction, mutual aspect or exchange of signs. It is read as capability joined to fortune."
+   },
+   {
+    "q": "What is a Yogakaraka planet?",
+    "a": "A single planet that rules both a kendra and a trikona for your Ascendant, so it carries the raj yoga by itself. Saturn for Taurus and Libra, Mars for Cancer and Leo, Venus for Capricorn and Aquarius."
+   },
+   {
+    "q": "Does a Raj Yoga mean I will be rich?",
+    "a": "No. It indicates a capacity to rise in whatever the rest of the chart supports. Wealth specifically is read from the 2nd and 11th houses, which form their own combinations."
+   },
+   {
+    "q": "When does a Raj Yoga give results?",
+    "a": "In the mahadasha or antardasha of the planets that form it. A yoga whose planets never get a period during the person's working life may give very little."
+   },
+   {
+    "q": "Is Viparita Raj Yoga the same thing?",
+    "a": "No. It forms from the lords of the 6th, 8th and 12th sitting in each other's houses, and is read as gain through difficulty. The name is similar but the combination is unrelated."
+   }
+  ],
+  "references": [
+   {
+    "title": "Raja yogas",
+    "url": "https://en.wikipedia.org/wiki/Raja_yogas",
+    "note": "Wikipedia, on the combinations and their classical sources."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on kendras, trikonas and house lordship."
+   },
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on how yogas are timed through planetary periods."
+   }
+  ],
+  "body": "\"You have a raj yoga\" is one of the most frequently said sentences in Indian astrology, and one of the least often explained. Here is what the combination actually is, why most charts have one, and what it does and does not promise.\n\n## Kendras and trikonas\n\nThe twelve houses are not equal in weight. Two groups carry most of the reading:\n\n**Kendras** — the 1st, 4th, 7th and 10th. The angular or pillar houses. They are the structure of a life: the self, the home, the partnership, the work. A planet in a kendra has strength and visibility.\n\n**Trikonas** — the 1st, 5th and 9th. The trines. They are read for fortune, merit and dharma — what comes to you rather than what you build. The 9th in particular is considered the most auspicious house in the chart.\n\nThe 1st house belongs to both, which is why the Lagna lord appears so often in these combinations.\n\n## How a Raj Yoga forms\n\nA raj yoga is a **relationship between a kendra lord and a trikona lord**. The relationship can be:\n\n- **Conjunction** — the two planets sitting together in one sign.\n- **Mutual aspect** — each throwing an aspect onto the other.\n- **Parivartana** — exchanging signs, so each sits in the sign the other rules. This is held to be the strongest connection of the three.\n- **Placement** — one sitting in the other's house, which is a weaker form that some traditions count.\n\nThe reasoning is straightforward once the houses are clear: a kendra lord brings capability and position, a trikona lord brings fortune and merit, and joining them means the capability is backed by luck rather than running on effort alone.\n\n## Yogakaraka: one planet doing both jobs\n\nFor some Ascendants, a single planet rules **both a kendra and a trikona**. Such a planet is a **Yogakaraka**, and it is the most powerful form of this combination — no connection is needed, because the raj yoga is built into the planet itself.\n\n| Ascendant | Yogakaraka |\n|---|---|\n| Taurus | Saturn (rules 9th and 10th) |\n| Libra | Saturn (rules 4th and 5th) |\n| Cancer | Mars (rules 5th and 10th) |\n| Leo | Mars (rules 4th and 9th) |\n| Capricorn | Venus (rules 5th and 10th) |\n| Aquarius | Venus (rules 4th and 9th) |\n\nIf you have one of these Ascendants, that planet's **mahadasha and antardasha** are the periods that carry the most weight in your chart. It is the single most useful thing to know from this whole subject.\n\n## Why most charts have one\n\nThere are four kendras and three trikonas, with the 1st shared. Across nine grahas and twelve signs, the arithmetic makes some connection between those lords very likely. Add the six Ascendants that come with a Yogakaraka built in and the result is that **raj yogas are common**.\n\nThat is worth saying because the name sounds rare. *Raja* means king, and the phrase gets sold as though it predicts one. What the combination actually indicates is a **capacity to rise** — in whatever field and at whatever scale the rest of the chart supports.\n\n## What a raj yoga does not promise\n\n- **It is not a promise of wealth.** Money is read from the 2nd and 11th houses and their lords. A [dhana yoga](/blog/wealth-in-kundli) is a different combination.\n- **It is not automatic.** A raj yoga formed by two weak, debilitated or badly placed planets gives little. Strength of the participants matters more than the existence of the yoga.\n- **It has no timing of its own.** The results arrive in the **dasha and antardasha of the planets that form it** — which may fall early in life, late, or at a point where little can be done with them.\n- **It can be cancelled.** A yoga whose planets are afflicted, combust or in the 6th, 8th or 12th from each other is weakened by most reckonings.\n\n## Viparita Raj Yoga: the reverse one\n\nThere is a separate and often-misread combination. When the lords of the **6th, 8th and 12th** — the difficult houses — sit in each other's houses, the result is a **Viparita Raj Yoga**: *viparita* meaning reversed.\n\nIt is read as gain arriving through difficulty, the obstacle houses cancelling one another out. The three named forms are **Harsha** (6th lord), **Sarala** (8th lord) and **Vimala** (12th lord). It is a genuine classical combination and it has nothing to do with the kendra-trikona one."
+ },
+ {
+  "slug": "wealth-in-kundli",
+  "title": "Wealth in a Kundli: Reading the 2nd and 11th Houses",
+  "seoTitle": "Wealth in a Kundli: The 2nd and 11th Houses, Explained",
+  "description": "Money in a chart is read from the 2nd and 11th houses, their lords and the dhana yogas between them. What each house covers and what the combinations mean.",
+  "category": "life-questions",
+  "primaryKeyword": "wealth in kundli",
+  "secondaryKeywords": [
+   "dhana yoga",
+   "2nd house wealth astrology",
+   "11th house gains",
+   "money in kundli",
+   "wealth yoga in horoscope"
+  ],
+  "intent": "informational",
+  "audience": "Readers who want to know how money is actually read in a chart",
+  "answer": "Money in a Vedic chart is read mainly from two houses. The **2nd** is **accumulated wealth** — savings, possessions, and what stays. The **11th** is **income and gains** — what comes in, and from where. A **dhana yoga** forms when the lords of these houses connect with each other or with the 1st, 5th or 9th. Wealth is also read from the **Ashtakavarga bindus** in those houses and from which **dasha** is running, because a combination only pays out during the period of the planets that form it.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/wealth-in-kundli.webp",
+  "coverAlt": "A glass bowl filled with glowing golden coins on a dark pedestal, with faint golden light rising from it in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "raj-yoga-in-kundli",
+   "career-astrology",
+   "business-or-job-in-kundli",
+   "d10-chart"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your 2nd and 11th houses",
+   "text": "Your chart with every house, lord and yoga, free"
+  },
+  "words": 876,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Which house is for money in a kundli?",
+    "a": "Two: the 2nd for accumulated wealth and savings, and the 11th for income and gains. They are read together, because inflow and retention are different things."
+   },
+   {
+    "q": "What is a dhana yoga?",
+    "a": "A combination where the lords of the wealth houses — the 2nd and 11th — connect with each other or with the lords of the 1st, 5th or 9th, by conjunction, mutual aspect or exchange of signs."
+   },
+   {
+    "q": "Is a raj yoga the same as a wealth yoga?",
+    "a": "No. A raj yoga joins a kendra lord with a trikona lord and indicates rise in standing. A dhana yoga joins the money houses. A chart can have one without the other."
+   },
+   {
+    "q": "What are Ashtakavarga bindus?",
+    "a": "A numerical score for each house out of 56, averaging about 28. A 2nd or 11th house above 28 is read as giving stronger results; below, as requiring more effort."
+   },
+   {
+    "q": "When will the wealth combinations in my chart work?",
+    "a": "During the mahadasha and antardasha of the planets that form them. The combination is the capacity; the dasha is the timing."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and their significations."
+   },
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on how combinations are timed."
+   },
+   {
+    "title": "Raja yogas",
+    "url": "https://en.wikipedia.org/wiki/Raja_yogas",
+    "note": "Wikipedia, on the combinations wealth yogas are often confused with."
+   }
+  ],
+  "body": "Almost every question people bring to a chart eventually becomes a question about money. Vedic astrology reads it from two houses rather than one, and the difference between them is the most useful thing to understand first.\n\n## The 2nd house: what stays\n\nThe 2nd is read for **accumulated wealth** — savings, possessions, the family's resources, and also speech and food. It is what you hold rather than what arrives.\n\nA strong 2nd house and a well-placed 2nd lord describe someone who keeps what they get. A weak one describes money that passes through: earned and spent, with little settling.\n\n## The 11th house: what comes in\n\nThe 11th is read for **gains and income** — the inflow, from any source: salary, business, dividends, gifts, the proceeds of a network. It is also the house of friends and of elder siblings, and the connection is not accidental; classical texts read gains as arriving largely through other people.\n\nA strong 11th describes good inflow. It says nothing about whether any of it stays, which is the 2nd house's job.\n\n**The two together are the reading.** A strong 11th with a weak 2nd is high earnings and nothing saved. A strong 2nd with a weak 11th is careful management of a modest income. Both strong is the picture everyone wants, and it is less common than either on its own.\n\n## The supporting houses\n\nThree more come into a full reading:\n\n- **The 1st** — you are the one who has to act. A weak Lagna lord undermines any wealth combination.\n- **The 5th** — speculation, investments, and what classical texts call purva punya, merit carried in.\n- **The 9th** — fortune, and in many readings the father's resources.\n\nThe 6th, 8th and 12th are the counterweight: debt, sudden loss and expenditure respectively. A chart is read for both sides.\n\n## Dhana yogas\n\nA **dhana yoga** — wealth combination — forms when the lords of the money houses connect. The commonest forms:\n\n- **2nd lord and 11th lord** conjunct, in mutual aspect, or exchanging signs. The plainest wealth combination there is.\n- **2nd or 11th lord** connected with the **1st, 5th or 9th** lord.\n- **Parivartana** — two of these lords exchanging signs, which is held to be the strongest connection.\n\nThese are distinct from the [raj yogas](/blog/raj-yoga-in-kundli), which join kendra and trikona lords and indicate rise in standing rather than money. A chart can have several raj yogas and no dhana yoga, which describes a well-regarded person who is not wealthy — a combination most people can think of an example of.\n\n## Ashtakavarga: the sanity check\n\nBeyond the yogas, there is a numerical measure worth knowing. **Sarvashtakavarga** assigns each house a score in bindus, out of a possible 56, with the average around 28.\n\nA 2nd or 11th house carrying **more than 28 bindus** is read as giving stronger results; below that, as needing more effort for the same return. It is a quick check that often tempers an impressive-sounding yoga, and it is one of the few places Vedic astrology gives you a number to compare against.\n\n## Timing: the part most readings skip\n\nA wealth combination in a chart is a **capacity**, not an event. It pays out during the **mahadasha and antardasha of the planets that form it**.\n\nThis is why two people with identical dhana yogas can have very different lives: one gets the relevant dasha at 32 and the other at 71. When someone asks a chart when money will come, the honest answer is found in the dasha sequence, not in the yoga list.\n\nOur [dasha calculator](/dasha-calculator) gives the sequence with dates, which is the other half of any wealth reading.\n\n## What a chart will not tell you\n\nIt will not give an amount, a date or a stock. Anyone offering those from a birth chart is selling something. What the chart describes is a shape — whether money tends to arrive or to stay, through what kind of channel, and in which stretches of life the conditions are easier.\n\nWe do not sell gemstones, yantras or remedies for wealth, and nothing in a chart requires buying one."
+ },
+ {
   "slug": "amavasya-2027",
   "title": "Amavasya Dates 2027: All 13 New Moons, with Pitru Paksha",
   "seoTitle": "Amavasya 2027: All 13 Dates and What Each One Is For",
