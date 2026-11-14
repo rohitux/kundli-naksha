@@ -3,6 +3,652 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "gajakesari-yoga",
+  "title": "Gajakesari Yoga: Meaning, Conditions and Myths",
+  "seoTitle": "Gajakesari Yoga: The Real Conditions, and the Myths",
+  "description": "Gajakesari forms when Jupiter sits in a kendra from the Moon. The actual condition, why it is common, what strengthens it and what it does not promise.",
+  "category": "yogas-and-doshas",
+  "primaryKeyword": "gajakesari yoga",
+  "secondaryKeywords": [
+   "gajakesari yoga meaning",
+   "gaja kesari yoga conditions",
+   "is gajakesari yoga rare",
+   "gajakesari yoga effects"
+  ],
+  "intent": "informational",
+  "audience": "Readers told they have Gajakesari and wanting the real conditions",
+  "answer": "**Gajakesari Yoga** forms when **Jupiter occupies a kendra — the 1st, 4th, 7th or 10th — counted from the Moon**. That is the whole condition, and because four of twelve houses qualify, it appears in roughly **one chart in three**. It is read for **judgement others defer to, a good name, and support from people of influence**. It is **not rare**, it is **not a promise of wealth**, and its strength depends entirely on the condition of Jupiter and the Moon — a debilitated or combust Jupiter forms the yoga on paper and delivers little.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/gajakesari-yoga.webp",
+  "coverAlt": "A golden elephant form and a silver moon sphere side by side above a glass pedestal in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "raj-yoga-in-kundli",
+   "dhan-yoga",
+   "moon-mahadasha",
+   "wealth-in-kundli"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See the yogas in your chart",
+   "text": "Every classical combination your chart forms, free"
+  },
+  "words": 759,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What is Gajakesari Yoga?",
+    "a": "Jupiter occupying a kendra — the 1st, 4th, 7th or 10th — counted from the Moon. It is read for good judgement, a good name and support from influential people."
+   },
+   {
+    "q": "Is Gajakesari Yoga rare?",
+    "a": "No. Four of twelve houses qualify, so it appears in roughly one chart in three. Strong Gajakesari, with a dignified Jupiter and a bright Moon, is much less common."
+   },
+   {
+    "q": "Is it counted from the Moon or the Lagna?",
+    "a": "From the Moon. Jupiter in a kendra from the Ascendant is a different and also useful placement, but it is not Gajakesari."
+   },
+   {
+    "q": "Does Gajakesari Yoga make you rich?",
+    "a": "Not by itself. It is read for judgement and reputation. Wealth is read from the 2nd and 11th houses and their lords."
+   },
+   {
+    "q": "What cancels Gajakesari Yoga?",
+    "a": "A debilitated or combust Jupiter is the main one — several texts disqualify the yoga outright in those cases. A weak Moon, or heavy affliction from Saturn or Rahu, reduces it."
+   }
+  ],
+  "references": [
+   {
+    "title": "Gaja Kesari Yoga",
+    "url": "https://en.wikipedia.org/wiki/Gaja_Kesari_Yoga",
+    "note": "Wikipedia, on the combination and its classical sources."
+   },
+   {
+    "title": "Brihaspati",
+    "url": "https://en.wikipedia.org/wiki/Brihaspati",
+    "note": "Wikipedia, on Jupiter as a graha."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on kendras, dignity and combustion."
+   }
+  ],
+  "body": "Gajakesari is the yoga most often announced and least often qualified. The name is wonderful — *gaja* the elephant, *kesari* the lion — and the condition is simpler than the reputation suggests.\n\n## The condition\n\n**Jupiter in a kendra from the Moon.** Kendras are the 1st, 4th, 7th and 10th, so Jupiter must be in the same sign as the Moon, or the 4th, 7th or 10th from it.\n\nCount from the Moon, not from the Lagna. This is the most common mistake: a chart with Jupiter in a kendra from the *Ascendant* has something worth having, but it is not Gajakesari.\n\nThat is the whole test in the commonest formulation. Some texts add that Jupiter should not be debilitated, combust or in an enemy sign — which, as we will see, is doing most of the real work.\n\n## Why it is not rare\n\nFour of twelve houses qualify. If Jupiter were randomly placed, the yoga would appear in **one chart in three**.\n\nThat is worth saying plainly, because Gajakesari is frequently sold as a mark of exceptional destiny. It is a genuine classical combination and a good thing to have. It is also something a third of the people you know have.\n\nThe same arithmetic applies to most named yogas. [Raj yogas](/blog/raj-yoga-in-kundli) are common too. What separates charts is not whether a yoga is present but whether its planets are in any condition to deliver.\n\n## What actually decides its strength\n\n**Jupiter's dignity.** Exalted in Cancer, own signs Sagittarius and Pisces, debilitated in Capricorn. A debilitated Jupiter in a kendra from the Moon forms Gajakesari and gives very little. Several texts disqualify it outright.\n\n**Combustion.** Jupiter too close to the Sun is burnt, and a combust Jupiter is weak however well placed by house.\n\n**The Moon's own strength.** The yoga has two participants. A waning Moon near new is weak, and a weak Moon limits what the combination can produce. A bright Moon with a dignified Jupiter is the real thing.\n\n**Aspects on the pair.** Saturn or Rahu afflicting either planet reduces it.\n\n**Which kendra.** The 1st and the 10th are generally held strongest, the 4th and 7th somewhat less.\n\nSo the honest version: Gajakesari is common, and **strong Gajakesari is not**. The distinction is where the reading lives.\n\n## What it is read for\n\n- **Judgement others accept.** The most consistent description across sources — a reputation for being worth listening to.\n- **A good name.** Standing in a community or a field, rather than money specifically.\n- **Support from people of influence.** Teachers, seniors, patrons.\n- **Steadiness of mind**, since the Moon is one of the two participants and Jupiter's aspect on it is held to settle it.\n\n## What it does not promise\n\n- **Not wealth.** Money is read from the 2nd and 11th and their lords — a [dhan yoga](/blog/dhan-yoga) is a different combination entirely.\n- **Not fame.** A good name among those who know your work is not the same as public recognition.\n- **Not automatic.** Like every yoga, it pays out in the **dasha of its participants**. Someone whose Jupiter or Moon period falls late in life may feel it late or not at all.\n\n## Timing it\n\nResults surface during the **Jupiter or Moon mahadasha and antardasha**. Jupiter's period runs sixteen years and the [Moon's ten](/blog/moon-mahadasha), so between them they occupy a substantial share of the 120-year cycle — which is one reason the yoga is reported as working more often than most.\n\nIf neither has arrived, the combination is still a capacity rather than a disappointment."
+ },
+ {
+  "slug": "goddess-lakshmi-story",
+  "title": "Goddess Lakshmi: Symbolism, Forms and Stories",
+  "seoTitle": "Goddess Lakshmi: Her Symbols, Forms and Stories",
+  "description": "Why Lakshmi stands on a lotus, what the elephants and the coins mean, the churning of the ocean, and the eight forms of Ashta Lakshmi.",
+  "category": "deities-and-stories",
+  "primaryKeyword": "goddess lakshmi story",
+  "secondaryKeywords": [
+   "lakshmi symbolism lotus",
+   "ashta lakshmi forms",
+   "samudra manthan lakshmi",
+   "why lakshmi has four hands",
+   "lakshmi and vishnu"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who keeps Lakshmi at home and wants to know what the image is saying",
+  "answer": "**Lakshmi** is the goddess of **wealth in its widest sense** — prosperity, beauty, fortune and abundance, not money alone. She is almost always shown **standing or seated on a lotus**, with **four hands**, flanked by **two elephants** pouring water, and with **gold coins** falling from one palm. Her best-known story is the **Samudra Manthan**, the churning of the ocean of milk, from which she rose. She is worshipped in **eight forms** as Ashta Lakshmi, each governing a different kind of wealth — and the oldest teaching about her is that she does not stay where she is not honoured.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/goddess-lakshmi-story.webp",
+  "coverAlt": "A glowing glass lotus on still water flanked by two golden elephants, with warm light and falling coins in a violet night",
+  "tools": [
+   "/festivals/2027",
+   "/panchang"
+  ],
+  "related": [
+   "lakshmi-puja-vidhi",
+   "durga-mahishasura-story",
+   "hanuman-stories",
+   "dashavatara"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Diwali, Navratri and every date for your city"
+  },
+  "words": 885,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Why does Lakshmi stand on a lotus?",
+    "a": "The lotus grows from mud and opens clean, so it signifies something unsullied by its origin. Applied to Lakshmi it teaches that wealth should rest on purity."
+   },
+   {
+    "q": "What do Lakshmi's four hands mean?",
+    "a": "They are commonly read as the four aims of life — dharma, artha, kama and moksha. She governs artha but holds all four, placing wealth among the others rather than above them."
+   },
+   {
+    "q": "What is the story of Lakshmi's origin?",
+    "a": "She rose from the Samudra Manthan, the churning of the ocean of milk by devas and asuras, and chose Vishnu from all those present. Prosperity appearing only after long effort is the usual reading."
+   },
+   {
+    "q": "What are the eight forms of Lakshmi?",
+    "a": "Ashta Lakshmi: Adi, Dhana, Dhanya, Gaja, Santana, Veera, Vijaya and Vidya Lakshmi — governing the primal form, money, grain, royal power, children, courage, victory and knowledge."
+   },
+   {
+    "q": "Why do the elephants pour water over her?",
+    "a": "The Gajalakshmi image is among her oldest. Elephants signify royal power and rain, and pouring water they show what she brings — rain, harvest, and so prosperity."
+   }
+  ],
+  "references": [
+   {
+    "title": "Lakshmi",
+    "url": "https://en.wikipedia.org/wiki/Lakshmi",
+    "note": "Wikipedia, on the deity, her iconography and her forms."
+   },
+   {
+    "title": "Samudra manthan",
+    "url": "https://en.wikipedia.org/wiki/Samudra_manthan",
+    "note": "Wikipedia, on the churning of the ocean."
+   },
+   {
+    "title": "Gaja Lakshmi",
+    "url": "https://en.wikipedia.org/wiki/Gaja_Lakshmi",
+    "note": "Wikipedia, on the elephant form and its early depictions."
+   }
+  ],
+  "body": "Almost every Indian household has the same image somewhere: a woman on a lotus, two elephants, coins falling. Most of us stopped seeing it years ago. Here is what each part of it is saying.\n\n## The lotus\n\nShe stands or sits on a **lotus**, and usually holds two more.\n\nThe lotus grows out of mud and opens clean above the water, which is the oldest symbol in Indian thought for something unsullied by what it came from. Applied to Lakshmi it carries a specific teaching: **wealth should rest on purity**, and prosperity that grows out of muddy conduct is not what she signifies.\n\nThat she *stands* on it rather than merely holding it is the other half. She is not weighed down by what she grew from.\n\n## The four hands\n\nThe four hands are commonly read as the **four aims of human life** — *purusharthas*:\n\n- **Dharma**, right conduct\n- **Artha**, prosperity\n- **Kama**, desire and pleasure\n- **Moksha**, liberation\n\nLakshmi governs artha, but holds all four, which is the point: wealth placed among the other three rather than above them. The usual arrangement is two hands holding lotuses, one in **abhaya mudra** — the gesture of fearlessness — and one pouring coins.\n\n## The elephants\n\nThe two elephants flanking her, pouring water from raised trunks, are the **Gajalakshmi** form, among the oldest attested images of her — it appears in Buddhist railings at Sanchi and Bharhut, centuries before the common era.\n\nElephants signify royal power, rain and fertility. Pouring water over her, they are both honouring her and showing what she brings: rain to the fields, and so the harvest, and so wealth. This is an agricultural image before it is a monetary one.\n\n## The coins, and the open palm\n\nGold coins fall from her lower right hand. The detail that matters is that the palm is **open and turned down** — she is not holding the coins, she is releasing them.\n\nThe teaching that travels with this is the one worth keeping: **wealth is in motion or it is not wealth**. A closed hand is not how she is ever shown.\n\n## The churning of the ocean\n\nHer most famous appearance is the **Samudra Manthan**. The devas, weakened, make a truce with the asuras to churn the ocean of milk for *amrita*, the nectar of immortality. Mount Mandara is the churning rod and the serpent Vasuki the rope.\n\nMany things emerge — the poison Halahala, which Shiva drinks; the divine physician Dhanvantari with the nectar; the wish-fulfilling cow, the celestial horse, the Parijata tree. And **Lakshmi rises from the churning**, choosing **Vishnu** from all present and garlanding him.\n\nTwo things are usually drawn from this. Prosperity appears only after enormous and sustained effort, and after the poison has been dealt with first. And she **chooses** — Lakshmi is not won or seized.\n\n## Ashta Lakshmi: the eight forms\n\nWealth is not one thing, and she is worshipped in eight forms:\n\n| Form | What it governs |\n|---|---|\n| Adi Lakshmi | The primal, original form |\n| Dhana Lakshmi | Money and material wealth |\n| Dhanya Lakshmi | Grain, food, agricultural plenty |\n| Gaja Lakshmi | Royal power; the elephant form |\n| Santana Lakshmi | Children and progeny |\n| Veera Lakshmi | Courage |\n| Vijaya Lakshmi | Victory |\n| Vidya Lakshmi | Knowledge and learning |\n\nThe list is itself an argument. Only one of the eight is money. Food, children, courage, knowledge and victory are counted as wealth alongside it.\n\n## Lakshmi and Vishnu\n\nShe is Vishnu's consort and accompanies him through his avatars — **Sita** with Rama, **Rukmini** with Krishna. Where he preserves, she sustains, and the pairing is usually read as order and abundance needing each other.\n\nIn household practice she is almost never worshipped alone: **Ganesha first**, then Lakshmi, which is the ordering of the [Diwali puja](/blog/lakshmi-puja-vidhi).\n\n## The one teaching everyone repeats\n\nLakshmi is called **chanchala** — moving, restless, not staying. She is held to leave a house that is dirty, quarrelsome or ungrateful, and to come to one that is clean, lit and generous.\n\nThat is why the Diwali cleaning is part of the ritual rather than preparation for it, and why the lamps go at the threshold. Nothing about it requires spending money, which is rather the point."
+ },
+ {
+  "slug": "makar-sankranti-significance",
+  "title": "Makar Sankranti: Meaning, Story and How India Celebrates It",
+  "seoTitle": "Makar Sankranti: Meaning, Date and Why It Matters",
+  "description": "Makar Sankranti 2027 falls on 15 January. Why it is a solar festival, what Uttarayan means, and the same day kept as Pongal, Bihu and Lohri.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "makar sankranti significance",
+  "secondaryKeywords": [
+   "makar sankranti 2027 date",
+   "uttarayan meaning",
+   "why makar sankranti is celebrated",
+   "pongal and sankranti",
+   "khichdi parv"
+  ],
+  "intent": "informational",
+  "audience": "Anyone marking Sankranti and curious why the date barely moves",
+  "answer": "**Makar Sankranti** marks the Sun entering **Capricorn (Makara)** and beginning its apparent northward journey, **Uttarayan**. In 2027 the Sun crosses at **3:40 pm on 14 January**, and because the crossing falls late in the day the observance is kept on **Friday 15 January 2027**. It is one of the very few Hindu festivals set by the **solar** calendar rather than the lunar one, which is why it barely moves while Diwali and Holi swing by weeks. The same turn is kept as **Pongal**, **Magh Bihu**, **Uttarayan** and, on its eve, **Lohri**.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/makar-sankranti-significance.webp",
+  "coverAlt": "A golden sun rising over a glass horizon with kites and sesame sweets on a ledge below, in a warm violet sky",
+  "tools": [
+   "/festivals/2027",
+   "/panchang",
+   "/gochar"
+  ],
+  "related": [
+   "lohri-story",
+   "kharmas-2026",
+   "amavasya-2027",
+   "masik-shivaratri-2027"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Every date, calculated for your city"
+  },
+  "words": 716,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "When is Makar Sankranti 2027?",
+    "a": "Friday 15 January 2027. The Sun crosses into Capricorn at 3:40 pm on the 14th, and because the crossing is late in the day the observance is kept the following day."
+   },
+   {
+    "q": "Why does Makar Sankranti not change date like other festivals?",
+    "a": "Because it is solar rather than lunar. Most Hindu festivals follow a tithi, which drifts about eleven days a year; Sankranti follows the Sun's entry into Capricorn, which lands on 14 or 15 January."
+   },
+   {
+    "q": "What does Uttarayan mean?",
+    "a": "The Sun's apparent northward journey, beginning at Makar Sankranti and running to Karka Sankranti in July. Classical texts treat it as the auspicious half of the year."
+   },
+   {
+    "q": "Why are til and gur eaten?",
+    "a": "They are warming winter foods and the season's own produce. In Maharashtra they are exchanged as tilgul with the words \"take this sweet and speak sweetly\"."
+   },
+   {
+    "q": "Is Makar Sankranti the same as Pongal and Lohri?",
+    "a": "They mark the same solar turn. Pongal in Tamil Nadu and Magh Bihu in Assam are kept on Sankranti itself; Lohri in Punjab is kept on its eve."
+   }
+  ],
+  "references": [
+   {
+    "title": "Makar Sankranti",
+    "url": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+    "note": "Wikipedia, on the festival and its regional forms."
+   },
+   {
+    "title": "Uttarayana",
+    "url": "https://en.wikipedia.org/wiki/Uttarayana",
+    "note": "Wikipedia, on the northward journey and its place in tradition."
+   },
+   {
+    "title": "Axial precession",
+    "url": "https://en.wikipedia.org/wiki/Axial_precession",
+    "note": "Wikipedia, on the drift that separated the festival from the solstice."
+   }
+  ],
+  "body": "Makar Sankranti is the one major Hindu festival you can nearly set a Gregorian calendar by. That fact is the key to the whole thing.\n\n## The date, and why it hardly moves\n\nA *sankranti* is the Sun's passage from one sign into the next; there are twelve in a year. **Makar Sankranti** is the one into **Makara**, Capricorn.\n\nAlmost every other Hindu festival is lunar — fixed to a tithi, which drifts about eleven days a year against the Gregorian calendar. Sankranti is **solar**, so it lands on 14 or 15 January every year, and which of the two depends on the hour the Sun crosses.\n\n**In 2027 the Sun enters Capricorn at 3:40 pm on 14 January.** Because the crossing is late in the afternoon, the observance moves to the following sunrise: **Makar Sankranti 2027 is Friday 15 January**, with [Lohri](/blog/lohri-story) on its eve, Thursday 14 January.\n\nThe date does creep, just very slowly. Precession moves it about a day every seventy-two years — the same drift that produces the [ayanamsha](/blog/lahiri-ayanamsha). A thousand years ago this festival fell in late December.\n\n## Uttarayan: what is actually turning\n\nFrom the winter solstice the Sun rises a little further north each morning, and the days lengthen. That northward half of the year is **Uttarayan**; the southward half is Dakshinayan.\n\nClassical texts treat Uttarayan as the auspicious half — the *devayana*, the path of the gods — and Dakshinayan as the *pitriyana*, the path of the ancestors. The Mahabharata gives the most famous illustration: Bhishma, able to choose the hour of his death, lies on a bed of arrows waiting for Uttarayan to begin.\n\nStrictly, the solstice is around 21 December and Sankranti is three weeks later. The gap is precession again: the two coincided many centuries ago and have drifted apart since. The festival kept the date it had.\n\n## What is done\n\n**Til and gur** — sesame and jaggery. Warming winter foods, exchanged as *tilgul* in Maharashtra with the line *til gul ghya, god god bola*: take this sweet, and speak sweetly.\n\n**Khichdi**, so central in Uttar Pradesh and Bihar that the day is simply called **Khichdi Parv**.\n\n**A bath in a river** before sunrise where one is reachable, and **daan** — giving food, cloth or sesame, traditionally to someone who cannot return it.\n\n**Kites**, in Gujarat and Rajasthan especially, where the sky over Ahmedabad fills from dawn.\n\n## The same day, under other names\n\n| Region | Name |\n|---|---|\n| Punjab | Lohri, on the eve |\n| Tamil Nadu | Pongal, four days from Bhogi |\n| Assam | Magh Bihu |\n| Gujarat and Rajasthan | Uttarayan |\n| Karnataka and Andhra | Sankranti |\n| Uttar Pradesh and Bihar | Khichdi |\n\nIt is the clearest example in the calendar of one astronomical event kept a dozen ways. The harvest has come in, the cold is breaking, and the Sun has turned.\n\n## And the end of Kharmas\n\nOne practical consequence. The month before Sankranti is **[Kharmas](/blog/kharmas-2026)**, when the Sun is in Sagittarius and weddings pause. Makar Sankranti ends it — which is why the Indian wedding season restarts in the second half of January, and why the [2027 wedding dates](/blog/marriage-muhurat-2027) begin on the 15th."
+ },
+ {
+  "slug": "moon-mahadasha",
+  "title": "Moon Mahadasha: Mind, Mother and Public Life",
+  "seoTitle": "Moon Mahadasha: What the 10 Years Actually Bring",
+  "description": "Moon Mahadasha runs ten years. What it is read for, how waxing and waning changes everything, the antardashas, and why it follows the Sun.",
+  "category": "dasha",
+  "primaryKeyword": "moon mahadasha",
+  "secondaryKeywords": [
+   "chandra mahadasha effects",
+   "moon dasha 10 years",
+   "moon mahadasha antardasha",
+   "chandra dasha good or bad"
+  ],
+  "intent": "informational",
+  "audience": "Anyone running a Moon period or about to enter one",
+  "answer": "**Moon Mahadasha** runs **ten years** and is read for the **mind, the mother, the home and anything the public touches**. The Moon is the karaka of the manas — the thinking, feeling mind — so this period tends to be felt inwardly more than seen outwardly. Its single most important variable is whether the natal Moon is **waxing or waning**: a bright Moon near full gives a settled, confident decade, a dark Moon near new gives a more inward and changeable one. It follows the **Sun's six years**, which is one of the gentler handovers in the cycle.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/moon-mahadasha.webp",
+  "coverAlt": "A luminous silver-white moon sphere above a still glass bowl of water on a pale pedestal in a starry violet sky",
+  "tools": [
+   "/dasha-calculator",
+   "/free-kundli"
+  ],
+  "related": [
+   "sun-mahadasha",
+   "mars-mahadasha",
+   "venus-mahadasha",
+   "chandra-kundli"
+  ],
+  "cta": {
+   "href": "/dasha-calculator",
+   "label": "See your dasha sequence",
+   "text": "Every mahadasha and antardasha with exact dates, free"
+  },
+  "words": 813,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How long is Moon Mahadasha?",
+    "a": "Ten years. It sits fourth in the Vimshottari order, after the Sun's six and before Mars's seven."
+   },
+   {
+    "q": "Is Moon Mahadasha good or bad?",
+    "a": "It depends mostly on whether your natal Moon is waxing or waning. A waxing Moon gives a settled, confident decade; a waning one is more inward and variable. Jupiter aspecting the Moon steadies either."
+   },
+   {
+    "q": "Which Moon antardasha is hardest?",
+    "a": "Moon–Saturn is most often reported as heavy. Moon–Jupiter and Moon–Venus are generally the easier stretches."
+   },
+   {
+    "q": "What does Moon Mahadasha mean for the mother?",
+    "a": "The Moon is the karaka of the mother, so her health, circumstances or your relationship with her tends to become prominent during the period. That can be closeness as easily as difficulty."
+   },
+   {
+    "q": "What is Kemadruma yoga?",
+    "a": "No planets in the houses on either side of the Moon, which classical texts read as a mind that works alone. They also list many cancellations for it, and most charts meet one."
+   }
+  ],
+  "references": [
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on the Vimshottari system and its 120-year cycle."
+   },
+   {
+    "title": "Chandra",
+    "url": "https://en.wikipedia.org/wiki/Chandra",
+    "note": "Wikipedia, on the Moon as a graha and its significations."
+   },
+   {
+    "title": "Lunar phase",
+    "url": "https://en.wikipedia.org/wiki/Lunar_phase",
+    "note": "Wikipedia, on waxing and waning."
+   }
+  ],
+  "body": "Of the nine periods, the Moon's is the one people find hardest to describe afterwards — because what it changes is mostly interior. Here is what it is read for.\n\n## Ten years, and where they sit\n\n| Graha | Years |\n|---|---|\n| Ketu | 7 |\n| Venus | 20 |\n| Sun | 6 |\n| Moon | 10 |\n| Mars | 7 |\n| Rahu | 18 |\n| Jupiter | 16 |\n| Saturn | 19 |\n| Mercury | 17 |\n\nThe Moon's ten sits fourth, directly after the **Sun's six** and before **Mars's seven**. Sun into Moon is one of the kinder transitions in the cycle: six years of exposure and responsibility giving way to a decade that asks less of the public self.\n\nThe Moon moves faster than any other graha, crossing a sign in about two and a quarter days. Classical texts take that as the reason the mind is the quickest-changing thing in a chart, and it colours how the period behaves — in moods rather than in events.\n\n## What the period is read for\n\n- **The mind itself.** Emotional weather becomes the dominant fact of the decade. For some that is a long settling; for others, a long unsettling.\n- **The mother**, and women in the family more broadly. Her health, her circumstances, or the relationship with her tends to become prominent.\n- **Home and property**, particularly the home as a place of belonging rather than as an asset.\n- **The public.** The Moon is the karaka of the masses, so work that touches people in numbers — hospitality, healthcare, teaching, retail, anything public-facing — tends to do well.\n- **Travel and movement**, especially over water, which classical texts name directly.\n\nThe costs: changeability, dependence on circumstances for mood, and a tendency to be affected by whoever is nearest.\n\n## Waxing or waning: the thing that decides it\n\nThis matters more for the Moon than placement does for most grahas.\n\nA **waxing Moon** (shukla paksha, between new and full) grows brighter each night and is considered **strong**. Its period tends to give emotional steadiness, confidence and support from others.\n\nA **waning Moon** (krishna paksha, between full and new) is considered **weak**, and weakest within a day or two either side of new. Its period is read as more inward, more variable, and more dependent on the rest of the chart for support.\n\nThis is not a verdict. Plenty of people with a waning natal Moon have excellent Moon periods, especially where Jupiter aspects it — the single most steadying influence a Moon can have.\n\nAlso check: the house the Moon occupies, whether it sits with benefics or malefics, and whether it is **Kemadruma** — no planets in the houses either side of it — which classical texts flag and then supply a long list of cancellations for.\n\n## The antardashas inside it\n\nThe ten years divide between all nine grahas in order, starting from the Moon:\n\n| Antardasha | Approx. duration |\n|---|---|\n| Moon–Moon | 10 months |\n| Moon–Mars | 7 months |\n| Moon–Rahu | 1 year 6 months |\n| Moon–Jupiter | 1 year 4 months |\n| Moon–Saturn | 1 year 7 months |\n| Moon–Mercury | 1 year 5 months |\n| Moon–Ketu | 7 months |\n| Moon–Venus | 1 year 8 months |\n| Moon–Sun | 6 months |\n\n**Moon–Saturn** is most often reported as heavy — Saturn's weight on an emotional significator tends to read as low mood or isolation. **Moon–Jupiter** and **Moon–Venus** are the easier stretches, and Moon–Venus at a year and eight months is the longest.\n\n## Is Moon Mahadasha good?\n\nIt is a good decade for anything requiring people skills, care, or public contact, and a demanding one for anyone whose stability depends on not being affected by their surroundings.\n\nThe practical advice classical texts give is about **regularity** — sleep, food, water, routine. The Moon governs the mind and the mind in this period is unusually responsive to how the body is kept. That is not a remedy to buy; it is a habit.\n\nIf the period is genuinely hard emotionally, the honest thing to say is that a chart is not a substitute for talking to a doctor or a counsellor."
+ },
+ {
+  "slug": "om-namo-bhagavate-vasudevaya-meaning",
+  "title": "Om Namo Bhagavate Vasudevaya: Meaning of the Dvadashakshari",
+  "seoTitle": "Om Namo Bhagavate Vasudevaya: Meaning, Word by Word",
+  "description": "The twelve-syllable Vishnu mantra explained word by word, where it comes from in the Bhagavata, and how it is chanted on a mala.",
+  "category": "mantras",
+  "primaryKeyword": "om namo bhagavate vasudevaya meaning",
+  "secondaryKeywords": [
+   "dvadashakshari mantra",
+   "vasudeva mantra meaning",
+   "12 syllable vishnu mantra",
+   "om namo bhagavate vasudevaya benefits"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who chants this mantra or wants to understand the words",
+  "answer": "**Om Namo Bhagavate Vasudevaya** is the **Dvadashakshari**, the twelve-syllable mantra of Vishnu. Word by word: **Om**, the primordial sound; **Namo**, I bow; **Bhagavate**, to the one possessing bhaga — the six qualities of sovereignty, strength, fame, beauty, knowledge and detachment; **Vasudevaya**, to Vasudeva, Krishna as the son of Vasudeva and as the one who dwells in all things. Its best-known source is the **Bhagavata Purana**, where **Dhruva** receives it as a boy from the sage Narada. It is chanted as japa on a **108-bead mala**.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/om-namo-bhagavate-vasudevaya-meaning.webp",
+  "coverAlt": "A conch and a strand of golden beads resting on dark stone, lit in warm amber under a starry violet sky",
+  "tools": [
+   "/panchang",
+   "/festivals/2027"
+  ],
+  "related": [
+   "hare-krishna-mantra-meaning",
+   "hanuman-chalisa-meaning",
+   "shani-mantra",
+   "dashavatara"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's panchang",
+   "text": "Tithi, nakshatra and the day's timings for your city"
+  },
+  "words": 764,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What does Om Namo Bhagavate Vasudevaya mean?",
+    "a": "Om, the primordial sound; namo, I bow; bhagavate, to the one complete in sovereignty, strength, fame, beauty, knowledge and detachment; vasudevaya, to Vasudeva — Krishna, and the one who dwells in all things."
+   },
+   {
+    "q": "Why is it called the Dvadashakshari mantra?",
+    "a": "Because it has twelve syllables in Sanskrit. Dvadasha is twelve and akshara is a syllable."
+   },
+   {
+    "q": "Where does the mantra come from?",
+    "a": "Its best-known source is the Bhagavata Purana, where the sage Narada gives it to the five-year-old Dhruva, who is afterwards placed in the sky as the pole star."
+   },
+   {
+    "q": "How many times should it be chanted?",
+    "a": "No number is required. Japa is traditionally counted on a 108-bead mala, and many keep a steady daily count rather than an occasional one."
+   },
+   {
+    "q": "Do I need initiation to chant it?",
+    "a": "No. It is among the most widely chanted Vishnu mantras and requires no initiation, no particular time and nothing bought."
+   }
+  ],
+  "references": [
+   {
+    "title": "Bhagavata Purana",
+    "url": "https://en.wikipedia.org/wiki/Bhagavata_Purana",
+    "note": "Wikipedia, on the text containing the Dhruva story."
+   },
+   {
+    "title": "Dhruva",
+    "url": "https://en.wikipedia.org/wiki/Dhruva",
+    "note": "Wikipedia, on the boy given the mantra and placed as the pole star."
+   },
+   {
+    "title": "Bhagavan",
+    "url": "https://en.wikipedia.org/wiki/Bhagavan",
+    "note": "Wikipedia, on the term and the six qualities it names."
+   }
+  ],
+  "body": "Twelve syllables, four words, and one of the oldest Vaishnava formulas still in daily use. Here is what each word carries.\n\n## The mantra\n\n> ॐ नमो भगवते वासुदेवाय\n\n*Om Namo Bhagavate Vasudevaya*\n\nCounted in Sanskrit it is twelve syllables — *om-na-mo-bha-ga-va-te-vaa-su-de-vaa-ya* — which is why it is called the **Dvadashakshari**, the twelve-lettered one.\n\n## Word by word\n\n**Om (ॐ)** — the primordial sound, the syllable the Upanishads treat as the sound-form of Brahman itself. Nearly every Vedic mantra opens with it.\n\n**Namo** — from *namah*: I bow, I salute, not mine. It is the same word in *Om Namah Shivaya*, and it is the grammatical heart of the mantra. What follows is in the dative case, the case of giving: the bowing is *to* someone.\n\n**Bhagavate** — to the **Bhagavan**. The word is worth pausing on, because English \"lord\" loses it entirely. *Bhaga* means a share or a fortune, and classical definitions give the Bhagavan six specific qualities in full measure:\n\n| Quality | Sanskrit |\n|---|---|\n| Sovereignty | aishvarya |\n| Strength | virya |\n| Fame | yashas |\n| Beauty | shri |\n| Knowledge | jnana |\n| Detachment | vairagya |\n\nBhagavan is not a title of rank. It is a description of completeness — and the last of the six, detachment, is the one that keeps the other five from being merely worldly.\n\n**Vasudevaya** — to **Vasudeva**. Two readings, both traditional and both old:\n\n- **Patronymic**: Krishna as the son of Vasudeva.\n- **Etymological**: from *vas*, to dwell — the one who **dwells in all things**, and in whom all things dwell. The Vishnu Sahasranama uses it this way.\n\nSo the whole: *Om. I bow to the Bhagavan, to Vasudeva — who dwells in all.*\n\n## Where it comes from\n\nIts most famous appearance is in the **Bhagavata Purana**, in the story of **Dhruva**.\n\nDhruva is a boy of five, turned away from his father's lap by his stepmother. He goes to the forest to find something that cannot be taken from him. The sage **Narada**, meeting him on the road, tries to send him home — and failing, gives him this mantra.\n\nDhruva performs austerities with it until Vishnu appears. He is given a place in the sky as the **pole star** — Dhruva, the fixed one, around which everything else turns.\n\nThe story is why the mantra is associated with **steadfastness** rather than with any material result. A five-year-old held to one thing until it answered.\n\nThe mantra also appears in the Vishnu Purana and across the Vaishnava traditions, where it is counted among the principal mantras of Vishnu.\n\n## How it is chanted\n\n**Japa on a mala.** 108 beads and a head bead that is not crossed; one repetition per bead. At the head bead you turn and come back rather than continuing round.\n\nNo particular time is prescribed, though early morning is traditional, and many keep it as a steady daily count rather than an occasional one.\n\n**No initiation is required** to begin, and nothing needs to be bought. A mala helps with counting and is not necessary.\n\n## A note on claimed benefits\n\nYou will find this mantra sold with specific promises attached — money, a job, a planetary remedy. The source texts describe it as a means of **devotion and steadiness of mind**, and the Dhruva story is explicitly about a boy who asked for something small and received something else entirely.\n\nIf chanting steadies someone, that is a real effect of a real practice, and it needs no astrological justification. Kundli Naksha does not sell remedies, and nothing in a chart requires one."
+ },
+ {
+  "slug": "porutham",
+  "title": "Porutham: The 10 South Indian Marriage Matches Explained",
+  "seoTitle": "Porutham: The 10 South Indian Marriage Matches",
+  "description": "South India matches charts on ten poruthams, not eight kootas. What each one measures, which two are treated as essential, and how it compares.",
+  "category": "kundli-matching",
+  "primaryKeyword": "porutham",
+  "secondaryKeywords": [
+   "10 porutham in tamil",
+   "porutham vs guna milan",
+   "rajju porutham",
+   "vedha porutham",
+   "thirumana porutham"
+  ],
+  "intent": "informational",
+  "audience": "Families matching charts in the South Indian tradition",
+  "answer": "**Porutham** is the South Indian system for matching two charts. Where North India scores **eight kootas out of 36**, the Tamil tradition checks **ten poruthams**, each either matched or not — there is no points total. Both systems work from the **birth nakshatra** and the **Moon sign**, and several tests are the same calculation under a different name. Two poruthams are treated as **essential**: **Rajju**, read for the husband's longevity, and **Vedha**, read for mutual affliction. A match that fails either is usually reconsidered no matter how many of the other eight it passes.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/porutham.webp",
+  "coverAlt": "Ten small glowing glass spheres arranged in two rows above a golden rule, linked by faint threads of light in a starry violet sky",
+  "tools": [
+   "/kundli-matching",
+   "/nakshatra-calculator"
+  ],
+  "related": [
+   "varna-koota",
+   "tara-koota",
+   "graha-maitri",
+   "bhakoot-dosha"
+  ],
+  "cta": {
+   "href": "/kundli-matching",
+   "label": "Match two charts free",
+   "text": "Eight kootas and the ten poruthams, with Mangal dosha read in full"
+  },
+  "words": 883,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How many poruthams are there?",
+    "a": "Ten: Dina, Gana, Mahendra, Stree Deergha, Yoni, Rasi, Rasiyathipathi, Vasya, Rajju and Vedha."
+   },
+   {
+    "q": "How many poruthams should match for marriage?",
+    "a": "There is no fixed threshold the way 18 of 36 is cited in the North. Practitioners weigh which matched, and Rajju and Vedha are treated as essential regardless of the rest."
+   },
+   {
+    "q": "What is Rajju porutham?",
+    "a": "The birth stars are sorted into five groups mapped onto parts of the body. The two partners should not fall in the same group. It is read for the husband's longevity and is the most serious of the ten."
+   },
+   {
+    "q": "Is porutham better than Guna Milan?",
+    "a": "Neither is better; they are two regional traditions reading the same two charts. Several tests are identical under different names. Families usually follow the system of their own region."
+   },
+   {
+    "q": "Does porutham use the same birth details as Guna Milan?",
+    "a": "Yes — both work from the birth nakshatra and the Moon sign, which come from the date, time and place of birth."
+   }
+  ],
+  "references": [
+   {
+    "title": "Kundali matching",
+    "url": "https://en.wikipedia.org/wiki/Kundali_matching",
+    "note": "Wikipedia, on chart matching and its regional systems."
+   },
+   {
+    "title": "Nakshatra",
+    "url": "https://en.wikipedia.org/wiki/Nakshatra",
+    "note": "Wikipedia, on the 27 lunar mansions both systems read from."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the Moon sign's central role."
+   }
+  ],
+  "body": "Ask for a match in Chennai and in Delhi and you will get two different documents. They are reading the same two charts with much of the same machinery — but they count differently, and the South Indian version has two tests that can stop a match on their own.\n\n## Ten tests, no score\n\nThe essential structural difference: **Guna Milan produces a number out of 36**. Porutham produces a **list of matched and unmatched**. There is no threshold like \"18 of 36\" to clear — a practitioner weighs which ones matched.\n\nBoth read from the **birth nakshatra** and the **Moon sign**. The inputs are identical; the questions differ.\n\n## The ten poruthams\n\n**1. Dina (or Nakshatra) Porutham** — counts from the bride's birth star to the groom's, in the nine-tara cycle. Read for health and general wellbeing. This is the same calculation as [Tara koota](/blog/tara-koota) in the North.\n\n**2. Gana Porutham** — temperament, from each nakshatra's group: deva, manushya or rakshasa. Read for compatibility of nature. Same as Gana koota.\n\n**3. Mahendra Porutham** — counts the distance between the two birth stars, looking for the 4th, 7th, 10th, 13th, 16th, 19th, 22nd or 25th. Read for children and for the wellbeing of descendants.\n\n**4. Stree Deergha Porutham** — literally \"length of life for the woman\". The groom's star should be more than nine nakshatras ahead of the bride's. Read for the wife's prosperity and security.\n\n**5. Yoni Porutham** — physical and instinctive compatibility, from the animal assigned to each nakshatra. Same as Yoni koota, and like it, this one can fail outright when the two animals are natural enemies.\n\n**6. Rasi Porutham** — the relative position of the two Moon signs. Certain distances are avoided. This overlaps strongly with Bhakoot in the North.\n\n**7. Rasiyathipathi Porutham** — the friendship between the **lords** of the two Moon signs. Read for mental affinity, and the same idea as [Graha Maitri](/blog/graha-maitri).\n\n**8. Vasya Porutham** — mutual attraction and influence, from the sign's category. Same as Vashya koota.\n\n**9. Rajju Porutham** — the birth stars are sorted into five rajju groups, mapped onto parts of the body: head, neck, stomach, thigh and foot. **The two should not fall in the same rajju.** Read for the husband's longevity, and treated as essential.\n\n**10. Vedha Porutham** — certain pairs of nakshatras are held to afflict one another. The two stars must not be a vedha pair. Also treated as essential.\n\n## The two that are essential\n\nRajju and Vedha are not weighted more heavily — they are treated as **pass or fail**.\n\n**Rajju** is the one most often cited as the serious obstacle. Both partners' stars falling in the same rajju group is read as a threat to the husband's longevity, and the severity is graded by which part of the body: *siro* (head) rajju is considered the gravest, *pada* (foot) the mildest.\n\n**Vedha** means piercing. Specific nakshatra pairs are held to oppose each other, and the test is simply whether the two stars form such a pair.\n\nA match passing eight poruthams but failing Rajju would, in most South Indian practice, be reconsidered. This is the sharpest difference from the North Indian system, where a 30-of-36 score with Nadi lost is often still discussed.\n\n## How the two systems compare\n\n| | Guna Milan | Porutham |\n|---|---|---|\n| Region | North and West | South, especially Tamil Nadu |\n| Output | Score out of 36 | Matched / not matched |\n| Tests | 8 kootas | 10 poruthams |\n| Threshold | 18 of 36 commonly cited | No threshold; Rajju and Vedha essential |\n| Mangal dosha | Checked separately | Checked separately |\n\nThe overlap is substantial. Dina/Tara, Gana, Yoni, Vasya and Rasiyathipathi/Graha Maitri are the same calculations under different names. What South India adds is Mahendra, Stree Deergha, Rajju and Vedha; what North India adds is Varna, Nadi and the point total.\n\nOur [matching tool](/kundli-matching) reports both, which is useful when two families follow different traditions — a situation that is far more common than either system's literature admits.\n\n## Reading it sensibly\n\nA few honest notes. These are traditional tests about temperament, health and household, worked out from two Moon positions. They are inputs to a family conversation, not a verdict on two people.\n\nNothing here supports buying a remedy for a failed porutham, and we do not sell any."
+ },
+ {
+  "slug": "study-abroad-astrology",
+  "title": "Study Abroad Yoga in a Kundli",
+  "seoTitle": "Study Abroad in a Kundli: The Houses That Matter",
+  "description": "Foreign study is read from the 9th and 12th houses with Rahu's involvement. The combinations that indicate it, and why the dasha decides the timing.",
+  "category": "life-questions",
+  "primaryKeyword": "study abroad astrology",
+  "secondaryKeywords": [
+   "foreign education yoga",
+   "videsh yoga in kundli",
+   "12th house foreign settlement",
+   "study abroad yoga",
+   "foreign travel astrology"
+  ],
+  "intent": "informational",
+  "audience": "Students and parents weighing an application abroad",
+  "answer": "Foreign study is read from a small set of indicators working together: the **9th house** for higher education and long journeys, the **12th** for foreign lands and residence away from home, **Rahu** for anything foreign or unfamiliar, and the **4th** for the home being left. The strongest single indication is a **connection between the 9th and the 12th** — their lords conjunct, aspecting, or exchanging signs — often with **Rahu involved**. As with every combination, the chart shows capacity and the **dasha decides when**.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/study-abroad-astrology.webp",
+  "coverAlt": "An open glass book beside a small golden globe and a distant lit archway, under a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "education-in-kundli",
+   "rahu-in-12th-house",
+   "rahu-in-10th-house",
+   "d10-chart"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your 9th and 12th houses",
+   "text": "Your chart with every house and placement, free"
+  },
+  "words": 754,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "Which house is for studying abroad?",
+    "a": "Mainly two: the 9th for higher education and long journeys, and the 12th for foreign lands. Rahu's involvement with either is the strongest single indicator."
+   },
+   {
+    "q": "What is the strongest yoga for foreign education?",
+    "a": "A connection between the 9th and 12th lords — conjunct, in mutual aspect, or exchanging signs — especially with Rahu involved. An exchange of signs is held strongest."
+   },
+   {
+    "q": "Does Rahu in the 12th mean I will study abroad?",
+    "a": "It is the classic placement for living abroad, but on its own it is a leaning rather than a yoga. Look for the 9th house connecting to it before concluding much."
+   },
+   {
+    "q": "When will it happen, if the chart shows it?",
+    "a": "During the mahadasha or antardasha of the planets involved — usually the 9th or 12th lord, or Rahu. The chart shows capacity; the dasha shows timing."
+   },
+   {
+    "q": "Can a chart say which country?",
+    "a": "No. The 9th and 12th describe distance from where you were born, not geography. Tradition predates passports, and a strong indication can equally describe moving far within one country."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and their significations."
+   },
+   {
+    "title": "Rahu",
+    "url": "https://en.wikipedia.org/wiki/Rahu",
+    "note": "Wikipedia, on the node read for the foreign and unfamiliar."
+   },
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on how combinations are timed."
+   }
+  ],
+  "body": "\"Will I go abroad to study?\" is one of the most common questions put to an Indian astrologer, and it has a more specific answer than most — because the houses involved are unusually well defined.\n\n## The houses that matter\n\n**The 9th — higher education and long journeys.** This is the primary house for university, research and specialised training, and separately for long-distance travel. Both meanings sit in the same house, which is why it carries so much weight for this question.\n\n**The 12th — foreign lands.** Residence far from where you were born, and life away from the familiar. Not \"loss\" in this context; distance.\n\n**Rahu — the foreign itself.** Rahu signifies the unfamiliar, the unprecedented and the outside. Its involvement with the 9th or 12th is the single most repeated indicator for going abroad.\n\n**The 4th — what is being left.** Home, roots and the mother. The 4th is the counterweight: strong and comfortable, it holds a person in place; afflicted or connected to the 12th, it loosens them.\n\n**The 7th**, in some readings, for living among strangers.\n\n## The combinations usually cited\n\n- **9th lord in the 12th**, or **12th lord in the 9th** — the plainest form, higher education placed in the house of foreign lands.\n- **9th and 12th lords conjunct, in mutual aspect, or exchanging signs.** An exchange is held strongest.\n- **Rahu in the 9th or 12th**, or connected with either lord. [Rahu in the 12th](/blog/rahu-in-12th-house) is the classic placement for living abroad.\n- **The 4th lord in the 12th**, read as the home being set down somewhere far away.\n- **Moon or Lagna lord connected to the 12th**, which moves the person themselves rather than only their circumstances.\n\nA single one of these is a leaning. Two or three together is what a practitioner would call a yoga for foreign study.\n\n## Why none of this is a prediction\n\nTwo honest qualifications.\n\n**These houses do not distinguish \"abroad\" from \"far away\".** The 9th and 12th are about distance from where you were born. A chart with strong indications may equally describe moving from a small town to a city a thousand kilometres away. Tradition was written before passports.\n\n**Timing comes from the dasha.** A chart with every indication present but no relevant period during the student years will not produce the move. The combinations are a capacity; the **mahadasha and antardasha of the planets involved** are when it can be spent. Our [dasha calculator](/dasha-calculator) is the other half of the reading.\n\n## When it tends to happen\n\nThe periods that most often coincide with going abroad are those of the **9th or 12th lord**, of **Rahu**, or of a planet sitting in those houses. Rahu's own mahadasha runs eighteen years, so a student whose Rahu period covers their early twenties has a long window for it.\n\nGochara matters too — Jupiter transiting the 9th or 12th is traditionally read as opening the door, which is why application timing is sometimes discussed alongside it.\n\n## What the chart will not tell you\n\nNot a country, not a university, not a visa outcome. Anyone producing those from a birth chart is overstating what the tradition does. What it describes is whether a life tends to be lived at a distance from where it began, and in which stretches that is easier.\n\nScores, funding and paperwork decide the rest, and they are not in the chart."
+ },
+ {
+  "slug": "vehicle-purchase-muhurat-2027",
+  "title": "Vehicle Purchase Muhurat 2027: Good Days to Buy a Car",
+  "seoTitle": "Vehicle Purchase Muhurat 2027: Good Days to Buy",
+  "description": "124 auspicious days to buy a vehicle in 2027, month by month, why the list is so much longer than for weddings, and what tradition checks for.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "vehicle purchase muhurat 2027",
+  "secondaryKeywords": [
+   "car purchase muhurat 2027",
+   "gaadi kharidne ka shubh muhurat 2027",
+   "vehicle buying dates 2027",
+   "new car delivery muhurat"
+  ],
+  "intent": "informational",
+  "audience": "Anyone booking a car or bike delivery date in 2027",
+  "answer": "There are **124 auspicious days to buy a vehicle in 2027** — far more than for a wedding, because a purchase is a smaller undertaking and fewer rules bar it. Every month has good days, and the strongest cluster on **Monday, Wednesday, Thursday and Friday**. The rikta tithis (**4th, 9th, 14th**) and **Amavasya** are avoided, as are **Tuesday and Saturday** in most traditions. Dhanteras and Akshaya Tritiya are considered auspicious for buying regardless of the rest of the panchang.",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/vehicle-purchase-muhurat-2027.webp",
+  "coverAlt": "A golden key resting on a glass disc marked with faint concentric rings, beside a small diya in a starry violet sky",
+  "tools": [
+   "/muhurat",
+   "/panchang",
+   "/festivals/2027"
+  ],
+  "related": [
+   "griha-pravesh-muhurat-2027",
+   "marriage-muhurat-2027",
+   "kharmas-2026",
+   "amavasya-2027"
+  ],
+  "cta": {
+   "href": "/muhurat",
+   "label": "Find a delivery date",
+   "text": "Checked against the panchang for your own city, free"
+  },
+  "words": 795,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How many good days are there to buy a vehicle in 2027?",
+    "a": "124 by the classical rules, spread across every month, with the strongest clustering on Mondays, Wednesdays, Thursdays and Fridays."
+   },
+   {
+    "q": "Which weekday is best for buying a car?",
+    "a": "Monday, Wednesday, Thursday and Friday are preferred. Tuesday and Saturday are generally avoided, being ruled by Mars and Saturn."
+   },
+   {
+    "q": "Can I buy a vehicle during Chaturmas?",
+    "a": "Yes. Chaturmas pauses new undertakings such as marriage, not purchases. August to October have plenty of good days in the table above."
+   },
+   {
+    "q": "Is Dhanteras good for buying a vehicle?",
+    "a": "Yes, and it is held auspicious regardless of the rest of the panchang. In 2027 it falls on Wednesday 27 October."
+   },
+   {
+    "q": "Does the muhurat need to match my birth chart?",
+    "a": "For a vehicle, tradition checks the day itself rather than the buyer's chart. Some astrologers also check Tarabala and Chandrabala from the buyer's birth star, which is optional rather than standard."
+   }
+  ],
+  "references": [
+   {
+    "title": "Muhurta",
+    "url": "https://en.wikipedia.org/wiki/Muhurta",
+    "note": "Wikipedia, on electional timing in the Hindu calendar."
+   },
+   {
+    "title": "Panchangam",
+    "url": "https://en.wikipedia.org/wiki/Panchangam",
+    "note": "Wikipedia, on the five limbs a date is judged by."
+   },
+   {
+    "title": "Dhanteras",
+    "url": "https://en.wikipedia.org/wiki/Dhanteras",
+    "note": "Wikipedia, on the day traditionally kept for buying."
+   }
+  ],
+  "body": "Dealerships will offer you a delivery date; tradition has an opinion about which ones are good. Here are the 2027 days and the short list of rules behind them.\n\n## Vehicle muhurat 2027, month by month\n\nCalculated for Delhi. An asterisk marks the strongest days.\n\n| Month | Dates |\n|---|---|\n| January | 4\\*, 10, 11\\*, 15\\*, 16, 20\\*, 22, 27\\*, 28\\*, 29\\*, 31 |\n| February | 7, 8\\*, 11\\*, 12\\*, 18\\*, 19\\*, 25\\*, 26\\*, 28 |\n| March | 5\\*, 6, 11\\*, 15\\*, 18\\*, 23, 24\\*, 25, 27 |\n| April | 2\\*, 3, 4, 7\\*, 8\\*, 12\\*, 14\\*, 19\\*, 21\\*, 23, 29\\* |\n| May | 1, 4, 9, 11, 12\\*, 17\\*, 21\\*, 26\\*, 27\\*, 28, 29 |\n| June | 1, 2\\*, 5, 7\\*, 14\\*, 15, 24\\*, 25\\*, 29 |\n| July | 5\\*, 10, 11, 14\\*, 20, 21\\*, 25, 26\\*, 30\\* |\n| August | 6\\*, 7, 8, 11\\*, 17, 18\\*, 22, 23\\*, 27, 28 |\n| September | 3\\*, 5, 7, 12, 13\\*, 15\\*, 18, 23, 25, 26 |\n| October | 1\\*, 4\\*, 10, 11, 12, 15, 16, 20\\*, 22\\*, 23, 30, 31 |\n| November | 1\\*, 8\\*, 11\\*, 12\\*, 16, 18\\*, 19\\*, 24\\*, 25\\*, 26\\* |\n| December | 3\\*, 4, 5, 6, 9\\*, 10\\*, 14, 16\\*, 22\\*, 23\\*, 25, 30\\*, 31\\* |\n\nA tithi can begin or end at any hour, so a date may shift by one for cities well east or south of Delhi.\n\n## Why there are so many\n\nPut this beside the [wedding dates](/blog/marriage-muhurat-2027) — 55 in the whole year, with a four-month hole — and the contrast is stark.\n\nThe reason is that **Chaturmas does not bar a purchase**. The four months when Vishnu is held to sleep pause *new undertakings* — marriage, griha pravesh, starting a venture. Buying a vehicle is a transaction, not a beginning of that kind, so August through October stay open. [Griha pravesh](/blog/griha-pravesh-muhurat-2027) sits between the two: thinner in those months, but not empty.\n\nFewer rules apply as well. A wedding is checked against the birth stars of two people; a vehicle purchase is checked against the day alone, and optionally against the buyer.\n\n## What is checked\n\n**Tithi.** The 4th, 9th and 14th are **rikta** — empty — and avoided for anything meant to last. **Amavasya** is avoided. Most other tithis are fine.\n\n**Vara.** The weekday. **Tuesday** (Mars) and **Saturday** (Saturn) are generally avoided for vehicles, the reasoning being accident and delay respectively. Monday, Wednesday, Thursday and Friday are preferred, and you can see that in the table.\n\n**Nakshatra.** A short list is favoured for travel and vehicles — among them Ashwini, Mrigashira, Punarvasu, Pushya, Hasta, Chitra, Swati, Anuradha, Shravana, Dhanishta and Revati. These are broadly the \"movable\" and \"gentle\" nakshatras.\n\n**Yoga and karana.** A few disqualify a day, but most do not.\n\n## The two days that override everything\n\n**Dhanteras** and **Akshaya Tritiya** are held auspicious for buying regardless of the rest of the panchang. In 2027, Dhanteras falls on **Wednesday 27 October**. These are the days showrooms are busiest in India, and the tradition behind that is real rather than invented by dealers.\n\n## A note on the puja\n\nMost families do a short puja at delivery: a coconut, a lemon under the wheel, a red thread or a garland, and a tilak on the bonnet. None of it is required by any text, and nothing needs to be bought from anyone offering a special package.\n\nWhat tradition does say, and it is worth repeating: **a muhurat is not a substitute for care**. The day you take delivery does not change how you drive."
+ },
+ {
   "slug": "dhan-yoga",
   "title": "Dhan Yoga: Wealth Combinations in a Kundli",
   "seoTitle": "Dhan Yoga: The Wealth Combinations, Explained",
@@ -747,7 +1393,7 @@ export const ARTICLES: Article[] = [
   ],
   "intent": "informational",
   "audience": "Anyone celebrating Lohri or curious about the story behind the songs",
-  "answer": "**Lohri** is the Punjabi midwinter festival marking the end of the longest nights, kept on the eve of **Makar Sankranti** — in 2027 it falls on **Wednesday 13 January**. A bonfire is lit after sunset and **til, gur, rewri, popcorn and peanuts** are offered into it. The songs sung around it are about **Dulla Bhatti**, a sixteenth-century Punjabi figure remembered for rescuing girls from being sold and arranging their marriages himself. The festival is agricultural at root: it marks the end of the sowing season and the turn of the Sun northward.",
+  "answer": "**Lohri** is the Punjabi midwinter festival marking the end of the longest nights, kept on the eve of **Makar Sankranti** — in 2027 it falls on **Thursday 14 January**. A bonfire is lit after sunset and **til, gur, rewri, popcorn and peanuts** are offered into it. The songs sung around it are about **Dulla Bhatti**, a sixteenth-century Punjabi figure remembered for rescuing girls from being sold and arranging their marriages himself. The festival is agricultural at root: it marks the end of the sowing season and the turn of the Sun northward.",
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "status": "published",
@@ -769,12 +1415,12 @@ export const ARTICLES: Article[] = [
    "label": "See the 2027 festival calendar",
    "text": "Every date, calculated for your city"
   },
-  "words": 800,
+  "words": 836,
   "minutes": 4,
   "faqs": [
    {
     "q": "When is Lohri in 2027?",
-    "a": "Wednesday 13 January 2027. Lohri is kept on the eve of Makar Sankranti, which is fixed to the solar calendar, so the date barely changes from year to year."
+    "a": "Thursday 14 January 2027. Lohri is kept on the eve of Makar Sankranti, which in 2027 falls on Friday 15 January because the Sun crosses into Capricorn late in the afternoon of the 14th."
    },
    {
     "q": "Who was Dulla Bhatti?",
@@ -810,7 +1456,7 @@ export const ARTICLES: Article[] = [
     "note": "Wikipedia, on the solar festival Lohri precedes."
    }
   ],
-  "body": "Of all the North Indian winter festivals, Lohri is the one with a named human being at the centre of its songs rather than a deity. Here is who he was, why the fire is lit, and what the festival is actually marking.\n\n## When Lohri falls\n\nLohri is kept on the **eve of Makar Sankranti**, the day the Sun begins its northward journey. Makar Sankranti is one of the few Hindu festivals fixed to the solar calendar rather than the lunar one, which is why it barely moves: it is almost always 14 January, occasionally the 15th.\n\n**Lohri 2027 falls on Wednesday 13 January.**\n\nBecause it is solar, Lohri does not drift the way Diwali or Holi do. Your grandparents kept it on the same date you will.\n\n## The story of Dulla Bhatti\n\nThe songs sung around the Lohri fire are not about a god. They are about **Dulla Bhatti**, a Punjabi Rajput from the Sandal Bar region near present-day Pindi Bhattian, who lived during the reign of Akbar in the sixteenth century.\n\nThe tradition remembers him as a man who robbed the wealthy and gave to the poor, and — the part Lohri keeps alive — who intervened when poor girls were being abducted and sold. The story holds that he rescued two girls, Sundri and Mundri, raised the money for their dowries himself, and gave them away in marriage beside a fire, with grain as the only offering available.\n\nThat is what the best-known Lohri song is about:\n\n> *Sunder mundriye ho! / Tera kaun vichara ho!*\n> *Dulla Bhatti walla ho! / Dullhe di dhee vyayee ho!*\n\nRoughly: *Beautiful girl — who will think of you? Dulla Bhatti will. He gave his own daughter away in marriage.* The children who sing it going door to door are re-enacting the collection he made for the dowries, and the sweets they are given stand in for it.\n\nIt is worth saying plainly that Dulla Bhatti is a figure of folk memory. The historical record is thin and the ballads grew over centuries. What is not in doubt is that Punjab chose, for its midwinter festival, to remember a man for protecting girls — and sings it every January.\n\n## Why the fire, and what goes into it\n\nThe bonfire is lit after sunset and the gathering circles it clockwise. Into it go **til** (sesame), **gur** (jaggery), **rewri**, **phuliyan** (popcorn) and peanuts, with the words *Aadar aye dilather jaye* — may honour come and poverty leave.\n\nEach of these is a winter crop or a winter food. Sesame and jaggery are warming and are eaten across North India at this time of year for that plain reason. The fire marks the end of the long nights, and the offering is the season's own produce going back into it.\n\nLohri is also kept with particular warmth for a **first child** or a **newly married couple** in the household — their first Lohri is a family occasion, with the extended family invited.\n\n## What the festival is counting\n\nUnder the story and the songs, Lohri is an agricultural marker. The rabi crop has been sown and is in the ground; the hardest part of the winter is ending; the Sun is about to turn north at Makar Sankranti and the days will lengthen.\n\nThe same turn is kept across India under different names on the same days — **Makar Sankranti** in much of the north and west, **Pongal** in Tamil Nadu, **Magh Bihu** in Assam, **Uttarayan** in Gujarat. Lohri is Punjab's eve of it."
+  "body": "Of all the North Indian winter festivals, Lohri is the one with a named human being at the centre of its songs rather than a deity. Here is who he was, why the fire is lit, and what the festival is actually marking.\n\n## When Lohri falls\n\nLohri is kept on the **eve of Makar Sankranti**, the day the Sun begins its northward journey. Makar Sankranti is one of the few Hindu festivals fixed to the solar calendar rather than the lunar one, which is why it barely moves: it falls on 14 or 15 January depending on the hour the Sun crosses into Capricorn. In 2027 that crossing is at 3:40 pm on 14 January, which puts **Makar Sankranti on Friday 15 January** and Lohri on its eve.\n\n**Lohri 2027 falls on Thursday 14 January.**\n\nBecause it is solar, Lohri does not drift the way Diwali or Holi do. Your grandparents kept it on the same date you will.\n\n## The story of Dulla Bhatti\n\nThe songs sung around the Lohri fire are not about a god. They are about **Dulla Bhatti**, a Punjabi Rajput from the Sandal Bar region near present-day Pindi Bhattian, who lived during the reign of Akbar in the sixteenth century.\n\nThe tradition remembers him as a man who robbed the wealthy and gave to the poor, and — the part Lohri keeps alive — who intervened when poor girls were being abducted and sold. The story holds that he rescued two girls, Sundri and Mundri, raised the money for their dowries himself, and gave them away in marriage beside a fire, with grain as the only offering available.\n\nThat is what the best-known Lohri song is about:\n\n> *Sunder mundriye ho! / Tera kaun vichara ho!*\n> *Dulla Bhatti walla ho! / Dullhe di dhee vyayee ho!*\n\nRoughly: *Beautiful girl — who will think of you? Dulla Bhatti will. He gave his own daughter away in marriage.* The children who sing it going door to door are re-enacting the collection he made for the dowries, and the sweets they are given stand in for it.\n\nIt is worth saying plainly that Dulla Bhatti is a figure of folk memory. The historical record is thin and the ballads grew over centuries. What is not in doubt is that Punjab chose, for its midwinter festival, to remember a man for protecting girls — and sings it every January.\n\n## Why the fire, and what goes into it\n\nThe bonfire is lit after sunset and the gathering circles it clockwise. Into it go **til** (sesame), **gur** (jaggery), **rewri**, **phuliyan** (popcorn) and peanuts, with the words *Aadar aye dilather jaye* — may honour come and poverty leave.\n\nEach of these is a winter crop or a winter food. Sesame and jaggery are warming and are eaten across North India at this time of year for that plain reason. The fire marks the end of the long nights, and the offering is the season's own produce going back into it.\n\nLohri is also kept with particular warmth for a **first child** or a **newly married couple** in the household — their first Lohri is a family occasion, with the extended family invited.\n\n## What the festival is counting\n\nUnder the story and the songs, Lohri is an agricultural marker. The rabi crop has been sown and is in the ground; the hardest part of the winter is ending; the Sun is about to turn north at Makar Sankranti and the days will lengthen.\n\nThe same turn is kept across India under different names on the same days — **Makar Sankranti** in much of the north and west, **Pongal** in Tamil Nadu, **Magh Bihu** in Assam, **Uttarayan** in Gujarat. Lohri is Punjab's eve of it."
  },
  {
   "slug": "mangal-dosha-cancellation",
