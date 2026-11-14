@@ -9,6 +9,8 @@ intent: informational
 audience: Readers who have seen a D9 beside their birth chart and want to know what it is for
 published: 2026-11-19
 answer: The **Navamsa** or **D9** is a divisional chart made by cutting every sign into **nine parts of 3°20' each** and mapping each part to a full sign. It is the most used varga after the birth chart itself, and it is read for three things: **marriage and the partner**, **the second half of life**, and **the real strength of a planet** — a graha that looks well placed in the birth chart but falls apart in the Navamsa is weaker than it appears. A planet in the **same sign in both charts is vargottama**, and is read as unusually steady.
+cover: /blog/covers/navamsa-chart.webp
+coverAlt: A luminous glass disc cut into nine glowing segments, tilted above a larger faint golden ring in a violet starry sky
 tools: /free-kundli, /kundli-matching, /kundli-pro
 related: chandra-kundli, kundli-in-english, 12-houses-in-vedic-astrology, graha-maitri
 cta: /free-kundli | See your Navamsa free | Your D1 and D9 side by side, calculated on your device

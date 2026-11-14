@@ -9,6 +9,8 @@ intent: informational
 audience: Families comparing two charts and trying to read the koota table
 published: 2026-11-19
 answer: **Varna** and **Vashya** are the first two of the eight kootas in Guna Milan. **Varna** is worth **1 point** and compares the two Moon signs by element, grouped as four varnas, asking whether each can respect how the other works. **Vashya** is worth **2 points** and measures mutual attraction and influence, from whether each Moon sign counts as four-footed, human, watery or wild. Together they carry **3 of the 36 points** — the smallest share of any pair of kootas, because classical texts expected these differences to be the easiest ones to live with.
+cover: /blog/covers/varna-koota.webp
+coverAlt: Four small tinted glass spheres arranged in an arc above a polished golden balance scale in a starry violet sky
 tools: /kundli-matching, /free-kundli
 related: tara-koota, graha-maitri, bhakoot-dosha, chandra-kundli
 cta: /kundli-matching | Match two charts free | All eight kootas scored, with Nadi, Bhakoot and Mangal read in full

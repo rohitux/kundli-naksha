@@ -9,6 +9,8 @@ intent: informational
 audience: Families who keep shraddha, tarpan or fasts on the new moon
 published: 2026-11-19
 answer: **Amavasya** is the new moon — the tithi when the Moon and the Sun share the same longitude and no lunar disc is visible. In 2027 there are **thirteen** Amavasyas, from **Thursday 7 January** to **Monday 27 December**. August has two, on the 2nd and the 31st. The new moon is kept for **tarpan and shraddha** for the ancestors rather than for new beginnings; weddings, griha pravesh and new ventures are generally not started on it. **Sarva Pitru Amavasya**, the closing day of Pitru Paksha, falls on **Wednesday 29 September 2027**.
+cover: /blog/covers/amavasya-2027.webp
+coverAlt: A dark unlit sphere ringed by a faint silver corona above a glass vessel pouring water, with small diyas floating on still water below
 tools: /panchang, /muhurat, /festivals/2027
 related: pradosh-vrat-2027, kharmas-2026, masik-shivaratri-2027, chandra-kundli
 cta: /panchang | Check the tithi for your city | Sunrise, tithi and the day's timings wherever you are

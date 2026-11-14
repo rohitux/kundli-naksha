@@ -23,8 +23,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/amavasya-2027.webp",
+  "coverAlt": "A dark unlit sphere ringed by a faint silver corona above a glass vessel pouring water, with small diyas floating on still water below",
   "tools": [
    "/panchang",
    "/muhurat",
@@ -105,8 +105,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/hare-krishna-mantra-meaning.webp",
+  "coverAlt": "A strand of golden japa beads coiled on dark stone beside a slender glass flute, lit in warm amber under a starry violet sky",
   "tools": [
    "/panchang",
    "/festivals/2027"
@@ -186,8 +186,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/ketu-mahadasha.webp",
+  "coverAlt": "A translucent smoky orb trailing a faint luminous tail above an empty glass bowl on a dark pedestal, lit in cool violet",
   "tools": [
    "/dasha-calculator",
    "/free-kundli"
@@ -267,8 +267,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/lahiri-ayanamsha.webp",
+  "coverAlt": "Two concentric golden rings slightly out of alignment with a glowing violet wedge marking the gap, on a glass armillary base",
   "tools": [
    "/free-kundli",
    "/kundli-pro"
@@ -348,8 +348,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/masik-shivaratri-2027.webp",
+  "coverAlt": "A glass Shiva lingam on a dark stone pedestal with a ribbon of water falling onto it, a bel leaf at its base and warm diyas under a crescent moon",
   "tools": [
    "/panchang",
    "/muhurat",
@@ -430,8 +430,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/navamsa-chart.webp",
+  "coverAlt": "A luminous glass disc cut into nine glowing segments, tilted above a larger faint golden ring in a violet starry sky",
   "tools": [
    "/free-kundli",
    "/kundli-matching",
@@ -511,8 +511,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/rahu-in-10th-house.webp",
+  "coverAlt": "A dark smoky orb edged with violet light rising above a tall glass pillar on a lit stone platform under a starry sky",
   "tools": [
    "/free-kundli",
    "/kundli-pro"
@@ -592,8 +592,8 @@ export const ARTICLES: Article[] = [
   "updated": "2026-11-19",
   "status": "published",
   "featured": false,
-  "cover": "",
-  "coverAlt": "",
+  "cover": "/blog/covers/varna-koota.webp",
+  "coverAlt": "Four small tinted glass spheres arranged in an arc above a polished golden balance scale in a starry violet sky",
   "tools": [
    "/kundli-matching",
    "/free-kundli"

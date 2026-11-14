@@ -9,6 +9,8 @@ intent: informational
 audience: Anyone who has heard the mantra and wants to know what the words mean
 published: 2026-11-19
 answer: The **Hare Krishna maha mantra** is sixteen words made of three names repeated: **Hare**, **Krishna** and **Rama**. *Hare* is a vocative of **Hara**, understood as the divine energy — Radha in the Gaudiya tradition — and the other two are names of the divine. Its earliest named source is the **Kali-Santarana Upanishad**, a short minor Upanishad that calls it the means of crossing the age of Kali. It was carried into wide practice by **Chaitanya Mahaprabhu** in sixteenth-century Bengal, and after 1966 around the world. It is chanted on a **108-bead mala** as japa, or sung in call-and-response as **kirtan**.
+cover: /blog/covers/hare-krishna-mantra-meaning.webp
+coverAlt: A strand of golden japa beads coiled on dark stone beside a slender glass flute, lit in warm amber under a starry violet sky
 tools: /panchang, /festivals/2027
 related: hanuman-chalisa-meaning, shani-mantra, dashavatara, gita-jayanti-significance
 cta: /panchang | See today's panchang | Tithi, nakshatra and the day's timings for your city
