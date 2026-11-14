@@ -3,6 +3,656 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "amavasya-2027",
+  "title": "Amavasya Dates 2027: All 13 New Moons, with Pitru Paksha",
+  "seoTitle": "Amavasya 2027: All 13 Dates and What Each One Is For",
+  "description": "Every Amavasya in 2027 with weekdays, which ones carry a special name, why Sarva Pitru Amavasya falls a day apart, and what tradition does on a new moon.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "amavasya 2027",
+  "secondaryKeywords": [
+   "amavasya dates 2027",
+   "amavasya list 2027",
+   "new moon dates 2027 hindu",
+   "somvati amavasya 2027",
+   "mauni amavasya 2027"
+  ],
+  "intent": "informational",
+  "audience": "Families who keep shraddha, tarpan or fasts on the new moon",
+  "answer": "**Amavasya** is the new moon — the tithi when the Moon and the Sun share the same longitude and no lunar disc is visible. In 2027 there are **thirteen** Amavasyas, from **Thursday 7 January** to **Monday 27 December**. August has two, on the 2nd and the 31st. The new moon is kept for **tarpan and shraddha** for the ancestors rather than for new beginnings; weddings, griha pravesh and new ventures are generally not started on it. **Sarva Pitru Amavasya**, the closing day of Pitru Paksha, falls on **Wednesday 29 September 2027**.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/panchang",
+   "/muhurat",
+   "/festivals/2027"
+  ],
+  "related": [
+   "pradosh-vrat-2027",
+   "kharmas-2026",
+   "masik-shivaratri-2027",
+   "chandra-kundli"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "Check the tithi for your city",
+   "text": "Sunrise, tithi and the day's timings wherever you are"
+  },
+  "words": 934,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How many Amavasya are there in 2027?",
+    "a": "Thirteen, from Thursday 7 January to Monday 27 December. August has two, on the 2nd and the 31st, because the lunar month is shorter than the calendar month."
+   },
+   {
+    "q": "When is Somvati Amavasya in 2027?",
+    "a": "Three times: Monday 8 March, Monday 2 August and Monday 27 December. Somvati simply means the Amavasya has fallen on a Monday."
+   },
+   {
+    "q": "When is Mauni Amavasya 2027?",
+    "a": "Monday 8 March 2027. It is the Magha new moon, kept in silence and with a bath before sunrise. In 2027 it falls on a Monday, so it is Somvati Amavasya at the same time."
+   },
+   {
+    "q": "Why does Sarva Pitru Amavasya show a different date from Amavasya?",
+    "a": "Because shraddha is performed in the afternoon watch, aparahna, while the Amavasya vrat is counted from the tithi at sunrise. In 2027 the tithi covers aparahna on 29 September and sunrise on 30 September, so the two observances land on different days."
+   },
+   {
+    "q": "Can we hold a wedding on Amavasya?",
+    "a": "Tradition does not place weddings on the new moon. It is read as the close of a lunar cycle rather than its opening, and new undertakings are put on the tithis after it."
+   }
+  ],
+  "references": [
+   {
+    "title": "Amāvāsyā",
+    "url": "https://en.wikipedia.org/wiki/Am%C4%81v%C4%81sy%C4%81",
+    "note": "Wikipedia, on the new moon tithi and its observances."
+   },
+   {
+    "title": "Pitru Paksha",
+    "url": "https://en.wikipedia.org/wiki/Pitru_Paksha",
+    "note": "Wikipedia, on the fortnight of ancestral rites and its closing day."
+   },
+   {
+    "title": "Tithi",
+    "url": "https://en.wikipedia.org/wiki/Tithi",
+    "note": "Wikipedia, on how a lunar day is measured and why it can straddle two calendar days."
+   }
+  ],
+  "body": "The new moon is the quietest tithi in the month and the busiest one in a traditional household. Nothing is begun on it and a great deal is completed on it. Here are all thirteen Amavasyas of 2027, which of them carry their own names, and why one of the most important falls on a different day from the Amavasya itself.\n\n## Amavasya 2027: all dates\n\n| Month | Date | Day |\n|---|---|---|\n| January | 7 January 2027 | Thursday |\n| February | 6 February 2027 | Saturday |\n| March | 8 March 2027 | Monday |\n| April | 6 April 2027 | Tuesday |\n| May | 6 May 2027 | Thursday |\n| June | 4 June 2027 | Friday |\n| July | 4 July 2027 | Sunday |\n| August | 2 August 2027 | Monday |\n| August | 31 August 2027 | Tuesday |\n| September | 30 September 2027 | Thursday |\n| October | 29 October 2027 | Friday |\n| November | 28 November 2027 | Sunday |\n| December | 27 December 2027 | Monday |\n\nCalculated for Delhi. Amavasya is counted here by the tithi running at sunrise, which is the rule most North Indian panchangs use for the vrat.\n\n### Why August has two\n\nA lunar month runs about 29.5 days against a calendar month of about 30.4, so the new moon creeps earlier through the year. In 2027 that puts two of them inside August — the 2nd and the 31st. They belong to two different lunar months and both are observed normally.\n\n## The ones with their own names\n\n**Somvati Amavasya** is any Amavasya that falls on a Monday, Shiva's day, and it is considered especially auspicious for married women. In 2027 there are **three**: 8 March, 2 August and 27 December.\n\n**Mauni Amavasya** is the Magha new moon, kept in silence and with a bath in a river where one is reachable. In 2027 it falls on **Monday 8 March** — which makes it Somvati Amavasya as well, a pairing that does not come round often.\n\n**Sarva Pitru Amavasya** closes Pitru Paksha and is the day shraddha is offered for every ancestor, including those whose date of passing is unknown. In 2027 it is **Wednesday 29 September**.\n\n### Why Sarva Pitru Amavasya is a day before the Amavasya\n\nThe table above gives 30 September, and Sarva Pitru Amavasya is the 29th. Both are right, because they use different rules.\n\nThe monthly Amavasya vrat is counted by the tithi running **at sunrise**. Shraddha is instead performed in **aparahna**, the afternoon watch — roughly the fourth of five equal parts of the daylight. In 2027 the Amavasya tithi covers aparahna on the 29th but has not yet begun at sunrise on that day; by sunrise on the 30th it is running. So the ancestors are remembered on the Wednesday and the fast is kept on the Thursday.\n\nThis is not an inconsistency in the calendar. It is two observances that genuinely want two different parts of the day, and the tithi happens to straddle them.\n\n## What is done on a new moon\n\n- **Tarpan**: water offered to the ancestors, usually at a river or at home with a plain copper vessel.\n- **Shraddha**, on the Amavasya that matches an ancestor's date of passing, and for everyone on Sarva Pitru Amavasya.\n- **Daan**: food or cloth given, traditionally to someone who cannot return the favour.\n- A **bath before sunrise**, which is the part most households keep even when the rest is not possible.\n\nNo part of this requires an expensive ritual. The oldest form of tarpan is water, sesame and a name said aloud.\n\n## What is not begun on a new moon\n\nWeddings, griha pravesh, naming ceremonies and the opening of a business are generally not scheduled on Amavasya. The reasoning is not that the day is unlucky but that it is the end of a cycle rather than the start of one — the Moon is at zero and the light is about to return. The first tithi after it, **Shukla Pratipada**, is the beginning, and that is where new things are placed.\n\nOur [muhurat finder](/muhurat) skips Amavasya automatically for the activities that traditionally avoid it.\n\n## Amavasya and the Moon in your chart\n\nA natal Moon close to the Sun — born on or near a new moon — is read in Vedic astrology as a Moon with little light of its own, which classical texts connect with an inward temperament rather than a weak one. Whether that applies to you depends on the actual distance in degrees, not the calendar date. The [Chandra Kundli](/blog/chandra-kundli) is read from the Moon's own position."
+ },
+ {
+  "slug": "hare-krishna-mantra-meaning",
+  "title": "Hare Krishna Maha Mantra: Meaning, Origin and How It Is Chanted",
+  "seoTitle": "Hare Krishna Mantra: Meaning, Origin and How to Chant",
+  "description": "The sixteen words of the Hare Krishna maha mantra, what each one means, where the mantra comes from, and how it is chanted on a mala and in kirtan.",
+  "category": "mantras",
+  "primaryKeyword": "hare krishna mantra meaning",
+  "secondaryKeywords": [
+   "hare krishna maha mantra",
+   "maha mantra lyrics meaning",
+   "hare rama hare krishna meaning",
+   "16 words maha mantra",
+   "kali santarana upanishad"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who has heard the mantra and wants to know what the words mean",
+  "answer": "The **Hare Krishna maha mantra** is sixteen words made of three names repeated: **Hare**, **Krishna** and **Rama**. *Hare* is a vocative of **Hara**, understood as the divine energy — Radha in the Gaudiya tradition — and the other two are names of the divine. Its earliest named source is the **Kali-Santarana Upanishad**, a short minor Upanishad that calls it the means of crossing the age of Kali. It was carried into wide practice by **Chaitanya Mahaprabhu** in sixteenth-century Bengal, and after 1966 around the world. It is chanted on a **108-bead mala** as japa, or sung in call-and-response as **kirtan**.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/panchang",
+   "/festivals/2027"
+  ],
+  "related": [
+   "hanuman-chalisa-meaning",
+   "shani-mantra",
+   "dashavatara",
+   "gita-jayanti-significance"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's panchang",
+   "text": "Tithi, nakshatra and the day's timings for your city"
+  },
+  "words": 878,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What does Hare Krishna actually mean?",
+    "a": "It is a form of address, not a statement. *Hare* calls on Hara — understood in the Gaudiya tradition as Radha, the divine energy. *Krishna* means the all-attractive and *Rama* the source of delight. The mantra asks for nothing; it only calls."
+   },
+   {
+    "q": "How many words are in the maha mantra?",
+    "a": "Sixteen, made of three names. Hare appears eight times, Krishna four and Rama four."
+   },
+   {
+    "q": "Where does the Hare Krishna mantra come from?",
+    "a": "Its earliest named source is the Kali-Santarana Upanishad, a short minor Upanishad. It entered wide practice through Chaitanya Mahaprabhu in sixteenth-century Bengal, and reached the wider world through ISKCON from 1966."
+   },
+   {
+    "q": "How many times should it be chanted?",
+    "a": "There is no required number to begin. The traditional commitment in the Gaudiya line is sixteen rounds of a 108-bead mala each day, which is 1,728 repetitions, but no source makes a smaller practice invalid."
+   },
+   {
+    "q": "Is Rama in the mantra the Rama of the Ramayana?",
+    "a": "Both readings are traditional. Gaudiya commentators generally read it as Radha-Ramana, the one who delights Radha; others read it as Rama of the Ramayana. The two interpretations have coexisted for centuries."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hare Krishna (mantra)",
+    "url": "https://en.wikipedia.org/wiki/Hare_Krishna_%28mantra%29",
+    "note": "Wikipedia, on the mantra's text, sources and spread."
+   },
+   {
+    "title": "Chaitanya Mahaprabhu",
+    "url": "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu",
+    "note": "Wikipedia, on the saint who made sankirtan central."
+   },
+   {
+    "title": "Japamala",
+    "url": "https://en.wikipedia.org/wiki/Japamala",
+    "note": "Wikipedia, on the 108-bead mala and how it is used."
+   }
+  ],
+  "body": "Sixteen words, three names, and no verbs. The maha mantra is among the shortest sacred formulas in wide use and among the most repeated. Here is what the words mean, where it comes from, and how it is actually chanted.\n\n## The mantra\n\n> हरे कृष्ण हरे कृष्ण\n> कृष्ण कृष्ण हरे हरे\n> हरे राम हरे राम\n> राम राम हरे हरे\n\n*Hare Krishna Hare Krishna / Krishna Krishna Hare Hare / Hare Rama Hare Rama / Rama Rama Hare Hare*\n\nSixteen words. Three distinct names, each repeated eight times across the whole.\n\n## What the three words mean\n\n**Hare** is a vocative — a form used for calling. It comes from **Hara**, and the tradition reads it in two compatible ways. In the Gaudiya Vaishnava understanding, Hara is **Radha**, the divine feminine energy, and *Hare* is addressing her. More broadly, Hara is the energy of the divine itself, that which takes away. Either way the word is not a statement but a call.\n\n**Krishna** means **the all-attractive**, from a root carrying the sense of drawing towards. It is the name of the divine in the form taught in the Bhagavata and the Gita.\n\n**Rama** means **the source of delight**, from the root *ram*, to rejoice or to rest in. Gaudiya commentators read it as Radha-Ramana, the one who delights Radha; others read it as Rama of the Ramayana. Both readings are old and neither excludes the other.\n\nWhat the mantra does not contain is a request. There is no asking in it — nothing is being sought, no outcome named. It is sixteen words of address and nothing else, and that is the point most commentaries settle on: the calling is itself the practice.\n\n## Where it comes from\n\nThe earliest text to give the mantra by name is the **Kali-Santarana Upanishad**, a short work among the minor Upanishads attached to the Krishna Yajurveda. Its frame is a conversation in which Narada asks Brahma how to cross the age of Kali, and the sixteen words are the answer.\n\nIts wide practice begins with **Chaitanya Mahaprabhu** (1486–1534) in Bengal and Odisha, who made congregational singing — *sankirtan* — the centre of the movement he founded. Chaitanya's own teaching survives in eight verses, the **Shikshashtakam**, which say little about ritual and a great deal about the state of mind in which the name is sung.\n\nIt reached the rest of the world in **1966**, when A. C. Bhaktivedanta Swami Prabhupada founded ISKCON in New York, which is how most people outside India first heard it.\n\n## How it is chanted\n\n**Japa**, on a mala. A mala has **108 beads** and a head bead that is not counted or crossed. One full mantra is said per bead, so one round is 108 repetitions. The traditional commitment in the Gaudiya line is sixteen rounds a day — about 1,728 repetitions, and roughly two hours.\n\nThe mala is held in a cloth bag or in the right hand, worked with the thumb and middle finger. The index finger is kept off the beads. At the head bead you turn and come back rather than crossing it.\n\n**Kirtan**, sung together. One person sings a line and the group answers it, usually with a drum and cymbals, usually starting slow and gathering pace. Nothing about kirtan requires training or a good voice, which is largely why it spread.\n\nThere are no prerequisites in either form. No initiation is required to begin, no particular time of day is prescribed, and nothing needs to be bought. Chaitanya's tradition is emphatic on this point: the name is available without condition.\n\n## On remedies and claims\n\nYou will find the mantra sold as a remedy for planetary troubles. That is not what any of the source texts describe it as, and it is worth separating the two.\n\nA mantra practice is devotional. If chanting steadies someone, that is a real effect of a real practice and needs no astrological justification. Kundli Naksha does not sell remedies, and nothing in your chart requires you to buy one."
+ },
+ {
+  "slug": "ketu-mahadasha",
+  "title": "Ketu Mahadasha: Seven Years of Detachment, Research and Change",
+  "seoTitle": "Ketu Mahadasha: What the 7 Years Actually Bring",
+  "description": "Ketu Mahadasha runs seven years. What the period is read for, how its antardashas divide, when it tends to bite, and how to use a dasha that turns inward.",
+  "category": "dasha",
+  "primaryKeyword": "ketu mahadasha",
+  "secondaryKeywords": [
+   "ketu mahadasha effects",
+   "ketu dasha 7 years",
+   "ketu mahadasha antardasha",
+   "ketu dasha good or bad",
+   "ketu period astrology"
+  ],
+  "intent": "informational",
+  "audience": "Anyone running a Ketu period or about to enter one",
+  "answer": "**Ketu Mahadasha** runs **seven years**, the shortest of the nine after the Sun's six. It is read for **detachment, research and expertise won by letting other things go** — classical texts connect it with moksha, with specialisation, and with the quiet closing of chapters. Its results tend to arrive as **understanding rather than as events**, which is why a Ketu period often looks uneventful from outside and feels decisive from inside. Ketu owns no sign, so the period is read almost entirely from the **house and sign Ketu occupies** and from the planet that rules them.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/dasha-calculator",
+   "/free-kundli"
+  ],
+  "related": [
+   "venus-mahadasha",
+   "jupiter-mahadasha",
+   "transits-2027-vedic-astrology",
+   "rahu-in-7th-house"
+  ],
+  "cta": {
+   "href": "/dasha-calculator",
+   "label": "See your dasha sequence",
+   "text": "Every mahadasha and antardasha with exact dates, free"
+  },
+  "words": 953,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How long is Ketu Mahadasha?",
+    "a": "Seven years. It is the shortest of the nine mahadashas after the Sun's six, and it shares its length with Mars."
+   },
+   {
+    "q": "What comes after Ketu Mahadasha?",
+    "a": "Venus, for twenty years — the longest period in the cycle. Seven austere years running into twenty comfortable ones is one of the gentler transitions in Vimshottari."
+   },
+   {
+    "q": "Is Ketu Mahadasha always difficult?",
+    "a": "No. It is read for detachment and specialisation, which can be a relief or a loss depending on what is being let go of. A well-placed Ketu, especially one aspected by Jupiter, is read for knowledge and standing."
+   },
+   {
+    "q": "Which antardasha in Ketu is hardest?",
+    "a": "Ketu–Ketu at the opening and Ketu–Saturn later are the two most commonly reported as demanding. Ketu–Venus, which comes second and runs over a year, is usually the easiest."
+   },
+   {
+    "q": "How do I know what my Ketu dasha will be about?",
+    "a": "Look at the house and sign Ketu occupies and at the lord of that sign, not at Ketu alone. Ketu owns no sign, so it borrows its subject matter entirely from where it sits."
+   }
+  ],
+  "references": [
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on the Vimshottari system and its 120-year cycle."
+   },
+   {
+    "title": "Ketu (mythology)",
+    "url": "https://en.wikipedia.org/wiki/Ketu_%28mythology%29",
+    "note": "Wikipedia, on the descending lunar node and its treatment as a shadow graha."
+   },
+   {
+    "title": "Lunar node",
+    "url": "https://en.wikipedia.org/wiki/Lunar_node",
+    "note": "Wikipedia, on the astronomy of the nodes and their retrograde motion."
+   }
+  ],
+  "body": "Ketu's seven years have a reputation for being difficult, and the reputation is only half earned. What the period reliably does is strip things away — and whether that reads as loss or as relief depends almost entirely on what was being carried. Here is what the dasha is actually read for.\n\n## Seven years, and where they sit\n\nThe Vimshottari cycle gives each graha a fixed span, and the nine add to 120 years:\n\n| Graha | Years |\n|---|---|\n| Ketu | 7 |\n| Venus | 20 |\n| Sun | 6 |\n| Moon | 10 |\n| Mars | 7 |\n| Rahu | 18 |\n| Jupiter | 16 |\n| Saturn | 19 |\n| Mercury | 17 |\n\nTwo things in that table matter for reading Ketu. It shares its seven years with **Mars**, and classical texts treat the pair as the two grahas that cut — one outwardly, one inwardly. And in the sequence it is followed by **Venus**, the longest period of all: seven spare years running directly into twenty comfortable ones is one of the kinder handovers in the cycle.\n\nWhich dasha you were born into is decided by your birth nakshatra's lord, so no two people enter the cycle at the same point. Ashwini, Magha and Mula are Ketu's nakshatras; a child born under one of them starts life in a Ketu mahadasha with part of it already elapsed.\n\n## What the period is read for\n\n- **Detachment.** Interest drains out of something that mattered. Classical texts frame this as moksha-karaka — the significator of release — and it is as likely to apply to a job or a habit as to anything spiritual.\n- **Specialisation.** Ketu goes deep rather than wide. Research, diagnosis, debugging, restoration, anything where one person knows one thing unusually well.\n- **The quiet close.** Arrangements end without much drama. Relationships that were already finished get acknowledged.\n- **Inward results.** A Ketu period often produces no headline. The change shows up in what the person is no longer willing to do.\n\nKetu is also read for sudden, unexplained turns, because the nodes are **chhaya grahas** — shadows, with no body of their own. A shadow has no nature to predict from, which is why the texts read Ketu almost entirely through its host.\n\n## Read the house, not the planet\n\nThis is the single most useful rule for a Ketu dasha. Ketu rules no sign, so the period takes its subject matter from:\n\n1. **The house Ketu sits in.** Ketu in the 10th turns the detachment on career; in the 7th, on partnership; in the 4th, on home and belonging.\n2. **The sign, and its lord.** Ketu in Scorpio behaves like Mars's agent; in Taurus, Venus's. Where that lord sits, and how strong it is, colours the whole seven years.\n3. **Any planet conjunct Ketu.** A graha sitting with Ketu lends its own matters to the period.\n4. **Rahu, always.** The nodes sit exactly opposite and move backwards together, so they are one axis. A Ketu period is also an 18-years-of-Rahu story reaching its other end.\n\nA Ketu mahadasha with Ketu in the 12th and a strong Jupiter aspecting it is an entirely different seven years from a Ketu mahadasha with Ketu in the 2nd and an afflicted Venus. The dasha name alone tells you almost nothing.\n\n## The antardashas inside it\n\nThe seven years divide between all nine grahas in the same proportions, each sub-period in Vimshottari order starting from Ketu itself:\n\n| Antardasha | Approx. duration |\n|---|---|\n| Ketu–Ketu | 4 months 27 days |\n| Ketu–Venus | 1 year 2 months |\n| Ketu–Sun | 4 months 6 days |\n| Ketu–Moon | 7 months |\n| Ketu–Mars | 4 months 27 days |\n| Ketu–Rahu | 1 year 18 days |\n| Ketu–Jupiter | 11 months 6 days |\n| Ketu–Saturn | 1 year 1 month 9 days |\n| Ketu–Mercury | 11 months 27 days |\n\n**Ketu–Ketu** at the start and **Ketu–Saturn** in the later stretch are the two most often reported as demanding. **Ketu–Venus**, which follows immediately after the opening, is usually the easiest, and it is long.\n\n## Is Ketu mahadasha bad?\n\nNo — and the question is the wrong shape. A dasha is a chapter heading, not a verdict. What makes a Ketu period hard is resisting it: holding on to a role, a relationship or an identity that the period is quietly finished with. What makes it productive is choosing the thing to go deep on before the period chooses for you.\n\nClassical texts are also clear that a well-placed Ketu — in its own or a friendly sign, aspected by Jupiter, in a house that suits withdrawal like the 9th or 12th — gives knowledge and standing rather than loss.\n\nOur [dasha calculator](/dasha-calculator) gives your own sequence with exact dates, so you can see where Ketu falls and what runs on either side of it."
+ },
+ {
+  "slug": "lahiri-ayanamsha",
+  "title": "Ayanamsha Explained: Lahiri, Raman and KP Compared",
+  "seoTitle": "Ayanamsha Explained: Lahiri vs Raman vs KP",
+  "description": "Ayanamsha is the gap between the sidereal and tropical zodiacs. Why it exists, what Lahiri, Raman and KP differ by, and when the choice changes a chart.",
+  "category": "vedic-astrology-basics",
+  "primaryKeyword": "lahiri ayanamsha",
+  "secondaryKeywords": [
+   "ayanamsha meaning",
+   "lahiri vs raman ayanamsha",
+   "kp ayanamsha difference",
+   "chitrapaksha ayanamsha",
+   "which ayanamsha is correct"
+  ],
+  "intent": "informational",
+  "audience": "Readers who have seen two charts disagree and want to know which is right",
+  "answer": "**Ayanamsha** is the angular gap between the **sidereal zodiac**, measured against the fixed stars, and the **tropical zodiac**, measured from the spring equinox. The gap exists because the equinox drifts westward by about **50.3 arcseconds a year** — the precession of the equinoxes — and it is now roughly **24°**. **Lahiri** (Chitrapaksha) is the Indian government standard and the one most Indian software uses; **Raman** runs about **0°22' behind** it and **KP** about **0°06' ahead**. The choice rarely changes a planet's sign, but it can change a **nakshatra pada**, a **divisional chart** or a **dasha balance**.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "chandra-kundli",
+   "kundli-in-english",
+   "navamsa-chart",
+   "12-houses-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your sidereal chart",
+   "text": "Calculated with Lahiri ayanamsha, free, on your device"
+  },
+  "words": 975,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What does ayanamsha mean?",
+    "a": "The angular gap between the sidereal zodiac, measured against the fixed stars, and the tropical zodiac, measured from the spring equinox. It is currently about 24 degrees and grows by about a degree every seventy-two years."
+   },
+   {
+    "q": "Which ayanamsha is most used in India?",
+    "a": "Lahiri, also called Chitrapaksha. It was adopted by the Government of India's Calendar Reform Committee in 1955 and is used in the national panchang and in most Indian software."
+   },
+   {
+    "q": "How much do Lahiri and Raman differ?",
+    "a": "About 0°22' — roughly a third of a degree. That is small enough to leave a planet's sign unchanged in most charts, but large enough to move a nakshatra pada or shift a dasha balance by a few weeks."
+   },
+   {
+    "q": "Why is my Western sign different from my Indian sign?",
+    "a": "Because the two use different zodiacs. The tropical zodiac starts at the equinox and the sidereal starts from the fixed stars, and the two have drifted about 24 degrees apart since they last coincided. Most people come out one sign earlier in an Indian chart."
+   },
+   {
+    "q": "Does the ayanamsha change my predictions?",
+    "a": "Rarely in a large way. It can change a nakshatra pada, which affects naming syllables and the Navamsa, and it shifts the dasha balance slightly. For divisional charts finer than the D9 it matters a great deal."
+   }
+  ],
+  "references": [
+   {
+    "title": "Ayanamsa",
+    "url": "https://en.wikipedia.org/wiki/Ayanamsa",
+    "note": "Wikipedia, on the offset and the main variants in use."
+   },
+   {
+    "title": "Axial precession",
+    "url": "https://en.wikipedia.org/wiki/Axial_precession",
+    "note": "Wikipedia, on the 25,800-year wobble that causes the drift."
+   },
+   {
+    "title": "Sidereal and tropical astrology",
+    "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+    "note": "Wikipedia, on the two zodiacs and how they diverged."
+   }
+  ],
+  "body": "Two astrologers cast the same birth and get different charts. Neither has made a mistake. They have used different **ayanamshas** — and understanding what that word means resolves most of the confusion between Indian and Western astrology in one go.\n\n## Why there are two zodiacs at all\n\nThe zodiac can be measured from two different starting points.\n\nThe **tropical zodiac** starts at the **vernal equinox** — the moment in March when the Sun crosses the celestial equator going north. Zero degrees Aries is defined as that point. This is the zodiac Western astrology uses.\n\nThe **sidereal zodiac** starts from a **fixed star**, so that zero degrees Aries stays where the constellation actually is. This is the zodiac Indian astrology uses.\n\nIf the equinox stayed put, the two would agree forever. It does not.\n\n## Precession: the reason for the gap\n\nThe Earth's axis wobbles like a slowing top, completing one full circle in about **25,800 years**. As it wobbles, the equinox point slides westward against the stars at roughly **50.3 arcseconds a year** — about one degree every seventy-two years.\n\nAround the 3rd to 5th century CE the two zodiacs coincided. Since then they have drifted apart by roughly **24 degrees**, which is most of a sign. That drift is the ayanamsha, and it grows by about a degree every lifetime.\n\nThis is why a person who is Aries in a Western chart is usually Pisces in an Indian one. Neither system is misreading the sky; they are measuring from different origins.\n\n## Lahiri, Raman and KP\n\nEveryone agrees precession happens. The disagreement is about **when exactly the two zodiacs coincided**, because that fixes the offset. A few decades of difference in that assumed date produces a few arcminutes of difference today.\n\n| Ayanamsha | Value near 2027 | Difference from Lahiri |\n|---|---|---|\n| **Lahiri** (Chitrapaksha) | about 24°19' | — |\n| **Raman** | about 23°57' | about 0°22' behind |\n| **KP** (Krishnamurti) | about 24°25' | about 0°06' ahead |\n\n**Lahiri** fixes the origin so that the star **Chitra (Spica)** sits at exactly 180°. It was adopted by the Calendar Reform Committee of the Government of India in 1955 and is the standard in the national panchang. Most Indian software, this site included, uses it by default.\n\n**Raman**, from B. V. Raman, places the coincidence earlier and so runs a little behind.\n\n**KP**, from K. S. Krishnamurti, is a small adjustment on Lahiri, used with the KP system's own sub-lord technique.\n\n## When the choice actually matters\n\nFor most charts, almost never — and it is worth being honest about that rather than making the question sound bigger than it is.\n\n**It rarely changes a sign.** Twenty-two arcminutes is about a third of a degree. A planet has to be sitting within that distance of a sign boundary for Lahiri and Raman to disagree about which sign it is in. That is roughly a 1-in-90 chance per planet.\n\n**It more often changes a nakshatra pada.** A pada is 3°20' wide, so the boundaries come nine times as often as sign boundaries. A pada decides the naming syllable in Indian tradition and the Navamsa position, so this is the case that shows up in practice.\n\n**It changes the dasha balance slightly.** The Vimshottari start point is calculated from the Moon's exact position within its nakshatra. A third of a degree moves the Moon by about 1.5% of a nakshatra, which shifts the first dasha's remaining span by a few weeks.\n\n**It matters most for divisional charts.** The [Navamsa](/blog/navamsa-chart) cuts each sign into nine. The D60 cuts it into sixty, where each division is half a degree — smaller than the gap between Lahiri and Raman. Nobody should take a D60 reading seriously without knowing which ayanamsha produced it.\n\n## Which one is correct?\n\nThere is no observational test that settles it, because the question is not astronomical. Precession is measured to high precision; what is disputed is a historical assumption about when the zodiacs last agreed. That is a question about texts, not telescopes.\n\nWhat is reasonable is consistency. **Pick one and stay with it**, because a chart read with Lahiri and a dasha calculated with Raman is worse than either done properly. Lahiri is the sensible default in India for the plain reason that the national panchang, most published ephemerides and most software already use it — so your chart will agree with the next astrologer's.\n\nEvery chart on this site uses **Lahiri (Chitrapaksha)**, and the method note at the end of each report says so."
+ },
+ {
+  "slug": "masik-shivaratri-2027",
+  "title": "Masik Shivaratri Dates 2027: All 13 Nights, with Nishita Kaal",
+  "seoTitle": "Masik Shivaratri 2027: All Dates and the Night to Keep",
+  "description": "Every Masik Shivaratri in 2027, month by month, with the one night that is Maha Shivaratri, the nishita kaal rule and how the fast is kept.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "masik shivaratri 2027",
+  "secondaryKeywords": [
+   "masik shivaratri dates 2027",
+   "shivratri 2027 list",
+   "monthly shivratri 2027",
+   "masik shivaratri vrat",
+   "chaturdashi shivaratri 2027"
+  ],
+  "intent": "informational",
+  "audience": "Devotees who keep the monthly Shiva fast and want the year's dates in one place",
+  "answer": "**Masik Shivaratri** falls on the **Krishna Paksha Chaturdashi**, the fourteenth night of the waning moon, once in every lunar month. In 2027 there are **thirteen** such nights, beginning **Tuesday 5 January** and ending **Saturday 25 December**. One of them is not an ordinary one: **Saturday 6 March 2027 is Maha Shivaratri**, the great night of the year. The vrat is kept through the day and broken the next morning, and the puja belongs to **nishita kaal** — the middle of the night, roughly the forty-eight minutes either side of midnight.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/panchang",
+   "/muhurat",
+   "/festivals/2027"
+  ],
+  "related": [
+   "pradosh-vrat-2027",
+   "shani-mantra",
+   "kharmas-2026",
+   "hanuman-chalisa-meaning"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's panchang",
+   "text": "Tithi, nakshatra and the night's timings for your own city"
+  },
+  "words": 869,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How many Masik Shivaratri are there in 2027?",
+    "a": "Thirteen, from Tuesday 5 January to Saturday 25 December. July has two of them, on the 2nd and the 31st, because a lunar month is shorter than a calendar month."
+   },
+   {
+    "q": "Which one is Maha Shivaratri in 2027?",
+    "a": "Saturday 6 March 2027. It is the Krishna Chaturdashi that falls before the Magha new moon, and it is kept through all four watches of the night rather than at nishita alone."
+   },
+   {
+    "q": "Can the date be different in my city?",
+    "a": "Yes. The tithi has to be running during nishita kaal, the window around solar midnight, and both the tithi's end and midnight itself shift with longitude. A city far east or south of Delhi can observe a day either side. Check a panchang cast for your own location."
+   },
+   {
+    "q": "Do I have to fast without water?",
+    "a": "No. Nirjala is one tradition, phalahar with fruit and milk is another, and both are widely kept. Health comes first; the intent of the vrat is not damaged by drinking water."
+   },
+   {
+    "q": "What time should the puja be done?",
+    "a": "In nishita kaal, roughly forty-eight minutes around solar midnight — in Delhi usually a little before midnight to a little after. On Maha Shivaratri the puja is instead repeated once in each of the four prahars through the night."
+   }
+  ],
+  "references": [
+   {
+    "title": "Shivaratri",
+    "url": "https://en.wikipedia.org/wiki/Maha_Shivaratri",
+    "note": "Wikipedia, on the observance and its place in the lunar calendar."
+   },
+   {
+    "title": "Tithi",
+    "url": "https://en.wikipedia.org/wiki/Tithi",
+    "note": "Wikipedia, on how a lunar day is measured from the angle between Sun and Moon."
+   },
+   {
+    "title": "Hindu units of time",
+    "url": "https://en.wikipedia.org/wiki/Hindu_units_of_time",
+    "note": "Wikipedia, on muhurtas, prahars and where nishita falls in the night."
+   }
+  ],
+  "body": "Shiva is worshipped on the fourteenth night of every waning moon, not only once a year. That monthly night is **Masik Shivaratri**, and it is one of the steadiest observances in the Hindu calendar: thirteen nights in 2027, spaced about twenty-nine and a half days apart. Here are all of them, which one is the great night, and what the timing actually depends on.\n\n## Masik Shivaratri 2027: all dates\n\n| Month | Date | Day |\n|---|---|---|\n| January | 5 January 2027 | Tuesday |\n| February | 4 February 2027 | Thursday |\n| March | **6 March 2027** | **Saturday — Maha Shivaratri** |\n| April | 5 April 2027 | Monday |\n| May | 4 May 2027 | Tuesday |\n| June | 3 June 2027 | Thursday |\n| July | 2 July 2027 | Friday |\n| July | 31 July 2027 | Saturday |\n| August | 30 August 2027 | Monday |\n| September | 28 September 2027 | Tuesday |\n| October | 27 October 2027 | Wednesday |\n| November | 26 November 2027 | Friday |\n| December | 25 December 2027 | Saturday |\n\nDates are calculated for Delhi. A chaturdashi that begins late at night can fall a day earlier or later further south or east, so check your own city before fixing a fast.\n\n### Why July has two\n\nA lunar month is about 29.5 days and a calendar month is about 30.4, so the lunar date drifts earlier through the year. Twice in most years that drift puts two of the same observance inside one English month — here, **2 July and 31 July**. It is not a duplicate or an error in the panchang; they belong to two different lunar months.\n\n## The one night that is different\n\n**Saturday 6 March 2027 is Maha Shivaratri.** It is the same tithi as the other twelve — Krishna Chaturdashi — but it is the one tradition treats as the night of the year rather than the night of the month. Temples stay open through all four watches, the fast is stricter, and the abhishekam is repeated at each prahar.\n\nIf you keep only one Shivaratri in the year, this is the one. If you keep the monthly vrat, 6 March is simply the one you prepare for properly.\n\n## What nishita kaal means\n\nThe puja is not timed to the evening. It belongs to **nishita kaal**, the eighth muhurta of the night — a window of roughly forty-eight minutes centred on solar midnight, which is not the same as 12:00 on a clock. In Delhi it usually falls between about 11:50 pm and 12:45 am, and it moves with your longitude and the season.\n\nThis is the reason a Shivaratri date can look confusing. The tithi has to be running at nishita, not at sunrise, so the observance is often placed on the day *before* the one a simple tithi calendar shows. Our [panchang](/panchang) gives the night's own timings for your city.\n\n## How the vrat is kept\n\n- A bath before sunrise, and a sankalp — a plain statement of intent for the day.\n- Fasting through the day. Some keep nirjala, without water; many keep phalahar, with fruit and milk. Neither is more correct than the other, and anyone unwell should take the gentler one.\n- **Abhishekam** of the lingam with water, and where the household tradition includes them, milk, curd, honey, ghee and sugar. Bel patra is offered leaf by leaf.\n- The **Panchakshara**, *Om Namah Shivaya*, through the night, or the Rudram where someone in the family can recite it.\n- The fast is broken the next morning, after the chaturdashi ends.\n\nNothing in the observance requires buying anything. Water and a bel leaf are the traditional offering, and tradition is explicit that they are enough.\n\n## Masik Shivaratri and Pradosh\n\nThe two are close together and often confused. **Pradosh** is the thirteenth tithi, kept at twilight; **Shivaratri** is the fourteenth, kept at midnight. In most months Pradosh falls the evening before Shivaratri, which is why families who keep both find themselves fasting two days in a row. The [Pradosh Vrat dates for 2027](/blog/pradosh-vrat-2027) list those evenings separately."
+ },
+ {
+  "slug": "navamsa-chart",
+  "title": "Navamsa (D9) Chart Explained: Marriage, Dharma and Planet Strength",
+  "seoTitle": "Navamsa (D9) Chart: How to Read It, and What It Is For",
+  "description": "The Navamsa divides each sign into nine. How the D9 is built, why it is read for marriage and the second half of life, and what vargottama really means.",
+  "category": "kundli-basics",
+  "primaryKeyword": "navamsa chart",
+  "secondaryKeywords": [
+   "d9 chart",
+   "navamsa chart reading",
+   "vargottama meaning",
+   "navamsa lagna",
+   "how to read navamsa"
+  ],
+  "intent": "informational",
+  "audience": "Readers who have seen a D9 beside their birth chart and want to know what it is for",
+  "answer": "The **Navamsa** or **D9** is a divisional chart made by cutting every sign into **nine parts of 3°20' each** and mapping each part to a full sign. It is the most used varga after the birth chart itself, and it is read for three things: **marriage and the partner**, **the second half of life**, and **the real strength of a planet** — a graha that looks well placed in the birth chart but falls apart in the Navamsa is weaker than it appears. A planet in the **same sign in both charts is vargottama**, and is read as unusually steady.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/free-kundli",
+   "/kundli-matching",
+   "/kundli-pro"
+  ],
+  "related": [
+   "chandra-kundli",
+   "kundli-in-english",
+   "12-houses-in-vedic-astrology",
+   "graha-maitri"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your Navamsa free",
+   "text": "Your D1 and D9 side by side, calculated on your device"
+  },
+  "words": 1292,
+  "minutes": 6,
+  "faqs": [
+   {
+    "q": "What is the Navamsa chart used for?",
+    "a": "Three things: marriage and the partner, the second half of life, and checking whether a planet that looks strong in the birth chart is genuinely strong. It is read alongside the birth chart, never instead of it."
+   },
+   {
+    "q": "What does vargottama mean?",
+    "a": "A planet in the same sign in both the birth chart and the Navamsa. It is read as unusually steady, because what it promises in one chart it confirms in the other. A vargottama Lagna is read the same way for the personality."
+   },
+   {
+    "q": "How accurate does my birth time need to be for a D9?",
+    "a": "More accurate than for the birth chart. Each navamsa is 3°20' wide, so a few minutes of error can move a planet into a different D9 sign even when the D1 is unaffected. If your time is uncertain, read the planet signs and ignore the D9 Lagna."
+   },
+   {
+    "q": "Is the Navamsa more important than the birth chart?",
+    "a": "No. The birth chart is the primary reading and the Navamsa qualifies it. Where the two disagree, that disagreement is itself the finding — usually that a promise in D1 is weaker than it looks."
+   },
+   {
+    "q": "Why is the D9 connected to the nakshatra padas?",
+    "a": "Because they are the same division. A nakshatra is 13°20' and each of its four padas is 3°20' — exactly one navamsa. The pada a planet occupies and its navamsa sign are two descriptions of one position."
+   }
+  ],
+  "references": [
+   {
+    "title": "Navamsa (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Navamsa_%28astrology%29",
+    "note": "Wikipedia, on the ninth divisional chart and how it is cast."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the varga system and the place of divisional charts."
+   },
+   {
+    "title": "Nakshatra",
+    "url": "https://en.wikipedia.org/wiki/Nakshatra",
+    "note": "Wikipedia, on the 27 lunar mansions and their four padas."
+   }
+  ],
+  "body": "Open any Indian janam patri and there are two squares on the first page: the birth chart, and a second one labelled D9 or Navamsa. The second is not a decoration or an alternative reading. It is the chart a Jyotishi checks before saying anything confident about a planet. Here is how it is made and what it is actually for.\n\n## How the Navamsa is built\n\nA sign is 30° wide. Divide it into nine equal parts and each part is **3°20'** — a *navamsa*, literally a ninth part. There are 12 × 9 = **108 navamsas** in the zodiac, which is why the number recurs throughout the tradition.\n\nEach of those 108 parts is assigned a full sign, and the counting rule depends on the element of the sign you started in:\n\n| Starting sign | First navamsa counts from |\n|---|---|\n| Fire — Aries, Leo, Sagittarius | Aries |\n| Earth — Taurus, Virgo, Capricorn | Capricorn |\n| Air — Gemini, Libra, Aquarius | Libra |\n| Water — Cancer, Scorpio, Pisces | Cancer |\n\nSo a planet at 5° Aries sits in the second navamsa of Aries, which counts as **Taurus**. A planet at 5° Taurus sits in the second navamsa of Taurus, counting from Capricorn, which is **Aquarius**.\n\nTwo consequences fall straight out of this arithmetic and are worth holding on to:\n\n- **A planet moves roughly one navamsa every seven hours or so for the Moon, and much more slowly for the outer grahas.** The Navamsa is sensitive to birth time in a way the birth chart is not. An error of a few minutes rarely moves a planet out of its sign in D1; it can easily move it in D9.\n- **One-ninth of the zodiac is the same span the nakshatra padas use.** Each nakshatra is 13°20' and each of its four padas is 3°20' — exactly one navamsa. The D9 and the pada system are the same division seen two ways.\n\n## Why it is read for marriage\n\nThe conventional explanation is that the ninth division relates to the ninth house, dharma, and that a marriage is a dharmic partnership. That is the traditional reasoning and it is worth knowing, but there is a more practical one.\n\nThe Navamsa magnifies. Because every 3°20' lands in a different sign, two people born twenty minutes apart can have noticeably different D9s while sharing an almost identical birth chart. A chart of marriage needs to distinguish between siblings and between neighbours' children; the D1 alone often cannot, and the D9 can.\n\nIn practice a Jyotishi reading marriage looks at:\n\n- **The D9 Lagna** and its lord — the inner tone the person brings to partnership.\n- **The 7th from the D9 Lagna** — read alongside the 7th of the birth chart, not instead of it.\n- **Venus in the Navamsa**, for everyone, as the natural significator of love. Venus exalted in D9 (Pisces) is a classic indication; Venus debilitated there (Virgo) asks for patience rather than predicting trouble.\n- **Jupiter in the Navamsa**, read in a woman's chart as the significator of the husband in classical texts, and for everyone as wisdom and protection.\n\nThe D9 does not overrule the birth chart. It qualifies it. A strong 7th house in D1 with a collapsed D9 is the classic picture of a partnership that looks good on paper and takes work in practice.\n\n## Why it is read for the second half of life\n\nThere is a rule of thumb in Indian astrology that the birth chart governs the first half of life and the Navamsa the second. Taken literally it is too neat, and no classical source puts a birthday on it.\n\nWhat is behind it is more sensible: the D1 describes circumstances you are given, and the D9 describes what you make of them. Early life runs largely on what you were handed — family, place, schooling. Later life runs on the strength a person actually has. The Navamsa is the strength chart, so it describes the later stretch better.\n\n## Vargottama: the same sign in both\n\nA planet occupying the **same sign in the birth chart and in the Navamsa** is **vargottama** — literally \"best in the varga\". It is read as unusually consistent: what the planet promises in D1 it also delivers in D9, with nothing lost between the two.\n\nA vargottama planet is treated as strong even when other measures are mediocre. A vargottama Lagna — the rising sign the same in both — is read as a settled, coherent personality.\n\nThe reverse case matters just as much and gets discussed less. A planet **exalted in D1 and debilitated in D9** is the standard example of a promise that does not survive scrutiny: impressive in the birth chart, hollow underneath. Checking for it is the main reason a Jyotishi looks at the D9 before making a confident statement.\n\n## What the Navamsa is not\n\n- **It is not a second birth chart.** It has no independent houses of its own in the way D1 does; it is read as a magnifying glass on the planets of the birth chart.\n- **It does not predict events with dates.** Timing comes from the dashas and from gochara. The D9 tells you how strong a thing is, not when it happens.\n- **It is not more important than the D1.** It is checked against it. Where the two disagree, a careful reading says so rather than picking the more interesting answer.\n\n## Reading your own D9 without getting lost\n\nA workable order, if you have the chart in front of you:\n\n1. **Find the D9 Lagna.** This needs an accurate birth time — within a few minutes. If the time is uncertain, read planet signs only and leave the Lagna alone.\n2. **Note anything vargottama.** Those planets are the dependable parts of the chart.\n3. **Check your D1 strongest planet in D9.** If it holds up, it is genuinely your strongest. If it collapses, temper everything you concluded from it.\n4. **Look at Venus and Jupiter**, whatever the question — they are the natural significators and they colour the whole chart.\n5. **Then, and only then, read the 7th** for marriage, against the 7th of the birth chart.\n\nOur [free kundli](/free-kundli) draws the D1 and the D9 side by side with the placements listed, so you can do steps 2 and 3 in a minute."
+ },
+ {
+  "slug": "rahu-in-10th-house",
+  "title": "Rahu in the 10th House: Career, Status and the Unconventional Path",
+  "seoTitle": "Rahu in the 10th House: Career, Status and Ambition",
+  "description": "Rahu in the 10th house is read for ambition and an unconventional career. What it gives, where it bites, and why the sign and its lord matter more.",
+  "category": "planets-and-houses",
+  "primaryKeyword": "rahu in 10th house",
+  "secondaryKeywords": [
+   "rahu in tenth house career",
+   "rahu 10th house marriage",
+   "rahu in 10th house remedies",
+   "rahu mahadasha 10th house"
+  ],
+  "intent": "informational",
+  "audience": "Readers with Rahu in the 10th who want a reading that is not fear-based",
+  "answer": "**Rahu in the 10th house** is read for **ambition, visibility and a career that does not follow the family pattern**. The 10th is work and public standing; Rahu is the graha of the foreign, the new and the unprecedented. Together they point at a person who rises in a field with **no established path** — a new technology, a new market, a profession their parents could not have named. The cost side is restlessness and a hunger for recognition that outpaces readiness. Rahu owns **no sign of its own**, so the sign on the 10th and the strength of its lord decide far more than Rahu's presence alone.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "rahu-in-7th-house",
+   "saturn-in-12th-house",
+   "career-astrology",
+   "business-or-job-in-kundli"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your own 10th house",
+   "text": "Your chart, its houses and every placement, free"
+  },
+  "words": 971,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Rahu in the 10th house good or bad?",
+    "a": "Both, and in a specific way: it tends to give visible career success and a restless relationship with it. Classical texts generally count it among the better places for Rahu, because a kendra suits its ambition."
+   },
+   {
+    "q": "What career does Rahu in the 10th house give?",
+    "a": "Something without an established path — new technology, aviation, media, foreign trade, or work abroad. The field itself is decided by the sign on the 10th and its lord, not by Rahu alone."
+   },
+   {
+    "q": "Does Rahu in the 10th affect marriage?",
+    "a": "Not directly; the 7th house is the one read for marriage. The indirect effect is a career that takes up disproportionate time and attention, which is a strain a partner notices."
+   },
+   {
+    "q": "What does Ketu in the 4th mean alongside it?",
+    "a": "The nodes are always exactly opposite, so Rahu in the 10th means Ketu in the 4th. It is read as detachment from home, roots or the mother's side — often literally moving away from where the family is."
+   },
+   {
+    "q": "Are remedies needed for Rahu in the 10th?",
+    "a": "No. It is a placement with a tendency, not a defect to be corrected. Choosing the field deliberately and tending the home end of the axis does more than anything bought."
+   }
+  ],
+  "references": [
+   {
+    "title": "Rahu",
+    "url": "https://en.wikipedia.org/wiki/Rahu",
+    "note": "Wikipedia, on the ascending lunar node and its treatment as a shadow graha."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and the kendras."
+   },
+   {
+    "title": "Lunar node",
+    "url": "https://en.wikipedia.org/wiki/Lunar_node",
+    "note": "Wikipedia, on why the nodes are always 180° apart."
+   }
+  ],
+  "body": "Of all the places Rahu can sit, the 10th is the one most likely to be described as a blessing in one book and a warning in the next. Both readings are describing the same mechanism from different ends. Here is what the placement actually does.\n\n## What the 10th house is\n\nThe 10th is the house of **work, profession and public standing** — not money, which is the 2nd and the 11th, but what you are known for. It is a kendra, one of the four pillar houses, and in the natural zodiac it is the most visible point in the chart: the part of the sky directly overhead at birth.\n\nAnything placed there is on display. That is the first half of what Rahu in the 10th means.\n\n## What Rahu brings to it\n\nRahu is a **chhaya graha** — a shadow, the north lunar node, with no physical body. Classical texts give it ambition, foreignness, and everything without precedent. Placed in the house of public standing, that produces a recognisable pattern:\n\n- **A career with no map.** Fields that did not exist a generation ago, or did not exist in the family. Technology, aviation, media, foreign trade, anything newly opened.\n- **Visibility out of proportion to position.** People with this placement are often known beyond what their job title would suggest.\n- **Rise by unconventional route.** Not the ladder, but a sideways entry that works.\n- **Work abroad, or with people far away**, frequently enough that classical texts name it.\n\nAnd the cost, stated plainly rather than ominously:\n\n- **Restlessness.** The thing that was wanted stops satisfying once it arrives.\n- **Hunger ahead of readiness.** A role taken before the skill is there.\n- **Reputation risk**, because the 10th is public and Rahu is not careful.\n\nNone of this is fated. It is a description of a tendency that a person with the placement will usually recognise immediately.\n\n## The sign matters more than the placement\n\nThis is the part most readings skip. **Rahu owns no sign.** It has no nature of its own to express, so it takes the character of whatever it is sitting in and whatever rules that sign. A reading that stops at \"Rahu in the 10th\" has barely started.\n\nWhat to look at, in order:\n\n1. **The sign on the 10th.** Rahu in a Mercury sign points at trade, writing or software; in a Mars sign at engineering, defence or surgery; in a Venus sign at design, media or luxury.\n2. **The 10th lord — where it sits and how strong it is.** This is the real subject of the career reading. Rahu amplifies; the lord decides what is amplified.\n3. **Ketu in the 4th**, always, because the nodes are one axis. Rahu's reach outward in the 10th is paid for by Ketu's detachment from home and roots in the 4th. People with this placement often describe exactly that: a career that pulled them away from where they started.\n4. **Saturn's relationship to the 10th.** Saturn is the natural karaka of the 10th through labour and service. Saturn supporting Rahu here gives staying power; Saturn afflicted leaves the ambition without the structure to hold it.\n\n## Rahu Mahadasha with Rahu in the 10th\n\nRahu's mahadasha runs **eighteen years**. When the native's Rahu sits in the 10th, that period is usually the loudest stretch of the career — rapid rise, a change of field, or sudden visibility.\n\nTwo things worth knowing about it. Rahu's period is read entirely through the house and sign it occupies, so an 18-year Rahu dasha with Rahu in the 10th is an 18-year career story in a way that the same dasha with Rahu in the 12th is not. And Rahu's period is followed directly by **Jupiter's sixteen**, which classical texts read as relief and consolidation after a long stretch of striving.\n\n## Reading it without fear\n\nThe honest summary: Rahu in the 10th is good for the career and hard on the person's relationship with it. It tends to produce real external success and a persistent sense that it is not yet enough.\n\nWhat helps is nothing to buy. It is choosing the field deliberately rather than chasing the one that is currently loud, and building the skill before taking the role. Tradition also suggests keeping something in the 4th-house half of life — home, family, a place — deliberately tended, because that is the end of the axis that gets neglected.\n\nWe do not sell remedies for this or any placement, and no gemstone is needed to work on it."
+ },
+ {
+  "slug": "varna-koota",
+  "title": "Varna and Vashya Koota Explained: The First Two of the Eight",
+  "seoTitle": "Varna and Vashya Koota: What They Measure in Guna Milan",
+  "description": "Varna and Vashya are the first two kootas in Guna Milan, worth 1 and 2 points. What each measures, how the score is worked out, and why so few points.",
+  "category": "kundli-matching",
+  "primaryKeyword": "varna koota",
+  "secondaryKeywords": [
+   "vashya koota",
+   "varna kuta matching",
+   "varna vashya guna milan",
+   "varna koota points",
+   "vashya kuta meaning"
+  ],
+  "intent": "informational",
+  "audience": "Families comparing two charts and trying to read the koota table",
+  "answer": "**Varna** and **Vashya** are the first two of the eight kootas in Guna Milan. **Varna** is worth **1 point** and compares the two Moon signs by element, grouped as four varnas, asking whether each can respect how the other works. **Vashya** is worth **2 points** and measures mutual attraction and influence, from whether each Moon sign counts as four-footed, human, watery or wild. Together they carry **3 of the 36 points** — the smallest share of any pair of kootas, because classical texts expected these differences to be the easiest ones to live with.",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
+  "status": "published",
+  "featured": false,
+  "cover": "",
+  "coverAlt": "",
+  "tools": [
+   "/kundli-matching",
+   "/free-kundli"
+  ],
+  "related": [
+   "tara-koota",
+   "graha-maitri",
+   "bhakoot-dosha",
+   "chandra-kundli"
+  ],
+  "cta": {
+   "href": "/kundli-matching",
+   "label": "Match two charts free",
+   "text": "All eight kootas scored, with Nadi, Bhakoot and Mangal read in full"
+  },
+  "words": 826,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How many points are Varna and Vashya worth?",
+    "a": "Varna is worth 1 point and Vashya 2, so 3 of the 36 in Guna Milan. They are the two lightest kootas."
+   },
+   {
+    "q": "Does Varna koota have anything to do with caste?",
+    "a": "No. It groups the twelve Moon signs by element — water, fire, earth, air — and the four names are borrowed for those four groups. It is read from the position of the Moon at birth and has no connection to anyone's family or community."
+   },
+   {
+    "q": "What happens if Varna koota scores zero?",
+    "a": "One point is lost out of thirty-six. On its own it changes very little, and classical texts give it the lowest weight of all eight kootas for exactly that reason."
+   },
+   {
+    "q": "Why is Sagittarius in two Vashya groups?",
+    "a": "Because the sign's image is half human and half horse. The first half is counted among the human signs and the second among the four-footed. Capricorn divides the same way, being part goat and part fish."
+   },
+   {
+    "q": "Which kootas actually matter most?",
+    "a": "By the tradition's own weighting, Nadi at 8 points and Bhakoot at 7. Those two carry fifteen of the thirty-six between them, and they are also the two that classical texts spend the most effort explaining how to cancel."
+   }
+  ],
+  "references": [
+   {
+    "title": "Kundali matching",
+    "url": "https://en.wikipedia.org/wiki/Kundali_matching",
+    "note": "Wikipedia, on the eight kootas and their point values."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the Moon sign's central role in the tradition."
+   },
+   {
+    "title": "Varna (Hinduism)",
+    "url": "https://en.wikipedia.org/wiki/Varna_%28Hinduism%29",
+    "note": "Wikipedia, on the term the four element groups borrow their names from."
+   }
+  ],
+  "body": "When a koota table comes back, the first two rows carry three points between them and the last two carry fifteen. That is not an accident of arithmetic — it is the tradition telling you what it thinks matters. Here is what **Varna** and **Vashya** actually measure, and why they are weighted so lightly.\n\n## Varna koota: 1 point\n\nVarna sorts the twelve Moon signs into four groups by element, and the groups are named after the four varnas:\n\n| Varna | Element | Moon signs |\n|---|---|---|\n| Brahmin | Water | Cancer, Scorpio, Pisces |\n| Kshatriya | Fire | Aries, Leo, Sagittarius |\n| Vaishya | Earth | Taurus, Virgo, Capricorn |\n| Shudra | Air | Gemini, Libra, Aquarius |\n\nThe point is awarded when the groom's varna is **equal to or higher than** the bride's in that order. If the bride's is higher, the point is not given.\n\nIt is worth being plain about what this is. The scheme is about temperament and working style as classical texts conceived it — water as reflective, fire as assertive, earth as practical, air as communicative — and it is applied to the Moon sign, not to anybody's birth or community. It carries **one point out of thirty-six**, the least of all eight kootas, which is the clearest signal the tradition itself gives about how much weight to put on it.\n\n## Vashya koota: 2 points\n\nVashya asks who draws whom. It sorts the signs by an older scheme than the zodiac names themselves:\n\n| Group | Moon signs |\n|---|---|\n| Chatushpad (four-footed) | Aries, Taurus, the second half of Sagittarius, the first half of Capricorn |\n| Manava (human) | Gemini, Virgo, Libra, Aquarius, the first half of Sagittarius |\n| Jalachara (watery) | Cancer, Pisces, the second half of Capricorn |\n| Vanachara (wild) | Leo |\n| Keeta (insect) | Scorpio |\n\nPoints are awarded on how the two groups relate: two points for the same group or a naturally agreeable pair, one for a partial match, and none where one group is said to consume or dominate the other.\n\nThe split halves of Sagittarius and Capricorn are what make Vashya look arbitrary until you know the scheme. Sagittarius is an archer — human to the waist, horse below — so its first half is counted human and its second four-footed. Capricorn is a makara, part goat and part fish, so it divides the same way. The categories are describing the *image* of the sign, not the modern meaning attached to it.\n\n## Why only three points between them\n\nGuna Milan weights its eight kootas very unevenly:\n\n| Koota | Points |\n|---|---|\n| Varna | 1 |\n| Vashya | 2 |\n| Tara | 3 |\n| Yoni | 4 |\n| Graha Maitri | 5 |\n| Gana | 6 |\n| Bhakoot | 7 |\n| Nadi | 8 |\n\nThe order runs from the most negotiable to the least. Varna and Vashya sit at the bottom because a difference in working style or in who leads is something two people adjust to; [Bhakoot](/blog/bhakoot-dosha) and Nadi sit at the top because tradition read them as touching the household's prosperity and the couple's health.\n\nA pair that loses all three of the first two points has lost less than a pair that loses Nadi alone. That is worth knowing before anyone despairs over a 30-of-36 score.\n\n## How much should you weigh them?\n\nHonestly: not much on their own. Three points of thirty-six will not decide anything, and no classical source suggests they should. What they are useful for is reading the *shape* of a score — a 26 that lost its points in Varna, Vashya and Tara is a very different match from a 26 that lost Nadi.\n\nOur [matching tool](/kundli-matching) prints all eight with the points each one earned, so you can see where the score came from rather than only what it totalled. [Tara](/blog/tara-koota) and [Graha Maitri](/blog/graha-maitri) are covered separately."
+ },
+ {
   "slug": "chandra-kundli",
   "title": "Chandra Kundli (Moon Chart): What It Is and How to Read It",
   "seoTitle": "Chandra Kundli (Moon Chart): What It Is and How to Read It",
