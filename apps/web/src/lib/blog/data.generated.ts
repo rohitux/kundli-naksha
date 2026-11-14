@@ -3,6 +3,654 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "dhan-yoga",
+  "title": "Dhan Yoga: Wealth Combinations in a Kundli",
+  "seoTitle": "Dhan Yoga: The Wealth Combinations, Explained",
+  "description": "A dhan yoga links the houses of money. The combinations that count, how they differ from raj yogas, and why the dasha decides whether they ever pay.",
+  "category": "yogas-and-doshas",
+  "primaryKeyword": "dhan yoga",
+  "secondaryKeywords": [
+   "dhana yoga in kundli",
+   "wealth yoga astrology",
+   "lakshmi yoga",
+   "dhan yoga types",
+   "money yoga in horoscope"
+  ],
+  "intent": "informational",
+  "audience": "Readers who want to know which combinations in a chart actually concern money",
+  "answer": "A **dhan yoga** is a connection between the lords of the **money houses** — chiefly the **2nd** (savings) and **11th** (gains) — with each other or with the lords of the **1st, 5th and 9th**. The connection can be a **conjunction**, a **mutual aspect**, or a **parivartana**, an exchange of signs, which is the strongest. Dhan yogas are **distinct from raj yogas**, which join kendra and trikona lords and indicate standing rather than money. A yoga is a **capacity**, not an event: it pays out during the **dasha of the planets that form it**.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/dhan-yoga.webp",
+  "coverAlt": "Two golden spheres linked by a bright thread of light above a glass vessel of coins in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "wealth-in-kundli",
+   "raj-yoga-in-kundli",
+   "career-astrology",
+   "business-or-job-in-kundli"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See the yogas in your chart",
+   "text": "Every classical combination your chart forms, free"
+  },
+  "words": 897,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "What is a dhan yoga?",
+    "a": "A connection between the lords of the money houses — mainly the 2nd and 11th — with each other or with the lords of the 1st, 5th and 9th, by conjunction, mutual aspect or exchange of signs."
+   },
+   {
+    "q": "Is a dhan yoga the same as a raj yoga?",
+    "a": "No. A raj yoga joins a kendra lord with a trikona lord and indicates standing. A dhan yoga links the money houses. A chart can have one without the other."
+   },
+   {
+    "q": "Which is the strongest dhan yoga?",
+    "a": "A parivartana — two money-house lords exchanging signs — is generally held strongest, because neither planet can act without involving the other."
+   },
+   {
+    "q": "Why hasn't my dhan yoga worked?",
+    "a": "Most often timing: a yoga pays out during the dasha of the planets that form it, and that period may not have arrived. Weak or afflicted participants are the other common reason."
+   },
+   {
+    "q": "What is Lakshmi Yoga?",
+    "a": "A combination named in several texts where the 9th lord is strong and well placed and connected with the Lagna lord. It is read for fortune and prosperity rather than earned income specifically."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on houses, lordship and yogas."
+   },
+   {
+    "title": "Raja yogas",
+    "url": "https://en.wikipedia.org/wiki/Raja_yogas",
+    "note": "Wikipedia, on the combinations dhan yogas are most often confused with."
+   },
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on how yogas are timed."
+   }
+  ],
+  "body": "\"You have a dhan yoga\" is said often and explained rarely. Here is what the combination is, which ones classical texts actually name, and the condition that decides whether any of them matters.\n\n## The houses money is read from\n\nFour houses carry the reading, and they do different jobs:\n\n- **2nd** — accumulated wealth. What stays: savings, possessions, family resources.\n- **11th** — gains and income. What arrives, and through whom.\n- **5th** — speculation, investments, and purva punya, merit carried in.\n- **9th** — fortune, and in many readings the father's resources.\n\nThe **1st** matters too, because the person has to act. A strong combination with a weak Lagna lord describes potential that never gets picked up.\n\nThe counterweights are the **6th, 8th and 12th** — debt, sudden loss and expenditure. A full reading looks at both sides. The detail on each house is in [wealth in a kundli](/blog/wealth-in-kundli).\n\n## What forms a dhan yoga\n\nA connection between the lords of those houses. The forms, weakest to strongest:\n\n**Placement** — one lord sitting in the other's house. Counted by some traditions, ignored by others.\n\n**Mutual aspect** — the two lords aspecting one another. A real connection, moderately strong.\n\n**Conjunction** — the two sitting together in one sign. Strong, and the most commonly cited.\n\n**Parivartana** — each sitting in the sign the other rules, so they have swapped places. Held to be the strongest connection of all, because neither can act without involving the other.\n\nThe combinations most often named:\n\n- **2nd lord with 11th lord** — the plainest wealth yoga there is.\n- **2nd or 11th lord with the 5th or 9th lord** — money meeting fortune.\n- **Lagna lord with the 2nd or 11th lord** — the person's own effort tied to the money houses.\n- **Lakshmi Yoga** — the 9th lord strong and well placed, connected with the Lagna lord. Named separately in several texts.\n\n## What is not a dhan yoga\n\n**A raj yoga.** This is the commonest confusion. A [raj yoga](/blog/raj-yoga-in-kundli) joins a **kendra** lord with a **trikona** lord and indicates a rise in standing — position, authority, reputation. It says nothing directly about money.\n\nA chart can carry several raj yogas and no dhan yoga, which describes a well-regarded person who is not wealthy. The reverse exists too: money without position. Most people can think of an example of each.\n\n**A single well-placed planet.** An exalted Jupiter is not a dhan yoga. A yoga is a relationship between two or more things.\n\n## The conditions that matter more than the yoga\n\nThree, and they are why two charts with the same combination produce different lives.\n\n**Strength of the participants.** A dhan yoga formed by two debilitated or combust planets gives little. The yoga establishes a link; the planets decide how much flows through it.\n\n**Affliction.** A combination whose planets sit in the 6th, 8th or 12th from each other, or are aspected by malefics, is weakened on most reckonings.\n\n**Timing.** This is the big one. A yoga pays out in the **mahadasha and antardasha of the planets that form it**. Someone whose dhan yoga planets get their period at 34 and someone whose get it at 76 have the same chart and very different lives. When a chart is asked when money will come, the answer is in the dasha sequence, not in the yoga list.\n\nOur [dasha calculator](/dasha-calculator) gives the sequence with dates, which is the other half of the reading.\n\n## The Ashtakavarga check\n\nWorth a sanity check alongside the yogas. **Sarvashtakavarga** scores each house out of 56, averaging about 28. A 2nd or 11th house above 28 bindus is read as giving stronger results; below, as needing more effort for the same return. It often tempers an impressive-sounding combination, and it is one of the few places the tradition hands you a number.\n\n## What a chart will not tell you\n\nNot an amount, not a date, not an investment. Anyone producing those from a birth chart is selling something. The chart describes a shape — whether money tends to arrive or to stay, through what channel, and when the conditions are easier.\n\nWe do not sell gemstones, yantras or remedies for wealth, and nothing in a chart requires buying one."
+ },
+ {
+  "slug": "education-in-kundli",
+  "title": "Education in Astrology: The 4th and 5th Houses",
+  "seoTitle": "Education in a Kundli: The 4th and 5th Houses",
+  "description": "Schooling is read from the 4th, intelligence from the 5th and higher study from the 9th. What each house covers and which planets actually matter.",
+  "category": "life-questions",
+  "primaryKeyword": "education in kundli",
+  "secondaryKeywords": [
+   "education astrology houses",
+   "4th house education",
+   "5th house intelligence",
+   "higher education astrology",
+   "which house for study"
+  ],
+  "intent": "informational",
+  "audience": "Parents and students wanting to know how study is read in a chart",
+  "answer": "Education is read from **three houses, not one**. The **4th** is schooling — the foundation, and the stability at home that makes study possible. The **5th** is **intelligence**: how quickly a mind takes things in, and what it enjoys. The **9th** is **higher and specialised study**, including study abroad. Two grahas matter most: **Mercury** for grasp and analysis, and **Jupiter** for wisdom, teachers and depth. The **2nd** comes in for speech and memory, and the **3rd** for effort and persistence.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/education-in-kundli.webp",
+  "coverAlt": "An open glass book glowing with golden light on a carved pedestal beneath a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "raj-yoga-in-kundli",
+   "wealth-in-kundli",
+   "career-astrology",
+   "d10-chart"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your 4th, 5th and 9th",
+   "text": "Your chart with every house and placement, free"
+  },
+  "words": 889,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Which house is for education in a kundli?",
+    "a": "Three: the 4th for schooling, the 5th for intelligence, and the 9th for higher and specialised study. The 2nd and 3rd support them for memory and effort."
+   },
+   {
+    "q": "Which planet is responsible for education?",
+    "a": "Mercury for grasp, analysis and expression; Jupiter for depth, wisdom and teachers. The Moon matters for a settled mind and Saturn for persistence."
+   },
+   {
+    "q": "What is the 5th house in education?",
+    "a": "Intelligence itself — how quickly a mind takes things in, what it enjoys, and what classical texts call purva punya, merit carried in. It is the house most directly about ability."
+   },
+   {
+    "q": "Can a chart tell which subject to study?",
+    "a": "It suggests a direction rather than a subject, from which planets are strongest. Mercury leans analytical, Jupiter towards law and teaching, Mars towards engineering, Venus towards design."
+   },
+   {
+    "q": "My child's chart shows an afflicted 5th house. Should I worry?",
+    "a": "No. Those indications describe friction — interruption, or study coming harder — not incapacity. The dasha running during the school years often explains more than the natal placement does."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and their significations."
+   },
+   {
+    "title": "Budha",
+    "url": "https://en.wikipedia.org/wiki/Budha",
+    "note": "Wikipedia, on Mercury as the graha of intelligence and speech."
+   },
+   {
+    "title": "Brihaspati",
+    "url": "https://en.wikipedia.org/wiki/Brihaspati",
+    "note": "Wikipedia, on Jupiter as the guru of the gods."
+   }
+  ],
+  "body": "Parents ask whether a child will study well; students ask whether a subject will work out. Vedic astrology does not answer either as a yes or no, but it does describe how a mind is built and under what conditions it does its best work.\n\n## Three houses, three different things\n\n**The 4th — schooling and the ground under it.** The 4th is the home, the mother, and the basic education that happens while living in it. A strong 4th describes a settled early environment: the conditions in which studying is possible at all. It is less about brilliance than about stability.\n\n**The 5th — intelligence.** This is the house most directly about the mind: quickness of grasp, memory for what interests it, creativity, and *purva punya*, the merit a person is held to arrive with. A strong 5th describes someone who learns easily and enjoys it.\n\n**The 9th — higher study.** University, specialised training, research, and philosophy. It is also the house of the guru, so it covers the relationship with teachers and with a field's tradition. Study abroad is read here alongside the 12th.\n\nTwo supporting houses: the **2nd** for speech and rote memory, and the **3rd** for effort, repetition and short courses — the grind rather than the talent.\n\n## The two planets that matter most\n\n**Mercury (Budha)** is the karaka of intelligence, speech, calculation and analysis. A strong, unafflicted Mercury gives quickness, clear expression and comfort with detail. Budha is neutral by nature and takes on the character of whatever sits with him, which is why the same strong Mercury can make a mathematician, a lawyer or a comedian.\n\n**Jupiter (Guru)** is the karaka of wisdom and of teachers. Jupiter governs depth rather than speed — judgement, principle, the ability to see a whole field. His aspect reaches the 5th, 7th and 9th from wherever he sits, the widest of any graha, which is why Jupiter aspecting the 5th or the 9th is one of the most repeated indications for study in the whole literature.\n\nA quick way to read the pair: **Mercury is how fast, Jupiter is how deep.** Strong Mercury and weak Jupiter gives a quick mind that skims; the reverse gives a slow one that understands.\n\nTwo more worth noting: the **Moon**, because a disturbed mind cannot study regardless of ability, and **Saturn**, which gives neither speed nor brilliance but supplies the persistence that outlasts both.\n\n## What a strong combination looks like\n\nClassical texts do not give a single \"education yoga\", but the recurring indications are:\n\n- The **4th, 5th or 9th lord** well placed and strong.\n- **Mercury or Jupiter** in or aspecting the 4th, 5th or 9th.\n- A connection between the **5th and 9th lords**, which is read for sustained study.\n- **Budhaditya Yoga** — Sun and Mercury together — for intelligence that shows in how a person speaks and writes.\n\nAnd the difficulties, stated without alarm: a 5th lord in the 6th, 8th or 12th, or Saturn or Rahu heavily afflicting the 4th or 5th, is read as study that is interrupted or that comes harder than it should. These describe friction, not incapacity, and plenty of people with them have degrees.\n\n## Which subject?\n\nThe honest answer is that a chart suggests a direction rather than a subject. The usual readings:\n\n- **Mercury strong** — commerce, mathematics, writing, software, anything analytical.\n- **Jupiter strong** — law, teaching, philosophy, economics, medicine.\n- **Mars strong** — engineering, surgery, defence, anything technical and physical.\n- **Venus strong** — design, art, media, hospitality.\n- **Sun strong** — administration, government, medicine.\n- **Saturn strong** — research, large institutions, anything requiring endurance.\n- **Ketu strong** — research and deep specialisation, often in something narrow.\n\nThe [D10](/blog/d10-chart) is read for career rather than education, but it is worth looking at alongside these if the question is really about what the study leads to.\n\n## Timing\n\nAs with everything in Vimshottari, the **dasha running during the study years** matters more than most people expect. A child in a Mercury or Jupiter period through school has an easier time of it than one in a Saturn or Ketu period, with the same chart.\n\nThat is not fate. It is a reason to be patient with a child in a difficult dasha rather than concluding anything about their ability."
+ },
+ {
+  "slug": "griha-pravesh-muhurat-2027",
+  "title": "Griha Pravesh Muhurat 2027: Dates for Moving In",
+  "seoTitle": "Griha Pravesh Muhurat 2027: Dates for Moving In",
+  "description": "Griha pravesh dates for 2027 month by month, why the Chaturmas pause is lighter than for weddings, and the three kinds of house entry tradition names.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "griha pravesh muhurat 2027",
+  "secondaryKeywords": [
+   "griha pravesh dates 2027",
+   "house warming muhurat 2027",
+   "grah pravesh 2027 shubh din",
+   "new house entry dates 2027"
+  ],
+  "intent": "informational",
+  "audience": "Families moving into a new or renovated home in 2027",
+  "answer": "There are **48 auspicious griha pravesh days in 2027**, spread across every month of the year. Unlike weddings, griha pravesh is **not emptied out by Chaturmas** — August to October thin to a handful of days rather than disappearing, because entering a home you already own is treated as less of a new undertaking than a marriage. Tradition names **three kinds** of entry: **Apoorva** into a newly built house, **Sapoorva** returning after a journey, and **Dwandwah** after repair or rebuilding — and the rules are strictest for the first.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/griha-pravesh-muhurat-2027.webp",
+  "coverAlt": "A golden doorway with a lit threshold lamp and a small kalash, opening into warm light under a starry violet sky",
+  "tools": [
+   "/muhurat",
+   "/panchang",
+   "/festivals/2027"
+  ],
+  "related": [
+   "marriage-muhurat-2027",
+   "kharmas-2026",
+   "masik-shivaratri-2027",
+   "amavasya-2027"
+  ],
+  "cta": {
+   "href": "/muhurat",
+   "label": "Find a griha pravesh date",
+   "text": "Checked against the panchang for your own city, free"
+  },
+  "words": 761,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "How many griha pravesh muhurats are there in 2027?",
+    "a": "Forty-eight auspicious days, spread across all twelve months, with August to October thinner than the rest."
+   },
+   {
+    "q": "Can griha pravesh be done during Chaturmas?",
+    "a": "Most traditions allow it, unlike weddings. Chaturmas pauses new undertakings, and entering a house you already own is treated as a lesser beginning. Conservative families still prefer to wait."
+   },
+   {
+    "q": "Which months are best for griha pravesh?",
+    "a": "In 2027 the fullest months are May, January, November and December. Several traditions also name Magha, Phalguna, Vaishakha and Jyeshtha as favourable Hindu months for house entry."
+   },
+   {
+    "q": "Do we need a muhurat for a rented flat?",
+    "a": "Traditionally no — griha pravesh applies to a house you own, in one of its three forms. Many families keep a small ceremony anyway, and nothing in tradition objects."
+   },
+   {
+    "q": "What are the three types of griha pravesh?",
+    "a": "Apoorva, first entry into a newly built house; Sapoorva, returning to a house you own after a long absence; and Dwandwah, entry after repair or rebuilding."
+   }
+  ],
+  "references": [
+   {
+    "title": "Muhurta",
+    "url": "https://en.wikipedia.org/wiki/Muhurta",
+    "note": "Wikipedia, on electional timing in the Hindu calendar."
+   },
+   {
+    "title": "Chaturmas",
+    "url": "https://en.wikipedia.org/wiki/Chaturmas",
+    "note": "Wikipedia, on the four months when new undertakings pause."
+   },
+   {
+    "title": "Gryha Pravesh",
+    "url": "https://en.wikipedia.org/wiki/Gryha_Pravesh",
+    "note": "Wikipedia, on the house-entry ceremony and its forms."
+   }
+  ],
+  "body": "Griha pravesh is the first entry into a home, and the date is chosen with the same machinery as a wedding — but the rules bend differently. Here are the 2027 dates and the reasoning behind them.\n\n## Griha pravesh dates 2027\n\nCalculated for Delhi. An asterisk marks the strongest days.\n\n| Month | Dates |\n|---|---|\n| January | 15\\*, 20\\*, 26, 28\\*, 31 |\n| February | 11\\*, 23, 28 |\n| March | 4\\*, 10\\*, 11\\*, 15\\* |\n| April | 18, 23, 28\\* |\n| May | 3, 4, 8, 9, 16, 21\\*, 25, 31\\* |\n| June | 1, 5, 14\\*, 21\\*, 27 |\n| July | 2\\*, 9\\*, 11, 30 |\n| August | 11, 20 |\n| September | 2 |\n| October | 4, 20, 27 |\n| November | 1, 10\\*, 11\\*, 15\\*, 16, 25\\* |\n| December | 8, 9\\*, 13\\*, 14 |\n\nForty-eight days. As with any muhurat, a tithi can begin or end at any hour, so a date may shift by one for cities well east or south of Delhi.\n\n## Why this list has no four-month hole\n\nPut this table beside the [wedding dates for 2027](/blog/marriage-muhurat-2027) and the difference is immediate. Weddings have **nothing at all** from early July to early November; griha pravesh has fewer days in that stretch but never none.\n\nThe reason is in how tradition classifies the act. Chaturmas — the four months from Devshayani to Dev Uthani Ekadashi — pauses **new undertakings**. A marriage creates something that did not exist. Moving into a house, particularly one already built and already yours, is a lesser beginning, and most traditions permit it through Chaturmas with a stricter date.\n\nFamilies who follow the rule conservatively still avoid it. Families who need to move because a lease ends do it on one of the August, September or October days above. Both positions are traditional.\n\n## The three kinds of entry\n\nClassical texts distinguish three, and the rules tighten for the first:\n\n**Apoorva** — first entry into a **newly built** house on land newly occupied. The fullest ceremony and the strictest date: this is the one where Chaturmas matters most.\n\n**Sapoorva** — re-entry into a house you already own, after being away for a long time.\n\n**Dwandwah** — entry after **repair, renovation or rebuilding**, including after a fire or structural work.\n\nA rented flat does not traditionally require griha pravesh at all, though many families keep a small version of it anyway, which tradition has no objection to.\n\n## What the date is checked on\n\nThe same five limbs as any muhurat — **tithi, nakshatra, vara, yoga and karana** — with the rikta tithis (4th, 9th, 14th) and Amavasya set aside, and some weekdays preferred over others.\n\nTwo differences from a wedding muhurat are worth knowing:\n\n- **Griha pravesh is checked for one household**, not for two people, so there is no second pass against a partner's birth star. That alone makes more dates available.\n- **The month matters more.** Several traditions name specific Hindu months as favourable for house entry — commonly Magha, Phalguna, Vaishakha and Jyeshtha — and avoid others outright.\n\n## What the ceremony involves\n\nBriefly, because the date is only half the question: a **kalash** carried in first, usually by the woman of the house, with water, mango leaves and a coconut; the threshold crossed with the right foot; milk boiled until it overflows in the new kitchen, which is the part everyone remembers; a **Ganesh puja**, and in many households a **Vastu Shanti** before anyone sleeps there.\n\nNone of it requires an expensive purchase. The traditional items are water, rice, milk and a lamp."
+ },
+ {
+  "slug": "lakshmi-puja-vidhi",
+  "title": "Diwali Lakshmi Puja Vidhi: A Complete Step-by-Step Guide",
+  "seoTitle": "Lakshmi Puja Vidhi: The Complete Diwali Steps",
+  "description": "The Diwali Lakshmi puja in order, with the 2027 date and muhurat window, what to arrange, and what the ritual is actually doing at each step.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "lakshmi puja vidhi",
+  "secondaryKeywords": [
+   "diwali puja vidhi",
+   "lakshmi puja 2027",
+   "lakshmi ganesh puja steps",
+   "diwali puja samagri list",
+   "pradosh kaal lakshmi puja"
+  ],
+  "intent": "informational",
+  "audience": "Anyone performing the Diwali puja at home, including for the first time",
+  "answer": "**Lakshmi Puja** is performed on **Diwali night**, which in 2027 falls on **Friday 29 October**. The puja belongs to **pradosh kaal** — the roughly two-and-a-half-hour window after sunset — and preferably the **sthir lagna** within it, when a fixed sign is rising, so that Lakshmi is held rather than passing through. **Ganesha is worshipped first**, always, before Lakshmi. The essential sequence is: clean and light the house, set the chauki, sankalp, Ganesh puja, Lakshmi puja with the sixteen upacharas, the account books and coins, aarti, and distribution.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/lakshmi-puja-vidhi.webp",
+  "coverAlt": "A row of glass and gold diyas before a lotus pedestal with a kalash and coins, glowing warm amber in a violet night",
+  "tools": [
+   "/panchang",
+   "/festivals/2027",
+   "/muhurat"
+  ],
+  "related": [
+   "amavasya-2027",
+   "masik-shivaratri-2027",
+   "durga-mahishasura-story",
+   "hare-krishna-mantra-meaning"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "Check tonight's panchang",
+   "text": "Sunset, tithi and the day's timings for your own city"
+  },
+  "words": 936,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When is Lakshmi Puja in 2027?",
+    "a": "Friday 29 October 2027, on the Amavasya of Kartik. Dhanteras is the 27th, Govardhan Puja the 30th and Bhai Dooj the 31st."
+   },
+   {
+    "q": "What time should Lakshmi Puja be done?",
+    "a": "In pradosh kaal, the roughly two-and-a-half hours after sunset, preferably during a sthir lagna when a fixed sign is rising. Both depend on your location, so check a panchang cast for your own city."
+   },
+   {
+    "q": "Why is Ganesha worshipped before Lakshmi?",
+    "a": "Ganesha is invoked before any new undertaking, and the household rite follows that rule. He is placed on Lakshmi's left and offered first, without exception."
+   },
+   {
+    "q": "What is needed for the puja at home?",
+    "a": "A chauki with red cloth, images of Lakshmi and Ganesha, a kalash, diyas, roli, rice, flowers, fruit and sweets, coins or the account books, and incense. None of it needs to be new or expensive."
+   },
+   {
+    "q": "Why is Diwali on the darkest night of the month?",
+    "a": "Because the lamps are the answer to it. Diwali falls on the Amavasya of Kartik, the new moon, and the point of the festival is light kindled when there is none."
+   }
+  ],
+  "references": [
+   {
+    "title": "Diwali",
+    "url": "https://en.wikipedia.org/wiki/Diwali",
+    "note": "Wikipedia, on the festival and its five days."
+   },
+   {
+    "title": "Lakshmi",
+    "url": "https://en.wikipedia.org/wiki/Lakshmi",
+    "note": "Wikipedia, on the deity and her worship."
+   },
+   {
+    "title": "Puja (Hinduism)",
+    "url": "https://en.wikipedia.org/wiki/Puja_%28Hinduism%29",
+    "note": "Wikipedia, on the sixteen upacharas and the structure of a household rite."
+   }
+  ],
+  "body": "Most households learn this puja by watching rather than by reading, which works until the year you are the one doing it. Here is the whole sequence in order, with what each step is for.\n\n## When: Diwali 2027\n\nDiwali falls on the **Amavasya of Kartik**. In 2027 the sequence runs:\n\n| Day | Date |\n|---|---|\n| Dhanteras | Wednesday 27 October 2027 |\n| **Diwali — Lakshmi Puja** | **Friday 29 October 2027** |\n| Govardhan Puja | Saturday 30 October 2027 |\n| Bhai Dooj | Sunday 31 October 2027 |\n\n## The timing within the evening\n\nThis matters more than people expect, and it is the part that varies by city.\n\nThe puja is done in **pradosh kaal**, the period of roughly two hours and twenty-four minutes beginning at sunset. Within that, tradition prefers a **sthir lagna** — a window when a fixed sign (Taurus, Leo, Scorpio or Aquarius) is rising. The reasoning is plain enough: fixed signs hold, and Lakshmi is being asked to stay rather than visit.\n\nBecause both sunset and the rising sign depend on where you are, **the window is different in every city** and shifts by up to an hour across India. Check your own in the [panchang](/panchang) rather than using a time from the internet.\n\n## What to arrange beforehand\n\nNothing here is expensive, and none of it must be bought new.\n\nA low wooden **chauki** with a red cloth; images or murtis of **Lakshmi and Ganesha**, Ganesha on Lakshmi's left as you look at them; a **kalash** of water with mango leaves and a coconut; **diyas** and oil or ghee; roli, rice, a red thread; flowers, ideally lotus or marigold; fruit, and sweets; **coins or jewellery** and the account books or ledger; incense, camphor and a bell; a plate for the aarti.\n\n## The puja, in order\n\n**1. Clean, and light the house.** This is part of the ritual rather than preparation for it. Lakshmi is held to enter a house that is clean and lit, and the lamps go at the threshold, the windows and the courtyard.\n\n**2. Make a rangoli** at the entrance, with footprints drawn facing inward.\n\n**3. Set the chauki.** Red cloth, the murtis facing east or north, Ganesha on the left. Place the kalash to the right.\n\n**4. Light the lamp and take the sankalp.** Water, rice and a flower in the right hand; state your name, place and the purpose, and let the water fall into a dish. A sankalp is simply saying out loud what the ritual is for.\n\n**5. Ganesh puja first.** Always. Ganesha is invoked before any undertaking and before any other deity in the household rite. Offer water, roli, rice, a flower, durva grass, a sweet.\n\n**6. Lakshmi puja: the sixteen upacharas.** The formal sequence is *shodashopachara*, sixteen offerings — invocation, a seat, water for the feet, water to drink, bathing, clothing, the sacred thread, sandal paste, flowers, incense, the lamp, food, betel, a circumambulation, a hymn, and farewell. Households vary this freely and shorten it; the order above is the full form.\n\n**7. The ledger and the coins.** The account books, a coin or a piece of jewellery, and in many households the business keys are placed before Lakshmi and marked with roli. This is the part of the night that is specifically about the year's livelihood.\n\n**8. Aarti.** The Lakshmi aarti, then Ganesha's, with the lamp circled clockwise and the bell rung.\n\n**9. Distribute.** Prasad shared with everyone present, and in most households something given to someone outside it.\n\n## A few notes worth having\n\n- **Ganesha always precedes Lakshmi.** It is the one ordering rule nobody varies.\n- **Do not let the main diya go out** during the puja; many households keep one burning all night.\n- The **broom** is traditionally not used after the puja that evening, being associated with Lakshmi herself.\n- **Nothing here requires a purchase.** A lamp, water, rice and a flower are a complete offering, and tradition is explicit that intent matters more than quantity. Be wary of anyone selling a mandatory item for Diwali.\n\n## Why Amavasya, the darkest night\n\nThere is a question buried in Diwali that is worth answering. Why is the festival of light placed on the **new moon**, the darkest night of the lunar month?\n\nBecause that is the point. The lamps are not decoration on a bright night; they are lit precisely when there is no moon. The [Amavasya](/blog/amavasya-2027) of Kartik is the darkest night of the year in the lunar reckoning, and the whole festival is the household answering it."
+ },
+ {
+  "slug": "manglik-and-non-manglik-marriage",
+  "title": "Manglik and Non-Manglik Marriage: A Calm Guide",
+  "seoTitle": "Manglik and Non-Manglik Marriage: A Calm Guide",
+  "description": "Can a Manglik marry a non-Manglik? What the classical texts actually say, how often the dosha is cancelled, and how to hold the conversation at home.",
+  "category": "kundli-matching",
+  "primaryKeyword": "manglik and non manglik marriage",
+  "secondaryKeywords": [
+   "can manglik marry non manglik",
+   "manglik dosha marriage problems",
+   "manglik non manglik compatibility",
+   "manglik marriage myths"
+  ],
+  "intent": "informational",
+  "audience": "Couples and families where one chart is Manglik and the other is not",
+  "answer": "A **Manglik and a non-Manglik can marry**, and classical texts do not forbid it. What they say is that two Manglik charts **balance** each other, which is a recommendation rather than a rule. Before treating a mismatch as a problem at all, check the **cancellations** — Mars in its own or exalted sign, Mars aspected by Jupiter, and several specific placements each remove the dosha, and a large share of charts called Manglik meet one. The honest position: this is a **caution about friction**, not a verdict on a marriage, and no amount of money spent on remedies changes a chart.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/manglik-and-non-manglik-marriage.webp",
+  "coverAlt": "A deep red sphere and a calm golden sphere side by side in balance above a glass pedestal in a starry violet sky",
+  "tools": [
+   "/kundli-matching",
+   "/mangal-dosha-calculator"
+  ],
+  "related": [
+   "mangal-dosha-cancellation",
+   "bhakoot-dosha",
+   "varna-koota",
+   "graha-maitri"
+  ],
+  "cta": {
+   "href": "/kundli-matching",
+   "label": "Match both charts free",
+   "text": "All eight kootas, with Mangal dosha and its cancellations applied"
+  },
+  "words": 844,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Can a Manglik marry a non-Manglik?",
+    "a": "Yes. Classical texts recommend two Manglik charts as the simplest balance, but none forbids a mixed match. Check the cancellations first — the dosha may not stand at all."
+   },
+   {
+    "q": "What happens if a Manglik marries a non-Manglik?",
+    "a": "Nothing automatic. The dosha describes a tendency towards friction in domestic life, not an outcome. How a marriage goes depends on the whole chart and on the two people."
+   },
+   {
+    "q": "How do I know if my Mangal dosha is cancelled?",
+    "a": "The accepted cancellations are Mars in its own sign or exalted, Mars aspected by Jupiter, several specific sign-and-house combinations, and in some traditions age. A calculator that applies them will tell you; one that only names the house will not."
+   },
+   {
+    "q": "Is kumbh vivah necessary?",
+    "a": "It is a folk practice, not part of the classical cancellation rules. Some families find it meaningful. Nobody should be told a marriage is unsafe without it."
+   },
+   {
+    "q": "Does Mangal dosha affect the 36-guna score?",
+    "a": "No. The 36 points come from the eight kootas. Mangal dosha is assessed separately, which is why it is discussed even when a score is high."
+   }
+  ],
+  "references": [
+   {
+    "title": "Mangala Dosha",
+    "url": "https://en.wikipedia.org/wiki/Mangala_Dosha",
+    "note": "Wikipedia, on the condition and the cancellations claimed for it."
+   },
+   {
+    "title": "Kundali matching",
+    "url": "https://en.wikipedia.org/wiki/Kundali_matching",
+    "note": "Wikipedia, on the eight kootas and what sits outside them."
+   },
+   {
+    "title": "Hindu wedding",
+    "url": "https://en.wikipedia.org/wiki/Hindu_wedding",
+    "note": "Wikipedia, on the ceremony and the customs around it."
+   }
+  ],
+  "body": "This is the question that stops more Indian marriages at the discussion stage than any other, and it is usually asked in a hurry and answered badly. Here is what the tradition actually holds.\n\n## Start by checking whether the dosha is even there\n\n[Mangal dosha](/blog/mangal-dosha-cancellation) is counted when **Mars occupies the 1st, 2nd, 4th, 7th, 8th or 12th** house — six houses of twelve, which means a very large share of charts qualify before anything else is considered.\n\nThen the cancellations apply. The widely accepted ones:\n\n- **Mars in its own sign** (Aries, Scorpio) or **exalted** (Capricorn).\n- **Mars aspected by Jupiter** — the most accepted cancellation of all.\n- **Specific sign-and-house combinations**, of which classical texts list many.\n- **Age**, in several traditions, after about 28.\n\nA great many people told they are Manglik meet one of these. The first useful step is not to negotiate — it is to finish the calculation. Our [Mangal dosha calculator](/mangal-dosha-calculator) counts from the Lagna, the Moon and Venus and applies the cancellations rather than stopping at the house.\n\n## What the texts actually recommend\n\nWhere the dosha stands uncancelled, the classical recommendation is to **prefer a partner whose chart also carries it**. The reasoning is symmetry: both charts carry the same Mars-driven intensity, so neither is reacting to something the other does not have.\n\nNotice what this is and is not. It is a **preference**, offered as the simplest way to balance a factor. It is not a prohibition on marrying outside it, and no major text says a Manglik–non-Manglik marriage must fail.\n\n## What the dosha is actually describing\n\nStrip away the fear and Mangal dosha is a statement about **temperament in close quarters**. Mars is heat, haste and the willingness to fight. In the houses of self, family, home and marriage, that describes someone who brings intensity into domestic life — quick to anger, quick to act, and not naturally inclined to let things go.\n\nRead that way, the mismatch question answers itself more sensibly. A Manglik and a non-Manglik can do perfectly well if the non-Manglik partner is not destabilised by intensity, and if both can handle a disagreement without it escalating. That is a question about two people, and the chart is one input to it.\n\n## How to hold the conversation at home\n\nSome practical ground, since this is usually a family discussion rather than a private one:\n\n- **Get both charts checked properly**, from Lagna, Moon and Venus, with cancellations applied. Many disagreements dissolve here.\n- **Ask which tradition the astrologer is using.** The 2nd house is counted by some and not others; the rules genuinely differ, and an honest practitioner will say so.\n- **Look at the whole match**, not one factor. The eight kootas, the 7th houses, and both Venus positions say more together than Mangal dosha does alone.\n- **Be wary of the remedy market.** The pattern to watch for is a diagnosis delivered with urgency and a priced solution attached. No classical text makes an expensive remedy the answer to this.\n\n## On kumbh vivah and similar rituals\n\nYou will be offered rituals — symbolic marriage to a tree, a pot or an idol before the real wedding — as a cure. These exist in folk practice and some families find them meaningful. They are not in the classical cancellation lists, and nobody should be made to feel that a marriage is unsafe without one.\n\n## The honest summary\n\nA Manglik can marry a non-Manglik. Check the cancellations first, because the dosha may not be there at all. If it stands, treat it as what the tradition describes — a caution about friction — and weigh it against the rest of the match and against the two people involved.\n\nKundli Naksha does not sell remedies, gemstones or rituals, and nothing we calculate requires you to buy one."
+ },
+ {
+  "slug": "marriage-muhurat-2027",
+  "title": "Marriage Muhurat 2027: How Auspicious Wedding Dates Are Chosen",
+  "seoTitle": "Marriage Muhurat 2027: Dates and How They Are Chosen",
+  "description": "The wedding dates for 2027 month by month, why there are none between July and November, and the five panchang limbs every date is checked against.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "marriage muhurat 2027",
+  "secondaryKeywords": [
+   "vivah muhurat 2027",
+   "wedding dates 2027 hindu",
+   "shubh vivah 2027",
+   "marriage dates 2027 list",
+   "chaturmas 2027 wedding"
+  ],
+  "intent": "informational",
+  "audience": "Families fixing a wedding date for 2027",
+  "answer": "There are **55 auspicious wedding days in 2027** by the classical rules, clustered in **January to early July** and again in **November and December**. Between **early July and early November there is effectively nothing** — that is **Chaturmas**, the four months tradition holds Vishnu sleeps, when weddings pause. Every date is checked on the **five limbs of the panchang** — tithi, nakshatra, vara, yoga and karana — and then separately against the **Tarabala and Chandrabala of both** the bride and the groom, which is why a date that is excellent in the almanac can still be wrong for one couple.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/marriage-muhurat-2027.webp",
+  "coverAlt": "Two interlocked golden rings above a glass calendar disc on a lit pedestal, with marigolds and a diya in a starry violet sky",
+  "tools": [
+   "/muhurat",
+   "/kundli-matching",
+   "/panchang"
+  ],
+  "related": [
+   "kharmas-2026",
+   "masik-shivaratri-2027",
+   "amavasya-2027",
+   "mangal-dosha-cancellation"
+  ],
+  "cta": {
+   "href": "/muhurat",
+   "label": "Find your wedding dates",
+   "text": "Checked against the panchang and against both birth stars, free"
+  },
+  "words": 902,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How many wedding muhurats are there in 2027?",
+    "a": "Fifty-five auspicious days by the classical rules, concentrated in January to early July and again in November and December."
+   },
+   {
+    "q": "Why are there no wedding dates from July to October 2027?",
+    "a": "That is Chaturmas, the four lunar months when tradition holds Vishnu sleeps, between Devshayani and Dev Uthani Ekadashi. Weddings and other new beginnings pause for it and resume in November."
+   },
+   {
+    "q": "Can a date be good in the panchang but wrong for us?",
+    "a": "Yes, and this is the commonest reason two sources disagree. After the five panchang limbs, Tarabala and Chandrabala are counted separately from each person's birth star and Moon sign. A date can pass the almanac and fail for one partner."
+   },
+   {
+    "q": "Why are there so few Tuesdays and Saturdays in the list?",
+    "a": "Those weekdays are ruled by Mars and Saturn, which classical muhurta rules generally avoid for marriage. The favoured days cluster on Monday, Wednesday, Thursday and Friday."
+   },
+   {
+    "q": "Do these dates work for my city?",
+    "a": "They are calculated for Delhi. A tithi can begin or end at any hour, so a date can shift by one day for cities well east or south. Check for your own location before fixing anything."
+   }
+  ],
+  "references": [
+   {
+    "title": "Muhurta",
+    "url": "https://en.wikipedia.org/wiki/Muhurta",
+    "note": "Wikipedia, on electional timing in the Hindu calendar."
+   },
+   {
+    "title": "Panchangam",
+    "url": "https://en.wikipedia.org/wiki/Panchangam",
+    "note": "Wikipedia, on the five limbs a date is judged by."
+   },
+   {
+    "title": "Chaturmas",
+    "url": "https://en.wikipedia.org/wiki/Chaturmas",
+    "note": "Wikipedia, on the four-month period when auspicious events pause."
+   }
+  ],
+  "body": "A wedding date in the Hindu calendar is not picked from a list — it is the output of a calculation that has to pass twice: once against the day itself, and once against the two people marrying on it. Here are the 2027 dates and what stands behind them.\n\n## Wedding dates 2027, month by month\n\nCalculated for Delhi. An asterisk marks the strongest days.\n\n| Month | Dates |\n|---|---|\n| January | 15\\*, 20\\*, 24, 26, 27\\*, 29\\*, 31 |\n| February | 3\\*, 11\\*, 21, 23, 25\\*, 26\\*, 28 |\n| March | 2, 4\\*, 10\\*, 11\\*, 15\\* |\n| April | 16\\*, 18, 19\\*, 21\\*, 23, 26\\*, 28\\* |\n| May | 3, 8, 9, 16, 17\\*, 21\\*, 23, 25, 31\\* |\n| June | 1, 5, 10\\*, 15, 19, 21\\*, 27 |\n| July | 2 |\n| August – October | *none* |\n| November | 10\\*, 11\\*, 15\\*, 16, 21, 24\\*, 26\\*, 30 |\n| December | 8, 9\\*, 13\\*, 14 |\n\nFifty-five days in the year. Because a tithi can begin or end at any hour, a date can shift by a day for cities far east or south of Delhi — check your own before printing cards.\n\n## The gap from July to November\n\nThat empty stretch is the single most important thing in the table, and it surprises people every year.\n\nIt is **Chaturmas** — the four lunar months from **Devshayani Ekadashi**, when tradition holds Vishnu begins his cosmic sleep, to **Dev Uthani Ekadashi**, when he wakes. Weddings, griha pravesh, mundan and other new beginnings are not scheduled in it. The season resumes with Dev Uthani Ekadashi in early November, which is why the November column fills up again and why Indian wedding season is so concentrated.\n\nThere is a second, shorter pause earlier: **Kharmas**, when the Sun is in Sagittarius through mid-December to mid-January, and again when it is in Pisces in March–April. Those are solar rather than lunar, and they are why the March and April lists are shorter than the months around them. The [Kharmas dates](/blog/kharmas-2026) are worth checking if you are looking at a December or a March wedding.\n\n## What a date is actually checked on\n\nFive limbs of the panchang, each a separate test.\n\n**Tithi** — the lunar day. The fourth, ninth and fourteenth are **rikta**, empty, and are avoided for anything meant to last. Amavasya is avoided too.\n\n**Nakshatra** — the star the Moon occupies. Marriage has its own short list of favoured nakshatras, and a date is screened against that list before anything else about it matters.\n\n**Vara** — the weekday. Each is ruled by a graha, and some suit marriage better than others. You will notice the table is thick with Mondays, Wednesdays, Thursdays and Fridays, and thin on Tuesdays and Saturdays — that is Mars and Saturn being avoided.\n\n**Yoga** — one of twenty-seven, from the Sun's and Moon's longitudes added together. A few, such as Vyatipata and Vaidhriti, disqualify a day.\n\n**Karana** — half a tithi. The fixed karanas are checked and some are set aside.\n\n## And then checked again, for you\n\nThis is the part generic date lists leave out. After the almanac, two more tests run **separately for each person**:\n\n**Tarabala** — counting from each person's own birth star to the star of the day, through a nine-fold cycle. Some of the nine taras are favourable and some are not.\n\n**Chandrabala** — where the Moon of the day sits relative to each person's own Moon sign. The 4th, 8th and 12th are avoided.\n\nBecause these are personal, a date that scores excellently in the almanac can fail for one of the two people. A good muhurat is one that passes the panchang **and** both charts — which is why our [muhurat finder](/muhurat) asks for both birth details and grades a date by the lower of the two.\n\n## What does not need to be in it\n\nNothing on this page requires buying anything. A muhurat is a calculation, not a purchase, and no gemstone, yantra or paid remedy is needed to make a date work. Be wary of anyone who says otherwise about your own wedding."
+ },
+ {
+  "slug": "rahu-in-12th-house",
+  "title": "Rahu in the 12th House: Expenses, Foreign Lands and Moksha",
+  "seoTitle": "Rahu in the 12th House: Expenses, Foreign Lands, Sleep",
+  "description": "Rahu in the 12th is read for spending, foreign residence and an unusual inner life. What it gives, the sleep note, and why the sign matters more.",
+  "category": "planets-and-houses",
+  "primaryKeyword": "rahu in 12th house",
+  "secondaryKeywords": [
+   "rahu in twelfth house",
+   "rahu 12th house foreign settlement",
+   "rahu in 12th house remedies",
+   "ketu in 6th house"
+  ],
+  "intent": "informational",
+  "audience": "Readers with Rahu in the 12th who want a measured reading",
+  "answer": "**Rahu in the 12th house** sits in the house of **expenditure, foreign lands, solitude, sleep and moksha**. It is read for **living or earning abroad**, for **spending that outruns intention**, and for an inner life that does not resemble the family's. Classical texts also connect it with **disturbed sleep and vivid dreams**, and — because the 12th is the house of release — with genuine spiritual depth when the rest of the chart supports it. Rahu owns no sign, so the **sign on the 12th and its lord** decide far more than Rahu's presence.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/rahu-in-12th-house.webp",
+  "coverAlt": "A dark smoky orb half dissolving into violet mist above a glass doorway opening onto distant stars",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "rahu-in-1st-house",
+   "rahu-in-7th-house",
+   "rahu-in-10th-house",
+   "saturn-in-12th-house"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your 12th house",
+   "text": "Your chart with every house and placement, free"
+  },
+  "words": 825,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Rahu in the 12th house bad?",
+    "a": "Not as bad as its reputation. Several classical traditions count the 12th among the better houses for Rahu, on the reasoning that a malefic in a house of loss spends itself there rather than on something you value."
+   },
+   {
+    "q": "Does Rahu in the 12th mean foreign settlement?",
+    "a": "It is the most commonly reported signature of the placement — Rahu is the foreign and the 12th is distance. Whether it becomes residence, work or only travel depends on the 12th lord and the rest of the chart."
+   },
+   {
+    "q": "Why is Rahu in the 12th linked to sleep problems?",
+    "a": "The 12th is the house of sleep, and Rahu is restless. Classical texts name disturbed sleep and vivid dreams often enough for it to be a standard note, though it is a tendency rather than a diagnosis."
+   },
+   {
+    "q": "What does Ketu in the 6th mean alongside it?",
+    "a": "The nodes are always opposite, so Rahu in the 12th means Ketu in the 6th — detachment from routine, service and conflict. The pair often describes someone who struggles with daily grind and does well at distance."
+   },
+   {
+    "q": "Are remedies needed for Rahu in the 12th?",
+    "a": "No. It is a tendency, not a defect. Budgeting for the spending and giving the inward pull a legitimate outlet does more than anything bought."
+   }
+  ],
+  "references": [
+   {
+    "title": "Rahu",
+    "url": "https://en.wikipedia.org/wiki/Rahu",
+    "note": "Wikipedia, on the ascending lunar node as a shadow graha."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and their significations."
+   },
+   {
+    "title": "Moksha",
+    "url": "https://en.wikipedia.org/wiki/Moksha",
+    "note": "Wikipedia, on the concept the 12th house is read for."
+   }
+  ],
+  "body": "The 12th is the house people are most often warned about and least often told the truth about. Rahu placed there has a reputation for loss. The fuller reading is more interesting, and more useful.\n\n## What the 12th house is\n\nThe 12th is the last house, and it covers what leaves: **expenditure, loss, distance, isolation, sleep, hospitals and confinement** — and, at the other end of the same idea, **moksha**, release from the cycle altogether.\n\nThat pairing is not a contradiction. The 12th is the house of things that dissolve. Money dissolving is loss; the self dissolving is liberation. Which one a chart leans towards is the actual question.\n\nIt is also, very practically, the house of **foreign lands** — anywhere far from where you were born.\n\n## What Rahu does there\n\nRahu is a shadow graha, read for ambition, the foreign and the unprecedented. In the 12th that produces a recognisable pattern:\n\n- **Life or income abroad.** This is the single most reported signature of the placement, and the one classical texts name most directly. Rahu is the foreign and the 12th is distance; the two reinforce.\n- **Expenditure that gets away from you.** Not necessarily waste — often spending on things genuinely wanted, at a scale not planned.\n- **An inner life unlike the family's.** Practices, beliefs or interests nobody at home shares.\n- **Vivid dreams and uneven sleep.** Named in classical sources often enough to be worth mentioning.\n- **Comfort in solitude**, with a corresponding difficulty in crowds.\n\nThe costs stated plainly: money leaking, isolation chosen a little too readily, and a tendency to seek escape — which in a good chart is meditation and travel, and in a difficult one is less benign.\n\n## Why it is also read as the best place for Rahu\n\nHere is the part that gets left out. Several classical traditions count the 12th among the **better houses for Rahu**, alongside the 3rd, 6th and 11th. The reasoning is that Rahu is a malefic by nature, and a malefic placed in a house of loss **spends itself on the loss** rather than on anything you value.\n\nThe same logic underlies the [Viparita Raj Yoga](/blog/raj-yoga-in-kundli), where lords of the difficult houses in each other's ground produce gain rather than harm. A Rahu in the 12th is not the catastrophe the word \"12th\" suggests.\n\n## Read the sign, not the planet\n\nRahu owns no sign and has no nature of its own to express. The reading comes from:\n\n1. **The sign on the 12th** and what Rahu borrows from it.\n2. **The 12th lord — where it sits and how strong it is.** This decides whether the expenditure is productive or merely loss.\n3. **Ketu in the 6th**, always, because the nodes are one axis. Rahu's reach outward and abroad in the 12th is paired with Ketu's detachment from routine, service and conflict in the 6th. People with this axis often describe being poor at daily grind and unexpectedly good at distance.\n4. **Any benefic aspect**, particularly Jupiter's, which turns the 12th's dissolving quality towards the spiritual end rather than the financial one.\n\n## Reading it without fear\n\nThe honest summary: Rahu in the 12th spends, travels and dreams. Whether that reads as loss or as a life lived at a distance from where it started depends on the rest of the chart and on what the person does with it.\n\nWhat helps is ordinary: a budget that assumes the spending rather than pretending it away, and giving the inward pull somewhere legitimate to go. We do not sell remedies for this or any placement, and none is needed."
+ },
+ {
+  "slug": "sun-mahadasha",
+  "title": "Sun Mahadasha: Six Years of Authority, Recognition and Health",
+  "seoTitle": "Sun Mahadasha: What the 6 Years Actually Bring",
+  "description": "Sun Mahadasha is the shortest of the nine at six years. What it is read for, how its antardashas divide, and why placement decides everything.",
+  "category": "dasha",
+  "primaryKeyword": "sun mahadasha",
+  "secondaryKeywords": [
+   "surya mahadasha effects",
+   "sun dasha 6 years",
+   "sun mahadasha antardasha",
+   "surya dasha good or bad",
+   "sun period astrology"
+  ],
+  "intent": "informational",
+  "audience": "Anyone running a Sun period or about to enter one",
+  "answer": "**Sun Mahadasha** runs **six years**, the shortest of the nine. It is read for **authority, recognition, health and dealings with the father and with seniors** — the Sun is the karaka of the soul and the king of the classical graha court, and its period tends to put a person in a position where they are seen. Its costs are ego friction, trouble with superiors, and strain on the eyes, heart or bones. The nine mahadashas add to exactly **120 years**, and the Sun holds the smallest share of it.",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/sun-mahadasha.webp",
+  "coverAlt": "A radiant golden sun sphere above an ornate glass throne on a lit stone platform in a starry violet sky",
+  "tools": [
+   "/dasha-calculator",
+   "/free-kundli"
+  ],
+  "related": [
+   "mars-mahadasha",
+   "ketu-mahadasha",
+   "venus-mahadasha",
+   "jupiter-mahadasha"
+  ],
+  "cta": {
+   "href": "/dasha-calculator",
+   "label": "See your dasha sequence",
+   "text": "Every mahadasha and antardasha with exact dates, free"
+  },
+  "words": 776,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "How long is Sun Mahadasha?",
+    "a": "Six years, the shortest of the nine mahadashas in the Vimshottari system."
+   },
+   {
+    "q": "What comes after Sun Mahadasha?",
+    "a": "The Moon, for ten years. The Sun's period itself follows Venus's twenty, which is a noticeably sharper transition."
+   },
+   {
+    "q": "Which Sun antardasha is hardest?",
+    "a": "Sun–Saturn is most often reported as difficult, because the two are natural enemies and the mix of visibility and delay is uncomfortable. Sun–Jupiter is usually the easiest."
+   },
+   {
+    "q": "Is Sun Mahadasha bad for health?",
+    "a": "The Sun governs vitality, and classical texts connect its period with the eyes, the heart and the bones. That is a reason for ordinary check-ups during the period, not a prediction of illness."
+   },
+   {
+    "q": "What if my Sun is debilitated?",
+    "a": "The Sun is debilitated in Libra. The period tends to show as difficulty being taken seriously rather than as misfortune, and it is worth checking whether anything in the chart cancels the debilitation."
+   }
+  ],
+  "references": [
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on the Vimshottari system and its 120-year cycle."
+   },
+   {
+    "title": "Surya",
+    "url": "https://en.wikipedia.org/wiki/Surya",
+    "note": "Wikipedia, on the Sun as a graha and its significations."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on dignity, rulership and combustion."
+   }
+  ],
+  "body": "Six years is short enough that people often miss a Sun period entirely in retrospect — and long enough to change a career if it lands at the right age. Here is what it is read for.\n\n## Six years, and where they sit\n\nThe nine Vimshottari mahadashas add to 120 years:\n\n| Graha | Years |\n|---|---|\n| Ketu | 7 |\n| Venus | 20 |\n| Sun | 6 |\n| Moon | 10 |\n| Mars | 7 |\n| Rahu | 18 |\n| Jupiter | 16 |\n| Saturn | 19 |\n| Mercury | 17 |\n\nThe Sun's six is the smallest share of the 120 years classical texts assume for a human life. It sits third, directly after **Venus's twenty** — which is one of the sharper handovers in the cycle. Two decades of comfort giving way to six years of exposure and responsibility is a change people feel.\n\nIt is followed by the **Moon's ten**, which is gentler.\n\n## What the period is read for\n\n- **Authority and position.** Promotion, a title, running something. The Sun does not do anonymous work well.\n- **Recognition.** Being seen, named, credited. Also being blamed, which is the same mechanism.\n- **The father, and senior figures.** Relations with them become prominent — sometimes through support, sometimes through conflict or loss.\n- **Government and institutions.** The Sun is the karaka of the state; dealings with officialdom cluster here.\n- **Health, specifically.** The Sun governs vitality, and classical texts connect its period with the eyes, the heart and the bones.\n\nThe costs are the same qualities turned up: ego, difficulty taking instruction, and friction with anyone senior who is also unyielding.\n\n## It depends on where the Sun sits\n\nA dasha name gives the subject; the chart gives the result. For the Sun, check:\n\n1. **The house the Sun rules** — it rules only **Leo**, so for each Ascendant it governs exactly one house, and that house's matters dominate the period.\n2. **The house the Sun occupies.** In the 10th it gives a career-shaped six years; in the 9th, the father and fortune; in the 6th, conflict handled well, since the Sun does not mind opposition.\n3. **Its dignity.** The Sun is exalted in **Aries**, debilitated in **Libra**, and in its own sign in **Leo**. A debilitated Sun period often shows as a struggle to be taken seriously rather than as misfortune.\n4. **Combustion.** Planets too close to the Sun are combust, and the Sun's period amplifies whatever it has burnt in the birth chart.\n\n## The antardashas inside it\n\nThe six years divide between all nine grahas in Vimshottari order, starting from the Sun:\n\n| Antardasha | Approx. duration |\n|---|---|\n| Sun–Sun | 3 months 18 days |\n| Sun–Moon | 6 months |\n| Sun–Mars | 4 months 6 days |\n| Sun–Rahu | 10 months 24 days |\n| Sun–Jupiter | 9 months 18 days |\n| Sun–Saturn | 11 months 12 days |\n| Sun–Mercury | 10 months 6 days |\n| Sun–Ketu | 4 months 6 days |\n| Sun–Venus | 1 year |\n\n**Sun–Saturn** is the one most often reported as difficult — the two are natural enemies, and the combination of visibility and delay is uncomfortable. **Sun–Jupiter** is generally the easiest, and **Sun–Venus**, the longest at a full year, closes the period gently before the Moon's decade begins.\n\n## Is Sun Mahadasha good?\n\nIt is one of the better periods for anyone whose work depends on being recognised, and one of the harder ones for anyone who has to work under a difficult senior. Six years is short enough that a well-placed Sun can be used deliberately — it is a good window to ask for the title, take the visible project, or settle the matter with one's father.\n\nWhat makes it hard is resisting the exposure. The Sun's period tends to put a person in view whether or not they wanted it.\n\nThe traditional observances for the Sun are devotional — offering water at sunrise, the Gayatri. They are practices, not purchases. We do not sell remedies."
+ },
+ {
   "slug": "d10-chart",
   "title": "D10 Dashamsha Chart: How to Read Your Career Chart",
   "seoTitle": "D10 Dashamsha Chart: How to Read It for Career",
