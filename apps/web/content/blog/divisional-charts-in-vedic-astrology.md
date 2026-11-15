@@ -7,7 +7,7 @@ primaryKeyword: divisional charts in vedic astrology
 secondaryKeywords: varga charts explained, shodasavarga, d9 d10 d7 charts, shashtiamsa d60, which divisional chart for what
 intent: informational
 audience: Readers who have seen a page of small squares in a kundli and want to know what they are
-published: 2026-11-23
+published: 2026-12-02
 answer: A **divisional chart** or **varga** is made by cutting each 30° sign into equal parts and mapping each part to a full sign. The classical set is the **Shodasavarga**, sixteen of them, and each is read for one department of life: the **D9 Navamsa** for marriage and general strength, the **D10 Dashamsha** for career, the **D7 Saptamsha** for children, the **D4** for property, the **D24** for education. They **magnify**, so each one demands more birth-time accuracy than the last — the **D60** divides a sign into half-degree slices, finer than the disagreement between two ayanamshas.
 cover: /blog/covers/divisional-charts-in-vedic-astrology.webp
 coverAlt: A set of nested glass discs of decreasing size glowing above one another on a golden stand in a starry violet sky

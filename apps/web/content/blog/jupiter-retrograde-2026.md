@@ -7,7 +7,7 @@ primaryKeyword: jupiter retrograde 2026
 secondaryKeywords: guru vakri 2026, jupiter retrograde leo, jupiter in leo 2026, jupiter retrograde 2027, jupiter transit cancer january 2027, guru gochar 2026
 intent: informational
 audience: Readers who follow Jupiter's transit for their Moon sign
-published: 2026-11-16
+published: 2026-11-17
 answer: **Jupiter (Guru) turns retrograde in Leo at 6:02 am IST on 13 December 2026.** Moving backwards, it **returns to Cancer, its sign of exaltation, on 25 January 2027**, turns **direct in Cancer on 13 April 2027**, and re-enters **Leo on 26 June 2027**. Jupiter had entered Leo on 31 October 2026. A retrograde Jupiter is traditionally a time to **review, study and deepen** rather than to expand. By Moon sign, Jupiter is best in the **2nd, 5th, 7th, 9th and 11th** houses: in Leo that favours **Aries, Cancer, Libra, Sagittarius and Aquarius**.
 cover: /blog/covers/jupiter-retrograde-2026.webp
 coverAlt: A glowing golden Jupiter with banded clouds above a glass lion, with a curved arc of light looping backwards

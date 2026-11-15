@@ -7,7 +7,7 @@ primaryKeyword: navratri puja vidhi
 secondaryKeywords: nine forms of durga, navratri 2027 dates, ghatasthapana vidhi, navdurga names, kanya pujan
 intent: informational
 audience: Anyone keeping Navratri at home, including for the first time
-published: 2026-11-24
+published: 2026-12-04
 answer: **Navratri** is nine nights for the nine forms of Durga, the **Navadurga**, kept four times a year of which two are widely observed. In 2027, **Chaitra Navratri begins Wednesday 7 April** and **Sharad Navratri begins Thursday 30 September**, with **Durga Ashtami on Thursday 7 October** and **Dussehra on Saturday 9 October**. It opens with **ghatasthapana**, the installing of a pot, at a prescribed hour on the first morning, and closes with **kanya pujan** and the immersion. Each day has its own form, colour and offering.
 cover: /blog/covers/navratri-puja-vidhi.webp
 coverAlt: Nine small glass lamps in an arc before a brass kalash sprouting barley shoots, warm light in a violet night

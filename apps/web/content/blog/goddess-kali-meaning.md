@@ -7,7 +7,7 @@ primaryKeyword: goddess kali meaning
 secondaryKeywords: kali standing on shiva meaning, kali garland of heads, why kali tongue out, kali and durga relationship, kali maa bengal
 intent: informational
 audience: Anyone who finds the image alarming and wants to understand it
-published: 2026-11-25
+published: 2026-12-05
 answer: **Kali** is the form the goddess takes when restraint is set aside. She emerges from **Durga's** forehead in the battle against Raktabija, and her iconography is a set of statements rather than a horror image: the **garland of fifty heads** is the Sanskrit alphabet, so she wears language itself; the **severed hand girdle** is the fruits of action; she **stands on Shiva** because consciousness without energy is inert; and the **extended tongue** is, in the best-known reading, a gesture of *lajja* — astonishment at having stepped on her own husband. In Bengal she is addressed simply as **Ma**.
 cover: /blog/covers/goddess-kali-meaning.webp
 coverAlt: A dark glass lotus on still black water lit from within by violet light with a single hibiscus flower beside it

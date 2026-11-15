@@ -7,7 +7,7 @@ primaryKeyword: goddess saraswati story
 secondaryKeywords: saraswati symbolism veena, saraswati swan meaning, saraswati river vedic, why saraswati wears white, saraswati and brahma
 intent: informational
 audience: Anyone who keeps Saraswati at home or marks Vasant Panchami
-published: 2026-11-23
+published: 2026-12-02
 answer: **Saraswati** is the goddess of **knowledge, speech, music and the arts**. She is shown in **white**, seated on a **white lotus** or a **swan**, holding a **veena**, a **mala** and a **book** — and, uniquely among the major goddesses, **no weapon**. She is named for the **Saraswati river** of the Rig Veda, a river praised as the greatest of the seven and now generally identified with the dried Ghaggar-Hakra system. Her festival is **Vasant Panchami**, which in 2027 falls on **Thursday 11 February**.
 cover: /blog/covers/goddess-saraswati-story.webp
 coverAlt: A glass veena resting on a white lotus beside an open book and a swan, in pale gold light under a violet sky

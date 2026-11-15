@@ -7,7 +7,7 @@ primaryKeyword: ramayana story in short
 secondaryKeywords: ramayana summary, ramayana story for kids, 7 kandas of ramayana, ram sita story, story of rama and ravana, valmiki ramayana summary
 intent: informational
 audience: Families, students and anyone who wants the full Ramayana story in one sitting
-published: 2026-11-16
+published: 2026-11-18
 answer: The **Ramayana**, composed by the sage **Valmiki**, tells the story of **Prince Rama of Ayodhya**, an avatar of Vishnu. Rama marries **Sita** after breaking Shiva's bow, is **exiled for fourteen years** with Sita and his brother **Lakshmana**, and loses Sita when the demon king **Ravana** abducts her to **Lanka**. With the help of **Hanuman** and the vanara army of **Sugriva**, Rama builds a bridge to Lanka, defeats Ravana and returns to Ayodhya, the return celebrated as **Diwali**. The epic is told in **seven kandas** (books).
 cover: /blog/covers/ramayana-story-in-short.webp
 coverAlt: A golden silhouette of an archer with a drawn bow on a cliff above the sea, a bridge of floating stones leading to a distant island

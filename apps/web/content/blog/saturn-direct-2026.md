@@ -7,7 +7,7 @@ primaryKeyword: saturn direct 2026
 secondaryKeywords: saturn margi 2026, shani margi december 2026, saturn retrograde 2026 end, saturn in pisces 2026, sade sati 2026 which signs, shani dhaiya 2026
 intent: informational
 audience: Readers following Saturn's transit, especially those in Sade Sati or Dhaiya
-published: 2026-11-15
+published: 2026-11-16
 answer: **Saturn (Shani) turns direct (margi) in Pisces at 5:57 am IST on 11 December 2026**, ending a retrograde that began on 27 July 2026. Saturn has been in sidereal Pisces since 29 March 2025 and will enter **Aries on 3 June 2027** (returning briefly to Pisces from October 2027 to February 2028). While Saturn is in Pisces, **Aquarius, Pisces and Aries** Moon signs are in **Sade Sati**, and **Leo and Sagittarius** are in **Dhaiya** (Ashtama and Kantaka Shani). A direct station is traditionally read as delayed matters starting to move again.
 cover: /blog/covers/saturn-direct-2026.webp
 coverAlt: A dark-blue Saturn with golden rings over a glowing ocean, two glass fish circling beneath and an arc of light turning forward

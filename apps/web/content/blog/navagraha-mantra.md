@@ -7,7 +7,7 @@ primaryKeyword: navagraha mantra
 secondaryKeywords: navagraha beej mantra, mantra for each planet, surya mantra, chandra mantra, navagraha shloka, brahma murari tripurantakari, planet mantras in sanskrit
 intent: informational
 audience: People who want the traditional mantra for a planet, with meaning and context
-published: 2026-11-16
+published: 2026-11-17
 answer: Each of the nine grahas has traditional mantras. The simplest are **name mantras** such as *Om Suryaya Namah* ("salutations to the Sun"). The best-known are the **beej (seed) mantras**, for example *Om Hraam Hreem Hraum Sah Suryaya Namah* for the Sun and *Om Praam Preem Praum Sah Shanaishcharaya Namah* for Saturn. The **Navagraha shloka** *Brahma Murari Tripurantakari…* invokes all nine at once. Each planet is traditionally worshipped on its **weekday**. These are devotional practices, not guaranteed remedies.
 cover: /blog/covers/navagraha-mantra.webp
 coverAlt: Nine glossy planet spheres arranged in a circle on a gold mandala, each with a small glowing lamp beneath it

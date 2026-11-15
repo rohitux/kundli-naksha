@@ -7,7 +7,7 @@ primaryKeyword: budhaditya yoga
 secondaryKeywords: budhaditya yoga meaning, sun mercury conjunction vedic, budh aditya yoga effects, mercury combust
 intent: informational
 audience: Readers told they have Budhaditya and wanting the real picture
-published: 2026-11-23
+published: 2026-12-01
 answer: **Budhaditya Yoga** forms when **Mercury (Budha) and the Sun (Aditya) occupy the same sign**. It is read for **intelligence that shows in speech and writing**, and for success in work requiring analysis, communication or trade. It is also **one of the most common combinations in astrology** — Mercury never strays more than 28° from the Sun, so the two share a sign in roughly one chart in three. The real question is **combustion**: a Mercury too close to the Sun is burnt, and most texts hold the yoga works best when Mercury is a comfortable distance away rather than right beside it.
 cover: /blog/covers/budhaditya-yoga.webp
 coverAlt: A radiant golden sun sphere with a smaller bright green-gold sphere beside it above a glass pedestal in a violet sky

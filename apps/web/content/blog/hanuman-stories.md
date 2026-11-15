@@ -7,7 +7,7 @@ primaryKeyword: hanuman stories
 secondaryKeywords: hanuman birth story, how hanuman got his name, hanuman sun story, hanuman sanjivani story, hanuman and bhima story, hanuman jayanti
 intent: informational
 audience: Families, children and devotees who love Hanuman's stories
-published: 2026-11-17
+published: 2026-11-19
 answer: **Hanuman**, son of **Anjana** and **Kesari** and blessed by the wind god **Vayu**, is the great devotee of **Rama** in the Ramayana and a symbol of **strength, courage, humility and devotion**. As a child he leapt to swallow the **Sun**, thinking it a fruit; struck by Indra's thunderbolt on the jaw (*hanu*), he got his name. Cursed to forget his powers until reminded, he later **leapt across the ocean to Lanka**, found **Sita**, **burned Lanka** and carried a whole mountain to bring the **Sanjivani** herb for Lakshmana. He is one of the **chiranjivis**, said to live as long as Rama's name is spoken.
 cover: /blog/covers/hanuman-stories.webp
 coverAlt: A golden silhouette suggesting Hanuman flying across a moonlit sky carrying a glowing mountain, with a mace of light

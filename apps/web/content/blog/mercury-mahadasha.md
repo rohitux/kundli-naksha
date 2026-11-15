@@ -7,7 +7,7 @@ primaryKeyword: mercury mahadasha
 secondaryKeywords: budh mahadasha effects, mercury dasha 17 years, mercury mahadasha antardasha, budh dasha good or bad
 intent: informational
 audience: Anyone running a Mercury period or about to enter one
-published: 2026-11-25
+published: 2026-12-06
 answer: **Mercury Mahadasha** runs **seventeen years** and is read for **learning, trade, communication and skill**. Budha is the karaka of intelligence, speech and commerce, and the prince of the classical graha court. Its defining feature is that Mercury is **neutral by nature** and takes the character of whatever it sits with — so a Mercury period is read less from Mercury than from its **company and its dispositor**. It closes the Vimshottari cycle: after Mercury's seventeen, the sequence returns to **Ketu**, and the 120 years begin again.
 cover: /blog/covers/mercury-mahadasha.webp
 coverAlt: A bright green-gold sphere above an open glass ledger and a set of scales on a lit pedestal in a starry violet sky

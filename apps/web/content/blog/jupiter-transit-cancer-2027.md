@@ -7,7 +7,7 @@ primaryKeyword: jupiter transit cancer 2027
 secondaryKeywords: guru gochar 2027, jupiter in cancer exalted, jupiter transit 2027 effects, brihaspati gochar cancer
 intent: informational
 audience: Readers tracking the 2027 transits from their own Moon sign
-published: 2026-11-24
+published: 2026-12-03
 answer: **Jupiter re-enters Cancer on Monday 25 January 2027** (1:28 am IST), the sign of its **exaltation**, and stays there until **Saturday 26 June 2027**, when it returns to Leo. It arrives retrograde, having turned back on 13 December 2026, and **turns direct on Tuesday 13 April 2027** while still in Cancer. An exalted Jupiter is the single most benign transit in the classical repertoire, and its **aspects reach the 5th, 7th and 9th** from wherever it sits — the widest of any graha — so it touches three houses as well as the one it occupies.
 cover: /blog/covers/jupiter-transit-cancer-2027.webp
 coverAlt: A large golden banded planet glowing above a glass crescent bowl of water on a lit pedestal in a starry violet sky

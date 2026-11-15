@@ -7,7 +7,7 @@ primaryKeyword: jupiter mahadasha
 secondaryKeywords: guru mahadasha, jupiter mahadasha effects, jupiter mahadasha antardasha, guru dasha 16 years, jupiter mahadasha for each ascendant, jupiter mahadasha after rahu
 intent: informational
 audience: People entering or living through Jupiter (Guru) Mahadasha
-published: 2026-11-17
+published: 2026-11-19
 answer: **Jupiter (Guru) Mahadasha** is the **16-year** period of Jupiter in the Vimshottari system. Jupiter signifies **wisdom, teachers, children, wealth, dharma, faith and expansion**, so the period is traditionally associated with **growth, learning, family blessings and guidance**. Its actual results depend on Jupiter's **strength** (exalted in Cancer, debilitated in Capricorn), the **houses it rules** for your Lagna (it is the Lagna lord for Sagittarius and Pisces), and the **house it occupies**. It follows Rahu Mahadasha and is followed by Saturn, and its first sub-period, Jupiter–Jupiter, lasts 2 years, 1 month and 18 days.
 cover: /blog/covers/jupiter-mahadasha.webp
 coverAlt: A glowing golden Jupiter above an open book of light and a small banyan tree on a glass pedestal

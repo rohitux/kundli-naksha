@@ -158,7 +158,7 @@ Rules:
 - **Quality over quota.** An article that fails research or fact-checking moves to the backlog with a reason; nothing ships just to fill a slot.
 - **Sanskrit mantras** (Vedic and classical texts) are public domain. Articles give the original, a transliteration and the meaning, and cite the source text. Hanuman Chalisa (Tulsidas, 16th century) is also public domain.
 
-Status (15 Nov 2026): 120 of 240 are written, covering Days 1–15 (to 25 November), each with a ChatGPT cover at 1280×853 WebP. Days 16–30 are planned. At 8 per day, keeping the quality bar needs a writing session every day, with a human editor reading each piece before its date.
+Status (15 Nov 2026): 120 of 240 are written, each with a ChatGPT cover at 1280×853 WebP; the other 120 are planned. **The cadence is 4 articles per day**, not 8. The first 32 went out at 8 a day on 11–14 November and stay as published; everything from 15 November runs at 4 a day, so the written half now reaches 7 December and the full 240 land on 6 January 2027. Re-spreading kept every article's link targets publishing no later than the article itself, and left every event-tied piece ahead of its event (the tightest unpublished lead is 19 days). At 4 a day the quality bar needs a writing session most days, with a human editor reading each piece before its date.
 
 ## 7. Technical changes (implemented locally)
 

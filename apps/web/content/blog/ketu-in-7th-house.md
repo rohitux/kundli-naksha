@@ -7,7 +7,7 @@ primaryKeyword: ketu in 7th house
 secondaryKeywords: ketu in seventh house marriage, ketu 7th house remedies, rahu 1st ketu 7th axis, ketu in 7th house spouse
 intent: informational
 audience: Readers with Ketu in the 7th who want a measured reading
-published: 2026-11-25
+published: 2026-12-06
 answer: **Ketu in the 7th house** sits in the house of marriage and partnership, and is read for **detachment within relationship rather than the absence of one**. The pattern classical texts describe is someone present but partly withheld — a partner who does not merge, and often a marriage that becomes more inward than social. It pairs always with **Rahu in the 1st**, so the self is strongly built while the partnership end of the axis is loosely held. Ketu owns no sign, so the **sign on the 7th and its lord decide far more** than Ketu's presence.
 cover: /blog/covers/ketu-in-7th-house.webp
 coverAlt: A translucent smoky orb and a golden ring resting slightly apart on a glass pedestal in a starry violet sky

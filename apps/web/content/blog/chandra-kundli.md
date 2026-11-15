@@ -7,7 +7,7 @@ primaryKeyword: chandra kundli
 secondaryKeywords: moon chart vedic astrology, chandra lagna, chandra kundli vs lagna kundli, how to read moon chart, moon chart meaning, chandra kundali
 intent: informational
 audience: People who see a "Chandra Kundli" in their printed Kundli and want to know what it is for
-published: 2026-11-18
+published: 2026-11-21
 answer: The **Chandra Kundli** (Moon chart) is your birth chart **redrawn with the Moon's sign as the 1st house**. The planets stay in the same signs; only the house numbering changes. Vedic astrology treats the Moon almost as a second ascendant because it represents the **mind and emotions**, so astrologers read important themes from **both** the Lagna chart and the Moon chart. The Moon chart is the basis for **transits (gochar), Sade Sati and rashifal**, and it is the main chart when the **birth time is unknown**. A planet well placed from both the Lagna and the Moon is considered especially reliable.
 cover: /blog/covers/chandra-kundli.webp
 coverAlt: A pearly glass Moon at the centre of a glowing gold diamond-patterned chart, reflected in calm water at night

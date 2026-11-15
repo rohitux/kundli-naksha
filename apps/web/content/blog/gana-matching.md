@@ -7,7 +7,7 @@ primaryKeyword: gana matching
 secondaryKeywords: gana koota, deva gana manushya gana rakshasa gana, rakshasa gana meaning, gana dosha, gana milan, nakshatra gana list
 intent: informational
 audience: Couples reading the Gana line of a Kundli matching report
-published: 2026-11-16
+published: 2026-11-17
 answer: **Gana koota** is worth **6 of the 36 gunas** in Ashtakoot matching. Every nakshatra belongs to one of three **ganas** (temperaments): **Deva** (gentle, refined), **Manushya** (balanced, worldly) or **Rakshasa** (intense, independent). Same gana scores **6**. Deva with Manushya scores **5 or 6**. Rakshasa with Deva scores **1**, and Rakshasa with Manushya scores **0**, which is called **Gana dosha**. "Rakshasa" here describes temperament, not character: plenty of kind, gentle people have a Rakshasa-gana nakshatra.
 cover: /blog/covers/gana-matching.webp
 coverAlt: Three glowing glass masks in gold, serene, balanced and fierce, arranged on a softly lit pedestal

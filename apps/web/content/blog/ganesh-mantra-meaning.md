@@ -7,7 +7,7 @@ primaryKeyword: ganesh mantra meaning
 secondaryKeywords: vakratunda mahakaya meaning, om gam ganapataye namaha, ganesha gayatri mantra, ganpati mantra lyrics meaning
 intent: informational
 audience: Anyone who chants these or wants to understand the words
-published: 2026-11-23
+published: 2026-12-02
 answer: The three most used Ganesh mantras are **Vakratunda Mahakaya**, a four-line shloka asking for obstacles to be removed from every undertaking; **Om Gam Ganapataye Namaha**, the bija mantra built on the seed syllable **gam**; and the **Ganesha Gayatri**. Ganesha is invoked **first, before any other deity and any new work**, which is the single most consistent rule in Hindu household practice. He is **Vighnaharta**, the remover of obstacles — and, less often mentioned, **Vighnakarta**, the one who places them where they are needed.
 cover: /blog/covers/ganesh-mantra-meaning.webp
 coverAlt: A golden modak and a strand of beads beside a glass lamp on dark stone, warm amber light in a violet night

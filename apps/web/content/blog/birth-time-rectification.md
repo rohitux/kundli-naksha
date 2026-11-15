@@ -7,7 +7,7 @@ primaryKeyword: birth time rectification
 secondaryKeywords: exact birth time astrology, why birth time is important in kundli, how to find exact birth time, rectify birth time vedic astrology, birth time accuracy kundli, wrong birth time effects
 intent: informational
 audience: People unsure whether their recorded birth time is accurate
-published: 2026-11-16
+published: 2026-11-17
 answer: Your birth time sets the **Lagna**, which changes sign about **every two hours**, and with it all twelve **houses**. Finer charts are even more sensitive: the **Navamsa (D9)** changes roughly every **13 minutes** and the **D60** every **2 minutes**, and an hour's error shifts **dasha dates** by months. Recorded times are often rounded to the nearest 5–15 minutes. **Birth-time rectification** is the process of testing candidate times against **known life events** (marriage, children, moves, career changes, a parent's death) using dashas, transits and divisional charts, to find the most consistent time. It is an informed estimate, not a certainty.
 cover: /blog/covers/birth-time-rectification.webp
 coverAlt: An antique golden clock face merging into a glowing glass zodiac wheel, with brass gears behind it

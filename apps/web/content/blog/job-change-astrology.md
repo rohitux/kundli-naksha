@@ -7,7 +7,7 @@ primaryKeyword: job change astrology
 secondaryKeywords: career change timing astrology, when to switch jobs kundli, 10th lord dasha job change, saturn transit career
 intent: informational
 audience: Anyone weighing a move and wondering about timing
-published: 2026-11-25
+published: 2026-12-06
 answer: A job change is timed from two things working together: the **dasha** running — particularly of the **10th lord** (profession), the **6th lord** (service and employment), or a planet sitting in either house — and the **transits**, chiefly **Saturn** and **Jupiter** crossing the **10th house or its lord**. Jupiter over the 10th is the classical window for a step up; Saturn over it is read for a harder, slower change that tends to stick. The chart gives a **window of months**, never a date, and it says nothing about whether a particular offer is any good.
 cover: /blog/covers/job-change-astrology.webp
 coverAlt: A golden doorway opening onto a lit path with a small glass hourglass on a pedestal beside it, in a starry violet sky

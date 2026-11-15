@@ -7,7 +7,7 @@ primaryKeyword: makar sankranti significance
 secondaryKeywords: makar sankranti 2027 date, uttarayan meaning, why makar sankranti is celebrated, pongal and sankranti, khichdi parv
 intent: informational
 audience: Anyone marking Sankranti and curious why the date barely moves
-published: 2026-11-22
+published: 2026-11-29
 answer: **Makar Sankranti** marks the Sun entering **Capricorn (Makara)** and beginning its apparent northward journey, **Uttarayan**. In 2027 the Sun crosses at **3:40 pm on 14 January**, and because the crossing falls late in the day the observance is kept on **Friday 15 January 2027**. It is one of the very few Hindu festivals set by the **solar** calendar rather than the lunar one, which is why it barely moves while Diwali and Holi swing by weeks. The same turn is kept as **Pongal**, **Magh Bihu**, **Uttarayan** and, on its eve, **Lohri**.
 cover: /blog/covers/makar-sankranti-significance.webp
 coverAlt: A golden sun rising over a glass horizon with kites and sesame sweets on a ledge below, in a warm violet sky

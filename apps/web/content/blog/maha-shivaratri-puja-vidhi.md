@@ -7,7 +7,7 @@ primaryKeyword: maha shivaratri puja vidhi
 secondaryKeywords: maha shivaratri 2027 date, four prahar puja, shivaratri abhishek vidhi, why we stay awake on shivaratri, nishita kaal shivaratri
 intent: informational
 audience: Anyone keeping Maha Shivaratri, including for the first time
-published: 2026-11-25
+published: 2026-12-06
 answer: **Maha Shivaratri** is the great night of Shiva, the Krishna Chaturdashi falling before the Magha new moon. In 2027 it is **Saturday 6 March**. Unlike the [monthly Shivaratri](/blog/masik-shivaratri-2027), which is kept at **nishita kaal** around midnight, Maha Shivaratri is kept through **all four prahars** — the four watches of the night — with an **abhishekam** repeated in each, using water, milk, curd, honey and ghee in turn. The fast is broken the next morning. The night is kept **awake**, which is the observance's defining feature.
 cover: /blog/covers/maha-shivaratri-puja-vidhi.webp
 coverAlt: A glass Shiva lingam under a slender stream of water with bel leaves and four small lamps around it, in a violet night

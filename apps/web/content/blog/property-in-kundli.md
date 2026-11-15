@@ -7,7 +7,7 @@ primaryKeyword: property in kundli
 secondaryKeywords: 4th house property astrology, house purchase yoga, mars karaka land, d4 chaturthamsha chart, own house yoga kundli
 intent: informational
 audience: Anyone weighing a property purchase and curious what the chart says
-published: 2026-11-24
+published: 2026-12-05
 answer: Property is read from the **4th house** and its lord, from **Mars** as the natural karaka of land, and from the **D4 Chaturthamsha**, the divisional chart made by cutting each sign into four. Ownership is indicated when the **4th lord is strong and well placed**, especially connected with the **Lagna lord** or with the **11th**. **Timing** comes from the dasha of the 4th lord or of Mars, and from Jupiter's transit over the 4th. **Saturn** involved with the 4th is the commonest signature of delay — not denial.
 cover: /blog/covers/property-in-kundli.webp
 coverAlt: A small glass house glowing warmly on a golden plinth with a key beside it in a starry violet sky

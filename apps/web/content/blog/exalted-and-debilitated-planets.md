@@ -7,7 +7,7 @@ primaryKeyword: exalted and debilitated planets
 secondaryKeywords: planetary dignity vedic astrology, neecha bhanga raja yoga, exaltation degrees table, moolatrikona meaning, own sign planet
 intent: informational
 audience: Readers who have been told a planet is debilitated and want the full picture
-published: 2026-11-25
+published: 2026-12-05
 answer: **Dignity** is how comfortably a planet sits in the sign it occupies. The ladder runs **exalted** (uchcha) → **moolatrikona** → **own sign** (swakshetra) → **friendly** → **neutral** → **enemy** → **debilitated** (neecha). Each planet has one **exact degree** of maximum exaltation and the opposite degree of maximum debilitation — Jupiter is most exalted at **5° Cancer** and most debilitated at **5° Capricorn**. A debilitated planet is **not a verdict**: classical texts give several **Neecha Bhanga** rules that cancel it, and a cancelled debilitation is read as unusually strong.
 cover: /blog/covers/exalted-and-debilitated-planets.webp
 coverAlt: A glowing sphere at the top of a tall glass stair and a dimmer one at its foot, in a starry violet sky

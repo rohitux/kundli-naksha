@@ -7,7 +7,7 @@ primaryKeyword: moon mahadasha
 secondaryKeywords: chandra mahadasha effects, moon dasha 10 years, moon mahadasha antardasha, chandra dasha good or bad
 intent: informational
 audience: Anyone running a Moon period or about to enter one
-published: 2026-11-22
+published: 2026-11-30
 answer: **Moon Mahadasha** runs **ten years** and is read for the **mind, the mother, the home and anything the public touches**. The Moon is the karaka of the manas — the thinking, feeling mind — so this period tends to be felt inwardly more than seen outwardly. Its single most important variable is whether the natal Moon is **waxing or waning**: a bright Moon near full gives a settled, confident decade, a dark Moon near new gives a more inward and changeable one. It follows the **Sun's six years**, which is one of the gentler handovers in the cycle.
 cover: /blog/covers/moon-mahadasha.webp
 coverAlt: A luminous silver-white moon sphere above a still glass bowl of water on a pale pedestal in a starry violet sky

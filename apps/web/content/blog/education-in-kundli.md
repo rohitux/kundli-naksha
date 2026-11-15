@@ -7,7 +7,7 @@ primaryKeyword: education in kundli
 secondaryKeywords: education astrology houses, 4th house education, 5th house intelligence, higher education astrology, which house for study
 intent: informational
 audience: Parents and students wanting to know how study is read in a chart
-published: 2026-11-21
+published: 2026-11-27
 answer: Education is read from **three houses, not one**. The **4th** is schooling — the foundation, and the stability at home that makes study possible. The **5th** is **intelligence**: how quickly a mind takes things in, and what it enjoys. The **9th** is **higher and specialised study**, including study abroad. Two grahas matter most: **Mercury** for grasp and analysis, and **Jupiter** for wisdom, teachers and depth. The **2nd** comes in for speech and memory, and the **3rd** for effort and persistence.
 cover: /blog/covers/education-in-kundli.webp
 coverAlt: An open glass book glowing with golden light on a carved pedestal beneath a starry violet sky

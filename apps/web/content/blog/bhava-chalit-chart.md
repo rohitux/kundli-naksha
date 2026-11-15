@@ -7,7 +7,7 @@ primaryKeyword: bhava chalit chart
 secondaryKeywords: bhava chalit vs lagna chart, chalit chart meaning, house cusp vedic astrology, bhava madhya, planet changing house
 intent: informational
 audience: Readers who have seen a planet in different houses in two charts
-published: 2026-11-24
+published: 2026-12-03
 answer: In the **Rashi chart** most Indian astrology uses, a house *is* a sign: whatever sign rises becomes the whole 1st house, and a planet's house follows from its sign. The **Bhava Chalit** instead uses **actual house divisions** calculated from the Ascendant's exact degree, so a planet near the edge of a sign can fall into the **neighbouring house**. This is why two charts for the same birth can place a planet differently, and it is the commonest reason two astrologers disagree. The usual practice is to **read the Rashi chart and check the Chalit** before making a confident statement about a house.
 cover: /blog/covers/bhava-chalit-chart.webp
 coverAlt: Two overlapping glass discs slightly rotated against each other with a planet sphere near the seam, in a violet sky

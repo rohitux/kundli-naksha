@@ -7,7 +7,7 @@ primaryKeyword: tara koota
 secondaryKeywords: dina koota, tara milan, nine taras astrology, janma sampat vipat kshema, tara koota calculation, tara bala
 intent: informational
 audience: Couples reading the Tara line of a Kundli matching report
-published: 2026-11-17
+published: 2026-11-20
 answer: **Tara koota** (also Dina koota) is worth **3 of the 36 gunas**. Count the nakshatras from the bride's birth star to the groom's (counting both), divide by 9 and take the remainder; then do the same from the groom to the bride. Remainders of **3 (Vipat), 5 (Pratyari) and 7 (Vadha)** are unfavourable; the rest are favourable. Each favourable direction scores **1.5 points**, so the total is 3, 1.5 or 0. Tradition reads it as harmony of wellbeing and fortune between the two birth stars.
 cover: /blog/covers/tara-koota.webp
 coverAlt: Two bright stars connected by a chain of nine small glowing stars along a gold arc in a violet night sky

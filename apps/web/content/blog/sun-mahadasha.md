@@ -7,7 +7,7 @@ primaryKeyword: sun mahadasha
 secondaryKeywords: surya mahadasha effects, sun dasha 6 years, sun mahadasha antardasha, surya dasha good or bad, sun period astrology
 intent: informational
 audience: Anyone running a Sun period or about to enter one
-published: 2026-11-21
+published: 2026-11-29
 answer: **Sun Mahadasha** runs **six years**, the shortest of the nine. It is read for **authority, recognition, health and dealings with the father and with seniors** — the Sun is the karaka of the soul and the king of the classical graha court, and its period tends to put a person in a position where they are seen. Its costs are ego friction, trouble with superiors, and strain on the eyes, heart or bones. The nine mahadashas add to exactly **120 years**, and the Sun holds the smallest share of it.
 cover: /blog/covers/sun-mahadasha.webp
 coverAlt: A radiant golden sun sphere above an ornate glass throne on a lit stone platform in a starry violet sky

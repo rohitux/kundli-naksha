@@ -7,7 +7,7 @@ primaryKeyword: lahiri ayanamsha
 secondaryKeywords: ayanamsha meaning, lahiri vs raman ayanamsha, kp ayanamsha difference, chitrapaksha ayanamsha, which ayanamsha is correct
 intent: informational
 audience: Readers who have seen two charts disagree and want to know which is right
-published: 2026-11-19
+published: 2026-11-24
 answer: **Ayanamsha** is the angular gap between the **sidereal zodiac**, measured against the fixed stars, and the **tropical zodiac**, measured from the spring equinox. The gap exists because the equinox drifts westward by about **50.3 arcseconds a year** — the precession of the equinoxes — and it is now roughly **24°**. **Lahiri** (Chitrapaksha) is the Indian government standard and the one most Indian software uses; **Raman** runs about **0°22' behind** it and **KP** about **0°06' ahead**. The choice rarely changes a planet's sign, but it can change a **nakshatra pada**, a **divisional chart** or a **dasha balance**.
 cover: /blog/covers/lahiri-ayanamsha.webp
 coverAlt: Two concentric golden rings slightly out of alignment with a glowing violet wedge marking the gap, on a glass armillary base

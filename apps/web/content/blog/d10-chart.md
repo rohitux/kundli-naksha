@@ -7,7 +7,7 @@ primaryKeyword: d10 chart
 secondaryKeywords: dashamsha chart, d10 chart reading, dashamsha lagna, d10 chart career, how to read d10
 intent: informational
 audience: Readers who want to go past the 10th house for a career reading
-published: 2026-11-20
+published: 2026-11-25
 answer: The **Dashamsha** or **D10** is a divisional chart made by cutting each sign into **ten parts of 3° each** and mapping each part to a full sign. It is read specifically for **career, profession and public standing** — the matters of the 10th house — and it is used to test whether what the birth chart promises about work actually holds up. A planet strong in the birth chart but weak in the D10 tends to give talent without a career built on it; the reverse gives a career that outgrows its apparent beginnings.
 cover: /blog/covers/d10-chart.webp
 coverAlt: A glass disc cut into ten glowing segments hovering above a golden pillared platform in a starry violet sky

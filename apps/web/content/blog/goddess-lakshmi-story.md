@@ -7,7 +7,7 @@ primaryKeyword: goddess lakshmi story
 secondaryKeywords: lakshmi symbolism lotus, ashta lakshmi forms, samudra manthan lakshmi, why lakshmi has four hands, lakshmi and vishnu
 intent: informational
 audience: Anyone who keeps Lakshmi at home and wants to know what the image is saying
-published: 2026-11-22
+published: 2026-11-29
 answer: **Lakshmi** is the goddess of **wealth in its widest sense** — prosperity, beauty, fortune and abundance, not money alone. She is almost always shown **standing or seated on a lotus**, with **four hands**, flanked by **two elephants** pouring water, and with **gold coins** falling from one palm. Her best-known story is the **Samudra Manthan**, the churning of the ocean of milk, from which she rose. She is worshipped in **eight forms** as Ashta Lakshmi, each governing a different kind of wealth — and the oldest teaching about her is that she does not stay where she is not honoured.
 cover: /blog/covers/goddess-lakshmi-story.webp
 coverAlt: A glowing glass lotus on still water flanked by two golden elephants, with warm light and falling coins in a violet night

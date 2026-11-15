@@ -7,7 +7,7 @@ primaryKeyword: gita jayanti significance
 secondaryKeywords: gita jayanti 2026, mokshada ekadashi 2026, mokshada ekadashi katha, bhagavad gita teachings, gita jayanti celebration, kurukshetra gita mahotsav
 intent: informational
 audience: Devotees and readers interested in the Bhagavad Gita and Ekadashi
-published: 2026-11-17
+published: 2026-11-19
 answer: **Gita Jayanti** celebrates the day **Lord Krishna taught the Bhagavad Gita to Arjuna** on the battlefield of **Kurukshetra**. It falls on the **Ekadashi of the bright fortnight of Margashirsha**, which is also **Mokshada Ekadashi**, "the Ekadashi that grants liberation". In 2026 it falls on **Sunday 20 December**. Devotees fast, read or recite the Gita (often all 18 chapters and 700 verses), and Kurukshetra holds the International Gita Mahotsav. The Mokshada Ekadashi story tells of King Vaikhanasa, whose fast freed his father from suffering.
 cover: /blog/covers/gita-jayanti-significance.webp
 coverAlt: A golden chariot with white horses on a misty battlefield at dawn, a radiant charioteer turned toward an archer

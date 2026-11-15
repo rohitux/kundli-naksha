@@ -7,7 +7,7 @@ primaryKeyword: raj yoga in kundli
 secondaryKeywords: kendra trikona raj yoga, yogakaraka planet, raj yoga meaning astrology, viparita raj yoga, how many raj yogas in my kundli
 intent: informational
 audience: Readers who have been told they have a raj yoga and want to know what it means
-published: 2026-11-20
+published: 2026-11-27
 answer: A **Raj Yoga** forms when the lord of a **kendra** (1st, 4th, 7th, 10th) and the lord of a **trikona** (1st, 5th, 9th) are connected — by conjunction, by mutual aspect, or by exchanging signs. The kendras are the pillars of a chart and the trikonas its houses of fortune, so the combination is read as **capability joined to luck**. A single planet that rules both at once is a **Yogakaraka**, the strongest form of it. Raj yogas are **common**, they are not a promise of wealth or power, and their results arrive in the **dasha** of the planets that form them.
 cover: /blog/covers/raj-yoga-in-kundli.webp
 coverAlt: Two glowing golden spheres joined by an arc of light above a glass throne-like pedestal in a starry violet sky

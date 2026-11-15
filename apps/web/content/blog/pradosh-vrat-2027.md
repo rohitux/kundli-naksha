@@ -7,7 +7,7 @@ primaryKeyword: pradosh vrat 2027
 secondaryKeywords: pradosh vrat 2027 list, som pradosh 2027, shani pradosh 2027, bhaum pradosh 2027, pradosh kaal time, trayodashi 2027
 intent: informational
 audience: Devotees of Shiva who keep the twice-monthly Pradosh fast
-published: 2026-11-18
+published: 2026-11-22
 answer: **Pradosh Vrat** is kept on the **Trayodashi** (13th lunar day) of each fortnight, with worship of Shiva at **pradosh kaal**, the twilight around sunset. In 2027 there are **25 Pradosh Vrats** (Delhi): the first on **Tuesday 5 January** and the last on **Saturday 25 December**. Five fall on Saturdays (**Shani Pradosh**), four on Mondays (**Som Pradosh**) and two on Tuesdays (**Bhaum Pradosh**). Dates follow the trayodashi prevailing at pradosh time, so they can differ by a day between cities.
 cover: /blog/covers/pradosh-vrat-2027.webp
 coverAlt: A Shiva lingam glowing at twilight with a bel leaf offering, a brass lamp and a crescent moon over a temple

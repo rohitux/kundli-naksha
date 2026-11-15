@@ -7,7 +7,7 @@ primaryKeyword: study abroad astrology
 secondaryKeywords: foreign education yoga, videsh yoga in kundli, 12th house foreign settlement, study abroad yoga, foreign travel astrology
 intent: informational
 audience: Students and parents weighing an application abroad
-published: 2026-11-22
+published: 2026-12-01
 answer: Foreign study is read from a small set of indicators working together: the **9th house** for higher education and long journeys, the **12th** for foreign lands and residence away from home, **Rahu** for anything foreign or unfamiliar, and the **4th** for the home being left. The strongest single indication is a **connection between the 9th and the 12th** — their lords conjunct, aspecting, or exchanging signs — often with **Rahu involved**. As with every combination, the chart shows capacity and the **dasha decides when**.
 cover: /blog/covers/study-abroad-astrology.webp
 coverAlt: An open glass book beside a small golden globe and a distant lit archway, under a starry violet sky

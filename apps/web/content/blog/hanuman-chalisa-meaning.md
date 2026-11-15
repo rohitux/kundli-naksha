@@ -7,7 +7,7 @@ primaryKeyword: hanuman chalisa meaning
 secondaryKeywords: hanuman chalisa in english meaning, hanuman chalisa lyrics with meaning, hanuman chalisa verse by verse, shri guru charan saroj raj meaning, hanuman chalisa tulsidas, how to read hanuman chalisa
 intent: informational
 audience: Anyone who recites the Hanuman Chalisa and wants to understand every line
-published: 2026-11-18
+published: 2026-11-21
 answer: The **Hanuman Chalisa** is a 40-verse (*chalisa*) hymn to Lord Hanuman, composed in **Awadhi** by the 16th-century poet-saint **Tulsidas**. It opens with two dohas asking the guru's grace and Hanuman's blessing of strength, wisdom and knowledge, then praises Hanuman's form, his service to Rama (finding Sita, burning Lanka, bringing the Sanjivani herb), his power to remove fear and suffering, and ends with a prayer that Hanuman dwell in the devotee's heart with Rama, Lakshmana and Sita. It is traditionally recited on **Tuesdays and Saturdays**.
 cover: /blog/covers/hanuman-chalisa-meaning.webp
 coverAlt: An open devotional book glowing on a red cloth beside a brass lamp and sindoor, with a golden mace and a silhouette suggesting Hanuman
