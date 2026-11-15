@@ -7,7 +7,7 @@ primaryKeyword: children in kundli
 secondaryKeywords: 5th house children astrology, saptamsha d7 chart, putra dosha, santan yoga in kundli, jupiter karaka children
 intent: informational
 audience: Couples looking at what a chart says about children
-published: 2026-12-01
+published: 2026-11-30
 answer: Children are read from the **5th house** and its lord, from **Jupiter** as the natural karaka of progeny, and from the **Saptamsha (D7)**, the divisional chart made by cutting each sign into seven. A supportive picture is the 5th lord strong and well placed, Jupiter unafflicted, and the D7 agreeing with the birth chart. **Timing** comes from the dasha, not the placement. This is one subject where the honest limits matter: a chart describes tendencies, and anyone presenting it as a diagnosis — or selling a remedy against one — has gone past what the tradition supports.
 cover: /blog/covers/children-in-kundli.webp
 coverAlt: A small glowing glass sapling in a golden pot on a lit pedestal under a starry violet sky

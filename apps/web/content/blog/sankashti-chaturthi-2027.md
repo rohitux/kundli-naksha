@@ -7,7 +7,7 @@ primaryKeyword: sankashti chaturthi 2027
 secondaryKeywords: sankashti chaturthi dates 2027, sankat chauth 2027, angarki chaturthi 2027, sankashti moonrise time
 intent: informational
 audience: Anyone keeping the monthly Ganesha fast
-published: 2026-12-05
+published: 2026-12-04
 answer: **Sankashti Chaturthi** is the **Krishna Paksha Chaturthi**, the fourth day of the waning moon, kept as a fast for Ganesha once each lunar month. In 2027 there are **twelve**, but only **eleven carry the name** — the **Ashwin** one, on **Monday 18 October 2027**, is kept as **Karva Chauth** instead. The fast is broken **at moonrise**, not at sunset, which is what distinguishes it from most other vrats. A Sankashti falling on a **Tuesday** is **Angarki Chaturthi** and is considered the most significant of the year.
 cover: /blog/covers/sankashti-chaturthi-2027.webp
 coverAlt: A rising crescent moon above a golden modak on a glass plate with a small lit lamp, in a violet night sky

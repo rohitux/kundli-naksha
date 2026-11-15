@@ -7,7 +7,7 @@ primaryKeyword: mangal dosha cancellation
 secondaryKeywords: manglik dosha cancellation rules, mangal dosha nivaran, is my mangal dosha cancelled, manglik marriage rules, kuja dosha cancellation
 intent: informational
 audience: Families told a chart is Manglik and wanting the actual rules
-published: 2026-11-25
+published: 2026-11-24
 answer: **Mangal dosha** is counted when Mars sits in the **1st, 2nd, 4th, 7th, 8th or 12th** house, traditionally from the Lagna and also checked from the Moon and from Venus. Because that is six houses of twelve, a large share of all charts qualify before any cancellation is applied. Classical texts then give a long list of **cancellations** — Mars in its own or exalted sign, Mars aspected by Jupiter, both charts Manglik, Mars in certain signs in certain houses, and age. The practical position most astrologers reach is that **the dosha matters far less than families fear**, and that two Manglik charts are traditionally considered to balance each other.
 cover: /blog/covers/mangal-dosha-cancellation.webp
 coverAlt: A deep red glossy sphere behind a protective arc of golden light above a glass pedestal in a starry violet sky

@@ -7,7 +7,7 @@ primaryKeyword: saraswati puja vidhi
 secondaryKeywords: vasant panchami 2027, basant panchami puja, vidyarambham first letters, why yellow on vasant panchami
 intent: informational
 audience: Families keeping Vasant Panchami at home or at school
-published: 2026-12-07
+published: 2026-12-06
 answer: **Vasant Panchami** is the fifth tithi of the bright fortnight of Magha, kept for **Saraswati** and marking the opening of spring. In 2027 it falls on **Thursday 11 February**. **Yellow** is worn and eaten, the colour of the mustard fields in flower. **Books and instruments are placed before her and deliberately left unused** for the day — the tools rest while their patron is honoured. It is the traditional day for **vidyarambham**, a child's first written letters, and the whole observance needs nothing more than a book, a pen and a yellow flower.
 cover: /blog/covers/saraswati-puja-vidhi.webp
 coverAlt: A glass veena and an open book on a yellow cloth with mustard flowers and a lit lamp, in soft gold light

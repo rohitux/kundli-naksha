@@ -7,7 +7,7 @@ primaryKeyword: kundli in english
 secondaryKeywords: hindi kundli terms in english, kundli abbreviations meaning, su ch ma bu gu shu sha ra ke, how to read hindi kundli, kundli words meaning in english, janam kundli terms
 intent: informational
 audience: People holding a Hindi Kundli (often made by a family priest) who read English more comfortably
-published: 2026-11-20
+published: 2026-11-19
 answer: A Hindi Kundli uses short Devanagari abbreviations for the planets: **सू** (Sun), **चं** (Moon), **मं** (Mars), **बु** (Mercury), **गु** (Jupiter), **शु** (Venus), **श** (Saturn), **रा** (Rahu) and **के** (Ketu), with **ल** or **लग्न** for the ascendant. In a North Indian chart, the numbers **१–१२** are **signs** (१ = मेष, Aries … १२ = मीन, Pisces), not houses. Terms like **वक्री** (retrograde), **अस्त** (combust), **उच्च** (exalted), **नीच** (debilitated), **भाव** (house) and **दशा** (planetary period) cover most of what you will see. The glossary below translates every common term.
 cover: /blog/covers/kundli-in-english.webp
 coverAlt: An old handwritten-style chart on parchment beside a glowing glass tablet showing the same diamond chart, with a brass lamp

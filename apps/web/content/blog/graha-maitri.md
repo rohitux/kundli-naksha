@@ -7,7 +7,7 @@ primaryKeyword: graha maitri
 secondaryKeywords: graha maitri koota, graha maitri matching, rashi lord compatibility, planetary friendship table, graha maitri score, maitri koota
 intent: informational
 audience: Couples reading the Graha Maitri line of a Kundli matching report
-published: 2026-11-21
+published: 2026-11-20
 answer: **Graha Maitri** ("friendship of the planets") is worth **5 of the 36 gunas**. It compares the **ruling planets of the two partners' Moon signs** using the classical table of natural planetary friendships. If both Moon signs share the **same lord**, or the lords are **mutual friends**, the score is **5**. Friend with neutral scores **4**, neutral with neutral **3**, friend with enemy **1**, neutral with enemy **0.5**, and **mutual enemies 0**. Tradition reads it as the couple's **mental wavelength**, and it is often cited as balancing weaker kootas.
 cover: /blog/covers/graha-maitri.webp
 coverAlt: Two glossy planet spheres joined by a gentle bridge of golden light above a glass pedestal in a violet sky

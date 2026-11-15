@@ -7,7 +7,7 @@ primaryKeyword: transits 2027 vedic astrology
 secondaryKeywords: gochar 2027, saturn transit 2027 date, jupiter transit 2027 date, rahu transit 2027, planetary transits 2027, sade sati 2027
 intent: informational
 audience: Readers planning ahead with their Moon sign for 2027
-published: 2026-11-22
+published: 2026-11-21
 answer: In 2027 (sidereal, Lahiri): **Saturn enters Aries on 3 June**, returns to Pisces on 20 October and re-enters Aries in February 2028, moving **Sade Sati** to **Pisces, Aries and Taurus**. **Jupiter returns to exalted Cancer on 25 January**, turns direct there on 13 April, enters **Leo on 26 June** and **Virgo on 26 November**. **Rahu stays in Capricorn and Ketu in Cancer** all year. **Mars turns retrograde in Leo on 10 January**, dips into Cancer until 26 April, then moves through Leo, Virgo, Libra, Scorpio and Sagittarius.
 cover: /blog/covers/transits-2027-vedic-astrology.webp
 coverAlt: The planets arranged along a glowing gold zodiac ring like a celestial clock, under a violet sky with fine star dust

@@ -7,7 +7,7 @@ primaryKeyword: durga mahishasura story
 secondaryKeywords: mahishasura mardini story, story of goddess durga, durga birth story, devi mahatmya story, why durga puja is celebrated, durga weapons meaning
 intent: informational
 audience: Families, children and devotees curious about the story behind Navratri and Durga Puja
-published: 2026-11-21
+published: 2026-11-20
 answer: In the **Devi Mahatmya** (part of the Markandeya Purana), the buffalo-demon **Mahishasura** won a boon that no man or god could kill him, conquered heaven and drove out the gods. From the gods' combined anger and power arose a radiant goddess, **Durga**. Each god gave her a weapon: Shiva's trident, Vishnu's discus, Indra's thunderbolt and more, and she rode into battle on a **lion**. After nine days of fighting, she slew Mahishasura on the tenth, earning the name **Mahishasura Mardini**. The story is celebrated in **Navratri**, **Durga Puja** and **Vijayadashami**.
 cover: /blog/covers/durga-mahishasura-story.webp
 coverAlt: A golden silhouette suggesting Goddess Durga on a lion with many arms holding weapons of light, under a violet sky

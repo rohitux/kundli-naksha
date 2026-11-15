@@ -7,7 +7,7 @@ primaryKeyword: saraswati vandana meaning
 secondaryKeywords: ya kundendu tushara hara dhavala meaning, saraswati vandana lyrics, saraswati prayer school, jadyapaha meaning
 intent: informational
 audience: Anyone who learned this at school and never knew what it said
-published: 2026-12-07
+published: 2026-12-06
 answer: The **Saraswati Vandana** — *Ya Kundendu Tushara Hara Dhavala* — is the verse recited at the start of the school day across much of India. It describes her as **white as jasmine, the moon and snow**, dressed in **white**, holding the **veena**, seated on a **white lotus**, honoured by Brahma, Vishnu and Shiva, and it asks her to **remove jadya** — inertia, dullness, the state of not being able to think. That last word is the point of the whole verse: it does not ask for knowledge, it asks for the removal of what blocks it.
 cover: /blog/covers/saraswati-vandana-meaning.webp
 coverAlt: A white lotus on still water with a glass veena across it, lit in pale gold, under a soft violet sky

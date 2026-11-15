@@ -7,7 +7,7 @@ primaryKeyword: rajju dosha
 secondaryKeywords: rajju porutham, rajju dosha exceptions, siro rajju, rajju dosha cancellation, same rajju marriage
 intent: informational
 audience: Families told two charts share a rajju
-published: 2026-12-03
+published: 2026-12-02
 answer: **Rajju** sorts the 27 nakshatras into **five groups** mapped onto parts of the body — **head, neck, stomach, thigh and foot** — and the rule is that bride and groom **should not fall in the same group**. It is the most serious of the [ten poruthams](/blog/porutham) in South Indian matching and is read for the husband's longevity. Severity is graded by the part: **siro (head) rajju is gravest**, pada (foot) mildest. The main exception is that the two stars being in the **same rajju but on opposite sides of the cycle** — one ascending, one descending — is held by many practitioners not to apply.
 cover: /blog/covers/rajju-dosha.webp
 coverAlt: A vertical golden cord divided into five glowing segments above a glass pedestal in a starry violet sky

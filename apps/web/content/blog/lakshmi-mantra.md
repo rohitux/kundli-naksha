@@ -7,7 +7,7 @@ primaryKeyword: lakshmi mantra
 secondaryKeywords: om shreem mahalakshmiyei namaha meaning, lakshmi bija mantra, lakshmi gayatri mantra, mahalakshmi ashtakam meaning
 intent: informational
 audience: Anyone who chants these at Diwali or daily
-published: 2026-12-04
+published: 2026-12-03
 answer: The most used Lakshmi mantras are the **bija mantra** *Om Shreem Mahalakshmiyei Namaha*, built on the seed syllable **shreem**; the opening of the **Mahalakshmi Ashtakam**, *Namastestu Mahamaye*; and the **Lakshmi Gayatri**. *Shreem* is her seed syllable and also the word *shri* — prosperity, radiance, the honorific before a name. They are chanted on a **108-bead mala**, traditionally on **Fridays** and at **Diwali**, and nothing in any source makes a purchase part of the practice.
 cover: /blog/covers/lakshmi-mantra.webp
 coverAlt: A strand of golden beads coiled beside a glass lotus and a lit lamp on dark stone in a violet night

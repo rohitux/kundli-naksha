@@ -7,7 +7,7 @@ primaryKeyword: manglik and non manglik marriage
 secondaryKeywords: can manglik marry non manglik, manglik dosha marriage problems, manglik non manglik compatibility, manglik marriage myths
 intent: informational
 audience: Couples and families where one chart is Manglik and the other is not
-published: 2026-11-28
+published: 2026-11-27
 answer: A **Manglik and a non-Manglik can marry**, and classical texts do not forbid it. What they say is that two Manglik charts **balance** each other, which is a recommendation rather than a rule. Before treating a mismatch as a problem at all, check the **cancellations** — Mars in its own or exalted sign, Mars aspected by Jupiter, and several specific placements each remove the dosha, and a large share of charts called Manglik meet one. The honest position: this is a **caution about friction**, not a verdict on a marriage, and no amount of money spent on remedies changes a chart.
 cover: /blog/covers/manglik-and-non-manglik-marriage.webp
 coverAlt: A deep red sphere and a calm golden sphere side by side in balance above a glass pedestal in a starry violet sky

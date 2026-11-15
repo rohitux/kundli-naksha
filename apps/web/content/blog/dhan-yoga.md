@@ -7,7 +7,7 @@ primaryKeyword: dhan yoga
 secondaryKeywords: dhana yoga in kundli, wealth yoga astrology, lakshmi yoga, dhan yoga types, money yoga in horoscope
 intent: informational
 audience: Readers who want to know which combinations in a chart actually concern money
-published: 2026-11-27
+published: 2026-11-26
 answer: A **dhan yoga** is a connection between the lords of the **money houses** — chiefly the **2nd** (savings) and **11th** (gains) — with each other or with the lords of the **1st, 5th and 9th**. The connection can be a **conjunction**, a **mutual aspect**, or a **parivartana**, an exchange of signs, which is the strongest. Dhan yogas are **distinct from raj yogas**, which join kendra and trikona lords and indicate standing rather than money. A yoga is a **capacity**, not an event: it pays out during the **dasha of the planets that form it**.
 cover: /blog/covers/dhan-yoga.webp
 coverAlt: Two golden spheres linked by a bright thread of light above a glass vessel of coins in a starry violet sky

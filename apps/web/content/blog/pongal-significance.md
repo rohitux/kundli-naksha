@@ -7,7 +7,7 @@ primaryKeyword: pongal significance
 secondaryKeywords: pongal 2027 date, thai pongal meaning, mattu pongal, bhogi festival, four days of pongal
 intent: informational
 audience: Anyone keeping Pongal or curious what the four days are
-published: 2026-12-02
+published: 2026-12-01
 answer: **Pongal** is the Tamil harvest festival, kept over **four days** from the eve of the Sun's entry into Capricorn. In 2027 it runs **Thursday 14 January to Sunday 17 January**, with **Thai Pongal — the main day — on Friday 15 January**. The four are **Bhogi** (discarding the old), **Thai Pongal** (the offering to the Sun), **Mattu Pongal** (honouring cattle) and **Kaanum Pongal** (visiting family). The word *pongal* means **to boil over**, and the rice is deliberately allowed to do so — the overflow is the blessing, not an accident.
 cover: /blog/covers/pongal-significance.webp
 coverAlt: A clay pot of rice boiling over on a low fire with sugarcane and a golden sun rising behind, in a warm violet dawn

@@ -7,7 +7,7 @@ primaryKeyword: satyanarayan puja vidhi
 secondaryKeywords: satyanarayan katha, satyanarayan puja samagri list, how to do satyanarayan puja at home, satyanarayan prasad sheera, satyanarayan puja on purnima, satyanarayan vrat katha in english
 intent: informational
 audience: Families planning a Satyanarayan puja at home, with or without a priest
-published: 2026-11-16
+published: 2026-11-15
 answer: **Satyanarayan puja** is a worship of **Lord Vishnu as Satyanarayan**, "the Lord who is Truth", performed to give thanks or mark new beginnings. It is commonly done on **Purnima** (full moon), on Ekadashi or Sankranti, or for a griha pravesh, wedding, birthday or new job. The vidhi includes **Ganesh puja**, **kalash sthapana**, **Navagraha** worship, the main **Satyanarayan puja** with offerings, reading the **five-chapter katha**, **aarti**, and sharing the **sheera prasad** made of semolina, ghee, sugar, milk and banana. It takes about two hours and can be done at home.
 cover: /blog/covers/satyanarayan-puja-vidhi.webp
 coverAlt: A puja setup under a banana-leaf canopy with a brass kalash, a golden image suggesting Vishnu, sheera prasad, tulsi and diyas

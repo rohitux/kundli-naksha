@@ -7,7 +7,7 @@ primaryKeyword: pancha mahapurusha yoga
 secondaryKeywords: ruchaka yoga, bhadra yoga, hamsa yoga, malavya yoga, shasha yoga meaning
 intent: informational
 audience: Readers checking whether their chart forms one of the five
-published: 2026-12-04
+published: 2026-12-03
 answer: The **Pancha Mahapurusha Yogas** — five "great person" combinations — form when one of the **five tara grahas** (Mars, Mercury, Jupiter, Venus, Saturn) sits in a **kendra from the Lagna** (1st, 4th, 7th, 10th) **and** is in its **own sign or exalted**. Both conditions must hold. They are **Ruchaka** (Mars), **Bhadra** (Mercury), **Hamsa** (Jupiter), **Malavya** (Venus) and **Shasha** (Saturn). The Sun and Moon form none, and the nodes none. They are **uncommon but not rare** — roughly one chart in six carries at least one.
 cover: /blog/covers/pancha-mahapurusha-yoga.webp
 coverAlt: Five glowing spheres of different tints standing in a row on tall glass plinths of equal height in a starry violet sky

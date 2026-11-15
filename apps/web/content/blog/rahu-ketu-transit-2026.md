@@ -7,7 +7,7 @@ primaryKeyword: rahu ketu transit 2026
 secondaryKeywords: rahu gochar 2026, rahu in capricorn transit, ketu in cancer transit, rahu ketu transit december 2026, rahu ketu transit effects on moon sign, rahu transit 2026 to 2028
 intent: informational
 audience: Readers who follow transits for their Moon sign and want a calm, accurate guide to the node shift
-published: 2026-11-16
+published: 2026-11-15
 answer: **Rahu moves from Aquarius into Capricorn, and Ketu from Leo into Cancer, at 10:32 pm IST on 5 December 2026** (mean nodes, Lahiri). They stay on the **Capricorn–Cancer axis for about 18½ months, until 24 June 2028**. Rahu stands for ambition, the foreign and the unconventional; Ketu for detachment and inner work. Tradition rates the nodes' transits best in the **3rd, 6th and 11th** houses from the Moon: for Rahu that favours **Leo, Scorpio and Pisces** Moon signs, and for Ketu **Taurus, Virgo and Aquarius**.
 cover: /blog/covers/rahu-ketu-transit-2026.webp
 coverAlt: Two dark smoky orbs with violet and amber glows on opposite sides of a gold ring crossing into new zodiac segments

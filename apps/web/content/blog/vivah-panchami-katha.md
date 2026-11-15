@@ -7,7 +7,7 @@ primaryKeyword: vivah panchami katha
 secondaryKeywords: vivah panchami 2026, ram sita vivah story, sita swayamvar story, shiva dhanush story, janakpur vivah panchami, why no marriage on vivah panchami
 intent: informational
 audience: Devotees of Rama and Sita and anyone curious about the festival
-published: 2026-11-18
+published: 2026-11-17
 answer: **Vivah Panchami** celebrates the **wedding of Lord Rama and Sita**, held on the **fifth day of the bright fortnight of Margashirsha**. In the Ramayana, King **Janaka** of Mithila declared that Sita would marry whoever could string the mighty bow of **Shiva**; princes failed to lift it, but **Rama** raised and broke it, and the wedding followed at Janakpur, along with the marriages of his three brothers. In 2026 Vivah Panchami falls on **14 December**. It is celebrated with great joy in **Janakpur (Nepal)** and **Ayodhya**, with processions, re-enactments of the wedding and readings of the Ramayana.
 cover: /blog/covers/vivah-panchami-katha.webp
 coverAlt: A wedding mandap of marigolds and gold under a crescent moon, with two garlands and a great bow of light

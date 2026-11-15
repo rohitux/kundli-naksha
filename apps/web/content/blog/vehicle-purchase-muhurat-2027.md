@@ -7,7 +7,7 @@ primaryKeyword: vehicle purchase muhurat 2027
 secondaryKeywords: car purchase muhurat 2027, gaadi kharidne ka shubh muhurat 2027, vehicle buying dates 2027, new car delivery muhurat
 intent: informational
 audience: Anyone booking a car or bike delivery date in 2027
-published: 2026-12-01
+published: 2026-11-30
 answer: There are **124 auspicious days to buy a vehicle in 2027** — far more than for a wedding, because a purchase is a smaller undertaking and fewer rules bar it. Every month has good days, and the strongest cluster on **Monday, Wednesday, Thursday and Friday**. The rikta tithis (**4th, 9th, 14th**) and **Amavasya** are avoided, as are **Tuesday and Saturday** in most traditions. Dhanteras and Akshaya Tritiya are considered auspicious for buying regardless of the rest of the panchang.
 cover: /blog/covers/vehicle-purchase-muhurat-2027.webp
 coverAlt: A golden key resting on a glass disc marked with faint concentric rings, beside a small diya in a starry violet sky

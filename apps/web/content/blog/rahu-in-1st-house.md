@@ -7,7 +7,7 @@ primaryKeyword: rahu in 1st house
 secondaryKeywords: rahu in first house, rahu in lagna, rahu in ascendant effects, rahu 1st house personality, ketu in 7th house
 intent: informational
 audience: Readers with Rahu on the Ascendant who want a measured reading
-published: 2026-11-26
+published: 2026-11-25
 answer: **Rahu in the 1st house** sits on the Ascendant, the point that describes the body, the temperament and the impression a person makes before they say anything. It is read for **an unusual or magnetic presence**, **strong ambition**, and **a self that is built rather than inherited** — people with this placement often look or live quite differently from their family. The cost side is restlessness and a tendency to be read wrongly by others. Because Rahu owns no sign, the **rising sign and its lord** decide far more than Rahu's presence alone.
 cover: /blog/covers/rahu-in-1st-house.webp
 coverAlt: A dark smoky orb haloed in violet light hovering at the centre of a glass archway on a lit stone platform under a starry sky

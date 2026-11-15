@@ -7,7 +7,7 @@ primaryKeyword: porutham
 secondaryKeywords: 10 porutham in tamil, porutham vs guna milan, rajju porutham, vedha porutham, thirumana porutham
 intent: informational
 audience: Families matching charts in the South Indian tradition
-published: 2026-11-30
+published: 2026-11-29
 answer: **Porutham** is the South Indian system for matching two charts. Where North India scores **eight kootas out of 36**, the Tamil tradition checks **ten poruthams**, each either matched or not — there is no points total. Both systems work from the **birth nakshatra** and the **Moon sign**, and several tests are the same calculation under a different name. Two poruthams are treated as **essential**: **Rajju**, read for the husband's longevity, and **Vedha**, read for mutual affliction. A match that fails either is usually reconsidered no matter how many of the other eight it passes.
 cover: /blog/covers/porutham.webp
 coverAlt: Ten small glowing glass spheres arranged in two rows above a golden rule, linked by faint threads of light in a starry violet sky

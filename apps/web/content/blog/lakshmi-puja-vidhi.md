@@ -7,7 +7,7 @@ primaryKeyword: lakshmi puja vidhi
 secondaryKeywords: diwali puja vidhi, lakshmi puja 2027, lakshmi ganesh puja steps, diwali puja samagri list, pradosh kaal lakshmi puja
 intent: informational
 audience: Anyone performing the Diwali puja at home, including for the first time
-published: 2026-11-28
+published: 2026-11-27
 answer: **Lakshmi Puja** is performed on **Diwali night**, which in 2027 falls on **Friday 29 October**. The puja belongs to **pradosh kaal** — the roughly two-and-a-half-hour window after sunset — and preferably the **sthir lagna** within it, when a fixed sign is rising, so that Lakshmi is held rather than passing through. **Ganesha is worshipped first**, always, before Lakshmi. The essential sequence is: clean and light the house, set the chauki, sankalp, Ganesh puja, Lakshmi puja with the sixteen upacharas, the account books and coins, aarti, and distribution.
 cover: /blog/covers/lakshmi-puja-vidhi.webp
 coverAlt: A row of glass and gold diyas before a lotus pedestal with a kalash and coins, glowing warm amber in a violet night

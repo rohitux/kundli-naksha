@@ -7,7 +7,7 @@ primaryKeyword: purnima 2027
 secondaryKeywords: purnima dates 2027, full moon dates 2027 hindu, guru purnima 2027, sharad purnima 2027, kartik purnima 2027
 intent: informational
 audience: Anyone keeping the full-moon fast or planning around it
-published: 2026-12-03
+published: 2026-12-02
 answer: **Purnima** is the full moon, the fifteenth tithi of the bright fortnight, when the Moon and Sun are opposite and the disc is fully lit. There are **12 Purnimas in 2027**, from **Friday 22 January** to **Monday 13 December**. Most carry a name and a festival: **Holika Dahan** falls on the March Purnima, **Buddha Purnima** on May's, **Guru Purnima** on July's, **Raksha Bandhan** on August's, **Sharad Purnima** on October's and **Kartik Purnima** on November's. Unlike [Amavasya](/blog/amavasya-2027), Purnima is considered auspicious for beginnings.
 cover: /blog/covers/purnima-2027.webp
 coverAlt: A full silver moon above still water with a glass pedestal and a lit lamp beside it in a violet night sky

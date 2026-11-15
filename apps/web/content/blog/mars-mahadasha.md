@@ -7,7 +7,7 @@ primaryKeyword: mars mahadasha
 secondaryKeywords: mangal mahadasha effects, mars dasha 7 years, mars mahadasha antardasha, mars dasha good or bad, mangal dasha period
 intent: informational
 audience: Anyone running a Mars period or about to enter one
-published: 2026-11-26
+published: 2026-11-25
 answer: **Mars Mahadasha** runs **seven years** and is read for **energy, property, courage, competition and decisions taken quickly**. Classical texts make Mars the commander of the graha court — the period tends to produce visible action rather than quiet accumulation, and it suits anyone with something to build or to fight for. Its costs are haste, accidents and conflict that could have waited. Mars shares its seven years with **Ketu**, and the two are read as the pair that cut: one outwardly, one inwardly.
 cover: /blog/covers/mars-mahadasha.webp
 coverAlt: A deep red glossy planet above a golden spear resting on a dark stone pedestal, lit in warm amber under a starry violet sky

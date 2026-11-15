@@ -7,7 +7,7 @@ primaryKeyword: ketu mahadasha
 secondaryKeywords: ketu mahadasha effects, ketu dasha 7 years, ketu mahadasha antardasha, ketu dasha good or bad, ketu period astrology
 intent: informational
 audience: Anyone running a Ketu period or about to enter one
-published: 2026-11-23
+published: 2026-11-22
 answer: **Ketu Mahadasha** runs **seven years**, the shortest of the nine after the Sun's six. It is read for **detachment, research and expertise won by letting other things go** — classical texts connect it with moksha, with specialisation, and with the quiet closing of chapters. Its results tend to arrive as **understanding rather than as events**, which is why a Ketu period often looks uneventful from outside and feels decisive from inside. Ketu owns no sign, so the period is read almost entirely from the **house and sign Ketu occupies** and from the planet that rules them.
 cover: /blog/covers/ketu-mahadasha.webp
 coverAlt: A translucent smoky orb trailing a faint luminous tail above an empty glass bowl on a dark pedestal, lit in cool violet

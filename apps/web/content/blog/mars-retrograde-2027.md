@@ -7,7 +7,7 @@ primaryKeyword: mars retrograde 2027
 secondaryKeywords: mars retrograde january 2027, mangal vakri 2027, mars retrograde in leo, mars retrograde effects moon sign, mars direct april 2027
 intent: informational
 audience: Readers planning launches, purchases or disputes in early 2027
-published: 2026-11-26
+published: 2026-11-25
 answer: **Mars turns retrograde on Sunday 10 January 2027 in Leo** and stays retrograde for **81 days**, turning **direct on Thursday 1 April 2027 in Cancer**. It backs across the sign boundary into Cancer on **Tuesday 9 March** and does not return to Leo until **Monday 26 April**. A retrograde Mars is not a stop sign; classical texts read it as **energy turned inward** — the period favours finishing, repairing and reconsidering over starting, buying and confronting.
 cover: /blog/covers/mars-retrograde-2027.webp
 coverAlt: A deep red glossy planet Mars with a faint reversed arc of light behind it, above a glass pedestal in a starry violet sky

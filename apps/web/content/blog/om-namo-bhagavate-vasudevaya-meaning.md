@@ -7,7 +7,7 @@ primaryKeyword: om namo bhagavate vasudevaya meaning
 secondaryKeywords: dvadashakshari mantra, vasudeva mantra meaning, 12 syllable vishnu mantra, om namo bhagavate vasudevaya benefits
 intent: informational
 audience: Anyone who chants this mantra or wants to understand the words
-published: 2026-11-30
+published: 2026-11-29
 answer: **Om Namo Bhagavate Vasudevaya** is the **Dvadashakshari**, the twelve-syllable mantra of Vishnu. Word by word: **Om**, the primordial sound; **Namo**, I bow; **Bhagavate**, to the one possessing bhaga — the six qualities of sovereignty, strength, fame, beauty, knowledge and detachment; **Vasudevaya**, to Vasudeva, Krishna as the son of Vasudeva and as the one who dwells in all things. Its best-known source is the **Bhagavata Purana**, where **Dhruva** receives it as a boy from the sage Narada. It is chanted as japa on a **108-bead mala**.
 cover: /blog/covers/om-namo-bhagavate-vasudevaya-meaning.webp
 coverAlt: A conch and a strand of golden beads resting on dark stone, lit in warm amber under a starry violet sky

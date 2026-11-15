@@ -7,7 +7,7 @@ primaryKeyword: lohri story
 secondaryKeywords: dulla bhatti story, lohri 2027 date, why is lohri celebrated, lohri festival meaning, sunder mundriye meaning
 intent: informational
 audience: Anyone celebrating Lohri or curious about the story behind the songs
-published: 2026-11-25
+published: 2026-11-24
 answer: **Lohri** is the Punjabi midwinter festival marking the end of the longest nights, kept on the eve of **Makar Sankranti** — in 2027 it falls on **Thursday 14 January**. A bonfire is lit after sunset and **til, gur, rewri, popcorn and peanuts** are offered into it. The songs sung around it are about **Dulla Bhatti**, a sixteenth-century Punjabi figure remembered for rescuing girls from being sold and arranging their marriages himself. The festival is agricultural at root: it marks the end of the sowing season and the turn of the Sun northward.
 cover: /blog/covers/lohri-story.webp
 coverAlt: A warm bonfire of glass and gold light on a dark field at dusk, with til and rewri scattered on a cloth beside it under a violet sky

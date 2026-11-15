@@ -7,7 +7,7 @@ primaryKeyword: kharmas 2026
 secondaryKeywords: kharmas 2026 start date, malmas december 2026, dhanu sankranti 2026, kharmas kab se kab tak, no marriage in kharmas, dhanurmas 2026
 intent: informational
 audience: Families planning weddings and ceremonies around December–January
-published: 2026-11-19
+published: 2026-11-18
 answer: **Kharmas** (also Malmas) is the month when the **Sun transits Sagittarius (Dhanu)**, a sign of Jupiter. In 2026–27 it runs from **Dhanu Sankranti at 10:25 am IST on Wednesday 16 December 2026** to **Makar Sankranti at 9:10 pm IST on Thursday 14 January 2027**. North Indian tradition avoids **weddings, griha pravesh, mundan and new ventures** in this month, while **worship, charity, pilgrimage and study** are considered especially fruitful. The same pause happens again when the Sun is in Pisces in March–April. In South India the same month is the sacred **Dhanurmasa (Margazhi)**.
 cover: /blog/covers/kharmas-2026.webp
 coverAlt: A golden Sun resting in a glass zodiac segment above a quiet temple courtyard with diyas and an empty wedding mandap

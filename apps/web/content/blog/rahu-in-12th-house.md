@@ -7,7 +7,7 @@ primaryKeyword: rahu in 12th house
 secondaryKeywords: rahu in twelfth house, rahu 12th house foreign settlement, rahu in 12th house remedies, ketu in 6th house
 intent: informational
 audience: Readers with Rahu in the 12th who want a measured reading
-published: 2026-11-29
+published: 2026-11-28
 answer: **Rahu in the 12th house** sits in the house of **expenditure, foreign lands, solitude, sleep and moksha**. It is read for **living or earning abroad**, for **spending that outruns intention**, and for an inner life that does not resemble the family's. Classical texts also connect it with **disturbed sleep and vivid dreams**, and — because the 12th is the house of release — with genuine spiritual depth when the rest of the chart supports it. Rahu owns no sign, so the **sign on the 12th and its lord** decide far more than Rahu's presence.
 cover: /blog/covers/rahu-in-12th-house.webp
 coverAlt: A dark smoky orb half dissolving into violet mist above a glass doorway opening onto distant stars

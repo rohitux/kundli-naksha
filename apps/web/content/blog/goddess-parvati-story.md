@@ -7,7 +7,7 @@ primaryKeyword: goddess parvati story
 secondaryKeywords: parvati and shiva story, sati reborn parvati, parvati forms durga kali, ardhanarishvara meaning, parvati tapasya
 intent: informational
 audience: Anyone who wants the thread connecting Parvati, Durga and Kali
-published: 2026-12-04
+published: 2026-12-03
 answer: **Parvati** is the daughter of the mountain Himavan, and in the Puranic account the **rebirth of Sati**, Shiva's first wife. Her central story is her **tapasya** — the austerity by which she won a Shiva withdrawn into grief and meditation, having chosen him and refused every alternative. She is the mother of **Ganesha**, whom she made herself, and of **Kartikeya**. **Durga** and **Kali** are understood as her forms, emerging when force is required. With Lakshmi and Saraswati she completes the **Tridevi**.
 cover: /blog/covers/goddess-parvati-story.webp
 coverAlt: A glass mountain peak with a small lit lamp at its summit and a golden trident resting against it, in a violet night

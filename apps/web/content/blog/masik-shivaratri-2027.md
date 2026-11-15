@@ -7,7 +7,7 @@ primaryKeyword: masik shivaratri 2027
 secondaryKeywords: masik shivaratri dates 2027, shivratri 2027 list, monthly shivratri 2027, masik shivaratri vrat, chaturdashi shivaratri 2027
 intent: informational
 audience: Devotees who keep the monthly Shiva fast and want the year's dates in one place
-published: 2026-11-23
+published: 2026-11-22
 answer: **Masik Shivaratri** falls on the **Krishna Paksha Chaturdashi**, the fourteenth night of the waning moon, once in every lunar month. In 2027 there are **thirteen** such nights, beginning **Tuesday 5 January** and ending **Saturday 25 December**. One of them is not an ordinary one: **Saturday 6 March 2027 is Maha Shivaratri**, the great night of the year. The vrat is kept through the day and broken the next morning, and the puja belongs to **nishita kaal** — the middle of the night, roughly the forty-eight minutes either side of midnight.
 cover: /blog/covers/masik-shivaratri-2027.webp
 coverAlt: A glass Shiva lingam on a dark stone pedestal with a ribbon of water falling onto it, a bel leaf at its base and warm diyas under a crescent moon

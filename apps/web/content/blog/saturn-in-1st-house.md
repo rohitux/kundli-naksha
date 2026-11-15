@@ -7,7 +7,7 @@ primaryKeyword: saturn in 1st house
 secondaryKeywords: shani in lagna, saturn in first house, saturn in ascendant vedic, saturn in 1st house effects, saturn in lagna for each ascendant, saturn in 1st house in libra
 intent: informational
 audience: People with Saturn in the Lagna who want a balanced reading
-published: 2026-11-16
+published: 2026-11-15
 answer: **Saturn in the 1st house (Lagna)** is traditionally associated with a **serious, responsible and mature personality**, a slow and steady approach to life, and an early sense of duty. Life often improves with age, as Saturn's lessons are learned. Classical texts mention a lean or wiry build and the need to care for stamina and routine. Results depend heavily on the sign: in **Libra, Capricorn or Aquarius** Saturn forms **Shasha yoga** and is strong; in **Aries** it is debilitated. From the Lagna, Saturn aspects the **3rd, 7th and 10th** houses.
 cover: /blog/covers/saturn-in-1st-house.webp
 coverAlt: A dark-blue Saturn with golden rings above a calm glass bust of a person in profile, softly lit from within

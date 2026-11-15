@@ -7,7 +7,7 @@ primaryKeyword: rahu mahadasha
 secondaryKeywords: rahu mahadasha effects, rahu dasha 18 years, rahu mahadasha antardasha, rahu mahadasha for each ascendant, is rahu mahadasha bad, rahu mahadasha results
 intent: informational
 audience: People entering or living through Rahu Mahadasha who want a balanced explanation
-published: 2026-11-18
+published: 2026-11-17
 answer: **Rahu Mahadasha** is the **18-year** period of Rahu in the Vimshottari system. Rahu stands for **ambition, desire, the foreign and the unconventional, technology and sudden change**, so the period often brings bold moves, rapid rises, travel or work abroad, and restlessness. Because Rahu is a shadow planet with no sign of its own, it gives results through **the lord of the sign it occupies**, the **planets it sits with or is aspected by**, and the **house** it occupies. It is divided into nine Antardashas, starting with Rahu–Rahu (2 years, 8 months, 12 days), and is followed by Jupiter Mahadasha.
 cover: /blog/covers/rahu-mahadasha.webp
 coverAlt: A dark smoky orb with a violet glow above a glass city skyline and a winding road of light leading toward the horizon

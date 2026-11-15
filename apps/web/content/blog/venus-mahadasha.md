@@ -7,7 +7,7 @@ primaryKeyword: venus mahadasha
 secondaryKeywords: shukra mahadasha, venus mahadasha effects, venus mahadasha antardasha, shukra dasha 20 years, venus mahadasha for each ascendant, venus mahadasha marriage
 intent: informational
 audience: People entering or living through Venus (Shukra) Mahadasha
-published: 2026-11-22
+published: 2026-11-21
 answer: **Venus (Shukra) Mahadasha** is the **longest** period in the Vimshottari system: **20 years**. Venus signifies **love, marriage, beauty, comfort, art, music, vehicles, luxury and pleasure**, so the period is traditionally associated with **relationships, creativity, prosperity and enjoyment**. Its results depend on Venus's **strength** (exalted in Pisces, debilitated in Virgo), the **houses it rules** for your Lagna (it is the **yogakaraka** for Capricorn and Aquarius) and its **placement**. It follows Ketu Mahadasha and is followed by the Sun, and its first sub-period, Venus–Venus, lasts **3 years and 4 months**.
 cover: /blog/covers/venus-mahadasha.webp
 coverAlt: A luminous white-gold Venus above a glass lotus, a small veena and a pair of gold rings on a softly lit pedestal

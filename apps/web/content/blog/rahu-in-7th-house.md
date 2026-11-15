@@ -7,7 +7,7 @@ primaryKeyword: rahu in 7th house
 secondaryKeywords: rahu in seventh house marriage, rahu in 7th house spouse, rahu in 7th house inter caste marriage, rahu 7th house ketu 1st house, rahu in 7th house for female, rahu in 7th house business
 intent: informational
 audience: People with Rahu in the 7th house who want a balanced reading of what it means for relationships
-published: 2026-11-22
+published: 2026-11-21
 answer: **Rahu in the 7th house** brings Rahu's hunger for the new and unconventional into **marriage and partnerships**. Traditionally it is associated with a **partner from a different background, culture, region or religion**, an intense attraction, **foreign connections** through partners or business, and relationships that do not follow the expected script. Because **Ketu is then always in the 1st house**, the person may feel detached about themselves while focused on others. Results depend on **Rahu's sign lord**, aspects (especially Jupiter's) and the **dasha**. It is a placement to understand, not to fear.
 cover: /blog/covers/rahu-in-7th-house.webp
 coverAlt: Two interlocked gold rings, one glowing violet and one amber, beneath a dark smoky orb in a starry sky

@@ -7,7 +7,7 @@ primaryKeyword: gajakesari yoga
 secondaryKeywords: gajakesari yoga meaning, gaja kesari yoga conditions, is gajakesari yoga rare, gajakesari yoga effects
 intent: informational
 audience: Readers told they have Gajakesari and wanting the real conditions
-published: 2026-11-30
+published: 2026-11-29
 answer: **Gajakesari Yoga** forms when **Jupiter occupies a kendra — the 1st, 4th, 7th or 10th — counted from the Moon**. That is the whole condition, and because four of twelve houses qualify, it appears in roughly **one chart in three**. It is read for **judgement others defer to, a good name, and support from people of influence**. It is **not rare**, it is **not a promise of wealth**, and its strength depends entirely on the condition of Jupiter and the Moon — a debilitated or combust Jupiter forms the yoga on paper and delivers little.
 cover: /blog/covers/gajakesari-yoga.webp
 coverAlt: A golden elephant form and a silver moon sphere side by side above a glass pedestal in a starry violet sky

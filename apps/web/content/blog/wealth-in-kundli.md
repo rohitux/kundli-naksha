@@ -7,7 +7,7 @@ primaryKeyword: wealth in kundli
 secondaryKeywords: dhana yoga, 2nd house wealth astrology, 11th house gains, money in kundli, wealth yoga in horoscope
 intent: informational
 audience: Readers who want to know how money is actually read in a chart
-published: 2026-11-27
+published: 2026-11-26
 answer: Money in a Vedic chart is read mainly from two houses. The **2nd** is **accumulated wealth** — savings, possessions, and what stays. The **11th** is **income and gains** — what comes in, and from where. A **dhana yoga** forms when the lords of these houses connect with each other or with the 1st, 5th or 9th. Wealth is also read from the **Ashtakavarga bindus** in those houses and from which **dasha** is running, because a combination only pays out during the period of the planets that form it.
 cover: /blog/covers/wealth-in-kundli.webp
 coverAlt: A glass bowl filled with glowing golden coins on a dark pedestal, with faint golden light rising from it in a starry violet sky

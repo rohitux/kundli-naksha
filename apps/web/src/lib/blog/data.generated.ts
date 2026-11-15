@@ -18,8 +18,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families keeping Vasant Panchami at home or at school",
   "answer": "**Vasant Panchami** is the fifth tithi of the bright fortnight of Magha, kept for **Saraswati** and marking the opening of spring. In 2027 it falls on **Thursday 11 February**. **Yellow** is worn and eaten, the colour of the mustard fields in flower. **Books and instruments are placed before her and deliberately left unused** for the day — the tools rest while their patron is honoured. It is the traditional day for **vidyarambham**, a child's first written letters, and the whole observance needs nothing more than a book, a pen and a yellow flower.",
-  "published": "2026-12-07",
-  "updated": "2026-12-07",
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/saraswati-puja-vidhi.webp",
@@ -99,8 +99,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who learned this at school and never knew what it said",
   "answer": "The **Saraswati Vandana** — *Ya Kundendu Tushara Hara Dhavala* — is the verse recited at the start of the school day across much of India. It describes her as **white as jasmine, the moon and snow**, dressed in **white**, holding the **veena**, seated on a **white lotus**, honoured by Brahma, Vishnu and Shiva, and it asks her to **remove jadya** — inertia, dullness, the state of not being able to think. That last word is the point of the whole verse: it does not ask for knowledge, it asks for the removal of what blocks it.",
-  "published": "2026-12-07",
-  "updated": "2026-12-07",
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/saraswati-vandana-meaning.webp",
@@ -179,8 +179,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone weighing a move and wondering about timing",
   "answer": "A job change is timed from two things working together: the **dasha** running — particularly of the **10th lord** (profession), the **6th lord** (service and employment), or a planet sitting in either house — and the **transits**, chiefly **Saturn** and **Jupiter** crossing the **10th house or its lord**. Jupiter over the 10th is the classical window for a step up; Saturn over it is read for a harder, slower change that tends to stick. The chart gives a **window of months**, never a date, and it says nothing about whether a particular offer is any good.",
-  "published": "2026-12-06",
-  "updated": "2026-12-06",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/job-change-astrology.webp",
@@ -260,8 +260,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers with Ketu in the 7th who want a measured reading",
   "answer": "**Ketu in the 7th house** sits in the house of marriage and partnership, and is read for **detachment within relationship rather than the absence of one**. The pattern classical texts describe is someone present but partly withheld — a partner who does not merge, and often a marriage that becomes more inward than social. It pairs always with **Rahu in the 1st**, so the self is strongly built while the partnership end of the axis is loosely held. Ketu owns no sign, so the **sign on the 7th and its lord decide far more** than Ketu's presence.",
-  "published": "2026-12-06",
-  "updated": "2026-12-06",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/ketu-in-7th-house.webp",
@@ -341,8 +341,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone keeping Maha Shivaratri, including for the first time",
   "answer": "**Maha Shivaratri** is the great night of Shiva, the Krishna Chaturdashi falling before the Magha new moon. In 2027 it is **Saturday 6 March**. Unlike the [monthly Shivaratri](/blog/masik-shivaratri-2027), which is kept at **nishita kaal** around midnight, Maha Shivaratri is kept through **all four prahars** — the four watches of the night — with an **abhishekam** repeated in each, using water, milk, curd, honey and ghee in turn. The fast is broken the next morning. The night is kept **awake**, which is the observance's defining feature.",
-  "published": "2026-12-06",
-  "updated": "2026-12-06",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/maha-shivaratri-puja-vidhi.webp",
@@ -422,8 +422,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone running a Mercury period or about to enter one",
   "answer": "**Mercury Mahadasha** runs **seventeen years** and is read for **learning, trade, communication and skill**. Budha is the karaka of intelligence, speech and commerce, and the prince of the classical graha court. Its defining feature is that Mercury is **neutral by nature** and takes the character of whatever it sits with — so a Mercury period is read less from Mercury than from its **company and its dispositor**. It closes the Vimshottari cycle: after Mercury's seventeen, the sequence returns to **Ketu**, and the 120 years begin again.",
-  "published": "2026-12-06",
-  "updated": "2026-12-06",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/mercury-mahadasha.webp",
@@ -503,8 +503,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who have been told a planet is debilitated and want the full picture",
   "answer": "**Dignity** is how comfortably a planet sits in the sign it occupies. The ladder runs **exalted** (uchcha) → **moolatrikona** → **own sign** (swakshetra) → **friendly** → **neutral** → **enemy** → **debilitated** (neecha). Each planet has one **exact degree** of maximum exaltation and the opposite degree of maximum debilitation — Jupiter is most exalted at **5° Cancer** and most debilitated at **5° Capricorn**. A debilitated planet is **not a verdict**: classical texts give several **Neecha Bhanga** rules that cancel it, and a cancelled debilitation is read as unusually strong.",
-  "published": "2026-12-05",
-  "updated": "2026-12-05",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/exalted-and-debilitated-planets.webp",
@@ -584,8 +584,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who finds the image alarming and wants to understand it",
   "answer": "**Kali** is the form the goddess takes when restraint is set aside. She emerges from **Durga's** forehead in the battle against Raktabija, and her iconography is a set of statements rather than a horror image: the **garland of fifty heads** is the Sanskrit alphabet, so she wears language itself; the **severed hand girdle** is the fruits of action; she **stands on Shiva** because consciousness without energy is inert; and the **extended tongue** is, in the best-known reading, a gesture of *lajja* — astonishment at having stepped on her own husband. In Bengal she is addressed simply as **Ma**.",
-  "published": "2026-12-05",
-  "updated": "2026-12-05",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/goddess-kali-meaning.webp",
@@ -665,8 +665,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone weighing a property purchase and curious what the chart says",
   "answer": "Property is read from the **4th house** and its lord, from **Mars** as the natural karaka of land, and from the **D4 Chaturthamsha**, the divisional chart made by cutting each sign into four. Ownership is indicated when the **4th lord is strong and well placed**, especially connected with the **Lagna lord** or with the **11th**. **Timing** comes from the dasha of the 4th lord or of Mars, and from Jupiter's transit over the 4th. **Saturn** involved with the 4th is the commonest signature of delay — not denial.",
-  "published": "2026-12-05",
-  "updated": "2026-12-05",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/property-in-kundli.webp",
@@ -746,8 +746,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone keeping the monthly Ganesha fast",
   "answer": "**Sankashti Chaturthi** is the **Krishna Paksha Chaturthi**, the fourth day of the waning moon, kept as a fast for Ganesha once each lunar month. In 2027 there are **twelve**, but only **eleven carry the name** — the **Ashwin** one, on **Monday 18 October 2027**, is kept as **Karva Chauth** instead. The fast is broken **at moonrise**, not at sunset, which is what distinguishes it from most other vrats. A Sankashti falling on a **Tuesday** is **Angarki Chaturthi** and is considered the most significant of the year.",
-  "published": "2026-12-05",
-  "updated": "2026-12-05",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/sankashti-chaturthi-2027.webp",
@@ -828,8 +828,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who wants the thread connecting Parvati, Durga and Kali",
   "answer": "**Parvati** is the daughter of the mountain Himavan, and in the Puranic account the **rebirth of Sati**, Shiva's first wife. Her central story is her **tapasya** — the austerity by which she won a Shiva withdrawn into grief and meditation, having chosen him and refused every alternative. She is the mother of **Ganesha**, whom she made herself, and of **Kartikeya**. **Durga** and **Kali** are understood as her forms, emerging when force is required. With Lakshmi and Saraswati she completes the **Tridevi**.",
-  "published": "2026-12-04",
-  "updated": "2026-12-04",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/goddess-parvati-story.webp",
@@ -908,8 +908,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who chants these at Diwali or daily",
   "answer": "The most used Lakshmi mantras are the **bija mantra** *Om Shreem Mahalakshmiyei Namaha*, built on the seed syllable **shreem**; the opening of the **Mahalakshmi Ashtakam**, *Namastestu Mahamaye*; and the **Lakshmi Gayatri**. *Shreem* is her seed syllable and also the word *shri* — prosperity, radiance, the honorific before a name. They are chanted on a **108-bead mala**, traditionally on **Fridays** and at **Diwali**, and nothing in any source makes a purchase part of the practice.",
-  "published": "2026-12-04",
-  "updated": "2026-12-04",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/lakshmi-mantra.webp",
@@ -989,8 +989,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone keeping Navratri at home, including for the first time",
   "answer": "**Navratri** is nine nights for the nine forms of Durga, the **Navadurga**, kept four times a year of which two are widely observed. In 2027, **Chaitra Navratri begins Wednesday 7 April** and **Sharad Navratri begins Thursday 30 September**, with **Durga Ashtami on Thursday 7 October** and **Dussehra on Saturday 9 October**. It opens with **ghatasthapana**, the installing of a pot, at a prescribed hour on the first morning, and closes with **kanya pujan** and the immersion. Each day has its own form, colour and offering.",
-  "published": "2026-12-04",
-  "updated": "2026-12-04",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/navratri-puja-vidhi.webp",
@@ -1071,8 +1071,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers checking whether their chart forms one of the five",
   "answer": "The **Pancha Mahapurusha Yogas** — five \"great person\" combinations — form when one of the **five tara grahas** (Mars, Mercury, Jupiter, Venus, Saturn) sits in a **kendra from the Lagna** (1st, 4th, 7th, 10th) **and** is in its **own sign or exalted**. Both conditions must hold. They are **Ruchaka** (Mars), **Bhadra** (Mercury), **Hamsa** (Jupiter), **Malavya** (Venus) and **Shasha** (Saturn). The Sun and Moon form none, and the nodes none. They are **uncommon but not rare** — roughly one chart in six carries at least one.",
-  "published": "2026-12-04",
-  "updated": "2026-12-04",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/pancha-mahapurusha-yoga.webp",
@@ -1152,8 +1152,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who have seen a planet in different houses in two charts",
   "answer": "In the **Rashi chart** most Indian astrology uses, a house *is* a sign: whatever sign rises becomes the whole 1st house, and a planet's house follows from its sign. The **Bhava Chalit** instead uses **actual house divisions** calculated from the Ascendant's exact degree, so a planet near the edge of a sign can fall into the **neighbouring house**. This is why two charts for the same birth can place a planet differently, and it is the commonest reason two astrologers disagree. The usual practice is to **read the Rashi chart and check the Chalit** before making a confident statement about a house.",
-  "published": "2026-12-03",
-  "updated": "2026-12-03",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/bhava-chalit-chart.webp",
@@ -1232,8 +1232,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers tracking the 2027 transits from their own Moon sign",
   "answer": "**Jupiter re-enters Cancer on Monday 25 January 2027** (1:28 am IST), the sign of its **exaltation**, and stays there until **Saturday 26 June 2027**, when it returns to Leo. It arrives retrograde, having turned back on 13 December 2026, and **turns direct on Tuesday 13 April 2027** while still in Cancer. An exalted Jupiter is the single most benign transit in the classical repertoire, and its **aspects reach the 5th, 7th and 9th** from wherever it sits — the widest of any graha — so it touches three houses as well as the one it occupies.",
-  "published": "2026-12-03",
-  "updated": "2026-12-03",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/jupiter-transit-cancer-2027.webp",
@@ -1314,8 +1314,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone keeping the full-moon fast or planning around it",
   "answer": "**Purnima** is the full moon, the fifteenth tithi of the bright fortnight, when the Moon and Sun are opposite and the disc is fully lit. There are **12 Purnimas in 2027**, from **Friday 22 January** to **Monday 13 December**. Most carry a name and a festival: **Holika Dahan** falls on the March Purnima, **Buddha Purnima** on May's, **Guru Purnima** on July's, **Raksha Bandhan** on August's, **Sharad Purnima** on October's and **Kartik Purnima** on November's. Unlike [Amavasya](/blog/amavasya-2027), Purnima is considered auspicious for beginnings.",
-  "published": "2026-12-03",
-  "updated": "2026-12-03",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/purnima-2027.webp",
@@ -1396,8 +1396,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families told two charts share a rajju",
   "answer": "**Rajju** sorts the 27 nakshatras into **five groups** mapped onto parts of the body — **head, neck, stomach, thigh and foot** — and the rule is that bride and groom **should not fall in the same group**. It is the most serious of the [ten poruthams](/blog/porutham) in South Indian matching and is read for the husband's longevity. Severity is graded by the part: **siro (head) rajju is gravest**, pada (foot) mildest. The main exception is that the two stars being in the **same rajju but on opposite sides of the cycle** — one ascending, one descending — is held by many practitioners not to apply.",
-  "published": "2026-12-03",
-  "updated": "2026-12-03",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/rajju-dosha.webp",
@@ -1477,8 +1477,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who have seen a page of small squares in a kundli and want to know what they are",
   "answer": "A **divisional chart** or **varga** is made by cutting each 30° sign into equal parts and mapping each part to a full sign. The classical set is the **Shodasavarga**, sixteen of them, and each is read for one department of life: the **D9 Navamsa** for marriage and general strength, the **D10 Dashamsha** for career, the **D7 Saptamsha** for children, the **D4** for property, the **D24** for education. They **magnify**, so each one demands more birth-time accuracy than the last — the **D60** divides a sign into half-degree slices, finer than the disagreement between two ayanamshas.",
-  "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/divisional-charts-in-vedic-astrology.webp",
@@ -1557,8 +1557,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who chants these or wants to understand the words",
   "answer": "The three most used Ganesh mantras are **Vakratunda Mahakaya**, a four-line shloka asking for obstacles to be removed from every undertaking; **Om Gam Ganapataye Namaha**, the bija mantra built on the seed syllable **gam**; and the **Ganesha Gayatri**. Ganesha is invoked **first, before any other deity and any new work**, which is the single most consistent rule in Hindu household practice. He is **Vighnaharta**, the remover of obstacles — and, less often mentioned, **Vighnakarta**, the one who places them where they are needed.",
-  "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/ganesh-mantra-meaning.webp",
@@ -1638,8 +1638,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who keeps Saraswati at home or marks Vasant Panchami",
   "answer": "**Saraswati** is the goddess of **knowledge, speech, music and the arts**. She is shown in **white**, seated on a **white lotus** or a **swan**, holding a **veena**, a **mala** and a **book** — and, uniquely among the major goddesses, **no weapon**. She is named for the **Saraswati river** of the Rig Veda, a river praised as the greatest of the seven and now generally identified with the dried Ghaggar-Hakra system. Her festival is **Vasant Panchami**, which in 2027 falls on **Thursday 11 February**.",
-  "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/goddess-saraswati-story.webp",
@@ -1719,8 +1719,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone keeping Pongal or curious what the four days are",
   "answer": "**Pongal** is the Tamil harvest festival, kept over **four days** from the eve of the Sun's entry into Capricorn. In 2027 it runs **Thursday 14 January to Sunday 17 January**, with **Thai Pongal — the main day — on Friday 15 January**. The four are **Bhogi** (discarding the old), **Thai Pongal** (the offering to the Sun), **Mattu Pongal** (honouring cattle) and **Kaanum Pongal** (visiting family). The word *pongal* means **to boil over**, and the rice is deliberately allowed to do so — the overflow is the blessing, not an accident.",
-  "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/pongal-significance.webp",
@@ -1799,8 +1799,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers told they have Budhaditya and wanting the real picture",
   "answer": "**Budhaditya Yoga** forms when **Mercury (Budha) and the Sun (Aditya) occupy the same sign**. It is read for **intelligence that shows in speech and writing**, and for success in work requiring analysis, communication or trade. It is also **one of the most common combinations in astrology** — Mercury never strays more than 28° from the Sun, so the two share a sign in roughly one chart in three. The real question is **combustion**: a Mercury too close to the Sun is burnt, and most texts hold the yoga works best when Mercury is a comfortable distance away rather than right beside it.",
-  "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/budhaditya-yoga.webp",
@@ -1880,8 +1880,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Couples looking at what a chart says about children",
   "answer": "Children are read from the **5th house** and its lord, from **Jupiter** as the natural karaka of progeny, and from the **Saptamsha (D7)**, the divisional chart made by cutting each sign into seven. A supportive picture is the 5th lord strong and well placed, Jupiter unafflicted, and the D7 agreeing with the birth chart. **Timing** comes from the dasha, not the placement. This is one subject where the honest limits matter: a chart describes tendencies, and anyone presenting it as a diagnosis — or selling a remedy against one — has gone past what the tradition supports.",
-  "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/children-in-kundli.webp",
@@ -1961,8 +1961,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Students and parents weighing an application abroad",
   "answer": "Foreign study is read from a small set of indicators working together: the **9th house** for higher education and long journeys, the **12th** for foreign lands and residence away from home, **Rahu** for anything foreign or unfamiliar, and the **4th** for the home being left. The strongest single indication is a **connection between the 9th and the 12th** — their lords conjunct, aspecting, or exchanging signs — often with **Rahu involved**. As with every combination, the chart shows capacity and the **dasha decides when**.",
-  "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/study-abroad-astrology.webp",
@@ -2041,8 +2041,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone booking a car or bike delivery date in 2027",
   "answer": "There are **124 auspicious days to buy a vehicle in 2027** — far more than for a wedding, because a purchase is a smaller undertaking and fewer rules bar it. Every month has good days, and the strongest cluster on **Monday, Wednesday, Thursday and Friday**. The rikta tithis (**4th, 9th, 14th**) and **Amavasya** are avoided, as are **Tuesday and Saturday** in most traditions. Dhanteras and Akshaya Tritiya are considered auspicious for buying regardless of the rest of the panchang.",
-  "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/vehicle-purchase-muhurat-2027.webp",
@@ -2122,8 +2122,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers told they have Gajakesari and wanting the real conditions",
   "answer": "**Gajakesari Yoga** forms when **Jupiter occupies a kendra — the 1st, 4th, 7th or 10th — counted from the Moon**. That is the whole condition, and because four of twelve houses qualify, it appears in roughly **one chart in three**. It is read for **judgement others defer to, a good name, and support from people of influence**. It is **not rare**, it is **not a promise of wealth**, and its strength depends entirely on the condition of Jupiter and the Moon — a debilitated or combust Jupiter forms the yoga on paper and delivers little.",
-  "published": "2026-11-30",
-  "updated": "2026-11-30",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/gajakesari-yoga.webp",
@@ -2202,8 +2202,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone running a Moon period or about to enter one",
   "answer": "**Moon Mahadasha** runs **ten years** and is read for the **mind, the mother, the home and anything the public touches**. The Moon is the karaka of the manas — the thinking, feeling mind — so this period tends to be felt inwardly more than seen outwardly. Its single most important variable is whether the natal Moon is **waxing or waning**: a bright Moon near full gives a settled, confident decade, a dark Moon near new gives a more inward and changeable one. It follows the **Sun's six years**, which is one of the gentler handovers in the cycle.",
-  "published": "2026-11-30",
-  "updated": "2026-11-30",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/moon-mahadasha.webp",
@@ -2282,8 +2282,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who chants this mantra or wants to understand the words",
   "answer": "**Om Namo Bhagavate Vasudevaya** is the **Dvadashakshari**, the twelve-syllable mantra of Vishnu. Word by word: **Om**, the primordial sound; **Namo**, I bow; **Bhagavate**, to the one possessing bhaga — the six qualities of sovereignty, strength, fame, beauty, knowledge and detachment; **Vasudevaya**, to Vasudeva, Krishna as the son of Vasudeva and as the one who dwells in all things. Its best-known source is the **Bhagavata Purana**, where **Dhruva** receives it as a boy from the sage Narada. It is chanted as japa on a **108-bead mala**.",
-  "published": "2026-11-30",
-  "updated": "2026-11-30",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/om-namo-bhagavate-vasudevaya-meaning.webp",
@@ -2363,8 +2363,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families matching charts in the South Indian tradition",
   "answer": "**Porutham** is the South Indian system for matching two charts. Where North India scores **eight kootas out of 36**, the Tamil tradition checks **ten poruthams**, each either matched or not — there is no points total. Both systems work from the **birth nakshatra** and the **Moon sign**, and several tests are the same calculation under a different name. Two poruthams are treated as **essential**: **Rajju**, read for the husband's longevity, and **Vedha**, read for mutual affliction. A match that fails either is usually reconsidered no matter how many of the other eight it passes.",
-  "published": "2026-11-30",
-  "updated": "2026-11-30",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/porutham.webp",
@@ -2444,8 +2444,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who keeps Lakshmi at home and wants to know what the image is saying",
   "answer": "**Lakshmi** is the goddess of **wealth in its widest sense** — prosperity, beauty, fortune and abundance, not money alone. She is almost always shown **standing or seated on a lotus**, with **four hands**, flanked by **two elephants** pouring water, and with **gold coins** falling from one palm. Her best-known story is the **Samudra Manthan**, the churning of the ocean of milk, from which she rose. She is worshipped in **eight forms** as Ashta Lakshmi, each governing a different kind of wealth — and the oldest teaching about her is that she does not stay where she is not honoured.",
-  "published": "2026-11-29",
-  "updated": "2026-11-29",
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/goddess-lakshmi-story.webp",
@@ -2525,8 +2525,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone marking Sankranti and curious why the date barely moves",
   "answer": "**Makar Sankranti** marks the Sun entering **Capricorn (Makara)** and beginning its apparent northward journey, **Uttarayan**. In 2027 the Sun crosses at **3:40 pm on 14 January**, and because the crossing falls late in the day the observance is kept on **Friday 15 January 2027**. It is one of the very few Hindu festivals set by the **solar** calendar rather than the lunar one, which is why it barely moves while Diwali and Holi swing by weeks. The same turn is kept as **Pongal**, **Magh Bihu**, **Uttarayan** and, on its eve, **Lohri**.",
-  "published": "2026-11-29",
-  "updated": "2026-11-29",
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/makar-sankranti-significance.webp",
@@ -2606,8 +2606,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers with Rahu in the 12th who want a measured reading",
   "answer": "**Rahu in the 12th house** sits in the house of **expenditure, foreign lands, solitude, sleep and moksha**. It is read for **living or earning abroad**, for **spending that outruns intention**, and for an inner life that does not resemble the family's. Classical texts also connect it with **disturbed sleep and vivid dreams**, and — because the 12th is the house of release — with genuine spiritual depth when the rest of the chart supports it. Rahu owns no sign, so the **sign on the 12th and its lord** decide far more than Rahu's presence.",
-  "published": "2026-11-29",
-  "updated": "2026-11-29",
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/rahu-in-12th-house.webp",
@@ -2687,8 +2687,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone running a Sun period or about to enter one",
   "answer": "**Sun Mahadasha** runs **six years**, the shortest of the nine. It is read for **authority, recognition, health and dealings with the father and with seniors** — the Sun is the karaka of the soul and the king of the classical graha court, and its period tends to put a person in a position where they are seen. Its costs are ego friction, trouble with superiors, and strain on the eyes, heart or bones. The nine mahadashas add to exactly **120 years**, and the Sun holds the smallest share of it.",
-  "published": "2026-11-29",
-  "updated": "2026-11-29",
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/sun-mahadasha.webp",
@@ -2767,8 +2767,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families moving into a new or renovated home in 2027",
   "answer": "There are **48 auspicious griha pravesh days in 2027**, spread across every month of the year. Unlike weddings, griha pravesh is **not emptied out by Chaturmas** — August to October thin to a handful of days rather than disappearing, because entering a home you already own is treated as less of a new undertaking than a marriage. Tradition names **three kinds** of entry: **Apoorva** into a newly built house, **Sapoorva** returning after a journey, and **Dwandwah** after repair or rebuilding — and the rules are strictest for the first.",
-  "published": "2026-11-28",
-  "updated": "2026-11-28",
+  "published": "2026-11-27",
+  "updated": "2026-11-27",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/griha-pravesh-muhurat-2027.webp",
@@ -2849,8 +2849,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone performing the Diwali puja at home, including for the first time",
   "answer": "**Lakshmi Puja** is performed on **Diwali night**, which in 2027 falls on **Friday 29 October**. The puja belongs to **pradosh kaal** — the roughly two-and-a-half-hour window after sunset — and preferably the **sthir lagna** within it, when a fixed sign is rising, so that Lakshmi is held rather than passing through. **Ganesha is worshipped first**, always, before Lakshmi. The essential sequence is: clean and light the house, set the chauki, sankalp, Ganesh puja, Lakshmi puja with the sixteen upacharas, the account books and coins, aarti, and distribution.",
-  "published": "2026-11-28",
-  "updated": "2026-11-28",
+  "published": "2026-11-27",
+  "updated": "2026-11-27",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/lakshmi-puja-vidhi.webp",
@@ -2930,8 +2930,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Couples and families where one chart is Manglik and the other is not",
   "answer": "A **Manglik and a non-Manglik can marry**, and classical texts do not forbid it. What they say is that two Manglik charts **balance** each other, which is a recommendation rather than a rule. Before treating a mismatch as a problem at all, check the **cancellations** — Mars in its own or exalted sign, Mars aspected by Jupiter, and several specific placements each remove the dosha, and a large share of charts called Manglik meet one. The honest position: this is a **caution about friction**, not a verdict on a marriage, and no amount of money spent on remedies changes a chart.",
-  "published": "2026-11-28",
-  "updated": "2026-11-28",
+  "published": "2026-11-27",
+  "updated": "2026-11-27",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/manglik-and-non-manglik-marriage.webp",
@@ -3011,8 +3011,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families fixing a wedding date for 2027",
   "answer": "There are **55 auspicious wedding days in 2027** by the classical rules, clustered in **January to early July** and again in **November and December**. Between **early July and early November there is effectively nothing** — that is **Chaturmas**, the four months tradition holds Vishnu sleeps, when weddings pause. Every date is checked on the **five limbs of the panchang** — tithi, nakshatra, vara, yoga and karana — and then separately against the **Tarabala and Chandrabala of both** the bride and the groom, which is why a date that is excellent in the almanac can still be wrong for one couple.",
-  "published": "2026-11-28",
-  "updated": "2026-11-28",
+  "published": "2026-11-27",
+  "updated": "2026-11-27",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/marriage-muhurat-2027.webp",
@@ -3093,8 +3093,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who want to know which combinations in a chart actually concern money",
   "answer": "A **dhan yoga** is a connection between the lords of the **money houses** — chiefly the **2nd** (savings) and **11th** (gains) — with each other or with the lords of the **1st, 5th and 9th**. The connection can be a **conjunction**, a **mutual aspect**, or a **parivartana**, an exchange of signs, which is the strongest. Dhan yogas are **distinct from raj yogas**, which join kendra and trikona lords and indicate standing rather than money. A yoga is a **capacity**, not an event: it pays out during the **dasha of the planets that form it**.",
-  "published": "2026-11-27",
-  "updated": "2026-11-27",
+  "published": "2026-11-26",
+  "updated": "2026-11-26",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/dhan-yoga.webp",
@@ -3174,8 +3174,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Parents and students wanting to know how study is read in a chart",
   "answer": "Education is read from **three houses, not one**. The **4th** is schooling — the foundation, and the stability at home that makes study possible. The **5th** is **intelligence**: how quickly a mind takes things in, and what it enjoys. The **9th** is **higher and specialised study**, including study abroad. Two grahas matter most: **Mercury** for grasp and analysis, and **Jupiter** for wisdom, teachers and depth. The **2nd** comes in for speech and memory, and the **3rd** for effort and persistence.",
-  "published": "2026-11-27",
-  "updated": "2026-11-27",
+  "published": "2026-11-26",
+  "updated": "2026-11-26",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/education-in-kundli.webp",
@@ -3255,8 +3255,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who have been told they have a raj yoga and want to know what it means",
   "answer": "A **Raj Yoga** forms when the lord of a **kendra** (1st, 4th, 7th, 10th) and the lord of a **trikona** (1st, 5th, 9th) are connected — by conjunction, by mutual aspect, or by exchanging signs. The kendras are the pillars of a chart and the trikonas its houses of fortune, so the combination is read as **capability joined to luck**. A single planet that rules both at once is a **Yogakaraka**, the strongest form of it. Raj yogas are **common**, they are not a promise of wealth or power, and their results arrive in the **dasha** of the planets that form them.",
-  "published": "2026-11-27",
-  "updated": "2026-11-27",
+  "published": "2026-11-26",
+  "updated": "2026-11-26",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/raj-yoga-in-kundli.webp",
@@ -3336,8 +3336,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who want to know how money is actually read in a chart",
   "answer": "Money in a Vedic chart is read mainly from two houses. The **2nd** is **accumulated wealth** — savings, possessions, and what stays. The **11th** is **income and gains** — what comes in, and from where. A **dhana yoga** forms when the lords of these houses connect with each other or with the 1st, 5th or 9th. Wealth is also read from the **Ashtakavarga bindus** in those houses and from which **dasha** is running, because a combination only pays out during the period of the planets that form it.",
-  "published": "2026-11-27",
-  "updated": "2026-11-27",
+  "published": "2026-11-26",
+  "updated": "2026-11-26",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/wealth-in-kundli.webp",
@@ -3417,8 +3417,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone running a Mars period or about to enter one",
   "answer": "**Mars Mahadasha** runs **seven years** and is read for **energy, property, courage, competition and decisions taken quickly**. Classical texts make Mars the commander of the graha court — the period tends to produce visible action rather than quiet accumulation, and it suits anyone with something to build or to fight for. Its costs are haste, accidents and conflict that could have waited. Mars shares its seven years with **Ketu**, and the two are read as the pair that cut: one outwardly, one inwardly.",
-  "published": "2026-11-26",
-  "updated": "2026-11-26",
+  "published": "2026-11-25",
+  "updated": "2026-11-25",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/mars-mahadasha.webp",
@@ -3498,8 +3498,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers planning launches, purchases or disputes in early 2027",
   "answer": "**Mars turns retrograde on Sunday 10 January 2027 in Leo** and stays retrograde for **81 days**, turning **direct on Thursday 1 April 2027 in Cancer**. It backs across the sign boundary into Cancer on **Tuesday 9 March** and does not return to Leo until **Monday 26 April**. A retrograde Mars is not a stop sign; classical texts read it as **energy turned inward** — the period favours finishing, repairing and reconsidering over starting, buying and confronting.",
-  "published": "2026-11-26",
-  "updated": "2026-11-26",
+  "published": "2026-11-25",
+  "updated": "2026-11-25",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/mars-retrograde-2027.webp",
@@ -3580,8 +3580,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers with Rahu on the Ascendant who want a measured reading",
   "answer": "**Rahu in the 1st house** sits on the Ascendant, the point that describes the body, the temperament and the impression a person makes before they say anything. It is read for **an unusual or magnetic presence**, **strong ambition**, and **a self that is built rather than inherited** — people with this placement often look or live quite differently from their family. The cost side is restlessness and a tendency to be read wrongly by others. Because Rahu owns no sign, the **rising sign and its lord** decide far more than Rahu's presence alone.",
-  "published": "2026-11-26",
-  "updated": "2026-11-26",
+  "published": "2026-11-25",
+  "updated": "2026-11-25",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/rahu-in-1st-house.webp",
@@ -3661,8 +3661,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who want to go past the 10th house for a career reading",
   "answer": "The **Dashamsha** or **D10** is a divisional chart made by cutting each sign into **ten parts of 3° each** and mapping each part to a full sign. It is read specifically for **career, profession and public standing** — the matters of the 10th house — and it is used to test whether what the birth chart promises about work actually holds up. A planet strong in the birth chart but weak in the D10 tends to give talent without a career built on it; the reverse gives a career that outgrows its apparent beginnings.",
-  "published": "2026-11-25",
-  "updated": "2026-11-25",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/d10-chart.webp",
@@ -3742,8 +3742,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone celebrating Lohri or curious about the story behind the songs",
   "answer": "**Lohri** is the Punjabi midwinter festival marking the end of the longest nights, kept on the eve of **Makar Sankranti** — in 2027 it falls on **Thursday 14 January**. A bonfire is lit after sunset and **til, gur, rewri, popcorn and peanuts** are offered into it. The songs sung around it are about **Dulla Bhatti**, a sixteenth-century Punjabi figure remembered for rescuing girls from being sold and arranging their marriages himself. The festival is agricultural at root: it marks the end of the sowing season and the turn of the Sun northward.",
-  "published": "2026-11-25",
-  "updated": "2026-11-25",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/lohri-story.webp",
@@ -3823,8 +3823,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families told a chart is Manglik and wanting the actual rules",
   "answer": "**Mangal dosha** is counted when Mars sits in the **1st, 2nd, 4th, 7th, 8th or 12th** house, traditionally from the Lagna and also checked from the Moon and from Venus. Because that is six houses of twelve, a large share of all charts qualify before any cancellation is applied. Classical texts then give a long list of **cancellations** — Mars in its own or exalted sign, Mars aspected by Jupiter, both charts Manglik, Mars in certain signs in certain houses, and age. The practical position most astrologers reach is that **the dosha matters far less than families fear**, and that two Manglik charts are traditionally considered to balance each other.",
-  "published": "2026-11-25",
-  "updated": "2026-11-25",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/mangal-dosha-cancellation.webp",
@@ -3904,8 +3904,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who have seen two charts disagree and want to know which is right",
   "answer": "**Ayanamsha** is the angular gap between the **sidereal zodiac**, measured against the fixed stars, and the **tropical zodiac**, measured from the spring equinox. The gap exists because the equinox drifts westward by about **50.3 arcseconds a year** — the precession of the equinoxes — and it is now roughly **24°**. **Lahiri** (Chitrapaksha) is the Indian government standard and the one most Indian software uses; **Raman** runs about **0°22' behind** it and **KP** about **0°06' ahead**. The choice rarely changes a planet's sign, but it can change a **nakshatra pada**, a **divisional chart** or a **dasha balance**.",
-  "published": "2026-11-24",
-  "updated": "2026-11-24",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/lahiri-ayanamsha.webp",
@@ -3985,8 +3985,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who have seen a D9 beside their birth chart and want to know what it is for",
   "answer": "The **Navamsa** or **D9** is a divisional chart made by cutting every sign into **nine parts of 3°20' each** and mapping each part to a full sign. It is the most used varga after the birth chart itself, and it is read for three things: **marriage and the partner**, **the second half of life**, and **the real strength of a planet** — a graha that looks well placed in the birth chart but falls apart in the Navamsa is weaker than it appears. A planet in the **same sign in both charts is vargottama**, and is read as unusually steady.",
-  "published": "2026-11-24",
-  "updated": "2026-11-24",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/navamsa-chart.webp",
@@ -4066,8 +4066,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers with Rahu in the 10th who want a reading that is not fear-based",
   "answer": "**Rahu in the 10th house** is read for **ambition, visibility and a career that does not follow the family pattern**. The 10th is work and public standing; Rahu is the graha of the foreign, the new and the unprecedented. Together they point at a person who rises in a field with **no established path** — a new technology, a new market, a profession their parents could not have named. The cost side is restlessness and a hunger for recognition that outpaces readiness. Rahu owns **no sign of its own**, so the sign on the 10th and the strength of its lord decide far more than Rahu's presence alone.",
-  "published": "2026-11-24",
-  "updated": "2026-11-24",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/rahu-in-10th-house.webp",
@@ -4147,8 +4147,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families comparing two charts and trying to read the koota table",
   "answer": "**Varna** and **Vashya** are the first two of the eight kootas in Guna Milan. **Varna** is worth **1 point** and compares the two Moon signs by element, grouped as four varnas, asking whether each can respect how the other works. **Vashya** is worth **2 points** and measures mutual attraction and influence, from whether each Moon sign counts as four-footed, human, watery or wild. Together they carry **3 of the 36 points** — the smallest share of any pair of kootas, because classical texts expected these differences to be the easiest ones to live with.",
-  "published": "2026-11-24",
-  "updated": "2026-11-24",
+  "published": "2026-11-23",
+  "updated": "2026-11-23",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/varna-koota.webp",
@@ -4228,8 +4228,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families who keep shraddha, tarpan or fasts on the new moon",
   "answer": "**Amavasya** is the new moon — the tithi when the Moon and the Sun share the same longitude and no lunar disc is visible. In 2027 there are **thirteen** Amavasyas, from **Thursday 7 January** to **Monday 27 December**. August has two, on the 2nd and the 31st. The new moon is kept for **tarpan and shraddha** for the ancestors rather than for new beginnings; weddings, griha pravesh and new ventures are generally not started on it. **Sarva Pitru Amavasya**, the closing day of Pitru Paksha, falls on **Wednesday 29 September 2027**.",
-  "published": "2026-11-23",
-  "updated": "2026-11-23",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/amavasya-2027.webp",
@@ -4310,8 +4310,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who has heard the mantra and wants to know what the words mean",
   "answer": "The **Hare Krishna maha mantra** is sixteen words made of three names repeated: **Hare**, **Krishna** and **Rama**. *Hare* is a vocative of **Hara**, understood as the divine energy — Radha in the Gaudiya tradition — and the other two are names of the divine. Its earliest named source is the **Kali-Santarana Upanishad**, a short minor Upanishad that calls it the means of crossing the age of Kali. It was carried into wide practice by **Chaitanya Mahaprabhu** in sixteenth-century Bengal, and after 1966 around the world. It is chanted on a **108-bead mala** as japa, or sung in call-and-response as **kirtan**.",
-  "published": "2026-11-23",
-  "updated": "2026-11-23",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/hare-krishna-mantra-meaning.webp",
@@ -4391,8 +4391,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone running a Ketu period or about to enter one",
   "answer": "**Ketu Mahadasha** runs **seven years**, the shortest of the nine after the Sun's six. It is read for **detachment, research and expertise won by letting other things go** — classical texts connect it with moksha, with specialisation, and with the quiet closing of chapters. Its results tend to arrive as **understanding rather than as events**, which is why a Ketu period often looks uneventful from outside and feels decisive from inside. Ketu owns no sign, so the period is read almost entirely from the **house and sign Ketu occupies** and from the planet that rules them.",
-  "published": "2026-11-23",
-  "updated": "2026-11-23",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/ketu-mahadasha.webp",
@@ -4472,8 +4472,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Devotees who keep the monthly Shiva fast and want the year's dates in one place",
   "answer": "**Masik Shivaratri** falls on the **Krishna Paksha Chaturdashi**, the fourteenth night of the waning moon, once in every lunar month. In 2027 there are **thirteen** such nights, beginning **Tuesday 5 January** and ending **Saturday 25 December**. One of them is not an ordinary one: **Saturday 6 March 2027 is Maha Shivaratri**, the great night of the year. The vrat is kept through the day and broken the next morning, and the puja belongs to **nishita kaal** — the middle of the night, roughly the forty-eight minutes either side of midnight.",
-  "published": "2026-11-23",
-  "updated": "2026-11-23",
+  "published": "2026-11-22",
+  "updated": "2026-11-22",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/masik-shivaratri-2027.webp",
@@ -4555,8 +4555,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Devotees of Shiva who keep the twice-monthly Pradosh fast",
   "answer": "**Pradosh Vrat** is kept on the **Trayodashi** (13th lunar day) of each fortnight, with worship of Shiva at **pradosh kaal**, the twilight around sunset. In 2027 there are **25 Pradosh Vrats** (Delhi): the first on **Tuesday 5 January** and the last on **Saturday 25 December**. Five fall on Saturdays (**Shani Pradosh**), four on Mondays (**Som Pradosh**) and two on Tuesdays (**Bhaum Pradosh**). Dates follow the trayodashi prevailing at pradosh time, so they can differ by a day between cities.",
-  "published": "2026-11-22",
-  "updated": "2026-11-22",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/pradosh-vrat-2027.webp",
@@ -4637,8 +4637,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People with Rahu in the 7th house who want a balanced reading of what it means for relationships",
   "answer": "**Rahu in the 7th house** brings Rahu's hunger for the new and unconventional into **marriage and partnerships**. Traditionally it is associated with a **partner from a different background, culture, region or religion**, an intense attraction, **foreign connections** through partners or business, and relationships that do not follow the expected script. Because **Ketu is then always in the 1st house**, the person may feel detached about themselves while focused on others. Results depend on **Rahu's sign lord**, aspects (especially Jupiter's) and the **dasha**. It is a placement to understand, not to fear.",
-  "published": "2026-11-22",
-  "updated": "2026-11-22",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/rahu-in-7th-house.webp",
@@ -4720,8 +4720,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers planning ahead with their Moon sign for 2027",
   "answer": "In 2027 (sidereal, Lahiri): **Saturn enters Aries on 3 June**, returns to Pisces on 20 October and re-enters Aries in February 2028, moving **Sade Sati** to **Pisces, Aries and Taurus**. **Jupiter returns to exalted Cancer on 25 January**, turns direct there on 13 April, enters **Leo on 26 June** and **Virgo on 26 November**. **Rahu stays in Capricorn and Ketu in Cancer** all year. **Mars turns retrograde in Leo on 10 January**, dips into Cancer until 26 April, then moves through Leo, Virgo, Libra, Scorpio and Sagittarius.",
-  "published": "2026-11-22",
-  "updated": "2026-11-22",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/transits-2027-vedic-astrology.webp",
@@ -4803,8 +4803,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People entering or living through Venus (Shukra) Mahadasha",
   "answer": "**Venus (Shukra) Mahadasha** is the **longest** period in the Vimshottari system: **20 years**. Venus signifies **love, marriage, beauty, comfort, art, music, vehicles, luxury and pleasure**, so the period is traditionally associated with **relationships, creativity, prosperity and enjoyment**. Its results depend on Venus's **strength** (exalted in Pisces, debilitated in Virgo), the **houses it rules** for your Lagna (it is the **yogakaraka** for Capricorn and Aquarius) and its **placement**. It follows Ketu Mahadasha and is followed by the Sun, and its first sub-period, Venus–Venus, lasts **3 years and 4 months**.",
-  "published": "2026-11-22",
-  "updated": "2026-11-22",
+  "published": "2026-11-21",
+  "updated": "2026-11-21",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/venus-mahadasha.webp",
@@ -4885,8 +4885,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People who see a \"Chandra Kundli\" in their printed Kundli and want to know what it is for",
   "answer": "The **Chandra Kundli** (Moon chart) is your birth chart **redrawn with the Moon's sign as the 1st house**. The planets stay in the same signs; only the house numbering changes. Vedic astrology treats the Moon almost as a second ascendant because it represents the **mind and emotions**, so astrologers read important themes from **both** the Lagna chart and the Moon chart. The Moon chart is the basis for **transits (gochar), Sade Sati and rashifal**, and it is the main chart when the **birth time is unknown**. A planet well placed from both the Lagna and the Moon is considered especially reliable.",
-  "published": "2026-11-21",
-  "updated": "2026-11-21",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/chandra-kundli.webp",
@@ -4967,8 +4967,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families, children and devotees curious about the story behind Navratri and Durga Puja",
   "answer": "In the **Devi Mahatmya** (part of the Markandeya Purana), the buffalo-demon **Mahishasura** won a boon that no man or god could kill him, conquered heaven and drove out the gods. From the gods' combined anger and power arose a radiant goddess, **Durga**. Each god gave her a weapon: Shiva's trident, Vishnu's discus, Indra's thunderbolt and more, and she rode into battle on a **lion**. After nine days of fighting, she slew Mahishasura on the tenth, earning the name **Mahishasura Mardini**. The story is celebrated in **Navratri**, **Durga Puja** and **Vijayadashami**.",
-  "published": "2026-11-21",
-  "updated": "2026-11-21",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/durga-mahishasura-story.webp",
@@ -5049,8 +5049,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Couples reading the Graha Maitri line of a Kundli matching report",
   "answer": "**Graha Maitri** (\"friendship of the planets\") is worth **5 of the 36 gunas**. It compares the **ruling planets of the two partners' Moon signs** using the classical table of natural planetary friendships. If both Moon signs share the **same lord**, or the lords are **mutual friends**, the score is **5**. Friend with neutral scores **4**, neutral with neutral **3**, friend with enemy **1**, neutral with enemy **0.5**, and **mutual enemies 0**. Tradition reads it as the couple's **mental wavelength**, and it is often cited as balancing weaker kootas.",
-  "published": "2026-11-21",
-  "updated": "2026-11-21",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/graha-maitri.webp",
@@ -5131,8 +5131,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Anyone who recites the Hanuman Chalisa and wants to understand every line",
   "answer": "The **Hanuman Chalisa** is a 40-verse (*chalisa*) hymn to Lord Hanuman, composed in **Awadhi** by the 16th-century poet-saint **Tulsidas**. It opens with two dohas asking the guru's grace and Hanuman's blessing of strength, wisdom and knowledge, then praises Hanuman's form, his service to Rama (finding Sita, burning Lanka, bringing the Sanjivani herb), his power to remove fear and suffering, and ends with a prayer that Hanuman dwell in the devotee's heart with Rama, Lakshmana and Sita. It is traditionally recited on **Tuesdays and Saturdays**.",
-  "published": "2026-11-21",
-  "updated": "2026-11-21",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/hanuman-chalisa-meaning.webp",
@@ -5213,8 +5213,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People holding a Hindi Kundli (often made by a family priest) who read English more comfortably",
   "answer": "A Hindi Kundli uses short Devanagari abbreviations for the planets: **सू** (Sun), **चं** (Moon), **मं** (Mars), **बु** (Mercury), **गु** (Jupiter), **शु** (Venus), **श** (Saturn), **रा** (Rahu) and **के** (Ketu), with **ल** or **लग्न** for the ascendant. In a North Indian chart, the numbers **१–१२** are **signs** (१ = मेष, Aries … १२ = मीन, Pisces), not houses. Terms like **वक्री** (retrograde), **अस्त** (combust), **उच्च** (exalted), **नीच** (debilitated), **भाव** (house) and **दशा** (planetary period) cover most of what you will see. The glossary below translates every common term.",
-  "published": "2026-11-20",
-  "updated": "2026-11-20",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/kundli-in-english.webp",
@@ -5295,8 +5295,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People with Saturn in the 12th house who want a balanced reading",
   "answer": "**Saturn in the 12th house**, the house of **expenses, losses, sleep, solitude, foreign lands and liberation (moksha)**, is traditionally linked with **careful or heavy spending**, a need for **solitude and rest**, work in **hospitals, institutions, research or abroad**, and a gradual turn toward **spiritual practice**. Its results depend on the sign: it is **exalted for Scorpio Lagna** (in Libra) and **in its own sign for Aquarius and Pisces Lagnas**, and for several Lagnas it forms a **Viparita Raj yoga**. From the 12th, Saturn aspects the **2nd, 6th and 9th** houses.",
-  "published": "2026-11-20",
-  "updated": "2026-11-20",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/saturn-in-12th-house.webp",
@@ -5377,8 +5377,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People who want to chant a Shani mantra and understand what it means",
   "answer": "The most widely chanted Shani mantra is **ॐ शं शनैश्चराय नमः (Om Śaṃ Śanaiścarāya Namaḥ)**: \"Om, salutations to Shanaishchara, the slow-moving one\", with *śaṃ* as Saturn's seed syllable. The **beej mantra** is *Om Prāṃ Prīṃ Prauṃ Saḥ Śanaiścarāya Namaḥ*, and the Navagraha Stotra verse *Nīlāñjana-samābhāsaṃ…* bows to Saturn as the dark-hued son of the Sun. These are traditionally chanted on **Saturdays**, often 108 times, as devotional practice, especially during Sade Sati or Saturn's dasha. They are prayers, not guaranteed remedies.",
-  "published": "2026-11-20",
-  "updated": "2026-11-20",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/shani-mantra.webp",
@@ -5459,8 +5459,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Couples reading the Tara line of a Kundli matching report",
   "answer": "**Tara koota** (also Dina koota) is worth **3 of the 36 gunas**. Count the nakshatras from the bride's birth star to the groom's (counting both), divide by 9 and take the remainder; then do the same from the groom to the bride. Remainders of **3 (Vipat), 5 (Pratyari) and 7 (Vadha)** are unfavourable; the rest are favourable. Each favourable direction scores **1.5 points**, so the total is 3, 1.5 or 0. Tradition reads it as harmony of wellbeing and fortune between the two birth stars.",
-  "published": "2026-11-20",
-  "updated": "2026-11-20",
+  "published": "2026-11-19",
+  "updated": "2026-11-19",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/tara-koota.webp",
@@ -5542,8 +5542,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Devotees and readers interested in the Bhagavad Gita and Ekadashi",
   "answer": "**Gita Jayanti** celebrates the day **Lord Krishna taught the Bhagavad Gita to Arjuna** on the battlefield of **Kurukshetra**. It falls on the **Ekadashi of the bright fortnight of Margashirsha**, which is also **Mokshada Ekadashi**, \"the Ekadashi that grants liberation\". In 2026 it falls on **Sunday 20 December**. Devotees fast, read or recite the Gita (often all 18 chapters and 700 verses), and Kurukshetra holds the International Gita Mahotsav. The Mokshada Ekadashi story tells of King Vaikhanasa, whose fast freed his father from suffering.",
-  "published": "2026-11-19",
-  "updated": "2026-11-19",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/gita-jayanti-significance.webp",
@@ -5624,8 +5624,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families, children and devotees who love Hanuman's stories",
   "answer": "**Hanuman**, son of **Anjana** and **Kesari** and blessed by the wind god **Vayu**, is the great devotee of **Rama** in the Ramayana and a symbol of **strength, courage, humility and devotion**. As a child he leapt to swallow the **Sun**, thinking it a fruit; struck by Indra's thunderbolt on the jaw (*hanu*), he got his name. Cursed to forget his powers until reminded, he later **leapt across the ocean to Lanka**, found **Sita**, **burned Lanka** and carried a whole mountain to bring the **Sanjivani** herb for Lakshmana. He is one of the **chiranjivis**, said to live as long as Rama's name is spoken.",
-  "published": "2026-11-19",
-  "updated": "2026-11-19",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/hanuman-stories.webp",
@@ -5706,8 +5706,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People entering or living through Jupiter (Guru) Mahadasha",
   "answer": "**Jupiter (Guru) Mahadasha** is the **16-year** period of Jupiter in the Vimshottari system. Jupiter signifies **wisdom, teachers, children, wealth, dharma, faith and expansion**, so the period is traditionally associated with **growth, learning, family blessings and guidance**. Its actual results depend on Jupiter's **strength** (exalted in Cancer, debilitated in Capricorn), the **houses it rules** for your Lagna (it is the Lagna lord for Sagittarius and Pisces), and the **house it occupies**. It follows Rahu Mahadasha and is followed by Saturn, and its first sub-period, Jupiter–Jupiter, lasts 2 years, 1 month and 18 days.",
-  "published": "2026-11-19",
-  "updated": "2026-11-19",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/jupiter-mahadasha.webp",
@@ -5788,8 +5788,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families planning weddings and ceremonies around December–January",
   "answer": "**Kharmas** (also Malmas) is the month when the **Sun transits Sagittarius (Dhanu)**, a sign of Jupiter. In 2026–27 it runs from **Dhanu Sankranti at 10:25 am IST on Wednesday 16 December 2026** to **Makar Sankranti at 9:10 pm IST on Thursday 14 January 2027**. North Indian tradition avoids **weddings, griha pravesh, mundan and new ventures** in this month, while **worship, charity, pilgrimage and study** are considered especially fruitful. The same pause happens again when the Sun is in Pisces in March–April. In South India the same month is the sacred **Dhanurmasa (Margazhi)**.",
-  "published": "2026-11-19",
-  "updated": "2026-11-19",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/kharmas-2026.webp",
@@ -5871,8 +5871,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People entering or living through Rahu Mahadasha who want a balanced explanation",
   "answer": "**Rahu Mahadasha** is the **18-year** period of Rahu in the Vimshottari system. Rahu stands for **ambition, desire, the foreign and the unconventional, technology and sudden change**, so the period often brings bold moves, rapid rises, travel or work abroad, and restlessness. Because Rahu is a shadow planet with no sign of its own, it gives results through **the lord of the sign it occupies**, the **planets it sits with or is aspected by**, and the **house** it occupies. It is divided into nine Antardashas, starting with Rahu–Rahu (2 years, 8 months, 12 days), and is followed by Jupiter Mahadasha.",
-  "published": "2026-11-18",
-  "updated": "2026-11-18",
+  "published": "2026-11-17",
+  "updated": "2026-11-17",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/rahu-mahadasha.webp",
@@ -5953,8 +5953,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Families, students and anyone who wants the full Ramayana story in one sitting",
   "answer": "The **Ramayana**, composed by the sage **Valmiki**, tells the story of **Prince Rama of Ayodhya**, an avatar of Vishnu. Rama marries **Sita** after breaking Shiva's bow, is **exiled for fourteen years** with Sita and his brother **Lakshmana**, and loses Sita when the demon king **Ravana** abducts her to **Lanka**. With the help of **Hanuman** and the vanara army of **Sugriva**, Rama builds a bridge to Lanka, defeats Ravana and returns to Ayodhya, the return celebrated as **Diwali**. The epic is told in **seven kandas** (books).",
-  "published": "2026-11-18",
-  "updated": "2026-11-18",
+  "published": "2026-11-17",
+  "updated": "2026-11-17",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/ramayana-story-in-short.webp",
@@ -6035,8 +6035,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People with Saturn in the 8th house who want a calm, balanced reading",
   "answer": "**Saturn in the 8th house** sits in the house of **longevity, sudden change, inheritance, research and hidden matters**. Because Saturn is the natural significator of longevity, classical texts often say it **supports a long life** here. It is also associated with **deep, slow transformation**, an interest in research, psychology or the occult, delays in inheritance or joint finances, and the need to care for chronic health. Its sign matters greatly, and for some Lagnas it forms a **Viparita Raj yoga**, success through adversity. From the 8th, Saturn aspects the **10th, 2nd and 5th** houses.",
-  "published": "2026-11-18",
-  "updated": "2026-11-18",
+  "published": "2026-11-17",
+  "updated": "2026-11-17",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/saturn-in-8th-house.webp",
@@ -6117,8 +6117,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Devotees of Rama and Sita and anyone curious about the festival",
   "answer": "**Vivah Panchami** celebrates the **wedding of Lord Rama and Sita**, held on the **fifth day of the bright fortnight of Margashirsha**. In the Ramayana, King **Janaka** of Mithila declared that Sita would marry whoever could string the mighty bow of **Shiva**; princes failed to lift it, but **Rama** raised and broke it, and the wedding followed at Janakpur, along with the marriages of his three brothers. In 2026 Vivah Panchami falls on **14 December**. It is celebrated with great joy in **Janakpur (Nepal)** and **Ayodhya**, with processions, re-enactments of the wedding and readings of the Ramayana.",
-  "published": "2026-11-18",
-  "updated": "2026-11-18",
+  "published": "2026-11-17",
+  "updated": "2026-11-17",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/vivah-panchami-katha.webp",
@@ -6199,8 +6199,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People unsure whether their recorded birth time is accurate",
   "answer": "Your birth time sets the **Lagna**, which changes sign about **every two hours**, and with it all twelve **houses**. Finer charts are even more sensitive: the **Navamsa (D9)** changes roughly every **13 minutes** and the **D60** every **2 minutes**, and an hour's error shifts **dasha dates** by months. Recorded times are often rounded to the nearest 5–15 minutes. **Birth-time rectification** is the process of testing candidate times against **known life events** (marriage, children, moves, career changes, a parent's death) using dashas, transits and divisional charts, to find the most consistent time. It is an informed estimate, not a certainty.",
-  "published": "2026-11-17",
-  "updated": "2026-11-17",
+  "published": "2026-11-16",
+  "updated": "2026-11-16",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/birth-time-rectification.webp",
@@ -6282,8 +6282,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Couples reading the Gana line of a Kundli matching report",
   "answer": "**Gana koota** is worth **6 of the 36 gunas** in Ashtakoot matching. Every nakshatra belongs to one of three **ganas** (temperaments): **Deva** (gentle, refined), **Manushya** (balanced, worldly) or **Rakshasa** (intense, independent). Same gana scores **6**. Deva with Manushya scores **5 or 6**. Rakshasa with Deva scores **1**, and Rakshasa with Manushya scores **0**, which is called **Gana dosha**. \"Rakshasa\" here describes temperament, not character: plenty of kind, gentle people have a Rakshasa-gana nakshatra.",
-  "published": "2026-11-17",
-  "updated": "2026-11-17",
+  "published": "2026-11-16",
+  "updated": "2026-11-16",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/gana-matching.webp",
@@ -6364,8 +6364,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "Readers who follow Jupiter's transit for their Moon sign",
   "answer": "**Jupiter (Guru) turns retrograde in Leo at 6:02 am IST on 13 December 2026.** Moving backwards, it **returns to Cancer, its sign of exaltation, on 25 January 2027**, turns **direct in Cancer on 13 April 2027**, and re-enters **Leo on 26 June 2027**. Jupiter had entered Leo on 31 October 2026. A retrograde Jupiter is traditionally a time to **review, study and deepen** rather than to expand. By Moon sign, Jupiter is best in the **2nd, 5th, 7th, 9th and 11th** houses: in Leo that favours **Aries, Cancer, Libra, Sagittarius and Aquarius**.",
-  "published": "2026-11-17",
-  "updated": "2026-11-17",
+  "published": "2026-11-16",
+  "updated": "2026-11-16",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/jupiter-retrograde-2026.webp",
@@ -6448,8 +6448,8 @@ export const ARTICLES: Article[] = [
   "intent": "informational",
   "audience": "People who want the traditional mantra for a planet, with meaning and context",
   "answer": "Each of the nine grahas has traditional mantras. The simplest are **name mantras** such as *Om Suryaya Namah* (\"salutations to the Sun\"). The best-known are the **beej (seed) mantras**, for example *Om Hraam Hreem Hraum Sah Suryaya Namah* for the Sun and *Om Praam Preem Praum Sah Shanaishcharaya Namah* for Saturn. The **Navagraha shloka** *Brahma Murari Tripurantakari…* invokes all nine at once. Each planet is traditionally worshipped on its **weekday**. These are devotional practices, not guaranteed remedies.",
-  "published": "2026-11-17",
-  "updated": "2026-11-17",
+  "published": "2026-11-16",
+  "updated": "2026-11-16",
   "status": "published",
   "featured": false,
   "cover": "/blog/covers/navagraha-mantra.webp",
@@ -6511,347 +6511,6 @@ export const ARTICLES: Article[] = [
    }
   ],
   "body": "The **Navagrahas**, the nine \"planets\" of Vedic astrology, are also worshipped as deities, with temples, hymns and mantras of their own. Many families chant a planet's mantra on its weekday, or all nine in a Navagraha puja. This guide collects the traditional mantras with their meanings, and explains how they are used.\n\n## The nine grahas and their days\n\n| Graha | Sanskrit | Weekday | Colour traditionally associated |\n|---|---|---|---|\n| Sun | Surya | Sunday | Red, saffron |\n| Moon | Chandra | Monday | White |\n| Mars | Mangal (Bhauma) | Tuesday | Red |\n| Mercury | Budh | Wednesday | Green |\n| Jupiter | Guru (Brihaspati) | Thursday | Yellow |\n| Venus | Shukra | Friday | White |\n| Saturn | Shani | Saturday | Black, dark blue |\n| Rahu | Rahu | Saturday (in many traditions) | Smoky, dark blue |\n| Ketu | Ketu | Tuesday or Saturday (traditions vary) | Smoky, grey |\n\nFor what each planet signifies in a chart, see the graha guides, starting with [the Sun](/grahas/sun).\n\n## Name mantras (simplest)\n\nThe simplest form is to bow to the planet by name. These can be chanted by anyone at any time:\n\n| Graha | Mantra | Meaning |\n|---|---|---|\n| Sun | ॐ सूर्याय नमः (*Om Sūryāya Namaḥ*) | Salutations to the Sun |\n| Moon | ॐ चन्द्राय नमः (*Om Candrāya Namaḥ*) | Salutations to the Moon |\n| Mars | ॐ भौमाय नमः (*Om Bhaumāya Namaḥ*) | Salutations to Mars, son of the Earth |\n| Mercury | ॐ बुधाय नमः (*Om Budhāya Namaḥ*) | Salutations to Mercury |\n| Jupiter | ॐ गुरवे नमः (*Om Gurave Namaḥ*) | Salutations to Jupiter, the teacher |\n| Venus | ॐ शुक्राय नमः (*Om Śukrāya Namaḥ*) | Salutations to Venus |\n| Saturn | ॐ शनैश्चराय नमः (*Om Śanaiścarāya Namaḥ*) | Salutations to Saturn, the slow-moving one |\n| Rahu | ॐ राहवे नमः (*Om Rāhave Namaḥ*) | Salutations to Rahu |\n| Ketu | ॐ केतवे नमः (*Om Ketave Namaḥ*) | Salutations to Ketu |\n\n## Beej (seed) mantras\n\n**Beej mantras** add seed syllables that are considered to hold the essence of each graha. They are widely published in this form:\n\n| Graha | Beej mantra (Devanagari) | Transliteration |\n|---|---|---|\n| Sun | ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः | Om hrāṃ hrīṃ hrauṃ saḥ sūryāya namaḥ |\n| Moon | ॐ श्रां श्रीं श्रौं सः चन्द्राय नमः | Om śrāṃ śrīṃ śrauṃ saḥ candrāya namaḥ |\n| Mars | ॐ क्रां क्रीं क्रौं सः भौमाय नमः | Om krāṃ krīṃ krauṃ saḥ bhaumāya namaḥ |\n| Mercury | ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः | Om brāṃ brīṃ brauṃ saḥ budhāya namaḥ |\n| Jupiter | ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः | Om grāṃ grīṃ grauṃ saḥ gurave namaḥ |\n| Venus | ॐ द्रां द्रीं द्रौं सः शुक्राय नमः | Om drāṃ drīṃ drauṃ saḥ śukrāya namaḥ |\n| Saturn | ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः | Om prāṃ prīṃ prauṃ saḥ śanaiścarāya namaḥ |\n| Rahu | ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः | Om bhrāṃ bhrīṃ bhrauṃ saḥ rāhave namaḥ |\n| Ketu | ॐ स्रां स्रीं स्रौं सः केतवे नमः | Om srāṃ srīṃ srauṃ saḥ ketave namaḥ |\n\nThe seed syllables are not words with dictionary meanings; tradition treats them as sounds that invoke each planet's power. Some teachers prefer that beej mantras be learned from a guru; name mantras need no such guidance.\n\n## The Navagraha shloka (all nine together)\n\nA short, popular verse invokes all nine planets for peace:\n\n> ब्रह्मा मुरारिस्त्रिपुरान्तकारी भानुः शशी भूमिसुतो बुधश्च ।\n> गुरुश्च शुक्रः शनिराहुकेतवः सर्वे ग्रहाः शान्तिकरा भवन्तु ॥\n\n> *brahmā murāris tripurāntakārī bhānuḥ śaśī bhūmisuto budhaś ca |*\n> *guruś ca śukraḥ śani-rāhu-ketavaḥ sarve grahāḥ śāntikarā bhavantu ||*\n\n**Meaning:** \"May Brahma, Vishnu (Murari) and Shiva (destroyer of Tripura), the Sun, the Moon, Mars (son of the Earth), Mercury, Jupiter, Venus, Saturn, Rahu and Ketu, may all the planets bring peace.\"\n\n## The Navagraha Stotra\n\nThe **Navagraha Stotra**, traditionally attributed to the sage **Vyasa**, has one verse for each planet. Its first verse, to the Sun, is widely recited at sunrise:\n\n> जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम् ।\n> तमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम् ॥\n\n> *japā-kusuma-saṅkāśaṃ kāśyapeyaṃ mahādyutim |*\n> *tamo'riṃ sarva-pāpa-ghnaṃ praṇato'smi divākaram ||*\n\n**Meaning:** \"I bow to the Sun, the maker of the day, red like the hibiscus flower, son of Kashyapa, of great brilliance, the enemy of darkness and destroyer of all sins.\"\n\nThe Sun's other great hymn is the **Aditya Hridayam** from the Ramayana. For the Sun, many people also chant the [Gayatri mantra](/blog/gayatri-mantra-meaning), which is addressed to Savitr.\n\n## How the mantras are traditionally chanted\n\n1. **Day:** chant a planet's mantra on its weekday, ideally in the morning after bathing.\n2. **Count:** 108 repetitions on a mala is common. Classical texts prescribe much larger counts (thousands) for formal *japa anushthanas*; these vary by tradition and are usually done with a priest.\n3. **Setting:** face east, light a lamp, and offer something associated with the planet, such as water to the Sun at sunrise.\n4. **Attention:** chant steadily with the meaning in mind.\n\n## A word on mantras as \"remedies\"\n\nMany astrologers recommend a planet's mantra when that planet is weak or difficult in a chart, or during its [dasha](/blog/vimshottari-dasha-explained). Chanting can be a calming, focusing devotional practice, and many people value it deeply. It is **not a guarantee** of any outcome, and you never need to pay large sums for rituals or gemstones. Kundli Naksha describes these practices as tradition, not as cures."
- },
- {
-  "slug": "rahu-ketu-transit-2026",
-  "title": "Rahu–Ketu Transit December 2026: Rahu in Capricorn, Ketu in Cancer",
-  "seoTitle": "Rahu Ketu Transit 2026: Capricorn–Cancer, Effects by Moon Sign",
-  "description": "Rahu enters Capricorn and Ketu Cancer on 5 December 2026 for about 18 months. Exact time, what the nodes mean, and traditional effects for each Moon sign.",
-  "category": "dasha",
-  "primaryKeyword": "rahu ketu transit 2026",
-  "secondaryKeywords": [
-   "rahu gochar 2026",
-   "rahu in capricorn transit",
-   "ketu in cancer transit",
-   "rahu ketu transit december 2026",
-   "rahu ketu transit effects on moon sign",
-   "rahu transit 2026 to 2028"
-  ],
-  "intent": "informational",
-  "audience": "Readers who follow transits for their Moon sign and want a calm, accurate guide to the node shift",
-  "answer": "**Rahu moves from Aquarius into Capricorn, and Ketu from Leo into Cancer, at 10:32 pm IST on 5 December 2026** (mean nodes, Lahiri). They stay on the **Capricorn–Cancer axis for about 18½ months, until 24 June 2028**. Rahu stands for ambition, the foreign and the unconventional; Ketu for detachment and inner work. Tradition rates the nodes' transits best in the **3rd, 6th and 11th** houses from the Moon: for Rahu that favours **Leo, Scorpio and Pisces** Moon signs, and for Ketu **Taurus, Virgo and Aquarius**.",
-  "published": "2026-11-16",
-  "updated": "2026-11-16",
-  "status": "published",
-  "featured": false,
-  "cover": "/blog/covers/rahu-ketu-transit-2026.webp",
-  "coverAlt": "Two dark smoky orbs with violet and amber glows on opposite sides of a gold ring crossing into new zodiac segments",
-  "tools": [
-   "/gochar",
-   "/moon-sign-calculator",
-   "/kaal-sarp-dosh-calculator"
-  ],
-  "related": [
-   "mars-transit-leo-2026",
-   "saturn-mahadasha",
-   "vimshottari-dasha-explained",
-   "lagna-vs-rashi"
-  ],
-  "cta": {
-   "href": "/gochar",
-   "label": "See every transit for your Moon sign",
-   "text": "The free transit calendar shows dates and what each one means for you"
-  },
-  "words": 958,
-  "minutes": 4,
-  "faqs": [
-   {
-    "q": "When does Rahu enter Capricorn in 2026?",
-    "a": "On 5 December 2026 at 10:32 pm IST, using mean nodes and the Lahiri ayanamsha. Ketu enters Cancer at the same moment."
-   },
-   {
-    "q": "How long will Rahu stay in Capricorn?",
-    "a": "About 18½ months, until 24 June 2028, when Rahu moves into Sagittarius and Ketu into Gemini."
-   },
-   {
-    "q": "Which Moon signs benefit from this Rahu–Ketu transit?",
-    "a": "Traditionally Leo, Scorpio and Pisces from Rahu (6th, 3rd and 11th houses), and Taurus, Virgo and Aquarius from Ketu (3rd, 11th and 6th houses)."
-   },
-   {
-    "q": "Why do some websites give a different date?",
-    "a": "Some astrologers use the true (osculating) node instead of the mean node, and some use a different ayanamsha. The true node can be a few weeks earlier or later."
-   },
-   {
-    "q": "Is this transit dangerous?",
-    "a": "No. Node transits happen to everyone and are read as periods of change and rebalancing. Their effect depends on your birth chart and dasha, and there is no need for fear or expensive remedies."
-   }
-  ],
-  "references": [
-   {
-    "title": "Rahu",
-    "url": "https://en.wikipedia.org/wiki/Rahu",
-    "note": "Rahu in Hindu tradition and astrology"
-   },
-   {
-    "title": "Ketu (mythology)",
-    "url": "https://en.wikipedia.org/wiki/Ketu_%28mythology%29",
-    "note": "Ketu in Hindu tradition and astrology"
-   },
-   {
-    "title": "Lunar node",
-    "url": "https://en.wikipedia.org/wiki/Lunar_node",
-    "note": "the astronomy of the nodes, mean and true"
-   },
-   {
-    "title": "Phaladeepika",
-    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
-    "note": "classical source for transit results from the Moon"
-   }
-  ],
-  "body": "Every eighteen months or so, the two lunar nodes, **Rahu** and **Ketu**, change signs together. In Vedic astrology this is one of the most talked-about transits, because the nodes are linked with sudden change, obsession and release. In December 2026 they move onto the **Capricorn–Cancer axis**. Here is what that means, calmly and accurately.\n\n> **Dates by our engine:** sidereal zodiac, Lahiri ayanamsha, **mean nodes** (the traditional default). Astrologers who use the \"true\" (osculating) node may give dates that differ by a few weeks, because the true node wobbles back and forth around the mean position.\n\n## The dates\n\n| Event | Date and time (IST) |\n|---|---|\n| Rahu enters Capricorn, Ketu enters Cancer | **5 December 2026, 10:32 pm** |\n| Rahu enters Sagittarius, Ketu enters Gemini (next shift) | **24 June 2028, 1:30 am** |\n\nRahu and Ketu are always exactly opposite each other and always move backwards (retrograde) through the zodiac, which is why they go from Aquarius back into Capricorn, and from Leo back into Cancer.\n\n## What Rahu and Ketu are\n\nRahu and Ketu are not physical planets. They are the two points where the Moon's orbit crosses the Sun's apparent path: the places where eclipses happen. Jyotish treats them as **chhaya grahas** (shadow planets) with great influence.\n\n| | Rahu | Ketu |\n|---|---|---|\n| Nature | Desire, ambition, expansion, the foreign and unconventional, technology, obsession | Detachment, past patterns, spirituality, research, loss and release |\n| Mythology | The head of the asura Svarbhanu, cut off by Vishnu after he drank the nectar | The body of Svarbhanu |\n| Acts like | Saturn (in many traditions) | Mars (in many traditions) |\n\n## The Capricorn–Cancer axis\n\n- **Rahu in Capricorn**, Saturn's sign of structure, career and institutions, is traditionally read as ambition channelled into work, status and systems: a hunger for achievement and recognition.\n- **Ketu in Cancer**, the Moon's sign of home, mother and emotional security, is read as detachment from comfort zones, a review of family patterns and inner emotional work.\n\nSo the axis pulls between **public ambition and private roots**: career and the world on one side, home and feelings on the other.\n\n### Rahu–Ketu and Kaal Sarp\n\nWhen all seven other planets fall on one side of the Rahu–Ketu axis, popular astrology calls it Kaal Sarp yoga. Transits briefly create this pattern in the sky for everyone; it is not something personal to fear. For your birth chart, the free [Kaal Sarp calculator](/kaal-sarp-dosh-calculator) explains what the condition is and is not.\n\n## Effects by Moon sign\n\nTransits are read from your **Moon sign**. If you are unsure of yours, use the [Moon sign calculator](/moon-sign-calculator); our guide to [Lagna vs Rashi](/blog/lagna-vs-rashi) explains why. Classical texts say Rahu and Ketu give their best transit results in the **3rd, 6th and 11th** houses from the Moon.\n\n| Moon sign | Rahu (Capricorn) in your… | Ketu (Cancer) in your… | Traditional emphasis |\n|---|---|---|---|\n| Aries | 10th | 4th | Career ambition grows; balance work with home |\n| Taurus | 9th | **3rd (good)** | Interest in travel and new beliefs; Ketu supports courage and effort |\n| Gemini | 8th | 2nd | A time for caution in finances and speech; research and inner change |\n| Cancer | 7th | 1st | Partnerships in focus; Ketu on the Moon asks for rest and self-care |\n| Leo | **6th (good)** | 12th | Rahu helps you beat competition and clear debts; Ketu turns you inward |\n| Virgo | 5th | **11th (good)** | New interests and creativity; Ketu supports gains from past efforts |\n| Libra | 4th | 10th | Home and property themes; career direction may be reconsidered |\n| Scorpio | **3rd (good)** | 9th | Bold initiatives and communication succeed; questions of faith |\n| Sagittarius | 2nd | 8th | Family and money matters need care; deep transformation |\n| Capricorn | 1st | 7th | Strong ambition and a new self-image; patience with partners |\n| Aquarius | 12th | **6th (good)** | Travel, spending or foreign links; Ketu helps you overcome rivals and illness |\n| Pisces | **11th (good)** | 5th | Gains and networks grow; reflection on children and studies |\n\nThese are traditional tendencies, not predictions. The real effect depends on your whole chart: where Rahu and Ketu sit at birth, the houses they occupy for your Lagna, and above all your **dasha**. If you are running Rahu or Ketu Mahadasha, or the dasha of Saturn or the Moon (the lords of Capricorn and Cancer), this transit is more noticeable. See [Vimshottari dasha explained](/blog/vimshottari-dasha-explained).\n\n## How to use this period well\n\n- **Rahu's side:** set clear goals and work steadily toward them, but watch for shortcuts, overwork and impulsive decisions driven by status.\n- **Ketu's side:** make time for family, rest and reflection; let go of what no longer serves you without dramatic breaks.\n- **Eclipses:** eclipses during these 18 months fall near the Capricorn–Cancer axis; tradition treats eclipse days as times for prayer and quiet rather than new beginnings.\n- **No fear needed:** node transits happen to everyone every 18 months. They are a time to rebalance, not a threat."
- },
- {
-  "slug": "saturn-direct-2026",
-  "title": "Saturn Turns Direct in Pisces (December 2026): What Changes",
-  "seoTitle": "Saturn Direct December 2026 in Pisces: What It Means",
-  "description": "Saturn turns direct in Pisces on 11 December 2026. What a station means, who is in Sade Sati or Dhaiya, and what changes when Saturn enters Aries in 2027.",
-  "category": "dasha",
-  "primaryKeyword": "saturn direct 2026",
-  "secondaryKeywords": [
-   "saturn margi 2026",
-   "shani margi december 2026",
-   "saturn retrograde 2026 end",
-   "saturn in pisces 2026",
-   "sade sati 2026 which signs",
-   "shani dhaiya 2026"
-  ],
-  "intent": "informational",
-  "audience": "Readers following Saturn's transit, especially those in Sade Sati or Dhaiya",
-  "answer": "**Saturn (Shani) turns direct (margi) in Pisces at 5:57 am IST on 11 December 2026**, ending a retrograde that began on 27 July 2026. Saturn has been in sidereal Pisces since 29 March 2025 and will enter **Aries on 3 June 2027** (returning briefly to Pisces from October 2027 to February 2028). While Saturn is in Pisces, **Aquarius, Pisces and Aries** Moon signs are in **Sade Sati**, and **Leo and Sagittarius** are in **Dhaiya** (Ashtama and Kantaka Shani). A direct station is traditionally read as delayed matters starting to move again.",
-  "published": "2026-11-16",
-  "updated": "2026-11-16",
-  "status": "published",
-  "featured": false,
-  "cover": "/blog/covers/saturn-direct-2026.webp",
-  "coverAlt": "A dark-blue Saturn with golden rings over a glowing ocean, two glass fish circling beneath and an arc of light turning forward",
-  "tools": [
-   "/sade-sati-calculator",
-   "/gochar",
-   "/moon-sign-calculator"
-  ],
-  "related": [
-   "saturn-mahadasha",
-   "rahu-ketu-transit-2026",
-   "saturn-in-10th-house",
-   "saturn-in-7th-house"
-  ],
-  "cta": {
-   "href": "/sade-sati-calculator",
-   "label": "Check your Sade Sati dates",
-   "text": "Free: all three phases for your Moon sign, with exact dates"
-  },
-  "words": 840,
-  "minutes": 4,
-  "faqs": [
-   {
-    "q": "When does Saturn turn direct in 2026?",
-    "a": "On 11 December 2026 at 5:57 am IST, in sidereal Pisces."
-   },
-   {
-    "q": "When did Saturn turn retrograde in 2026?",
-    "a": "On 27 July 2026, in Pisces. The retrograde lasted about four and a half months."
-   },
-   {
-    "q": "Which Moon signs are in Sade Sati in December 2026?",
-    "a": "Aquarius (setting phase), Pisces (peak) and Aries (rising phase), because Saturn is in Pisces."
-   },
-   {
-    "q": "When will Saturn enter Aries?",
-    "a": "On 3 June 2027. It returns briefly to Pisces from 20 October 2027 and re-enters Aries on 23 February 2028."
-   },
-   {
-    "q": "Is Saturn direct good or bad?",
-    "a": "Traditionally it is read as matters that were delayed starting to move forward. Its effect for you depends on Saturn's position in your birth chart and the dasha you are running."
-   }
-  ],
-  "references": [
-   {
-    "title": "Shani",
-    "url": "https://en.wikipedia.org/wiki/Shani",
-    "note": "Saturn in Hindu tradition and astrology"
-   },
-   {
-    "title": "Apparent retrograde motion",
-    "url": "https://en.wikipedia.org/wiki/Apparent_retrograde_motion",
-    "note": "why planets appear to move backwards"
-   },
-   {
-    "title": "Phaladeepika",
-    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
-    "note": "classical source for transit results, including Saturn from the Moon"
-   }
-  ],
-  "body": "Saturn is the slowest planet visible to the eye, and its changes of direction are among the most closely watched events in Vedic astrology. On **11 December 2026**, Saturn ends its retrograde in Pisces and starts moving forward again. Here is what that means, who it concerns most, and what comes next.\n\n## The dates\n\n| Event | Date and time (IST) |\n|---|---|\n| Saturn entered sidereal Pisces | 29 March 2025 |\n| Saturn turned retrograde in Pisces | 27 July 2026, 12:24 am |\n| **Saturn turns direct in Pisces** | **11 December 2026, 5:57 am** |\n| Saturn enters Aries | 3 June 2027, 6:03 am |\n| Saturn (retrograde) returns to Pisces | 20 October 2027 |\n| Saturn re-enters Aries for good | 23 February 2028 |\n\nAll times are calculated by Kundli Naksha's engine (sidereal, Lahiri ayanamsha).\n\n## What \"turning direct\" means\n\nFrom Earth, every planet beyond the Sun appears to stop and move backwards for part of each year as Earth overtakes it in orbit. This apparent backward motion is called **retrograde** (vakri). When it ends, the planet seems to stand still for a few days, a **station**, and then moves forward again (margi, direct).\n\nJyotish treats a stationary planet as especially strong, because its influence is concentrated on one point. Saturn's direct station is traditionally read as:\n\n- **Delays easing:** matters that stalled or had to be redone during the retrograde begin to move forward.\n- **Lessons consolidated:** what the retrograde asked you to review now becomes the foundation for the next step.\n- **A good time to restart** long-term plans that were paused, with patience.\n\n## Saturn in Pisces\n\nPisces is Jupiter's water sign, a neutral sign for Saturn. Saturn here is read as discipline meeting compassion and spirituality: a time to give structure to ideals, faith and service, and for institutions such as hospitals, charities and spiritual organisations to be reorganised. It also marks the final part of a long Saturn cycle before its move into Aries, its sign of debilitation, in mid-2027.\n\n## Who is in Sade Sati and Dhaiya now\n\nSaturn's transit is read from your **Moon sign**. While Saturn is in Pisces:\n\n| Moon sign | Saturn is your… | Phase |\n|---|---|---|\n| **Aquarius** | 2nd house | **Sade Sati**, final (setting) phase |\n| **Pisces** | 1st house | **Sade Sati**, peak phase |\n| **Aries** | 12th house | **Sade Sati**, first (rising) phase |\n| **Leo** | 8th house | **Ashtama Shani** (a Dhaiya) |\n| **Sagittarius** | 4th house | **Kantaka Shani** (a Dhaiya) |\n| Taurus | 11th house | Traditionally favourable (gains) |\n| Gemini | 10th house | Career responsibility |\n| Cancer | 9th house | Questions of faith, travel, mentors |\n| Virgo | 7th house | Partnerships in focus |\n| Libra | 6th house | Traditionally favourable (overcoming rivals) |\n| Scorpio | 5th house | Children, learning, creativity need care |\n| Capricorn | 3rd house | Traditionally favourable (effort rewarded) |\n\nClassical texts say Saturn gives its best transit results in the **3rd, 6th and 11th** houses from the Moon, so Capricorn, Libra and Taurus Moon signs are traditionally in the most comfortable position.\n\nSade Sati is not a curse. It is a long period of maturing: responsibility, effort and the clearing away of what is not working. Many people achieve a great deal in it. Find your exact dates and phases with the free [Sade Sati calculator](/sade-sati-calculator).\n\n## What changes when Saturn enters Aries in 2027\n\nWhen Saturn moves into Aries on 3 June 2027, Sade Sati **ends for Aquarius**, **moves to the setting phase for Pisces**, the **peak for Aries**, and **begins for Taurus**. The Dhaiya shifts to **Virgo** (Ashtama) and **Capricorn** (Kantaka). Because Saturn returns to Pisces from October 2027 to February 2028, these shifts happen in two steps.\n\n## Saturn's transit and your dasha\n\nA transit's effect depends on your birth chart. If you are running **Saturn Mahadasha** or Antardasha, Saturn's movements are felt more strongly; read [Saturn Mahadasha](/blog/saturn-mahadasha) for the nine sub-periods. The other big shift of December 2026 is the [Rahu–Ketu transit](/blog/rahu-ketu-transit-2026), which happens six days earlier.\n\n## Practical guidance\n\n- **Restart patiently:** resume paused plans, but expect steady rather than sudden progress.\n- **Keep your routine:** Saturn rewards consistency, punctuality and honest effort.\n- **Serve:** traditional Saturday practices such as helping elders, workers and those in need, or lighting a sesame-oil lamp, are ways many people honour Saturn.\n- **No fear:** Saturn's stations happen every year. There is no need for expensive remedies or gemstones."
- },
- {
-  "slug": "saturn-in-1st-house",
-  "title": "Saturn in the 1st House: Personality and Health",
-  "seoTitle": "Saturn in 1st House: Personality, Health and Each Lagna",
-  "description": "What Saturn in the Lagna means for personality, health and life path, how its sign changes the result for each ascendant, Shasha yoga and Saturn's aspects.",
-  "category": "planets-and-houses",
-  "primaryKeyword": "saturn in 1st house",
-  "secondaryKeywords": [
-   "shani in lagna",
-   "saturn in first house",
-   "saturn in ascendant vedic",
-   "saturn in 1st house effects",
-   "saturn in lagna for each ascendant",
-   "saturn in 1st house in libra"
-  ],
-  "intent": "informational",
-  "audience": "People with Saturn in the Lagna who want a balanced reading",
-  "answer": "**Saturn in the 1st house (Lagna)** is traditionally associated with a **serious, responsible and mature personality**, a slow and steady approach to life, and an early sense of duty. Life often improves with age, as Saturn's lessons are learned. Classical texts mention a lean or wiry build and the need to care for stamina and routine. Results depend heavily on the sign: in **Libra, Capricorn or Aquarius** Saturn forms **Shasha yoga** and is strong; in **Aries** it is debilitated. From the Lagna, Saturn aspects the **3rd, 7th and 10th** houses.",
-  "published": "2026-11-16",
-  "updated": "2026-11-16",
-  "status": "published",
-  "featured": false,
-  "cover": "/blog/covers/saturn-in-1st-house.webp",
-  "coverAlt": "A dark-blue Saturn with golden rings above a calm glass bust of a person in profile, softly lit from within",
-  "tools": [
-   "/free-kundli",
-   "/ascendant-calculator",
-   "/sade-sati-calculator"
-  ],
-  "related": [
-   "saturn-in-10th-house",
-   "saturn-in-7th-house",
-   "saturn-mahadasha",
-   "saturn-direct-2026"
-  ],
-  "cta": {
-   "href": "/free-kundli",
-   "label": "Check Saturn in your chart",
-   "text": "Your free Kundli shows Saturn's sign, house, dignity and aspects"
-  },
-  "words": 887,
-  "minutes": 4,
-  "faqs": [
-   {
-    "q": "Is Saturn in the 1st house good or bad?",
-    "a": "It depends on the sign. In Libra, Capricorn or Aquarius it forms Shasha yoga and is strong; for Taurus Lagna it is the yogakaraka. In Aries it is debilitated and its lessons come with more effort."
-   },
-   {
-    "q": "What personality does Saturn in the Lagna give?",
-    "a": "Traditionally serious, responsible, patient and practical, often mature beyond one's years and increasingly respected with age."
-   },
-   {
-    "q": "Does Saturn in the 1st house affect health?",
-    "a": "Classical texts associate it with a lean build and advise care for bones, joints and stamina. These are traditional associations only; please consult a doctor for any health concern."
-   },
-   {
-    "q": "Does Saturn in the 1st house delay marriage?",
-    "a": "Saturn aspects the 7th house from the Lagna, which is traditionally linked with a serious approach to marriage and sometimes a later marriage, but the 7th lord, Venus and the dashas must also be considered."
-   },
-   {
-    "q": "Is Saturn in the Lagna a Shasha yoga?",
-    "a": "Only when Saturn is in its own sign (Capricorn or Aquarius) or exalted (Libra), since the Lagna is a kendra."
-   }
-  ],
-  "references": [
-   {
-    "title": "Brihat Parashara Hora Shastra",
-    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
-    "note": "classical source for aspects, dignities, directional strength and Pancha Mahapurusha yogas"
-   },
-   {
-    "title": "Shani",
-    "url": "https://en.wikipedia.org/wiki/Shani",
-    "note": "Saturn in Hindu tradition and astrology"
-   },
-   {
-    "title": "Ascendant",
-    "url": "https://en.wikipedia.org/wiki/Ascendant",
-    "note": "the rising sign that forms the 1st house"
-   }
-  ],
-  "body": "The 1st house is you: your body, temperament and the lens through which you meet life. When Saturn, the planet of time and discipline, sits there, it shapes the personality itself. The traditional picture is of someone who grows into their strength: serious early, steady always, and increasingly respected with age.\n\n## Saturn and the Lagna\n\nThe **1st house (Lagna, tanu bhava)** governs the body, health, vitality, personality and the general direction of life. It is both a kendra and a trikona, the most important house in the chart. See [the 12 houses](/blog/12-houses-in-vedic-astrology) for an overview.\n\nSaturn signifies discipline, patience, responsibility, endurance, simplicity and time. One technical note: Saturn gains **directional strength (dig bala) in the 7th house** and has the least of it in the 1st, which is one reason classical texts say Saturn in the Lagna works slowly and needs a good sign to shine.\n\n## The traditional reading\n\n- **Temperament:** serious, reserved, cautious, practical, dutiful; often quiet in company and reliable in commitments.\n- **Early life:** responsibility or hardship may come early, giving maturity beyond one's years.\n- **Growth with age:** many traditional authors say life becomes easier and more rewarding after the early thirties, as Saturn's results ripen.\n- **Physique and health:** classical texts describe a lean or wiry frame and advise attention to bones, joints, teeth and chronic conditions, and to maintaining regular routines and rest. (These are traditional associations, not medical predictions. Health questions belong with a doctor.)\n- **Outlook:** a long-term view; patience, persistence and a preference for substance over show.\n- **Watch-outs:** pessimism, self-criticism, isolation or rigidity if Saturn is weak or afflicted.\n\n### Shasha yoga in the Lagna\n\nWhen Saturn occupies its own sign (Capricorn, Aquarius) or exaltation (Libra) in a kendra, it forms **Shasha yoga**, one of the five Pancha Mahapurusha yogas. In the Lagna, this is traditionally associated with leadership, endurance, authority over many people and long life.\n\n## How the sign changes everything\n\nSaturn in the Lagna means Saturn is in your ascendant sign:\n\n| Lagna | Saturn in | Dignity | Houses Saturn rules | Traditional emphasis |\n|---|---|---|---|---|\n| Aries | Aries | **Debilitated** | 10th, 11th | Career and gains with struggle; check cancellation of debility |\n| Taurus | Taurus | Friendly | 9th, 10th (**yogakaraka**) | Very favourable: fortune and career centred on the self |\n| Gemini | Gemini | Friendly | 8th, 9th | Philosophical, research-minded; transformation through life |\n| Cancer | Cancer | Enemy sign | 7th, 8th | Emotional reserve; partnerships take patience |\n| Leo | Leo | Enemy sign | 6th, 7th | Hard-working, competitive; friction with authority to manage |\n| Virgo | Virgo | Friendly | 5th, 6th | Analytical, service-minded, studious |\n| Libra | Libra | **Exalted: Shasha yoga** (**yogakaraka**) | 4th, 5th | Excellent: balanced, fair, respected; property and education supported |\n| Scorpio | Scorpio | Enemy sign | 3rd, 4th | Intense, determined, private |\n| Sagittarius | Sagittarius | Neutral | 2nd, 3rd | Principled; wealth and communication through effort |\n| Capricorn | Capricorn | **Own sign: Shasha yoga** (Lagna lord) | 1st, 2nd | Strong: disciplined, ambitious, enduring |\n| Aquarius | Aquarius | **Own sign (moolatrikona): Shasha yoga** (Lagna lord) | 12th, 1st | Strong: principled, humanitarian, independent |\n| Pisces | Pisces | Neutral | 11th, 12th | Compassionate and spiritual; gains and expenses through institutions |\n\nFor **Capricorn and Aquarius** Lagnas, Saturn is the Lagna lord, so its placement in the 1st house is a strength: the chart's own ruler sits at home.\n\n## Saturn's aspects from the Lagna\n\nSaturn aspects the 3rd, 7th and 10th houses from itself. From the 1st it influences:\n\n- **the 3rd house**: courage and effort; siblings; persistent communication;\n- **the 7th house**: marriage and partnerships are taken seriously, sometimes with delay or with a mature partner (see [Saturn in the 7th house](/blog/saturn-in-7th-house));\n- **the 10th house**: career built slowly through responsibility (compare [Saturn in the 10th house](/blog/saturn-in-10th-house)).\n\n## Timing\n\n- **Saturn's Mahadasha and Antardasha** activate this placement strongly. See [Saturn Mahadasha](/blog/saturn-mahadasha).\n- **Saturn's transits**, especially Sade Sati, are felt more personally when Saturn is prominent in the birth chart. Check your current Saturn transit in [Saturn turns direct in Pisces](/blog/saturn-direct-2026) and your dates with the [Sade Sati calculator](/sade-sati-calculator).\n\n## What to check before concluding\n\n1. Saturn's **sign and dignity** (table above).\n2. **Jupiter's aspect** on the Lagna or Saturn, which softens and supports.\n3. The **Lagna lord's** strength and placement.\n4. The **Moon** and its relationship with Saturn.\n5. Whether Saturn is **retrograde** or combust."
- },
- {
-  "slug": "satyanarayan-puja-vidhi",
-  "title": "Satyanarayan Puja Vidhi and Katha, Step by Step",
-  "seoTitle": "Satyanarayan Puja Vidhi: Samagri, Steps and Katha Summary",
-  "description": "Satyanarayan puja at home: when to do it, the samagri list, step-by-step vidhi, how to make the sheera prasad, and the five chapters of the katha in brief.",
-  "category": "festivals-and-puja",
-  "primaryKeyword": "satyanarayan puja vidhi",
-  "secondaryKeywords": [
-   "satyanarayan katha",
-   "satyanarayan puja samagri list",
-   "how to do satyanarayan puja at home",
-   "satyanarayan prasad sheera",
-   "satyanarayan puja on purnima",
-   "satyanarayan vrat katha in english"
-  ],
-  "intent": "informational",
-  "audience": "Families planning a Satyanarayan puja at home, with or without a priest",
-  "answer": "**Satyanarayan puja** is a worship of **Lord Vishnu as Satyanarayan**, \"the Lord who is Truth\", performed to give thanks or mark new beginnings. It is commonly done on **Purnima** (full moon), on Ekadashi or Sankranti, or for a griha pravesh, wedding, birthday or new job. The vidhi includes **Ganesh puja**, **kalash sthapana**, **Navagraha** worship, the main **Satyanarayan puja** with offerings, reading the **five-chapter katha**, **aarti**, and sharing the **sheera prasad** made of semolina, ghee, sugar, milk and banana. It takes about two hours and can be done at home.",
-  "published": "2026-11-16",
-  "updated": "2026-11-16",
-  "status": "published",
-  "featured": false,
-  "cover": "/blog/covers/satyanarayan-puja-vidhi.webp",
-  "coverAlt": "A puja setup under a banana-leaf canopy with a brass kalash, a golden image suggesting Vishnu, sheera prasad, tulsi and diyas",
-  "tools": [
-   "/panchang",
-   "/festivals/2026",
-   "/muhurat"
-  ],
-  "related": [
-   "kartik-purnima-significance",
-   "ekadashi-vrat-rules",
-   "dashavatara",
-   "tulsi-vivah-puja-vidhi"
-  ],
-  "cta": {
-   "href": "/panchang",
-   "label": "Find the next Purnima",
-   "text": "Tithi timings and the day's Panchang for your city"
-  },
-  "words": 1150,
-  "minutes": 5,
-  "faqs": [
-   {
-    "q": "When should Satyanarayan puja be done?",
-    "a": "Most traditionally on Purnima, the full moon. It is also done on Ekadashi, Sankranti or Thursdays, and for occasions such as a griha pravesh, wedding, birthday or new job."
-   },
-   {
-    "q": "Can Satyanarayan puja be done at home without a priest?",
-    "a": "Yes. Many families perform it themselves with a printed katha and simple offerings. A priest can add Vedic mantras and guide the rituals if you prefer."
-   },
-   {
-    "q": "What is the prasad for Satyanarayan puja?",
-    "a": "Sheera (semolina halwa) made with equal parts semolina, ghee, sugar and milk, with banana, cardamom and tulsi leaves. Fruits and panchamrit are also offered."
-   },
-   {
-    "q": "How long does Satyanarayan puja take?",
-    "a": "About one and a half to two hours, including the katha."
-   },
-   {
-    "q": "Should I fast for Satyanarayan puja?",
-    "a": "Many people fast until the puja is complete and then break the fast with the prasad. It is optional; follow your family's custom and your health needs."
-   },
-   {
-    "q": "What is the main message of the Satyanarayan katha?",
-    "a": "To keep one's promises, especially to the divine, to act honestly and humbly, and to honour prasad and the people offering it, however humble."
-   }
-  ],
-  "references": [
-   {
-    "title": "Satyanarayan Puja",
-    "url": "https://en.wikipedia.org/wiki/Satyanarayan_Puja",
-    "note": "the puja, its katha and its origins"
-   },
-   {
-    "title": "Skanda Purana",
-    "url": "https://en.wikipedia.org/wiki/Skanda_Purana",
-    "note": "the Purana to which the katha is traditionally attributed"
-   },
-   {
-    "title": "Narayana",
-    "url": "https://en.wikipedia.org/wiki/Narayana",
-    "note": "Vishnu as Narayana"
-   }
-  ],
-  "body": "Ask a family in Maharashtra, Bengal, Andhra Pradesh or Odisha how they celebrated a new home or a wedding, and you will often hear: \"We did Satyanarayan puja.\" It is one of the most popular home pujas in India: flexible, welcoming to the whole family, and centred on gratitude and truthfulness. This guide gives you everything you need to perform it.\n\n## What Satyanarayan puja is\n\n**Satyanarayan** (*satya*, truth + *Narayana*, Vishnu) is Vishnu worshipped as the embodiment of truth. The puja and its katha are traditionally attributed to the Reva Khanda of the **Skanda Purana**, though many scholars consider the katha a later, much-loved addition to the Puranic literature. Its message is simple: keep your promises, honour the Lord with sincerity, and do not neglect the prasad or the vow once made.\n\n## When to perform it\n\n| Occasion | Notes |\n|---|---|\n| **Purnima** (full moon) | The most traditional day; many families do it every Purnima |\n| Ekadashi, Sankranti, Thursday | Also common |\n| Griha pravesh (new home) | Very popular |\n| Wedding, anniversary, birthday, naming ceremony | Thanksgiving |\n| New job, business, exam result, recovery | Fulfilment of a wish (mannat) |\n\nThe puja is usually done in the **evening**, though morning is also fine. Find the next Purnima in the [Panchang](/panchang), or a specific date with the [muhurat finder](/muhurat).\n\n## Samagri (what you need)\n\n| Category | Items |\n|---|---|\n| Altar | Wooden chowki, yellow or red cloth, banana stems or leaves for a mandap, rangoli |\n| Deity | Picture or idol of Satyanarayan (Vishnu); a small Ganesha idol or a betel nut for Ganesha |\n| Kalash | Copper or brass kalash with water, mango leaves, coconut with red cloth, a coin, betel nut, rice |\n| Worship | Haldi, kumkum, sandalwood paste, akshat (unbroken rice), flowers and garlands, tulsi leaves, incense, ghee lamp, camphor, betel leaves and nuts |\n| Panchamrit | Milk, curd, ghee, honey and sugar |\n| Navagraha | Nine small heaps of rice or grains, or a Navagraha picture |\n| Prasad | Sheera (recipe below), bananas and fruits, dry fruits |\n| Others | Sacred thread, janeu, small cloth for the deity, bell, conch (optional), a book or printout of the katha |\n\n## Step-by-step vidhi\n\nFamilies vary the details; a priest may add Vedic mantras. A simple home version:\n\n1. **Prepare.** Bathe, wear clean clothes, clean the space and draw a rangoli. Set up the chowki facing east or north, with a banana-leaf mandap if possible.\n2. **Achaman and sankalpa.** Sip water three times while chanting names of Vishnu, then state your intention: who is doing the puja, where, on which date, and for what purpose.\n3. **Ganesh puja.** Worship Ganesha first with water, kumkum, akshat, flowers and a sweet. (Read [the stories of Lord Ganesha](/blog/lord-ganesha-story) for why he comes first.)\n4. **Kalash sthapana.** Install the kalash on a heap of rice, invoke the holy rivers into its water, and worship it.\n5. **Navagraha puja.** Worship the nine planets on their rice heaps, asking for their goodwill.\n6. **Satyanarayan puja.** Invoke the Lord into the image and offer the traditional services: water to wash the feet and hands, panchamrit bath, clean water, cloth and sacred thread, sandalwood, akshat, flowers and tulsi, incense, lamp and the food offering (naivedya) of sheera and fruits.\n7. **Katha.** Read or listen to the five chapters of the Satyanarayan katha (summarised below). Family members sit together and listen with folded hands.\n8. **Aarti.** Perform aarti with camphor and a ghee lamp, singing *Om Jai Lakshmi Ramana* or *Om Jai Jagdish Hare*.\n9. **Prasad.** Offer the prasad, then distribute it to everyone present. Tradition stresses that **everyone should take prasad**: it is a lesson of the katha itself.\n10. **Close.** Ask forgiveness for any mistakes (kshama prarthana).\n\n## How to make the sheera prasad\n\nThe classic prasad is *sheera* (suji halwa), made in the proportion **1 : 1 : 1 : 1**:\n\n- 1 cup semolina (rava), 1 cup ghee, 1 cup sugar, 1 cup milk (some use 2 cups milk or water)\n- 1–2 ripe bananas, mashed or sliced\n- Cardamom, a few tulsi leaves, cashews and raisins\n\nRoast the semolina in ghee until fragrant and golden, add warm milk carefully, then sugar and banana, stir until it leaves the pan, and finish with cardamom, nuts and tulsi. Many families call this measure *sava* (one and a quarter) and use 1¼ of each.\n\n## The Satyanarayan katha in brief\n\nThe katha has five chapters. In the first, Lord Vishnu tells the sage **Narada** about the vrat; the rest are stories of people who kept or broke it.\n\n| Chapter | Story |\n|---|---|\n| **1** | Narada, distressed by the suffering of people on earth, asks Vishnu for a remedy. Vishnu describes the Satyanarayan vrat: worship with devotion, the katha, and prasad shared with all. |\n| **2** | A poor Brahmin of Kashi, guided by the Lord in disguise, performs the puja and becomes prosperous. A **woodcutter** sees him, performs it too, and his life improves. |\n| **3** | A **merchant** named Sadhu vows to perform the puja if he is blessed with a child. A daughter, Kalavati, is born, but he keeps postponing the vow. Misfortune follows: he and his son-in-law are falsely imprisoned. |\n| **4** | When the merchant finally performs the puja, he is freed. On his way home, he lies to the Lord in disguise about his cargo and loses it, until he repents. As his boat returns, Kalavati rushes to meet her husband **without taking the prasad**; the boat sinks, and returns only when she goes back and accepts it. |\n| **5** | **King Tungadhwaja** scorns prasad offered by humble cowherds and loses his kingdom and family; when he humbly joins their puja and takes the prasad, everything is restored. |\n\nThe chapters repeat one message in different forms: **keep your word, act with humility, and honour the sacred however humble the offering or the person offering it.**"
  },
  {
   "slug": "business-or-job-in-kundli",
@@ -7180,6 +6839,347 @@ export const ARTICLES: Article[] = [
    }
   ],
   "body": "If there is one mantra heard in every Shiva temple from Kashi to Kanyakumari, it is **Om Namah Shivaya**. Short enough for a child to learn and deep enough for a lifetime of practice, it is the central mantra of Shaiva devotion. Here is what it means and how it is chanted.\n\n## The mantra\n\n**Devanagari:** ॐ नमः शिवाय\n\n**Transliteration (IAST):** oṃ namaḥ śivāya\n\n**Pronunciation:** *Om Na-mah Shi-vaa-ya*: the \"a\" in *Shivaaya* is long.\n\n## Word-by-word meaning\n\n| Word | Meaning |\n|---|---|\n| **ॐ (Om)** | The sacred syllable, the primordial sound |\n| **नमः (namaḥ)** | Salutation, bowing; literally \"not mine\": an offering of the ego |\n| **शिवाय (śivāya)** | To Shiva; *shiva* means \"the auspicious\", \"the benevolent\", \"the kind\" |\n\n**In plain words:** *\"Om, I bow to Shiva, the auspicious one.\"*\n\nBecause *namaḥ* is sometimes read as *na mama*, \"not mine\", teachers often explain the mantra as surrendering the sense of \"I and mine\" to the divine. Since *shiva* itself means \"auspicious\", it can also be understood as bowing to all that is good and peaceful.\n\n## Where it comes from\n\nThe phrase appears in the **Shri Rudram** (Rudradhyaya), a hymn to Rudra in the **Krishna Yajurveda** (Taittiriya Samhita 4.5), in the line *namaḥ śivāya ca śivatarāya ca*: \"salutations to the auspicious one, and to the most auspicious\". The mantra sits at the centre of this hymn, which is why it is so revered.\n\nLater texts celebrate it further: the **Shiva Purana** praises the Panchakshari as the essence of the Vedas, and the **Shiva Panchakshara Stotram**, traditionally attributed to Adi Shankaracharya, devotes one verse to each of its five syllables.\n\n## The five syllables\n\nWithout Om, the mantra has exactly five syllables, giving it the name **Panchakshari** (*pancha*, five + *akshara*, syllable). Shaiva traditions, especially in South India, associate them with the five elements:\n\n| Syllable | Element (in many Shaiva traditions) |\n|---|---|\n| **Na** (न) | Earth |\n| **Ma** (म) | Water |\n| **Shi** (शि) | Fire |\n| **Vā** (वा) | Air |\n| **Ya** (य) | Space (ether) |\n\nChanting all five is understood as honouring Shiva as present in the whole of creation. The Shaiva Siddhanta tradition also teaches a subtler order, *Shivaya Namah*, and explains each syllable's deeper meaning; this is part of a long philosophical tradition rather than a single fixed rule.\n\n## How it is traditionally chanted\n\n- **Anyone may chant it.** Unlike some Vedic mantras that traditionally required initiation, Om Namah Shivaya is chanted freely by devotees everywhere.\n- **When:** at any time, and especially on **Mondays**, at **Pradosh** (dusk on the 13th lunar day), in the month of **Shravan** and through the night of **Maha Shivaratri**. Check dates in the [Panchang](/panchang) or the [Maha Shivaratri page](/festivals/2026/maha-shivaratri).\n- **How many times:** 11, 21 or **108** times on a **rudraksha mala** is common; some practitioners chant it continuously as a simple meditation.\n- **Ways to chant:** aloud (vachika), softly (upamshu) or silently in the mind (manasika); tradition considers silent repetition the most powerful.\n- **With worship:** many people offer water or bel leaves to a Shiva lingam while chanting.\n\n### A simple practice\n\n1. Sit comfortably with the spine upright, facing east or north.\n2. Take a few slow breaths.\n3. Chant *Om Namah Shivaya* steadily, letting each repetition flow into the next, moving one bead per repetition.\n4. Keep the meaning in mind: bowing, letting go, resting in what is good.\n5. Sit quietly for a minute afterwards.\n\n## Om Namah Shivaya and other Shiva mantras\n\n| Mantra | Character |\n|---|---|\n| **Om Namah Shivaya** | Devotion and surrender; for everyone, any time |\n| **Mahamrityunjaya mantra** | A Vedic prayer for protection and freedom from fear. See our [Mahamrityunjaya guide](/blog/mahamrityunjaya-mantra-meaning) |\n| **Shiva Gayatri** (*Om Tatpurushaya Vidmahe…*) | A meditation on Shiva in Gayatri form; compare the [Gayatri mantra](/blog/gayatri-mantra-meaning) |\n\nFor the meaning of Shiva's forms and symbols, read our guide to [Lord Shiva](/blog/lord-shiva-symbolism).\n\n## What people say it brings\n\nDevotees describe the mantra as calming, centring and protective, and many use it as a daily anchor. Its value is spiritual and personal; it is not a substitute for medical or psychological care when those are needed."
+ },
+ {
+  "slug": "rahu-ketu-transit-2026",
+  "title": "Rahu–Ketu Transit December 2026: Rahu in Capricorn, Ketu in Cancer",
+  "seoTitle": "Rahu Ketu Transit 2026: Capricorn–Cancer, Effects by Moon Sign",
+  "description": "Rahu enters Capricorn and Ketu Cancer on 5 December 2026 for about 18 months. Exact time, what the nodes mean, and traditional effects for each Moon sign.",
+  "category": "dasha",
+  "primaryKeyword": "rahu ketu transit 2026",
+  "secondaryKeywords": [
+   "rahu gochar 2026",
+   "rahu in capricorn transit",
+   "ketu in cancer transit",
+   "rahu ketu transit december 2026",
+   "rahu ketu transit effects on moon sign",
+   "rahu transit 2026 to 2028"
+  ],
+  "intent": "informational",
+  "audience": "Readers who follow transits for their Moon sign and want a calm, accurate guide to the node shift",
+  "answer": "**Rahu moves from Aquarius into Capricorn, and Ketu from Leo into Cancer, at 10:32 pm IST on 5 December 2026** (mean nodes, Lahiri). They stay on the **Capricorn–Cancer axis for about 18½ months, until 24 June 2028**. Rahu stands for ambition, the foreign and the unconventional; Ketu for detachment and inner work. Tradition rates the nodes' transits best in the **3rd, 6th and 11th** houses from the Moon: for Rahu that favours **Leo, Scorpio and Pisces** Moon signs, and for Ketu **Taurus, Virgo and Aquarius**.",
+  "published": "2026-11-15",
+  "updated": "2026-11-15",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/rahu-ketu-transit-2026.webp",
+  "coverAlt": "Two dark smoky orbs with violet and amber glows on opposite sides of a gold ring crossing into new zodiac segments",
+  "tools": [
+   "/gochar",
+   "/moon-sign-calculator",
+   "/kaal-sarp-dosh-calculator"
+  ],
+  "related": [
+   "mars-transit-leo-2026",
+   "saturn-mahadasha",
+   "vimshottari-dasha-explained",
+   "lagna-vs-rashi"
+  ],
+  "cta": {
+   "href": "/gochar",
+   "label": "See every transit for your Moon sign",
+   "text": "The free transit calendar shows dates and what each one means for you"
+  },
+  "words": 958,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When does Rahu enter Capricorn in 2026?",
+    "a": "On 5 December 2026 at 10:32 pm IST, using mean nodes and the Lahiri ayanamsha. Ketu enters Cancer at the same moment."
+   },
+   {
+    "q": "How long will Rahu stay in Capricorn?",
+    "a": "About 18½ months, until 24 June 2028, when Rahu moves into Sagittarius and Ketu into Gemini."
+   },
+   {
+    "q": "Which Moon signs benefit from this Rahu–Ketu transit?",
+    "a": "Traditionally Leo, Scorpio and Pisces from Rahu (6th, 3rd and 11th houses), and Taurus, Virgo and Aquarius from Ketu (3rd, 11th and 6th houses)."
+   },
+   {
+    "q": "Why do some websites give a different date?",
+    "a": "Some astrologers use the true (osculating) node instead of the mean node, and some use a different ayanamsha. The true node can be a few weeks earlier or later."
+   },
+   {
+    "q": "Is this transit dangerous?",
+    "a": "No. Node transits happen to everyone and are read as periods of change and rebalancing. Their effect depends on your birth chart and dasha, and there is no need for fear or expensive remedies."
+   }
+  ],
+  "references": [
+   {
+    "title": "Rahu",
+    "url": "https://en.wikipedia.org/wiki/Rahu",
+    "note": "Rahu in Hindu tradition and astrology"
+   },
+   {
+    "title": "Ketu (mythology)",
+    "url": "https://en.wikipedia.org/wiki/Ketu_%28mythology%29",
+    "note": "Ketu in Hindu tradition and astrology"
+   },
+   {
+    "title": "Lunar node",
+    "url": "https://en.wikipedia.org/wiki/Lunar_node",
+    "note": "the astronomy of the nodes, mean and true"
+   },
+   {
+    "title": "Phaladeepika",
+    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
+    "note": "classical source for transit results from the Moon"
+   }
+  ],
+  "body": "Every eighteen months or so, the two lunar nodes, **Rahu** and **Ketu**, change signs together. In Vedic astrology this is one of the most talked-about transits, because the nodes are linked with sudden change, obsession and release. In December 2026 they move onto the **Capricorn–Cancer axis**. Here is what that means, calmly and accurately.\n\n> **Dates by our engine:** sidereal zodiac, Lahiri ayanamsha, **mean nodes** (the traditional default). Astrologers who use the \"true\" (osculating) node may give dates that differ by a few weeks, because the true node wobbles back and forth around the mean position.\n\n## The dates\n\n| Event | Date and time (IST) |\n|---|---|\n| Rahu enters Capricorn, Ketu enters Cancer | **5 December 2026, 10:32 pm** |\n| Rahu enters Sagittarius, Ketu enters Gemini (next shift) | **24 June 2028, 1:30 am** |\n\nRahu and Ketu are always exactly opposite each other and always move backwards (retrograde) through the zodiac, which is why they go from Aquarius back into Capricorn, and from Leo back into Cancer.\n\n## What Rahu and Ketu are\n\nRahu and Ketu are not physical planets. They are the two points where the Moon's orbit crosses the Sun's apparent path: the places where eclipses happen. Jyotish treats them as **chhaya grahas** (shadow planets) with great influence.\n\n| | Rahu | Ketu |\n|---|---|---|\n| Nature | Desire, ambition, expansion, the foreign and unconventional, technology, obsession | Detachment, past patterns, spirituality, research, loss and release |\n| Mythology | The head of the asura Svarbhanu, cut off by Vishnu after he drank the nectar | The body of Svarbhanu |\n| Acts like | Saturn (in many traditions) | Mars (in many traditions) |\n\n## The Capricorn–Cancer axis\n\n- **Rahu in Capricorn**, Saturn's sign of structure, career and institutions, is traditionally read as ambition channelled into work, status and systems: a hunger for achievement and recognition.\n- **Ketu in Cancer**, the Moon's sign of home, mother and emotional security, is read as detachment from comfort zones, a review of family patterns and inner emotional work.\n\nSo the axis pulls between **public ambition and private roots**: career and the world on one side, home and feelings on the other.\n\n### Rahu–Ketu and Kaal Sarp\n\nWhen all seven other planets fall on one side of the Rahu–Ketu axis, popular astrology calls it Kaal Sarp yoga. Transits briefly create this pattern in the sky for everyone; it is not something personal to fear. For your birth chart, the free [Kaal Sarp calculator](/kaal-sarp-dosh-calculator) explains what the condition is and is not.\n\n## Effects by Moon sign\n\nTransits are read from your **Moon sign**. If you are unsure of yours, use the [Moon sign calculator](/moon-sign-calculator); our guide to [Lagna vs Rashi](/blog/lagna-vs-rashi) explains why. Classical texts say Rahu and Ketu give their best transit results in the **3rd, 6th and 11th** houses from the Moon.\n\n| Moon sign | Rahu (Capricorn) in your… | Ketu (Cancer) in your… | Traditional emphasis |\n|---|---|---|---|\n| Aries | 10th | 4th | Career ambition grows; balance work with home |\n| Taurus | 9th | **3rd (good)** | Interest in travel and new beliefs; Ketu supports courage and effort |\n| Gemini | 8th | 2nd | A time for caution in finances and speech; research and inner change |\n| Cancer | 7th | 1st | Partnerships in focus; Ketu on the Moon asks for rest and self-care |\n| Leo | **6th (good)** | 12th | Rahu helps you beat competition and clear debts; Ketu turns you inward |\n| Virgo | 5th | **11th (good)** | New interests and creativity; Ketu supports gains from past efforts |\n| Libra | 4th | 10th | Home and property themes; career direction may be reconsidered |\n| Scorpio | **3rd (good)** | 9th | Bold initiatives and communication succeed; questions of faith |\n| Sagittarius | 2nd | 8th | Family and money matters need care; deep transformation |\n| Capricorn | 1st | 7th | Strong ambition and a new self-image; patience with partners |\n| Aquarius | 12th | **6th (good)** | Travel, spending or foreign links; Ketu helps you overcome rivals and illness |\n| Pisces | **11th (good)** | 5th | Gains and networks grow; reflection on children and studies |\n\nThese are traditional tendencies, not predictions. The real effect depends on your whole chart: where Rahu and Ketu sit at birth, the houses they occupy for your Lagna, and above all your **dasha**. If you are running Rahu or Ketu Mahadasha, or the dasha of Saturn or the Moon (the lords of Capricorn and Cancer), this transit is more noticeable. See [Vimshottari dasha explained](/blog/vimshottari-dasha-explained).\n\n## How to use this period well\n\n- **Rahu's side:** set clear goals and work steadily toward them, but watch for shortcuts, overwork and impulsive decisions driven by status.\n- **Ketu's side:** make time for family, rest and reflection; let go of what no longer serves you without dramatic breaks.\n- **Eclipses:** eclipses during these 18 months fall near the Capricorn–Cancer axis; tradition treats eclipse days as times for prayer and quiet rather than new beginnings.\n- **No fear needed:** node transits happen to everyone every 18 months. They are a time to rebalance, not a threat."
+ },
+ {
+  "slug": "saturn-direct-2026",
+  "title": "Saturn Turns Direct in Pisces (December 2026): What Changes",
+  "seoTitle": "Saturn Direct December 2026 in Pisces: What It Means",
+  "description": "Saturn turns direct in Pisces on 11 December 2026. What a station means, who is in Sade Sati or Dhaiya, and what changes when Saturn enters Aries in 2027.",
+  "category": "dasha",
+  "primaryKeyword": "saturn direct 2026",
+  "secondaryKeywords": [
+   "saturn margi 2026",
+   "shani margi december 2026",
+   "saturn retrograde 2026 end",
+   "saturn in pisces 2026",
+   "sade sati 2026 which signs",
+   "shani dhaiya 2026"
+  ],
+  "intent": "informational",
+  "audience": "Readers following Saturn's transit, especially those in Sade Sati or Dhaiya",
+  "answer": "**Saturn (Shani) turns direct (margi) in Pisces at 5:57 am IST on 11 December 2026**, ending a retrograde that began on 27 July 2026. Saturn has been in sidereal Pisces since 29 March 2025 and will enter **Aries on 3 June 2027** (returning briefly to Pisces from October 2027 to February 2028). While Saturn is in Pisces, **Aquarius, Pisces and Aries** Moon signs are in **Sade Sati**, and **Leo and Sagittarius** are in **Dhaiya** (Ashtama and Kantaka Shani). A direct station is traditionally read as delayed matters starting to move again.",
+  "published": "2026-11-15",
+  "updated": "2026-11-15",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/saturn-direct-2026.webp",
+  "coverAlt": "A dark-blue Saturn with golden rings over a glowing ocean, two glass fish circling beneath and an arc of light turning forward",
+  "tools": [
+   "/sade-sati-calculator",
+   "/gochar",
+   "/moon-sign-calculator"
+  ],
+  "related": [
+   "saturn-mahadasha",
+   "rahu-ketu-transit-2026",
+   "saturn-in-10th-house",
+   "saturn-in-7th-house"
+  ],
+  "cta": {
+   "href": "/sade-sati-calculator",
+   "label": "Check your Sade Sati dates",
+   "text": "Free: all three phases for your Moon sign, with exact dates"
+  },
+  "words": 840,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When does Saturn turn direct in 2026?",
+    "a": "On 11 December 2026 at 5:57 am IST, in sidereal Pisces."
+   },
+   {
+    "q": "When did Saturn turn retrograde in 2026?",
+    "a": "On 27 July 2026, in Pisces. The retrograde lasted about four and a half months."
+   },
+   {
+    "q": "Which Moon signs are in Sade Sati in December 2026?",
+    "a": "Aquarius (setting phase), Pisces (peak) and Aries (rising phase), because Saturn is in Pisces."
+   },
+   {
+    "q": "When will Saturn enter Aries?",
+    "a": "On 3 June 2027. It returns briefly to Pisces from 20 October 2027 and re-enters Aries on 23 February 2028."
+   },
+   {
+    "q": "Is Saturn direct good or bad?",
+    "a": "Traditionally it is read as matters that were delayed starting to move forward. Its effect for you depends on Saturn's position in your birth chart and the dasha you are running."
+   }
+  ],
+  "references": [
+   {
+    "title": "Shani",
+    "url": "https://en.wikipedia.org/wiki/Shani",
+    "note": "Saturn in Hindu tradition and astrology"
+   },
+   {
+    "title": "Apparent retrograde motion",
+    "url": "https://en.wikipedia.org/wiki/Apparent_retrograde_motion",
+    "note": "why planets appear to move backwards"
+   },
+   {
+    "title": "Phaladeepika",
+    "url": "https://en.wikipedia.org/wiki/Phaladeepika",
+    "note": "classical source for transit results, including Saturn from the Moon"
+   }
+  ],
+  "body": "Saturn is the slowest planet visible to the eye, and its changes of direction are among the most closely watched events in Vedic astrology. On **11 December 2026**, Saturn ends its retrograde in Pisces and starts moving forward again. Here is what that means, who it concerns most, and what comes next.\n\n## The dates\n\n| Event | Date and time (IST) |\n|---|---|\n| Saturn entered sidereal Pisces | 29 March 2025 |\n| Saturn turned retrograde in Pisces | 27 July 2026, 12:24 am |\n| **Saturn turns direct in Pisces** | **11 December 2026, 5:57 am** |\n| Saturn enters Aries | 3 June 2027, 6:03 am |\n| Saturn (retrograde) returns to Pisces | 20 October 2027 |\n| Saturn re-enters Aries for good | 23 February 2028 |\n\nAll times are calculated by Kundli Naksha's engine (sidereal, Lahiri ayanamsha).\n\n## What \"turning direct\" means\n\nFrom Earth, every planet beyond the Sun appears to stop and move backwards for part of each year as Earth overtakes it in orbit. This apparent backward motion is called **retrograde** (vakri). When it ends, the planet seems to stand still for a few days, a **station**, and then moves forward again (margi, direct).\n\nJyotish treats a stationary planet as especially strong, because its influence is concentrated on one point. Saturn's direct station is traditionally read as:\n\n- **Delays easing:** matters that stalled or had to be redone during the retrograde begin to move forward.\n- **Lessons consolidated:** what the retrograde asked you to review now becomes the foundation for the next step.\n- **A good time to restart** long-term plans that were paused, with patience.\n\n## Saturn in Pisces\n\nPisces is Jupiter's water sign, a neutral sign for Saturn. Saturn here is read as discipline meeting compassion and spirituality: a time to give structure to ideals, faith and service, and for institutions such as hospitals, charities and spiritual organisations to be reorganised. It also marks the final part of a long Saturn cycle before its move into Aries, its sign of debilitation, in mid-2027.\n\n## Who is in Sade Sati and Dhaiya now\n\nSaturn's transit is read from your **Moon sign**. While Saturn is in Pisces:\n\n| Moon sign | Saturn is your… | Phase |\n|---|---|---|\n| **Aquarius** | 2nd house | **Sade Sati**, final (setting) phase |\n| **Pisces** | 1st house | **Sade Sati**, peak phase |\n| **Aries** | 12th house | **Sade Sati**, first (rising) phase |\n| **Leo** | 8th house | **Ashtama Shani** (a Dhaiya) |\n| **Sagittarius** | 4th house | **Kantaka Shani** (a Dhaiya) |\n| Taurus | 11th house | Traditionally favourable (gains) |\n| Gemini | 10th house | Career responsibility |\n| Cancer | 9th house | Questions of faith, travel, mentors |\n| Virgo | 7th house | Partnerships in focus |\n| Libra | 6th house | Traditionally favourable (overcoming rivals) |\n| Scorpio | 5th house | Children, learning, creativity need care |\n| Capricorn | 3rd house | Traditionally favourable (effort rewarded) |\n\nClassical texts say Saturn gives its best transit results in the **3rd, 6th and 11th** houses from the Moon, so Capricorn, Libra and Taurus Moon signs are traditionally in the most comfortable position.\n\nSade Sati is not a curse. It is a long period of maturing: responsibility, effort and the clearing away of what is not working. Many people achieve a great deal in it. Find your exact dates and phases with the free [Sade Sati calculator](/sade-sati-calculator).\n\n## What changes when Saturn enters Aries in 2027\n\nWhen Saturn moves into Aries on 3 June 2027, Sade Sati **ends for Aquarius**, **moves to the setting phase for Pisces**, the **peak for Aries**, and **begins for Taurus**. The Dhaiya shifts to **Virgo** (Ashtama) and **Capricorn** (Kantaka). Because Saturn returns to Pisces from October 2027 to February 2028, these shifts happen in two steps.\n\n## Saturn's transit and your dasha\n\nA transit's effect depends on your birth chart. If you are running **Saturn Mahadasha** or Antardasha, Saturn's movements are felt more strongly; read [Saturn Mahadasha](/blog/saturn-mahadasha) for the nine sub-periods. The other big shift of December 2026 is the [Rahu–Ketu transit](/blog/rahu-ketu-transit-2026), which happens six days earlier.\n\n## Practical guidance\n\n- **Restart patiently:** resume paused plans, but expect steady rather than sudden progress.\n- **Keep your routine:** Saturn rewards consistency, punctuality and honest effort.\n- **Serve:** traditional Saturday practices such as helping elders, workers and those in need, or lighting a sesame-oil lamp, are ways many people honour Saturn.\n- **No fear:** Saturn's stations happen every year. There is no need for expensive remedies or gemstones."
+ },
+ {
+  "slug": "saturn-in-1st-house",
+  "title": "Saturn in the 1st House: Personality and Health",
+  "seoTitle": "Saturn in 1st House: Personality, Health and Each Lagna",
+  "description": "What Saturn in the Lagna means for personality, health and life path, how its sign changes the result for each ascendant, Shasha yoga and Saturn's aspects.",
+  "category": "planets-and-houses",
+  "primaryKeyword": "saturn in 1st house",
+  "secondaryKeywords": [
+   "shani in lagna",
+   "saturn in first house",
+   "saturn in ascendant vedic",
+   "saturn in 1st house effects",
+   "saturn in lagna for each ascendant",
+   "saturn in 1st house in libra"
+  ],
+  "intent": "informational",
+  "audience": "People with Saturn in the Lagna who want a balanced reading",
+  "answer": "**Saturn in the 1st house (Lagna)** is traditionally associated with a **serious, responsible and mature personality**, a slow and steady approach to life, and an early sense of duty. Life often improves with age, as Saturn's lessons are learned. Classical texts mention a lean or wiry build and the need to care for stamina and routine. Results depend heavily on the sign: in **Libra, Capricorn or Aquarius** Saturn forms **Shasha yoga** and is strong; in **Aries** it is debilitated. From the Lagna, Saturn aspects the **3rd, 7th and 10th** houses.",
+  "published": "2026-11-15",
+  "updated": "2026-11-15",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/saturn-in-1st-house.webp",
+  "coverAlt": "A dark-blue Saturn with golden rings above a calm glass bust of a person in profile, softly lit from within",
+  "tools": [
+   "/free-kundli",
+   "/ascendant-calculator",
+   "/sade-sati-calculator"
+  ],
+  "related": [
+   "saturn-in-10th-house",
+   "saturn-in-7th-house",
+   "saturn-mahadasha",
+   "saturn-direct-2026"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "Check Saturn in your chart",
+   "text": "Your free Kundli shows Saturn's sign, house, dignity and aspects"
+  },
+  "words": 887,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Saturn in the 1st house good or bad?",
+    "a": "It depends on the sign. In Libra, Capricorn or Aquarius it forms Shasha yoga and is strong; for Taurus Lagna it is the yogakaraka. In Aries it is debilitated and its lessons come with more effort."
+   },
+   {
+    "q": "What personality does Saturn in the Lagna give?",
+    "a": "Traditionally serious, responsible, patient and practical, often mature beyond one's years and increasingly respected with age."
+   },
+   {
+    "q": "Does Saturn in the 1st house affect health?",
+    "a": "Classical texts associate it with a lean build and advise care for bones, joints and stamina. These are traditional associations only; please consult a doctor for any health concern."
+   },
+   {
+    "q": "Does Saturn in the 1st house delay marriage?",
+    "a": "Saturn aspects the 7th house from the Lagna, which is traditionally linked with a serious approach to marriage and sometimes a later marriage, but the 7th lord, Venus and the dashas must also be considered."
+   },
+   {
+    "q": "Is Saturn in the Lagna a Shasha yoga?",
+    "a": "Only when Saturn is in its own sign (Capricorn or Aquarius) or exalted (Libra), since the Lagna is a kendra."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihat Parashara Hora Shastra",
+    "url": "https://en.wikipedia.org/wiki/Brihat_Parashara_Hora_Shastra",
+    "note": "classical source for aspects, dignities, directional strength and Pancha Mahapurusha yogas"
+   },
+   {
+    "title": "Shani",
+    "url": "https://en.wikipedia.org/wiki/Shani",
+    "note": "Saturn in Hindu tradition and astrology"
+   },
+   {
+    "title": "Ascendant",
+    "url": "https://en.wikipedia.org/wiki/Ascendant",
+    "note": "the rising sign that forms the 1st house"
+   }
+  ],
+  "body": "The 1st house is you: your body, temperament and the lens through which you meet life. When Saturn, the planet of time and discipline, sits there, it shapes the personality itself. The traditional picture is of someone who grows into their strength: serious early, steady always, and increasingly respected with age.\n\n## Saturn and the Lagna\n\nThe **1st house (Lagna, tanu bhava)** governs the body, health, vitality, personality and the general direction of life. It is both a kendra and a trikona, the most important house in the chart. See [the 12 houses](/blog/12-houses-in-vedic-astrology) for an overview.\n\nSaturn signifies discipline, patience, responsibility, endurance, simplicity and time. One technical note: Saturn gains **directional strength (dig bala) in the 7th house** and has the least of it in the 1st, which is one reason classical texts say Saturn in the Lagna works slowly and needs a good sign to shine.\n\n## The traditional reading\n\n- **Temperament:** serious, reserved, cautious, practical, dutiful; often quiet in company and reliable in commitments.\n- **Early life:** responsibility or hardship may come early, giving maturity beyond one's years.\n- **Growth with age:** many traditional authors say life becomes easier and more rewarding after the early thirties, as Saturn's results ripen.\n- **Physique and health:** classical texts describe a lean or wiry frame and advise attention to bones, joints, teeth and chronic conditions, and to maintaining regular routines and rest. (These are traditional associations, not medical predictions. Health questions belong with a doctor.)\n- **Outlook:** a long-term view; patience, persistence and a preference for substance over show.\n- **Watch-outs:** pessimism, self-criticism, isolation or rigidity if Saturn is weak or afflicted.\n\n### Shasha yoga in the Lagna\n\nWhen Saturn occupies its own sign (Capricorn, Aquarius) or exaltation (Libra) in a kendra, it forms **Shasha yoga**, one of the five Pancha Mahapurusha yogas. In the Lagna, this is traditionally associated with leadership, endurance, authority over many people and long life.\n\n## How the sign changes everything\n\nSaturn in the Lagna means Saturn is in your ascendant sign:\n\n| Lagna | Saturn in | Dignity | Houses Saturn rules | Traditional emphasis |\n|---|---|---|---|---|\n| Aries | Aries | **Debilitated** | 10th, 11th | Career and gains with struggle; check cancellation of debility |\n| Taurus | Taurus | Friendly | 9th, 10th (**yogakaraka**) | Very favourable: fortune and career centred on the self |\n| Gemini | Gemini | Friendly | 8th, 9th | Philosophical, research-minded; transformation through life |\n| Cancer | Cancer | Enemy sign | 7th, 8th | Emotional reserve; partnerships take patience |\n| Leo | Leo | Enemy sign | 6th, 7th | Hard-working, competitive; friction with authority to manage |\n| Virgo | Virgo | Friendly | 5th, 6th | Analytical, service-minded, studious |\n| Libra | Libra | **Exalted: Shasha yoga** (**yogakaraka**) | 4th, 5th | Excellent: balanced, fair, respected; property and education supported |\n| Scorpio | Scorpio | Enemy sign | 3rd, 4th | Intense, determined, private |\n| Sagittarius | Sagittarius | Neutral | 2nd, 3rd | Principled; wealth and communication through effort |\n| Capricorn | Capricorn | **Own sign: Shasha yoga** (Lagna lord) | 1st, 2nd | Strong: disciplined, ambitious, enduring |\n| Aquarius | Aquarius | **Own sign (moolatrikona): Shasha yoga** (Lagna lord) | 12th, 1st | Strong: principled, humanitarian, independent |\n| Pisces | Pisces | Neutral | 11th, 12th | Compassionate and spiritual; gains and expenses through institutions |\n\nFor **Capricorn and Aquarius** Lagnas, Saturn is the Lagna lord, so its placement in the 1st house is a strength: the chart's own ruler sits at home.\n\n## Saturn's aspects from the Lagna\n\nSaturn aspects the 3rd, 7th and 10th houses from itself. From the 1st it influences:\n\n- **the 3rd house**: courage and effort; siblings; persistent communication;\n- **the 7th house**: marriage and partnerships are taken seriously, sometimes with delay or with a mature partner (see [Saturn in the 7th house](/blog/saturn-in-7th-house));\n- **the 10th house**: career built slowly through responsibility (compare [Saturn in the 10th house](/blog/saturn-in-10th-house)).\n\n## Timing\n\n- **Saturn's Mahadasha and Antardasha** activate this placement strongly. See [Saturn Mahadasha](/blog/saturn-mahadasha).\n- **Saturn's transits**, especially Sade Sati, are felt more personally when Saturn is prominent in the birth chart. Check your current Saturn transit in [Saturn turns direct in Pisces](/blog/saturn-direct-2026) and your dates with the [Sade Sati calculator](/sade-sati-calculator).\n\n## What to check before concluding\n\n1. Saturn's **sign and dignity** (table above).\n2. **Jupiter's aspect** on the Lagna or Saturn, which softens and supports.\n3. The **Lagna lord's** strength and placement.\n4. The **Moon** and its relationship with Saturn.\n5. Whether Saturn is **retrograde** or combust."
+ },
+ {
+  "slug": "satyanarayan-puja-vidhi",
+  "title": "Satyanarayan Puja Vidhi and Katha, Step by Step",
+  "seoTitle": "Satyanarayan Puja Vidhi: Samagri, Steps and Katha Summary",
+  "description": "Satyanarayan puja at home: when to do it, the samagri list, step-by-step vidhi, how to make the sheera prasad, and the five chapters of the katha in brief.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "satyanarayan puja vidhi",
+  "secondaryKeywords": [
+   "satyanarayan katha",
+   "satyanarayan puja samagri list",
+   "how to do satyanarayan puja at home",
+   "satyanarayan prasad sheera",
+   "satyanarayan puja on purnima",
+   "satyanarayan vrat katha in english"
+  ],
+  "intent": "informational",
+  "audience": "Families planning a Satyanarayan puja at home, with or without a priest",
+  "answer": "**Satyanarayan puja** is a worship of **Lord Vishnu as Satyanarayan**, \"the Lord who is Truth\", performed to give thanks or mark new beginnings. It is commonly done on **Purnima** (full moon), on Ekadashi or Sankranti, or for a griha pravesh, wedding, birthday or new job. The vidhi includes **Ganesh puja**, **kalash sthapana**, **Navagraha** worship, the main **Satyanarayan puja** with offerings, reading the **five-chapter katha**, **aarti**, and sharing the **sheera prasad** made of semolina, ghee, sugar, milk and banana. It takes about two hours and can be done at home.",
+  "published": "2026-11-15",
+  "updated": "2026-11-15",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/satyanarayan-puja-vidhi.webp",
+  "coverAlt": "A puja setup under a banana-leaf canopy with a brass kalash, a golden image suggesting Vishnu, sheera prasad, tulsi and diyas",
+  "tools": [
+   "/panchang",
+   "/festivals/2026",
+   "/muhurat"
+  ],
+  "related": [
+   "kartik-purnima-significance",
+   "ekadashi-vrat-rules",
+   "dashavatara",
+   "tulsi-vivah-puja-vidhi"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "Find the next Purnima",
+   "text": "Tithi timings and the day's Panchang for your city"
+  },
+  "words": 1150,
+  "minutes": 5,
+  "faqs": [
+   {
+    "q": "When should Satyanarayan puja be done?",
+    "a": "Most traditionally on Purnima, the full moon. It is also done on Ekadashi, Sankranti or Thursdays, and for occasions such as a griha pravesh, wedding, birthday or new job."
+   },
+   {
+    "q": "Can Satyanarayan puja be done at home without a priest?",
+    "a": "Yes. Many families perform it themselves with a printed katha and simple offerings. A priest can add Vedic mantras and guide the rituals if you prefer."
+   },
+   {
+    "q": "What is the prasad for Satyanarayan puja?",
+    "a": "Sheera (semolina halwa) made with equal parts semolina, ghee, sugar and milk, with banana, cardamom and tulsi leaves. Fruits and panchamrit are also offered."
+   },
+   {
+    "q": "How long does Satyanarayan puja take?",
+    "a": "About one and a half to two hours, including the katha."
+   },
+   {
+    "q": "Should I fast for Satyanarayan puja?",
+    "a": "Many people fast until the puja is complete and then break the fast with the prasad. It is optional; follow your family's custom and your health needs."
+   },
+   {
+    "q": "What is the main message of the Satyanarayan katha?",
+    "a": "To keep one's promises, especially to the divine, to act honestly and humbly, and to honour prasad and the people offering it, however humble."
+   }
+  ],
+  "references": [
+   {
+    "title": "Satyanarayan Puja",
+    "url": "https://en.wikipedia.org/wiki/Satyanarayan_Puja",
+    "note": "the puja, its katha and its origins"
+   },
+   {
+    "title": "Skanda Purana",
+    "url": "https://en.wikipedia.org/wiki/Skanda_Purana",
+    "note": "the Purana to which the katha is traditionally attributed"
+   },
+   {
+    "title": "Narayana",
+    "url": "https://en.wikipedia.org/wiki/Narayana",
+    "note": "Vishnu as Narayana"
+   }
+  ],
+  "body": "Ask a family in Maharashtra, Bengal, Andhra Pradesh or Odisha how they celebrated a new home or a wedding, and you will often hear: \"We did Satyanarayan puja.\" It is one of the most popular home pujas in India: flexible, welcoming to the whole family, and centred on gratitude and truthfulness. This guide gives you everything you need to perform it.\n\n## What Satyanarayan puja is\n\n**Satyanarayan** (*satya*, truth + *Narayana*, Vishnu) is Vishnu worshipped as the embodiment of truth. The puja and its katha are traditionally attributed to the Reva Khanda of the **Skanda Purana**, though many scholars consider the katha a later, much-loved addition to the Puranic literature. Its message is simple: keep your promises, honour the Lord with sincerity, and do not neglect the prasad or the vow once made.\n\n## When to perform it\n\n| Occasion | Notes |\n|---|---|\n| **Purnima** (full moon) | The most traditional day; many families do it every Purnima |\n| Ekadashi, Sankranti, Thursday | Also common |\n| Griha pravesh (new home) | Very popular |\n| Wedding, anniversary, birthday, naming ceremony | Thanksgiving |\n| New job, business, exam result, recovery | Fulfilment of a wish (mannat) |\n\nThe puja is usually done in the **evening**, though morning is also fine. Find the next Purnima in the [Panchang](/panchang), or a specific date with the [muhurat finder](/muhurat).\n\n## Samagri (what you need)\n\n| Category | Items |\n|---|---|\n| Altar | Wooden chowki, yellow or red cloth, banana stems or leaves for a mandap, rangoli |\n| Deity | Picture or idol of Satyanarayan (Vishnu); a small Ganesha idol or a betel nut for Ganesha |\n| Kalash | Copper or brass kalash with water, mango leaves, coconut with red cloth, a coin, betel nut, rice |\n| Worship | Haldi, kumkum, sandalwood paste, akshat (unbroken rice), flowers and garlands, tulsi leaves, incense, ghee lamp, camphor, betel leaves and nuts |\n| Panchamrit | Milk, curd, ghee, honey and sugar |\n| Navagraha | Nine small heaps of rice or grains, or a Navagraha picture |\n| Prasad | Sheera (recipe below), bananas and fruits, dry fruits |\n| Others | Sacred thread, janeu, small cloth for the deity, bell, conch (optional), a book or printout of the katha |\n\n## Step-by-step vidhi\n\nFamilies vary the details; a priest may add Vedic mantras. A simple home version:\n\n1. **Prepare.** Bathe, wear clean clothes, clean the space and draw a rangoli. Set up the chowki facing east or north, with a banana-leaf mandap if possible.\n2. **Achaman and sankalpa.** Sip water three times while chanting names of Vishnu, then state your intention: who is doing the puja, where, on which date, and for what purpose.\n3. **Ganesh puja.** Worship Ganesha first with water, kumkum, akshat, flowers and a sweet. (Read [the stories of Lord Ganesha](/blog/lord-ganesha-story) for why he comes first.)\n4. **Kalash sthapana.** Install the kalash on a heap of rice, invoke the holy rivers into its water, and worship it.\n5. **Navagraha puja.** Worship the nine planets on their rice heaps, asking for their goodwill.\n6. **Satyanarayan puja.** Invoke the Lord into the image and offer the traditional services: water to wash the feet and hands, panchamrit bath, clean water, cloth and sacred thread, sandalwood, akshat, flowers and tulsi, incense, lamp and the food offering (naivedya) of sheera and fruits.\n7. **Katha.** Read or listen to the five chapters of the Satyanarayan katha (summarised below). Family members sit together and listen with folded hands.\n8. **Aarti.** Perform aarti with camphor and a ghee lamp, singing *Om Jai Lakshmi Ramana* or *Om Jai Jagdish Hare*.\n9. **Prasad.** Offer the prasad, then distribute it to everyone present. Tradition stresses that **everyone should take prasad**: it is a lesson of the katha itself.\n10. **Close.** Ask forgiveness for any mistakes (kshama prarthana).\n\n## How to make the sheera prasad\n\nThe classic prasad is *sheera* (suji halwa), made in the proportion **1 : 1 : 1 : 1**:\n\n- 1 cup semolina (rava), 1 cup ghee, 1 cup sugar, 1 cup milk (some use 2 cups milk or water)\n- 1–2 ripe bananas, mashed or sliced\n- Cardamom, a few tulsi leaves, cashews and raisins\n\nRoast the semolina in ghee until fragrant and golden, add warm milk carefully, then sugar and banana, stir until it leaves the pan, and finish with cardamom, nuts and tulsi. Many families call this measure *sava* (one and a quarter) and use 1¼ of each.\n\n## The Satyanarayan katha in brief\n\nThe katha has five chapters. In the first, Lord Vishnu tells the sage **Narada** about the vrat; the rest are stories of people who kept or broke it.\n\n| Chapter | Story |\n|---|---|\n| **1** | Narada, distressed by the suffering of people on earth, asks Vishnu for a remedy. Vishnu describes the Satyanarayan vrat: worship with devotion, the katha, and prasad shared with all. |\n| **2** | A poor Brahmin of Kashi, guided by the Lord in disguise, performs the puja and becomes prosperous. A **woodcutter** sees him, performs it too, and his life improves. |\n| **3** | A **merchant** named Sadhu vows to perform the puja if he is blessed with a child. A daughter, Kalavati, is born, but he keeps postponing the vow. Misfortune follows: he and his son-in-law are falsely imprisoned. |\n| **4** | When the merchant finally performs the puja, he is freed. On his way home, he lies to the Lord in disguise about his cargo and loses it, until he repents. As his boat returns, Kalavati rushes to meet her husband **without taking the prasad**; the boat sinks, and returns only when she goes back and accepts it. |\n| **5** | **King Tungadhwaja** scorns prasad offered by humble cowherds and loses his kingdom and family; when he humbly joins their puja and takes the prasad, everything is restored. |\n\nThe chapters repeat one message in different forms: **keep your word, act with humility, and honour the sacred however humble the offering or the person offering it.**"
  },
  {
   "slug": "dashavatara",
