@@ -3,6 +3,655 @@ import type { Article } from "./types";
 
 export const ARTICLES: Article[] = [
  {
+  "slug": "bhava-chalit-chart",
+  "title": "Bhava Chalit Chart: Why a Planet Can Shift House",
+  "seoTitle": "Bhava Chalit Chart: Why a Planet Shifts House",
+  "description": "In whole-sign charts a planet's house equals its sign. The Bhava Chalit uses actual house cusps, which can move a planet one house either way.",
+  "category": "kundli-basics",
+  "primaryKeyword": "bhava chalit chart",
+  "secondaryKeywords": [
+   "bhava chalit vs lagna chart",
+   "chalit chart meaning",
+   "house cusp vedic astrology",
+   "bhava madhya",
+   "planet changing house"
+  ],
+  "intent": "informational",
+  "audience": "Readers who have seen a planet in different houses in two charts",
+  "answer": "In the **Rashi chart** most Indian astrology uses, a house *is* a sign: whatever sign rises becomes the whole 1st house, and a planet's house follows from its sign. The **Bhava Chalit** instead uses **actual house divisions** calculated from the Ascendant's exact degree, so a planet near the edge of a sign can fall into the **neighbouring house**. This is why two charts for the same birth can place a planet differently, and it is the commonest reason two astrologers disagree. The usual practice is to **read the Rashi chart and check the Chalit** before making a confident statement about a house.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/bhava-chalit-chart.webp",
+  "coverAlt": "Two overlapping glass discs slightly rotated against each other with a planet sphere near the seam, in a violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "divisional-charts-in-vedic-astrology",
+   "navamsa-chart",
+   "12-houses-in-vedic-astrology",
+   "lahiri-ayanamsha"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your chart",
+   "text": "Sign placements and house positions, calculated on your device"
+  },
+  "words": 748,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What is a Bhava Chalit chart?",
+    "a": "A chart that divides the houses from the Ascendant's exact degree, taking it as the midpoint of the 1st house, rather than treating each whole sign as a house."
+   },
+   {
+    "q": "Why does my planet show in different houses on different sites?",
+    "a": "Because one is showing the Rashi chart, where house equals sign, and the other the Bhava Chalit, where houses are calculated from the Ascendant's degree. A planet near a sign edge can fall either side."
+   },
+   {
+    "q": "Which chart should I believe?",
+    "a": "The common practice is to read the Rashi chart and check the Chalit, hedging where they disagree. Many classical practitioners use whole signs only, since the varga system is built on them."
+   },
+   {
+    "q": "When does the Chalit differ from the Rashi chart?",
+    "a": "Only for planets near the start or end of a sign, and most noticeably when the Ascendant itself is in the first or last degrees of its sign."
+   },
+   {
+    "q": "Does the Chalit need an accurate birth time?",
+    "a": "More than the Rashi chart does. House boundaries move about 1° every four minutes of birth time, so an uncertain time can change which house a planet occupies."
+   }
+  ],
+  "references": [
+   {
+    "title": "House (astrology)",
+    "url": "https://en.wikipedia.org/wiki/House_%28astrology%29",
+    "note": "Wikipedia, on house systems and how they differ."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on whole-sign houses in the Indian tradition."
+   },
+   {
+    "title": "Ascendant",
+    "url": "https://en.wikipedia.org/wiki/Ascendant",
+    "note": "Wikipedia, on the rising degree the houses are built from."
+   }
+  ],
+  "body": "You check your chart on two sites and one says Saturn is in your 10th, the other says the 9th. Neither is broken. This is what is happening.\n\n## Whole sign: the default\n\nMost Indian astrology uses **whole-sign houses**. The sign rising at birth becomes the entire 1st house, the next sign the entire 2nd, and so on. A house and a sign are the same 30° block.\n\nThe consequence is simple and convenient: **a planet's house is decided by its sign alone**. If Capricorn is your 10th house, every planet in Capricorn is in your 10th, whether at 0° or 29°.\n\nThis is the system the [Navamsa](/blog/navamsa-chart) and the other vargas assume, and it is what a standard North Indian chart draws.\n\n## Bhava Chalit: the other way\n\nThe **Bhava Chalit** — *chalit* meaning moved — does it differently. It takes the Ascendant's **exact degree** as the **midpoint** of the 1st house rather than its start, and divides the twelve houses from there.\n\nSo if your Ascendant is at **20° Aries**, the 1st house runs roughly from 5° Aries to 5° Taurus, centred on 20°. The bhava madhya — house midpoint — is the Ascendant degree itself.\n\nNow consider a planet at **2° Taurus**. In the Rashi chart it is in the 2nd house, because Taurus is the 2nd sign. In the Chalit it falls inside that 1st-house span, so it is in the **1st**.\n\nSame birth, same planet, different house.\n\n## When it matters\n\n**Only near the edges.** A planet in the middle of a sign sits in the same house in both charts. The disagreement arises when a planet is within roughly the first or last several degrees of its sign, and how many depends on where your Ascendant degree falls.\n\nTwo cases worth checking explicitly:\n\n- **An Ascendant in the first or last degrees of a sign.** This shifts every house boundary substantially and produces the largest divergence between the two charts.\n- **A planet that changes house between the two.** This is the one to look at before concluding anything about that house.\n\n## What practitioners actually do\n\nThere is no universal rule, and it is more honest to say so than to invent one. The common positions:\n\n**Read Rashi, check Chalit.** The majority approach. The sign placement governs the planet's nature and dignity; the Chalit is consulted to confirm which house's affairs it touches. Where they disagree, the reading is hedged rather than forced.\n\n**Rashi for dignity, Chalit for results.** A refinement of the same: a planet keeps the strength its sign gives it, but delivers results in the house the Chalit places it.\n\n**Whole sign only.** Many classical practitioners ignore the Chalit entirely, on the grounds that the varga system and the classical texts are built on whole signs throughout.\n\nWhat nobody serious does is pick whichever chart gives the more interesting answer.\n\n## Birth time, again\n\nThe Chalit depends on the **Ascendant's exact degree**, which moves about 1° every four minutes. A birth time uncertain by a quarter of an hour moves every house boundary by nearly 4° — enough to change which house a planet falls in.\n\nSo the Chalit is only as trustworthy as your birth time, and the same caution applies as to the finer [divisional charts](/blog/divisional-charts-in-vedic-astrology)."
+ },
+ {
+  "slug": "goddess-parvati-story",
+  "title": "Goddess Parvati: Her Forms and Her Story",
+  "seoTitle": "Goddess Parvati: Her Story, Her Forms, Her Meaning",
+  "description": "Parvati as Sati reborn, the penance that won Shiva, the making of Ganesha, and how Durga and Kali relate to her.",
+  "category": "deities-and-stories",
+  "primaryKeyword": "goddess parvati story",
+  "secondaryKeywords": [
+   "parvati and shiva story",
+   "sati reborn parvati",
+   "parvati forms durga kali",
+   "ardhanarishvara meaning",
+   "parvati tapasya"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who wants the thread connecting Parvati, Durga and Kali",
+  "answer": "**Parvati** is the daughter of the mountain Himavan, and in the Puranic account the **rebirth of Sati**, Shiva's first wife. Her central story is her **tapasya** — the austerity by which she won a Shiva withdrawn into grief and meditation, having chosen him and refused every alternative. She is the mother of **Ganesha**, whom she made herself, and of **Kartikeya**. **Durga** and **Kali** are understood as her forms, emerging when force is required. With Lakshmi and Saraswati she completes the **Tridevi**.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/goddess-parvati-story.webp",
+  "coverAlt": "A glass mountain peak with a small lit lamp at its summit and a golden trident resting against it, in a violet night",
+  "tools": [
+   "/festivals/2027",
+   "/panchang"
+  ],
+  "related": [
+   "durga-mahishasura-story",
+   "goddess-lakshmi-story",
+   "goddess-saraswati-story",
+   "navratri-puja-vidhi"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Navratri, Shivaratri and every date for your city"
+  },
+  "words": 845,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "Is Parvati the same as Sati?",
+    "a": "In the Puranic account Parvati is Sati reborn, as the daughter of the mountain Himavan, after Sati gives up her body at Daksha's sacrifice."
+   },
+   {
+    "q": "How did Parvati marry Shiva?",
+    "a": "By tapasya. Desire, sent in the form of Kama, failed and was burned to ash. She then undertook austerity on the mountain, matching Shiva's own discipline, and he accepted her."
+   },
+   {
+    "q": "Are Durga and Kali forms of Parvati?",
+    "a": "They are generally understood as forms she takes when force is required — Durga emerging against Mahishasura, and Kali from Durga's forehead in battle. Regional traditions vary in how strictly they separate them."
+   },
+   {
+    "q": "Why did Parvati create Ganesha?",
+    "a": "To guard her door while she bathed, Shiva being absent. She made him from the turmeric paste of her own body, which is why he is hers first and a doorkeeper by origin."
+   },
+   {
+    "q": "What does Ardhanarishvara mean?",
+    "a": "The form in which Shiva and Parvati share one body, divided down the middle — the statement that neither is complete without the other."
+   }
+  ],
+  "references": [
+   {
+    "title": "Parvati",
+    "url": "https://en.wikipedia.org/wiki/Parvati",
+    "note": "Wikipedia, on the goddess, her stories and her forms."
+   },
+   {
+    "title": "Sati (Hindu goddess)",
+    "url": "https://en.wikipedia.org/wiki/Sati_%28Hindu_goddess%29",
+    "note": "Wikipedia, on her previous birth and the Shakti Pithas."
+   },
+   {
+    "title": "Ardhanarishvara",
+    "url": "https://en.wikipedia.org/wiki/Ardhanarishvara",
+    "note": "Wikipedia, on the composite form."
+   }
+  ],
+  "body": "Parvati is the connective figure of the Shaiva tradition: Sati before her, Durga and Kali from her, Ganesha and Kartikeya after her. Here is the thread.\n\n## Sati, first\n\nThe story starts before Parvati. **Sati**, daughter of Daksha, marries Shiva against her father's wishes. Daksha holds a great sacrifice and pointedly does not invite them. Sati goes anyway, is humiliated, and gives up her body in the sacrificial fire.\n\nShiva's grief is the hinge of the whole cycle. He carries her body across the world until Vishnu's discus cuts it into pieces, which fall to earth as the **Shakti Pithas** — the places where the goddess is worshipped, scattered across the subcontinent. Then he withdraws into meditation and stops participating in the world.\n\n## The mountain's daughter\n\nSati is reborn as **Parvati**, daughter of **Himavan**, the personified Himalaya, and Mena. The name means simply *of the mountain*.\n\nShe knows from childhood whom she will marry. The gods, needing a son of Shiva to lead them against the asura Taraka, send **Kama**, god of desire, to wake Shiva with an arrow. Shiva opens his third eye and burns Kama to ash — which is the point of the episode: desire alone cannot reach him.\n\nSo Parvati takes the other route.\n\n## The tapasya\n\nShe goes to the mountain and performs **austerity** — the same discipline Shiva himself practises. She gives up comfort, then food, then even fallen leaves, which earns her the name **Aparna**, she who took not even a leaf.\n\nIn the best-known telling, Shiva comes disguised as a young brahmin and argues against himself: he is an ascetic, he wanders, he keeps bad company, he smears himself with ash. Parvati refuses the argument entirely and will not hear him criticised. He reveals himself and accepts her.\n\nWhat the story is saying is fairly plain. She does not win him by beauty, persuasion or the intervention of gods — all of which are tried and fail. She wins him by meeting him on his own ground.\n\n## Ganesha\n\nThe other story everyone knows. Parvati, wanting privacy while bathing and with Shiva absent, makes a boy from the turmeric paste of her own body and sets him to guard the door.\n\nShiva returns, is refused entry by a child he does not know, and in anger beheads him. Parvati's grief and fury are such that Shiva sends his ganas to bring the head of the first creature they find facing north — an elephant.\n\nTwo things are usually taken from it. [Ganesha](/blog/ganesh-mantra-meaning) belongs to Parvati first; he is her making, not Shiva's. And he is a doorkeeper by origin, which is why he still stands at the threshold of every undertaking.\n\nHer other son is **Kartikeya**, Murugan in the South, who leads the divine army against Taraka — the purpose the gods had in mind all along.\n\n## Durga, Kali and the Tridevi\n\nThe relationship is one of **forms rather than separate deities**, though regional traditions differ on how firmly.\n\n**Durga** emerges when the gods' own powers prove insufficient against [Mahishasura](/blog/durga-mahishasura-story) — the combined radiance of all of them taking shape as a warrior.\n\n**Kali** emerges, in the best-known account, from Durga's own forehead in the heat of battle. Where Durga is controlled force, Kali is force without restraint.\n\nBoth are understood as what Parvati becomes when the situation requires it. The gentle mountain daughter and the figure on the battlefield are the same, which is the whole point of the arrangement.\n\nWith **Lakshmi** and **Saraswati** she forms the **Tridevi**, paired with Shiva as Shiva-Shakti — and in the **Ardhanarishvara** image the two share one body, split down the middle, neither complete alone.\n\n## Where she is worshipped\n\n**Navratri**, in her Durga form. **Maha Shivaratri**, with Shiva, which many keep as the night of their marriage. **Teej** and **Gangaur** in North and West India, kept by women for marital wellbeing and explicitly recalling her tapasya. **Hartalika Teej** re-enacts it directly."
+ },
+ {
+  "slug": "jupiter-transit-cancer-2027",
+  "title": "Jupiter Returns to Exalted Cancer (January 2027): What It Means",
+  "seoTitle": "Jupiter in Cancer 2027: Exalted, and What It Brings",
+  "description": "Jupiter re-enters Cancer on 25 January 2027, its sign of exaltation, and stays until June. The dates, what exaltation means, and a note per Moon sign.",
+  "category": "dasha",
+  "primaryKeyword": "jupiter transit cancer 2027",
+  "secondaryKeywords": [
+   "guru gochar 2027",
+   "jupiter in cancer exalted",
+   "jupiter transit 2027 effects",
+   "brihaspati gochar cancer"
+  ],
+  "intent": "informational",
+  "audience": "Readers tracking the 2027 transits from their own Moon sign",
+  "answer": "**Jupiter re-enters Cancer on Monday 25 January 2027** (1:28 am IST), the sign of its **exaltation**, and stays there until **Saturday 26 June 2027**, when it returns to Leo. It arrives retrograde, having turned back on 13 December 2026, and **turns direct on Tuesday 13 April 2027** while still in Cancer. An exalted Jupiter is the single most benign transit in the classical repertoire, and its **aspects reach the 5th, 7th and 9th** from wherever it sits — the widest of any graha — so it touches three houses as well as the one it occupies.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/jupiter-transit-cancer-2027.webp",
+  "coverAlt": "A large golden banded planet glowing above a glass crescent bowl of water on a lit pedestal in a starry violet sky",
+  "tools": [
+   "/gochar",
+   "/free-kundli",
+   "/panchang"
+  ],
+  "related": [
+   "mars-retrograde-2027",
+   "transits-2027-vedic-astrology",
+   "jupiter-mahadasha",
+   "gajakesari-yoga"
+  ],
+  "cta": {
+   "href": "/gochar",
+   "label": "See the 2027 transits",
+   "text": "Every sign change and station, counted from your own Moon"
+  },
+  "words": 754,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "When does Jupiter enter Cancer in 2027?",
+    "a": "Monday 25 January 2027 at 1:28 am IST. It stays in Cancer until Saturday 26 June 2027."
+   },
+   {
+    "q": "Why is Jupiter exalted in Cancer?",
+    "a": "Each graha has one sign of maximum strength. Jupiter signifies expansion and wisdom, and Cancer is a sign of nurture, so classical texts read the pairing as a planet given room to do what it does."
+   },
+   {
+    "q": "Which signs benefit most from Jupiter in Cancer?",
+    "a": "Cancer Moons, with exalted Jupiter on their own sign; Virgo Moons, with it in the 11th of gains; and Scorpio Moons, with it in the 9th of fortune."
+   },
+   {
+    "q": "Is Jupiter retrograde during this transit?",
+    "a": "It arrives retrograde, having turned back on 13 December 2026, and turns direct on Tuesday 13 April 2027 while still in Cancer."
+   },
+   {
+    "q": "Which houses does Jupiter affect from Cancer?",
+    "a": "Four: the house Cancer occupies, and the 5th, 7th and 9th from it. Jupiter has the widest aspect of any graha."
+   }
+  ],
+  "references": [
+   {
+    "title": "Brihaspati",
+    "url": "https://en.wikipedia.org/wiki/Brihaspati",
+    "note": "Wikipedia, on Jupiter as a graha."
+   },
+   {
+    "title": "Exaltation (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Exaltation_%28astrology%29",
+    "note": "Wikipedia, on exaltation and debilitation."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on gochara and reading transits from the Moon."
+   }
+  ],
+  "body": "Jupiter spends about a year in each sign, so an exalted Jupiter comes round roughly once every twelve. 2027 gets five months of it.\n\n## The dates\n\n| Event | Date |\n|---|---|\n| Jupiter turns retrograde in Leo | Sunday 13 December 2026 |\n| **Jupiter re-enters Cancer** | **Monday 25 January 2027**, 1:28 am IST |\n| **Jupiter turns direct, in Cancer** | **Tuesday 13 April 2027** |\n| Jupiter returns to Leo | Saturday 26 June 2027 |\n| Jupiter enters Virgo | Friday 26 November 2027 |\n\nNote the shape. Jupiter had already moved into Leo in late 2026; the retrograde pulls it **back** into Cancer for five months before it moves forward again. This is a return, not a first arrival, and that is typical — an exaltation is often visited twice because of retrograde motion.\n\n## What exaltation means\n\nEach graha has one sign where it is held to be strongest — **uchcha**, exalted — and one opposite where it is weakest. Jupiter's exaltation is **Cancer**; its debilitation is Capricorn.\n\nThe reasoning given is temperamental fit. Jupiter signifies wisdom, generosity and growth; Cancer is the Moon's sign, read for nourishment, home and feeling. A planet of expansion placed in a sign of nurture has room to do what it does.\n\nThis is a **transit**, not a birth placement. It does not rewrite your chart. What it does is light up the house of your chart that Cancer occupies, for five months.\n\n## Jupiter's reach\n\nThis is the part that makes a Jupiter transit worth tracking. Every graha aspects the 7th from itself. Jupiter additionally aspects the **5th and the 9th** — so from Cancer it touches:\n\n- the house Cancer occupies in your chart,\n- the **5th** from it,\n- the **7th** from it,\n- the **9th** from it.\n\nFour houses, not one. That reach is why classical texts read Jupiter's influence as protection rather than merely benefit.\n\n## By Moon sign\n\nCount from your **Moon sign**, as gochara is read in Indian astrology. Jupiter is in Cancer from 25 January to 26 June 2027.\n\n- **Aries** — 4th house. Home, property and the mother. A good stretch for buying or settling a house.\n- **Taurus** — 3rd. Courage, communication, short travel, siblings.\n- **Gemini** — 2nd. Savings and family finances; also speech.\n- **Cancer** — 1st. Jupiter exalted on your own sign: the most favourable placement of the set. Health and standing both improve.\n- **Leo** — 12th. Expense, rest and foreign matters. The classical caution is spending, but an exalted Jupiter in the 12th is read kindly — the expenditure tends to be worthwhile.\n- **Virgo** — 11th. Gains and income. One of the two best placements here.\n- **Libra** — 10th. Career and public standing.\n- **Scorpio** — 9th. Fortune, teachers, travel and belief. The other of the two best.\n- **Sagittarius** — 8th. The most demanding, though exaltation softens it considerably.\n- **Capricorn** — 7th. Partnership and marriage. A traditional window for weddings.\n- **Aquarius** — 6th. Competition, debts and health; good for clearing rather than for starting.\n- **Pisces** — 5th. Children, creativity and study.\n\nThese are leanings. A transit is read against the whole chart, and your running [dasha](/blog/jupiter-mahadasha) matters more than any single transit.\n\n## What it is traditionally used for\n\nAn exalted Jupiter transit is one of the windows classical texts name for **marriage, starting formal study, and beginning anything you want to last**. It is also the condition under which [Gajakesari Yoga](/blog/gajakesari-yoga) is said to be most active for those who have it.\n\nThe honest caveat: five months is a season, not a guarantee. Jupiter opens doors; nothing in the tradition says you do not have to walk through them."
+ },
+ {
+  "slug": "lakshmi-mantra",
+  "title": "Lakshmi Mantras and Their Meaning",
+  "seoTitle": "Lakshmi Mantras: The Main Ones, Explained",
+  "description": "The main Lakshmi mantras word by word — the bija mantra, Mahalakshmi Ashtakam opening, the Lakshmi Gayatri — and when they are traditionally chanted.",
+  "category": "mantras",
+  "primaryKeyword": "lakshmi mantra",
+  "secondaryKeywords": [
+   "om shreem mahalakshmiyei namaha meaning",
+   "lakshmi bija mantra",
+   "lakshmi gayatri mantra",
+   "mahalakshmi ashtakam meaning"
+  ],
+  "intent": "informational",
+  "audience": "Anyone who chants these at Diwali or daily",
+  "answer": "The most used Lakshmi mantras are the **bija mantra** *Om Shreem Mahalakshmiyei Namaha*, built on the seed syllable **shreem**; the opening of the **Mahalakshmi Ashtakam**, *Namastestu Mahamaye*; and the **Lakshmi Gayatri**. *Shreem* is her seed syllable and also the word *shri* — prosperity, radiance, the honorific before a name. They are chanted on a **108-bead mala**, traditionally on **Fridays** and at **Diwali**, and nothing in any source makes a purchase part of the practice.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/lakshmi-mantra.webp",
+  "coverAlt": "A strand of golden beads coiled beside a glass lotus and a lit lamp on dark stone in a violet night",
+  "tools": [
+   "/panchang",
+   "/festivals/2027"
+  ],
+  "related": [
+   "lakshmi-puja-vidhi",
+   "goddess-lakshmi-story",
+   "ganesh-mantra-meaning",
+   "om-namo-bhagavate-vasudevaya-meaning"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "See today's panchang",
+   "text": "Tithi, nakshatra and the day's timings for your city"
+  },
+  "words": 629,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What does Om Shreem Mahalakshmiyei Namaha mean?",
+    "a": "Om, the primordial sound; shreem, Lakshmi's seed syllable, built from shri meaning prosperity and radiance; Mahalakshmiyei, to the great Lakshmi; namaha, I bow."
+   },
+   {
+    "q": "What is the shreem bija?",
+    "a": "Her seed syllable — a sound held to carry the deity in compressed form. Unusually among bijas it has a clear root: shri, meaning prosperity, auspiciousness and the honorific before a name."
+   },
+   {
+    "q": "Which day is best for Lakshmi mantras?",
+    "a": "Friday is traditionally her day, and Diwali night is when they are most widely chanted. No source makes either a requirement."
+   },
+   {
+    "q": "How many times should they be chanted?",
+    "a": "Japa is traditionally counted on a 108-bead mala. No fixed total is required, and specific numbers sold as guaranteed outcomes are not supported by the sources."
+   },
+   {
+    "q": "Why does the Ashtakam describe Lakshmi with Vishnu's weapons?",
+    "a": "Because it addresses her as inseparable from him. The conch, discus and mace are his attributes, and the hymn uses them to place her alongside him rather than apart."
+   }
+  ],
+  "references": [
+   {
+    "title": "Lakshmi",
+    "url": "https://en.wikipedia.org/wiki/Lakshmi",
+    "note": "Wikipedia, on the deity and her worship."
+   },
+   {
+    "title": "Gayatri Mantra",
+    "url": "https://en.wikipedia.org/wiki/Gayatri_Mantra",
+    "note": "Wikipedia, on the metre the deity Gayatris follow."
+   },
+   {
+    "title": "Bīja",
+    "url": "https://en.wikipedia.org/wiki/B%C4%ABja",
+    "note": "Wikipedia, on seed syllables."
+   }
+  ],
+  "body": "Lakshmi has more mantras in circulation than almost any deity, and more of them sold. Here are the main ones and what the words actually say.\n\n## The bija mantra\n\n> ॐ श्रीं महालक्ष्म्यै नमः\n\n*Om Shreem Mahalakshmiyei Namaha*\n\n- **Om** — the primordial sound.\n- **Shreem** — her **bija**, or seed syllable. A bija carries no dictionary meaning; it is a sound held to hold the deity in compressed form. But *shreem* is built from **shri**, and that word does mean something: prosperity, radiance, auspiciousness. It is the *shri* placed before a name as an honorific, and the *shri* in Shri Lakshmi.\n- **Mahalakshmiyei** — to Mahalakshmi, the great Lakshmi, in the dative.\n- **Namaha** — I bow.\n\n*Om, shreem, I bow to Mahalakshmi.* This is the standard japa mantra and the one most often chanted on a mala.\n\n## The Mahalakshmi Ashtakam\n\nAn eight-verse hymn attributed to the Padma Purana, where Indra praises her. It opens:\n\n> नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते।\n> शङ्खचक्रगदाहस्ते महालक्ष्मि नमोऽस्तु ते॥\n\n*Namastestu Mahamaye, Shripithe Surapujite*\n*Shankhachakragadahaste, Mahalakshmi namostute*\n\n- **Namastestu Mahamaye** — salutations to you, great Maya.\n- **Shripithe** — seated on the seat of shri.\n- **Surapujite** — worshipped by the gods.\n- **Shankha-chakra-gada-haste** — holding the conch, the discus and the mace.\n- **Mahalakshmi namostute** — Mahalakshmi, salutations to you.\n\nWorth noticing: the attributes here are **Vishnu's** — conch, discus, mace. The hymn is addressing her as inseparable from him rather than as a separate figure.\n\n## The Lakshmi Gayatri\n\n> ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि।\n> तन्नो लक्ष्मीः प्रचोदयात्॥\n\n*Om Mahalakshmyai cha vidmahe, Vishnupatnyai cha dhimahi, Tanno Lakshmih prachodayat*\n\nThe standard Gayatri pattern: *may we know* Mahalakshmi, *may we meditate on* the consort of Vishnu, *may that Lakshmi impel us*. Every deity has one in this form, built on the same three verbs.\n\n## When they are chanted\n\n**Friday** is traditionally her day. **Diwali night**, during the [Lakshmi puja](/blog/lakshmi-puja-vidhi), is when households that chant only once a year do so. Some keep a daily count on a mala of 108.\n\nNo initiation is required and no particular time is prescribed beyond these customs.\n\n## A word about what is sold around them\n\nLakshmi mantras attract more commerce than any others — counted packages, specific numbers of repetitions sold as guaranteed, yantras priced to match, and \"activated\" malas.\n\nNone of that is in the sources. The Ashtakam is a hymn of praise; the bija mantra is a devotional formula. Neither is a transaction, and the [stories about Lakshmi](/blog/goddess-lakshmi-story) consistently make the opposite point — she is called *chanchala*, restless, and is said to leave where she is not honoured, which is a statement about conduct rather than about expenditure.\n\nKundli Naksha sells no remedies, mantras or yantras, and nothing in a chart requires one."
+ },
+ {
+  "slug": "navratri-puja-vidhi",
+  "title": "Navratri: The Nine Forms of Durga and the Daily Puja",
+  "seoTitle": "Navratri Puja Vidhi: The Nine Forms, Day by Day",
+  "description": "The nine nights of Navratri with the form worshipped each day, the 2027 dates for both Chaitra and Sharad, and the ghatasthapana that opens it.",
+  "category": "festivals-and-puja",
+  "primaryKeyword": "navratri puja vidhi",
+  "secondaryKeywords": [
+   "nine forms of durga",
+   "navratri 2027 dates",
+   "ghatasthapana vidhi",
+   "navdurga names",
+   "kanya pujan"
+  ],
+  "intent": "informational",
+  "audience": "Anyone keeping Navratri at home, including for the first time",
+  "answer": "**Navratri** is nine nights for the nine forms of Durga, the **Navadurga**, kept four times a year of which two are widely observed. In 2027, **Chaitra Navratri begins Wednesday 7 April** and **Sharad Navratri begins Thursday 30 September**, with **Durga Ashtami on Thursday 7 October** and **Dussehra on Saturday 9 October**. It opens with **ghatasthapana**, the installing of a pot, at a prescribed hour on the first morning, and closes with **kanya pujan** and the immersion. Each day has its own form, colour and offering.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/navratri-puja-vidhi.webp",
+  "coverAlt": "Nine small glass lamps in an arc before a brass kalash sprouting barley shoots, warm light in a violet night",
+  "tools": [
+   "/festivals/2027",
+   "/panchang",
+   "/muhurat"
+  ],
+  "related": [
+   "durga-mahishasura-story",
+   "goddess-lakshmi-story",
+   "goddess-saraswati-story",
+   "lakshmi-puja-vidhi"
+  ],
+  "cta": {
+   "href": "/festivals/2027",
+   "label": "See the 2027 festival calendar",
+   "text": "Every date, calculated for your city"
+  },
+  "words": 770,
+  "minutes": 4,
+  "faqs": [
+   {
+    "q": "When is Navratri 2027?",
+    "a": "Chaitra Navratri begins Wednesday 7 April 2027. Sharad Navratri begins Thursday 30 September, with Durga Ashtami on 7 October and Dussehra on Saturday 9 October."
+   },
+   {
+    "q": "What is ghatasthapana?",
+    "a": "The installing of a water pot in a bed of soil sown with barley, on the first morning of Navratri, within a prescribed window during Pratipada. The barley sprouts over the nine days."
+   },
+   {
+    "q": "What are the nine forms of Durga?",
+    "a": "Shailaputri, Brahmacharini, Chandraghanta, Kushmanda, Skandamata, Katyayani, Kalaratri, Mahagauri and Siddhidatri — one for each night."
+   },
+   {
+    "q": "What is kanya pujan?",
+    "a": "Nine young girls, standing for the nine forms, invited on Ashtami or Navami, their feet washed, fed puri, chana and halwa, and given a small gift."
+   },
+   {
+    "q": "How many Navratris are there in a year?",
+    "a": "Four — Chaitra, Sharad and two gupta Navratris in Magha and Ashadha. Sharad, in autumn, is the most widely observed."
+   }
+  ],
+  "references": [
+   {
+    "title": "Navaratri",
+    "url": "https://en.wikipedia.org/wiki/Navaratri",
+    "note": "Wikipedia, on the festival and its four occurrences."
+   },
+   {
+    "title": "Navadurga",
+    "url": "https://en.wikipedia.org/wiki/Navadurga",
+    "note": "Wikipedia, on the nine forms."
+   },
+   {
+    "title": "Vijayadashami",
+    "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+    "note": "Wikipedia, on the tenth day."
+   }
+  ],
+  "body": "Nine nights, nine forms, and a sequence most households learn by doing. Here it is set out in order.\n\n## Navratri 2027\n\n| | Begins | Ends |\n|---|---|---|\n| **Chaitra Navratri** | Wednesday 7 April 2027 | Ram Navami, nine days later |\n| **Sharad Navratri** | Thursday 30 September 2027 | Dussehra, Saturday 9 October |\n| Durga Ashtami | Thursday 7 October 2027 | |\n\nThere are four Navratris in the year — Chaitra, Sharad, and two *gupta* or hidden ones in Magha and Ashadha kept mainly by practitioners. Sharad, in autumn, is the one most widely observed.\n\n## Ghatasthapana: how it opens\n\nThe first morning begins with **ghatasthapana** — the installing of the pot — and it is timed. The prescribed window is the first third of the day, during **Pratipada**, avoiding the Chitra nakshatra and the Vaidhriti yoga; where that fails, **Abhijit muhurta** around midday is used instead. The exact window depends on your sunrise, so check the [panchang](/panchang) for your city.\n\nWhat is set up:\n\n- A bed of **clean soil** in a wide clay dish, sown with **barley seeds** — the *jau*, which will sprout over the nine days and is read as the harvest.\n- A **kalash** of water with mango leaves and a coconut, placed in the soil.\n- A red thread round the pot, and an image of Durga behind it.\n- An **akhand jyoti**, a lamp kept burning for all nine days, in households that keep one.\n\nThe sprouting barley is the oldest part of the whole festival. Navratri is a harvest rite underneath the theology.\n\n## The nine forms, day by day\n\n| Day | Form | What she is | Colour |\n|---|---|---|---|\n| 1 | **Shailaputri** | Daughter of the mountain | Yellow |\n| 2 | **Brahmacharini** | The ascetic, in penance | Green |\n| 3 | **Chandraghanta** | Bearing the crescent bell | Grey |\n| 4 | **Kushmanda** | Who made the cosmic egg | Orange |\n| 5 | **Skandamata** | Mother of Skanda | White |\n| 6 | **Katyayani** | Born of the sage Katyayana | Red |\n| 7 | **Kalaratri** | The dark night; the fiercest form | Royal blue |\n| 8 | **Mahagauri** | The radiant white one | Pink |\n| 9 | **Siddhidatri** | Giver of perfections | Purple |\n\nThe sequence has a shape worth noticing. It moves from a daughter, through an ascetic, through increasingly fierce forms to **Kalaratri** on the seventh — and then resolves into **Mahagauri**, radiant and calm, and **Siddhidatri**, who gives. Fierceness at the centre, not at the end.\n\nColour lists vary between regions and newspapers; the forms do not.\n\n## The daily puja\n\nShort, and the same each day with the form's name changed:\n\n1. Bath, and light the lamp.\n2. Water the barley.\n3. Offer water, roli, rice, flowers and incense to the kalash and the image.\n4. Say the day's form's name and offer the day's bhog.\n5. **Durga Saptashati** or the Durga Chalisa where the household reads it.\n6. Aarti, morning and evening.\n\nMany keep a fast — fruit, milk, and the permitted flours such as kuttu and singhara. Onion, garlic and grain are set aside.\n\n## Ashtami, Navami and kanya pujan\n\nThe eighth and ninth days carry the most weight. **Durga Ashtami** falls on Thursday 7 October 2027, and in many households is when the **Sandhi puja** is performed, at the join between Ashtami and Navami.\n\n**Kanya pujan** is kept on Ashtami or Navami: nine young girls, and traditionally one boy, are invited, their feet washed, and they are fed **puri, chana and halwa** and given a small gift. They stand for the nine forms. It is the part of Navratri children remember.\n\n## Dussehra\n\nSharad Navratri closes on the tenth day, **Vijayadashami** — Saturday 9 October 2027. In the North the effigies of Ravana burn; in Bengal the immersion closes Durga Puja; in the South it is Ayudha Puja, when tools and instruments are honoured.\n\nThe [story behind the nine nights](/blog/durga-mahishasura-story) — Durga and Mahishasura — is what the tenth day celebrates the end of."
+ },
+ {
+  "slug": "pancha-mahapurusha-yoga",
+  "title": "Pancha Mahapurusha Yogas: Ruchaka, Bhadra, Hamsa, Malavya, Shasha",
+  "seoTitle": "Pancha Mahapurusha Yogas: The Five, Explained",
+  "description": "The five great-person yogas form when Mars, Mercury, Jupiter, Venus or Saturn sits in a kendra in its own or exalted sign. The conditions and what cancels them.",
+  "category": "yogas-and-doshas",
+  "primaryKeyword": "pancha mahapurusha yoga",
+  "secondaryKeywords": [
+   "ruchaka yoga",
+   "bhadra yoga",
+   "hamsa yoga",
+   "malavya yoga",
+   "shasha yoga meaning"
+  ],
+  "intent": "informational",
+  "audience": "Readers checking whether their chart forms one of the five",
+  "answer": "The **Pancha Mahapurusha Yogas** — five \"great person\" combinations — form when one of the **five tara grahas** (Mars, Mercury, Jupiter, Venus, Saturn) sits in a **kendra from the Lagna** (1st, 4th, 7th, 10th) **and** is in its **own sign or exalted**. Both conditions must hold. They are **Ruchaka** (Mars), **Bhadra** (Mercury), **Hamsa** (Jupiter), **Malavya** (Venus) and **Shasha** (Saturn). The Sun and Moon form none, and the nodes none. They are **uncommon but not rare** — roughly one chart in six carries at least one.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/pancha-mahapurusha-yoga.webp",
+  "coverAlt": "Five glowing spheres of different tints standing in a row on tall glass plinths of equal height in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/kundli-pro"
+  ],
+  "related": [
+   "raj-yoga-in-kundli",
+   "gajakesari-yoga",
+   "budhaditya-yoga",
+   "dhan-yoga"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See the yogas in your chart",
+   "text": "Every classical combination your chart forms, free"
+  },
+  "words": 750,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "What are the Pancha Mahapurusha Yogas?",
+    "a": "Five combinations formed when Mars, Mercury, Jupiter, Venus or Saturn sits in a kendra from the Lagna and is simultaneously in its own sign or exalted. They are Ruchaka, Bhadra, Hamsa, Malavya and Shasha."
+   },
+   {
+    "q": "Why do the Sun and Moon not form one?",
+    "a": "The luminaries are treated separately in classical texts and are excluded from this set. Rahu and Ketu are excluded too, since they own no signs and cannot meet the dignity condition."
+   },
+   {
+    "q": "Are these yogas rare?",
+    "a": "Roughly one chart in six carries at least one, so uncommon rather than rare. Two or three in a single chart is genuinely unusual."
+   },
+   {
+    "q": "What cancels a Mahapurusha yoga?",
+    "a": "Combustion is the main one, along with heavy affliction from malefics and debilitation of the same planet in the Navamsa. A weak Lagna lord limits what any of them deliver."
+   },
+   {
+    "q": "Which is the best of the five?",
+    "a": "Hamsa, formed by Jupiter, is generally counted the most benign. Which is most useful depends entirely on the life in question."
+   }
+  ],
+  "references": [
+   {
+    "title": "Pancha Mahapurusha Yoga",
+    "url": "https://en.wikipedia.org/wiki/Pancha_Mahapurusha_Yoga",
+    "note": "Wikipedia, on the five combinations."
+   },
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on kendras, dignity and combustion."
+   },
+   {
+    "title": "Exaltation (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Exaltation_%28astrology%29",
+    "note": "Wikipedia, on exaltation and own signs."
+   }
+  ],
+  "body": "Of all the named yogas, these five have the clearest conditions and the least room for argument. Either a planet is in a kendra in its own or exalted sign, or it is not.\n\n## The two conditions\n\n**One.** The planet is in a **kendra from the Lagna** — the 1st, 4th, 7th or 10th house. These are the pillar houses, the strongest positions by house.\n\n**Two.** The planet is in its **own sign** or **exalted**. This is strength by sign.\n\nBoth. A planet exalted in the 6th forms nothing; a planet in a kendra in a neutral sign forms nothing. The yoga is specifically the coincidence of positional and dignity strength.\n\nOnly the five **tara grahas** qualify. The Sun and Moon are excluded — the luminaries are treated separately in classical texts — and Rahu and Ketu own no signs, so they cannot meet the second condition.\n\n## The five\n\n| Yoga | Planet | Own signs | Exalted in |\n|---|---|---|---|\n| **Ruchaka** | Mars | Aries, Scorpio | Capricorn |\n| **Bhadra** | Mercury | Gemini, Virgo | Virgo |\n| **Hamsa** | Jupiter | Sagittarius, Pisces | Cancer |\n| **Malavya** | Venus | Taurus, Libra | Pisces |\n| **Shasha** | Saturn | Capricorn, Aquarius | Libra |\n\nMercury is the one oddity: Virgo is both its own sign and its exaltation, which is unique among the grahas.\n\n## What each is read for\n\n**Ruchaka — Mars.** Physical courage, command, a direct manner. Classical descriptions give a strong build and a willingness to lead from the front. Read for soldiers, surgeons, engineers, athletes.\n\n**Bhadra — Mercury.** Intelligence, articulacy and quickness. Read for scholars, writers, traders and anyone whose work is analysis. *Bhadra* means auspicious or good.\n\n**Hamsa — Jupiter.** Wisdom, generosity and moral standing. The *hamsa* is the swan, and the yoga is read for teachers, advisers and people others go to for judgement. Generally counted the most benign of the five.\n\n**Malavya — Venus.** Beauty, refinement, comfort and artistic skill. Read for the arts, design, and a life with ease in it.\n\n**Shasha — Saturn.** Authority through endurance. Read for administrators, people who run large organisations, and those whose position is built slowly and does not easily come apart.\n\n## What cancels or weakens them\n\nThe conditions are clear, but presence is not everything:\n\n- **Combustion.** A planet too close to the Sun is burnt, and most practitioners discount a combust Mahapurusha yoga.\n- **Affliction.** Heavy aspects from malefics, or the planet hemmed between two of them, reduce it.\n- **Debilitation in the Navamsa.** A planet exalted in D1 but debilitated in the [D9](/blog/navamsa-chart) is the standard picture of a promise that does not survive scrutiny. This applies here as much as anywhere.\n- **A weak Lagna lord.** The person has to act. A great yoga in a chart whose Lagna lord is in poor shape tends to describe potential rather than achievement.\n\n## How common are they?\n\nWorth stating honestly. For any single planet: four kendras of twelve houses, and roughly three of twelve signs qualify as own-or-exalted. That is about one chance in twelve per planet, across five planets — so **roughly one chart in six carries at least one**.\n\nUncommon, then, but far from the mark of a once-in-a-generation figure that the name *mahapurusha* suggests. Two or three in one chart is genuinely unusual.\n\n## Timing\n\nAs always, a yoga surfaces in the **dasha and antardasha of the planet forming it**. A Shasha yoga in a chart whose Saturn period runs from 50 to 69 describes a life that comes good late — which is exactly how Saturn is read anyway."
+ },
+ {
+  "slug": "property-in-kundli",
+  "title": "Property and House Purchase in Astrology",
+  "seoTitle": "Property in a Kundli: The 4th House and Its Lord",
+  "description": "Property is read from the 4th house, Mars as karaka and the D4 chart. What indicates ownership, what delays it, and when a purchase is timed.",
+  "category": "life-questions",
+  "primaryKeyword": "property in kundli",
+  "secondaryKeywords": [
+   "4th house property astrology",
+   "house purchase yoga",
+   "mars karaka land",
+   "d4 chaturthamsha chart",
+   "own house yoga kundli"
+  ],
+  "intent": "informational",
+  "audience": "Anyone weighing a property purchase and curious what the chart says",
+  "answer": "Property is read from the **4th house** and its lord, from **Mars** as the natural karaka of land, and from the **D4 Chaturthamsha**, the divisional chart made by cutting each sign into four. Ownership is indicated when the **4th lord is strong and well placed**, especially connected with the **Lagna lord** or with the **11th**. **Timing** comes from the dasha of the 4th lord or of Mars, and from Jupiter's transit over the 4th. **Saturn** involved with the 4th is the commonest signature of delay — not denial.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/property-in-kundli.webp",
+  "coverAlt": "A small glass house glowing warmly on a golden plinth with a key beside it in a starry violet sky",
+  "tools": [
+   "/free-kundli",
+   "/muhurat",
+   "/kundli-pro"
+  ],
+  "related": [
+   "griha-pravesh-muhurat-2027",
+   "wealth-in-kundli",
+   "dhan-yoga",
+   "divisional-charts-in-vedic-astrology"
+  ],
+  "cta": {
+   "href": "/free-kundli",
+   "label": "See your 4th house",
+   "text": "Your chart with every house, lord and divisional chart, free"
+  },
+  "words": 722,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "Which house is for property in a kundli?",
+    "a": "The 4th, along with its lord. Mars is the natural karaka of land, and the D4 Chaturthamsha is the divisional chart read specifically for fixed assets."
+   },
+   {
+    "q": "What is the yoga for owning a house?",
+    "a": "Most commonly a strong, well-placed 4th lord connected with the Lagna lord or the 11th lord. An exchange of signs between them is the strongest form."
+   },
+   {
+    "q": "Does Saturn in the 4th mean I will never own property?",
+    "a": "No. Saturn there is read as delay — property arriving later than hoped and being kept once it does. Many people with this placement buy in their forties."
+   },
+   {
+    "q": "When is the right time to buy?",
+    "a": "Timing comes from the dasha of the 4th lord or of Mars, and from Jupiter transiting or aspecting the 4th house. The chart gives the window, not the deal."
+   },
+   {
+    "q": "Is the muhurat for buying the same as for moving in?",
+    "a": "No. Buying and griha pravesh are separate calculations with different rules, and griha pravesh has its own date list."
+   }
+  ],
+  "references": [
+   {
+    "title": "Hindu astrology",
+    "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+    "note": "Wikipedia, on the twelve houses and their significations."
+   },
+   {
+    "title": "Mangala",
+    "url": "https://en.wikipedia.org/wiki/Mangala",
+    "note": "Wikipedia, on Mars as the karaka of land."
+   },
+   {
+    "title": "Dasha (astrology)",
+    "url": "https://en.wikipedia.org/wiki/Dasha_%28astrology%29",
+    "note": "Wikipedia, on how combinations are timed."
+   }
+  ],
+  "body": "\"Will I own a house?\" is asked of charts more than almost anything except marriage. The reading is reasonably well defined; the timing is where it actually lives.\n\n## What is read\n\n**The 4th house.** Home, land, buildings, vehicles, the mother, and the sense of having a place. The primary house for this question.\n\n**The 4th lord.** Where it sits and how strong it is. This matters more than what occupies the 4th.\n\n**Mars.** The natural karaka of land and immovable property for everyone, whatever the chart. Also of construction.\n\n**The D4 Chaturthamsha.** Each sign cut into four parts of 7°30', read specifically for property and fixed assets, in the way the [D9](/blog/navamsa-chart) is read for marriage. Worth checking when the birth chart is ambiguous.\n\n**The 2nd and 11th**, for whether the money is there. A strong 4th with no [wealth combination](/blog/wealth-in-kundli) describes someone who wants a house and cannot fund one.\n\n## What indicates ownership\n\n- The **4th lord strong and dignified**, especially in a kendra or trikona.\n- A connection between the **4th lord and the Lagna lord** — the person and the property.\n- The **4th lord with the 11th lord**, read as acquisition through gains.\n- **Mars strong**, particularly in the 4th, in Aries, Scorpio or exalted in Capricorn.\n- Benefics in or aspecting the 4th.\n- A **parivartana** — the 4th lord and another lord exchanging signs — which is the strongest form of connection.\n\n## What indicates delay\n\nStated carefully, because this is where readings go wrong.\n\n**Saturn** connected to the 4th — in it, ruling it, or aspecting it — is the commonest signature of a late purchase. Saturn is the graha of delay and of things built slowly, and classical texts read it here as property that arrives later than hoped and is kept once it does. That is **delay, not denial**, and the distinction matters: a great many people with Saturn on the 4th own houses in their forties.\n\n**The 4th lord in the 6th, 8th or 12th** is read as property that comes with complication — a dispute, a loan, a long process.\n\n**Rahu with the 4th** often shows as property far from where you were born, or acquired unconventionally.\n\n## Timing\n\nA chart shows capacity; the **dasha** shows when. The periods usually watched:\n\n- The **4th lord's** mahadasha or antardasha.\n- **Mars's** period, as karaka of land.\n- Periods of planets sitting in the 4th.\n\nFor transits, **Jupiter crossing the 4th house or aspecting it** is the classical window, and our [gochar page](/gochar) tracks it. Jupiter is in Cancer for five months of 2027, which puts it on the 4th for Aries Moons.\n\nIf you are picking a date to move in rather than to buy, that is a muhurat question — the [2027 griha pravesh dates](/blog/griha-pravesh-muhurat-2027) are a separate calculation.\n\n## What the chart will not tell you\n\nNot a price, not a locality, not whether a specific deal is sound. Those are matters of money, law and survey, and a birth chart has nothing to say about any of them.\n\nWhat it describes is whether owning tends to come early or late, easily or through process, and which stretches of life are more favourable. Use it for patience and timing, not for due diligence."
+ },
+ {
+  "slug": "sankashti-chaturthi-2027",
+  "title": "Sankashti Chaturthi Dates 2027",
+  "seoTitle": "Sankashti Chaturthi 2027: All Dates and Moonrise Rule",
+  "description": "Every Sankashti Chaturthi in 2027, why the fast is broken at moonrise and not sunset, and why October's is kept as Karva Chauth instead.",
+  "category": "panchang-and-muhurat",
+  "primaryKeyword": "sankashti chaturthi 2027",
+  "secondaryKeywords": [
+   "sankashti chaturthi dates 2027",
+   "sankat chauth 2027",
+   "angarki chaturthi 2027",
+   "sankashti moonrise time"
+  ],
+  "intent": "informational",
+  "audience": "Anyone keeping the monthly Ganesha fast",
+  "answer": "**Sankashti Chaturthi** is the **Krishna Paksha Chaturthi**, the fourth day of the waning moon, kept as a fast for Ganesha once each lunar month. In 2027 there are **twelve**, but only **eleven carry the name** — the **Ashwin** one, on **Monday 18 October 2027**, is kept as **Karva Chauth** instead. The fast is broken **at moonrise**, not at sunset, which is what distinguishes it from most other vrats. A Sankashti falling on a **Tuesday** is **Angarki Chaturthi** and is considered the most significant of the year.",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "status": "published",
+  "featured": false,
+  "cover": "/blog/covers/sankashti-chaturthi-2027.webp",
+  "coverAlt": "A rising crescent moon above a golden modak on a glass plate with a small lit lamp, in a violet night sky",
+  "tools": [
+   "/panchang",
+   "/festivals/2027",
+   "/muhurat"
+  ],
+  "related": [
+   "purnima-2027",
+   "amavasya-2027",
+   "masik-shivaratri-2027",
+   "ganesh-mantra-meaning"
+  ],
+  "cta": {
+   "href": "/panchang",
+   "label": "Check moonrise for your city",
+   "text": "Tithi, moonrise and the day's timings wherever you are"
+  },
+  "words": 627,
+  "minutes": 3,
+  "faqs": [
+   {
+    "q": "How many Sankashti Chaturthis are there in 2027?",
+    "a": "Twelve, one per lunar month. Eleven are kept under that name; the Ashwin one, on 18 October, is kept as Karva Chauth."
+   },
+   {
+    "q": "When is Angarki Chaturthi 2027?",
+    "a": "Tuesday 22 June 2027, the only Sankashti of the year falling on a Tuesday. Angaraka is Mars, whose day Tuesday is."
+   },
+   {
+    "q": "When is the Sankashti fast broken?",
+    "a": "After moonrise, once arghya has been offered to the moon — not at sunset. Moonrise on a Krishna Chaturthi is usually between 8 and 10 pm and varies widely by city."
+   },
+   {
+    "q": "Why is October missing from some Sankashti lists?",
+    "a": "It is not missing. The Ashwin Chaturthi is kept as Karva Chauth, so lists often file it under that name instead."
+   },
+   {
+    "q": "What is offered to Ganesha on Sankashti?",
+    "a": "Modak, durva grass, red flowers and sindoor. Durva in particular is singled out in the stories as valued above costlier offerings."
+   }
+  ],
+  "references": [
+   {
+    "title": "Sankashti Chaturthi",
+    "url": "https://en.wikipedia.org/wiki/Sankashti_Chaturthi",
+    "note": "Wikipedia, on the observance and the moonrise rule."
+   },
+   {
+    "title": "Karva Chauth",
+    "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+    "note": "Wikipedia, on the Ashwin observance."
+   },
+   {
+    "title": "Ganesha",
+    "url": "https://en.wikipedia.org/wiki/Ganesha",
+    "note": "Wikipedia, on the deity and his offerings."
+   }
+  ],
+  "body": "The monthly Ganesha fast is the one vrat whose ending time you genuinely have to look up, because moonrise moves more than sunset does.\n\n## Sankashti Chaturthi 2027\n\n| Month | Date | Day |\n|---|---|---|\n| January | 25 January 2027 | Monday |\n| February | 24 February 2027 | Wednesday |\n| March | 25 March 2027 | Thursday |\n| April | 24 April 2027 | Saturday |\n| May | 23 May 2027 | Sunday |\n| June | 22 June 2027 | **Tuesday — Angarki** |\n| July | 22 July 2027 | Thursday |\n| August | 20 August 2027 | Friday |\n| September | 19 September 2027 | Sunday |\n| October | 18 October 2027 | Monday — kept as **Karva Chauth** |\n| November | 17 November 2027 | Wednesday |\n| December | 16 December 2027 | Thursday |\n\nCalculated for Delhi. Because the observance depends on **moonrise**, the date can shift by a day for cities well east or west, and the timing shifts by considerably more.\n\n## Why the October one has another name\n\nThe Chaturthi of the month of **Ashwin** is the same tithi as every other Sankashti, but it is kept across North India as **Karva Chauth** — the fast married women keep for their husbands, broken after sighting the moon through a sieve.\n\nIt is the same calculation and the same moonrise rule. Only the observance around it differs, which is why a list of Sankashti dates will often show eleven entries and a gap where October should be. There is no missing month; it is simply filed under the name everyone knows it by.\n\n## The moonrise rule\n\nMost vrats are broken at sunset or the next sunrise. Sankashti is broken **after the moon has risen and been offered water** — *arghya*.\n\nThis matters practically. Moonrise on a Krishna Chaturthi is late — typically somewhere between 8 and 10 pm — and it varies by up to an hour and a half across India on the same date. A Delhi time is not a Chennai time.\n\nThe sequence on the day:\n\n- Fast from sunrise, usually phalahar — fruit, milk, and the permitted flours — rather than nirjala.\n- Ganesha puja in the evening, with **durva grass**, red flowers and **modak**.\n- Wait for moonrise. Offer arghya to the moon, then to Ganesha.\n- Break the fast.\n\nOur [panchang](/panchang) gives moonrise for your own city, which is the one number this fast actually needs.\n\n## Angarki Chaturthi\n\nWhen Sankashti falls on a **Tuesday** it is **Angarki Chaturthi**. *Angaraka* is Mars, whose day Tuesday is, and the combination is held to be especially powerful — one tradition says a single Angarki observed properly carries the merit of a year of Sankashtis.\n\n**In 2027 Angarki falls on Tuesday 22 June.** There is only one.\n\n## What is offered\n\n**Modak** above all — the steamed dumpling that is Ganesha's own sweet. **Durva**, the three-bladed grass, which tradition says he values above elaborate offerings. Red flowers and sindoor.\n\nNothing expensive is required. Durva grass grows by the roadside, and that is the offering the stories single out."
+ },
+ {
   "slug": "budhaditya-yoga",
   "title": "Budhaditya Yoga: Sun and Mercury Together",
   "seoTitle": "Budhaditya Yoga: What Sun and Mercury Together Give",
