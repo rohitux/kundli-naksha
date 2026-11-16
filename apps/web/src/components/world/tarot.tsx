@@ -7,6 +7,7 @@ import { useNow } from "@/lib/use-now";
 import { Input } from "@/components/ui/primitives";
 import { DECK, type Drawn, draw, hashString, seeded, SPREADS, SUIT_INFO, type YesNo } from "@/lib/world/tarot";
 import { Chip, Eyebrow, Headline, ShareButton, useStamp, WPanel } from "./kit";
+import { TarotAiReading } from "./tarot-ai";
 import { FlipCard, TarotBack } from "./tarot-card";
 
 const FAN = 15;
@@ -147,7 +148,7 @@ export function TarotReading() {
             </div>
             <div className="mt-5 flex flex-wrap justify-center gap-4 sm:gap-6">
               {cards.map((d, k) => (
-                <div key={d.card.id} className="flex flex-col items-center gap-2">
+                <div key={d.card.id} className="deal-card flex flex-col items-center gap-2" style={{ ["--i" as string]: k }}>
                   <FlipCard card={d.card} reversed={d.reversed} revealed={revealed > k} size={cards.length > 1 ? "md" : "lg"} />
                   <span className="text-micro font-semibold tracking-wide text-ink-3 uppercase">{spread.positions[k]}</span>
                 </div>
@@ -180,6 +181,7 @@ export function TarotReading() {
               </WPanel>
             ))}
           </div>
+          <TarotAiReading cards={cards} spread={spread} question={question} />
           <p className="text-caption text-ink-3">Tarot is a tool for reflection. The cards are shuffled at random; what matters is what they help you notice.</p>
         </div>
       ) : null}

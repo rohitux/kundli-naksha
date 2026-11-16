@@ -1070,7 +1070,48 @@ a,
     inset 0 0 0 0.42em rgb(245 196 81 / 0.4);
   color: #f6eedc;
 }
-.tarot-inner { display: flex; height: 100%; flex-direction: column; padding: 0.75em 0.7em 0.6em; }
+
+/* The back is one generated image for the whole deck. */
+.tarot-back {
+  background: #120b30 url("/tarot/card-back.webp") center / cover no-repeat;
+  box-shadow:
+    0 0 0 1px rgb(245 196 81 / 0.45),
+    0 14px 30px -12px rgb(20 8 60 / 0.6);
+}
+
+/* Corner flourishes on the face, so a drawn card reads as the same object as
+   the back. Gradients rather than an icon: four short gold rules per corner. */
+.tarot-face::before {
+  content: "";
+  position: absolute;
+  inset: 0.5em;
+  border-radius: 0.45em;
+  pointer-events: none;
+  background:
+    linear-gradient(to right, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 0 0 / 100% 1px no-repeat,
+    linear-gradient(to left, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 100% 0 / 100% 1px no-repeat,
+    linear-gradient(to right, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 0 100% / 100% 1px no-repeat,
+    linear-gradient(to left, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 100% 100% / 100% 1px no-repeat,
+    linear-gradient(to bottom, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 0 0 / 1px 100% no-repeat,
+    linear-gradient(to bottom, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 100% 0 / 1px 100% no-repeat,
+    linear-gradient(to top, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 0 100% / 1px 100% no-repeat,
+    linear-gradient(to top, rgb(245 196 81 / 0.55) 0 1.1em, transparent 1.1em) 100% 100% / 1px 100% no-repeat;
+}
+.tarot-inner { position: relative; display: flex; height: 100%; flex-direction: column; padding: 0.75em 0.7em 0.6em; }
+/* Moon-phase rule under the name: a waxing row of gold dots. */
+.tarot-inner::after {
+  content: "";
+  display: block;
+  height: 0.3em;
+  margin: 0.32em auto 0;
+  width: 4.2em;
+  background:
+    radial-gradient(circle, rgb(245 196 81 / 0.35) 40%, transparent 45%) 0 50% / 20% 100% no-repeat,
+    radial-gradient(circle, rgb(245 196 81 / 0.6) 42%, transparent 47%) 25% 50% / 20% 100% no-repeat,
+    radial-gradient(circle, rgb(245 196 81 / 0.95) 46%, transparent 52%) 50% 50% / 20% 100% no-repeat,
+    radial-gradient(circle, rgb(245 196 81 / 0.6) 42%, transparent 47%) 75% 50% / 20% 100% no-repeat,
+    radial-gradient(circle, rgb(245 196 81 / 0.35) 40%, transparent 45%) 100% 50% / 20% 100% no-repeat;
+}
 .tarot-art { position: relative; display: grid; flex: 1; place-items: center; }
 .tarot-halo {
   position: absolute;
@@ -1112,6 +1153,19 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
 .card-fan .fan-card:focus-visible { transform: translateX(-50%) rotate(var(--a)) translateY(-18px); }
 .card-fan .fan-card:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 0.9em; }
 @keyframes fan-in { from { opacity: 0; transform: translateX(-50%) rotate(0deg) translateY(20px); } }
+
+/* Cards deal onto the table: each one tips up from flat and settles, a beat
+   after the one before it. --i is the card's index in the spread. */
+.deal-card {
+  animation: deal-in 640ms var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 90ms);
+  transform-origin: 50% 130%;
+}
+@keyframes deal-in {
+  from { opacity: 0; transform: perspective(900px) translateY(-72px) rotateX(65deg) scale(0.92); }
+  60%  { opacity: 1; }
+  to   { opacity: 1; transform: perspective(900px) translateY(0) rotateX(0deg) scale(1); }
+}
 
 .deck-card { transform: translate(calc(var(--i) * 2px), calc(var(--i) * -2px)); }
 .deck-shuffle .deck-card { animation: deck-riffle 360ms var(--ease-in-out) 3; animation-delay: calc(var(--i) * 60ms); }
@@ -1187,7 +1241,7 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
 
 @media (prefers-reduced-motion: reduce) {
   .flip-card .flip-side { transition: none; }
-  .card-fan .fan-card, .deck-shuffle .deck-card, .answer-stamp, .meter-fill, .num-medallion, .step-chip, .letter-tile, .animal-medal, .passport-stamp.is-stamped, .loshu-cell, .chart-wheel .wheel-planet, .hd-center, .flip-card.is-flipped .tarot-face { animation: none; }
+  .card-fan .fan-card, .deal-card, .deck-shuffle .deck-card, .answer-stamp, .meter-fill, .num-medallion, .step-chip, .letter-tile, .animal-medal, .passport-stamp.is-stamped, .loshu-cell, .chart-wheel .wheel-planet, .hd-center, .flip-card.is-flipped .tarot-face { animation: none; }
   .chart-wheel .aspect-line { animation: none; stroke-dashoffset: 0; }
 }
 

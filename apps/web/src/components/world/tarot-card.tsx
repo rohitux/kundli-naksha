@@ -74,22 +74,13 @@ export function TarotFace({ card, reversed = false, size = "md", className }: { 
   );
 }
 
+/**
+ * The shared card back. The artwork is a single generated image in the house
+ * style (deep indigo, gold sun medallion, starfield), used for every card, so
+ * one asset covers the whole deck however many cards are on screen.
+ */
 export function TarotBack({ size = "md", className }: { size?: "sm" | "md" | "lg"; className?: string }) {
-  return (
-    <div className={cx("tarot-back", `tarot-${size}`, className)} aria-hidden>
-      <svg viewBox="0 0 100 160" className="size-full">
-        <rect x="6" y="6" width="88" height="148" rx="8" fill="none" stroke="rgb(245 196 81 / 0.55)" strokeWidth="1.2" />
-        <rect x="11" y="11" width="78" height="138" rx="5" fill="none" stroke="rgb(245 196 81 / 0.25)" strokeWidth="0.8" />
-        <circle cx="50" cy="80" r="22" fill="none" stroke="rgb(245 196 81 / 0.6)" strokeWidth="1" />
-        <circle cx="50" cy="80" r="14" fill="none" stroke="rgb(245 196 81 / 0.35)" strokeWidth="0.8" />
-        <path d="M50 52v56M22 80h56M30 60l40 40M70 60 30 100" stroke="rgb(245 196 81 / 0.22)" strokeWidth="0.6" />
-        <path d="M50 70a10 10 0 1 0 6 18 8 8 0 1 1-6-18Z" fill="rgb(245 196 81 / 0.85)" />
-        {[[20, 24], [80, 24], [20, 136], [80, 136], [50, 22], [50, 138]].map(([x, y]) => (
-          <path key={`${x}-${y}`} d={`M${x} ${y! - 3}l1 2 2 1-2 1-1 2-1-2-2-1 2-1Z`} fill="rgb(245 196 81 / 0.7)" />
-        ))}
-      </svg>
-    </div>
-  );
+  return <div className={cx("tarot-back", `tarot-${size}`, className)} aria-hidden />;
 }
 
 /** A card that flips from back to face when `revealed` turns true. */

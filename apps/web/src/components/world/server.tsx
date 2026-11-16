@@ -20,6 +20,7 @@ import { ANGEL, angelBySlug, DIGIT, reduceKeep, digitSum } from "@/lib/world/num
 import { cardBySlug, DECK, SUIT_INFO } from "@/lib/world/tarot";
 import { compatibility, ELEMENT_INFO, MODALITY_INFO, pairSlug, parsePair, WPLANETS, WSIGNS } from "@/lib/world/zodiac";
 import { Passport } from "./kit";
+import { TarotLibrary } from "./tarot-library";
 import { TarotFace } from "./tarot-card";
 import { WorldIcon } from "./world-icon";
 
@@ -281,7 +282,6 @@ export async function HoroscopeSignBody({ slug }: { slug: string }) {
 export const tarotIndexMeta = (): Metadata => pageMeta({ title: "Tarot Card Meanings: All 78 Cards, Upright and Reversed", description: "The meaning of every tarot card, upright and reversed: the 22 Major Arcana and the Wands, Cups, Swords and Pentacles, for love, career and yes-or-no questions.", path: "/tarot-card-meanings", absolute: true });
 
 export function TarotIndexBody() {
-  const groups = [{ id: "major", name: "Major Arcana", theme: "life's big themes and turning points" }, ...(Object.keys(SUIT_INFO) as Array<keyof typeof SUIT_INFO>).map((k) => ({ id: k, name: SUIT_INFO[k].name, theme: SUIT_INFO[k].theme }))];
   return (
     <SitePage crumbs={[{ name: "Tarot Reading", href: "/tarot-reading" }, { name: "Card meanings", href: "/tarot-card-meanings" }]} jsonLd={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Tarot Reading", path: "/tarot-reading" }, { name: "Card meanings", path: "/tarot-card-meanings" }])]}>
       <PageIntro eyebrow="All 78 cards" title="Tarot card meanings" art={<ToolGlyph t={tool("/tarot-reading")} size={84} />} tone="var(--violet)">
@@ -290,20 +290,7 @@ export function TarotIndexBody() {
           Draw a free reading →
         </Link>
       </PageIntro>
-      {groups.map((g) => (
-        <Section key={g.id} title={`${g.name}: ${g.theme}`}>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
-            {DECK.filter((c) => c.suit === g.id).map((c) => (
-              <Link key={c.slug} href={`/tarot-card-meanings/${c.slug}`} className="group flex flex-col items-center gap-2 text-center">
-                <span className="transition-transform group-hover:-translate-y-1">
-                  <TarotFace card={c} size="sm" className="!h-[124px] !w-[78px] !text-[8.5px]" />
-                </span>
-                <span className="text-caption font-semibold">{c.name}</span>
-              </Link>
-            ))}
-          </div>
-        </Section>
-      ))}
+      <TarotLibrary />
       <RelatedTools hrefs={["/tarot-reading", "/yes-or-no-tarot", "/angel-numbers", "/dream-meaning", "/horoscope", "/palm-reading"]} />
     </SitePage>
   );
