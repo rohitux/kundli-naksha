@@ -18,8 +18,6 @@ const GROUPS: Array<{ id: Suit; name: string; theme: string }> = [
 
 export function TarotLibrary() {
   const [suit, setSuit] = useState<Suit>("major");
-  const group = GROUPS.find((g) => g.id === suit)!;
-  const cards = DECK.filter((c) => c.suit === suit);
 
   return (
     <section className="mt-10">
@@ -34,26 +32,37 @@ export function TarotLibrary() {
         </div>
       </div>
 
-      <h2 className="mt-8 text-center text-[1.6rem] font-semibold tracking-tight sm:text-[2rem]">{group.name}</h2>
-      <p className="mx-auto mt-1 max-w-prose text-center text-body text-ink-3">
-        {group.id === "major" ? "The 22 Major cards carry the deck's biggest lessons and turning points." : `The 14 ${group.name} cards cover ${group.theme}.`}
-      </p>
+      {/* Every suit is rendered and only the inactive ones are hidden, rather
+          than rendered on demand. Conditional rendering put 56 of the 78 card
+          links behind a click, which left them with no crawlable link from
+          their own index. */}
+      {GROUPS.map((g) => {
+        const on = g.id === suit;
+        return (
+          <div key={g.id} hidden={!on} aria-hidden={!on}>
+            <h2 className="mt-8 text-center text-[1.6rem] font-semibold tracking-tight sm:text-[2rem]">{g.name}</h2>
+            <p className="mx-auto mt-1 max-w-prose text-center text-body text-ink-3">
+              {g.id === "major" ? "The 22 Major cards carry the deck's biggest lessons and turning points." : `The 14 ${g.name} cards cover ${g.theme}.`}
+            </p>
 
-      <div className="mt-7 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-4 lg:grid-cols-7">
-        {cards.map((c, i) => (
-          <Link
-            key={c.slug}
-            href={`/tarot-card-meanings/${c.slug}`}
-            className="deal-card group flex flex-col items-center gap-2 text-center"
-            style={{ ["--i" as string]: Math.min(i, 13) }}
-          >
-            <span className="transition-transform duration-200 group-hover:-translate-y-1.5">
-              <TarotFace card={c} size="sm" className="!h-[124px] !w-[78px] !text-[8.5px]" />
-            </span>
-            <span className="text-caption font-semibold">{c.name}</span>
-          </Link>
-        ))}
-      </div>
+            <div className="mt-7 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-4 lg:grid-cols-7">
+              {DECK.filter((c) => c.suit === g.id).map((c, i) => (
+                <Link
+                  key={c.slug}
+                  href={`/tarot-card-meanings/${c.slug}`}
+                  className={`group flex flex-col items-center gap-2 text-center${on ? " deal-card" : ""}`}
+                  style={on ? { ["--i" as string]: Math.min(i, 13) } : undefined}
+                >
+                  <span className="transition-transform duration-200 group-hover:-translate-y-1.5">
+                    <TarotFace card={c} size="sm" className="!h-[124px] !w-[78px] !text-[8.5px]" />
+                  </span>
+                  <span className="text-caption font-semibold">{c.name}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        );
+      })}
     </section>
   );
 }
