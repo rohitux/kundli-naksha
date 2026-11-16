@@ -10,6 +10,8 @@ import { type Lang, lp, tr } from "@/lib/site/lang";
 import { SIGN_SLUGS, SIGN_WESTERN } from "./site-chrome";
 
 const TONE_VAR = { good: "var(--mint)", mixed: "var(--sky)", careful: "var(--rose)" } as const;
+/** Same hues, dark enough to pass AA as text on a light surface. Fills keep TONE_VAR. */
+const TONE_INK = { good: "var(--mint-ink)", mixed: "var(--sky-ink)", careful: "var(--rose-ink)" } as const;
 const TONE_WORD = { good: { en: "A good day", hi: "अच्छा दिन" }, mixed: { en: "A mixed day", hi: "मिला-जुला दिन" }, careful: { en: "Go gently", hi: "संभलकर चलें" } } as const;
 const ORD = (n: number) => `${n}${n === 1 ? "st" : n === 2 ? "nd" : n === 3 ? "rd" : "th"}`;
 const SWATCH: Record<string, string> = { Orange: "#f59e0b", White: "#f5f5f4", Red: "#ef4444", Green: "#22c55e", Yellow: "#facc15", "Light pink": "#f9a8d4", "Dark blue": "#1e3a8a" };
@@ -37,7 +39,7 @@ export function RashifalSummary({ f, lang = "en" }: { f: SignForecast; lang?: La
   return (
     <Link
       href={`${lp(lang)}/rashifal/${SIGN_SLUGS[f.sign]}`}
-      style={{ ["--tone" as string]: TONE_VAR[f.tone] }}
+      style={{ ["--tone" as string]: TONE_VAR[f.tone], ["--tone-ink" as string]: TONE_INK[f.tone] }}
       className="tool-card surface group flex flex-col gap-4 rounded-[26px] p-5"
       data-tone={f.tone}
     >
@@ -51,7 +53,7 @@ export function RashifalSummary({ f, lang = "en" }: { f: SignForecast; lang?: La
       </div>
       <p className="line-clamp-2 text-body-sm text-ink-2">{hi ? f.headline.hi : f.headline.en}</p>
       <p className="mt-auto flex items-center justify-between text-caption font-semibold">
-        <span style={{ color: "var(--tone)" }}>{TONE_WORD[f.tone][lang]}</span>
+        <span style={{ color: "var(--tone-ink)" }}>{TONE_WORD[f.tone][lang]}</span>
         <span className="tool-arrow text-ink-3" aria-hidden>
           →
         </span>
@@ -97,7 +99,7 @@ export function RashifalDetail({ f, lang = "en" }: { f: SignForecast; lang?: Lan
           <ScoreRing score={f.score} tone={f.tone} size={112} stroke={10} />
         </div>
         <div>
-          <p className="text-micro font-semibold tracking-wide uppercase" style={{ color: TONE_VAR[f.tone] }}>
+          <p className="text-micro font-semibold tracking-wide uppercase" style={{ color: TONE_INK[f.tone] }}>
             {TONE_WORD[f.tone][lang]} · {f.score}/100
           </p>
           <p className="mt-2 text-title-2 leading-snug">{hi ? f.headline.hi : f.headline.en}</p>
@@ -113,13 +115,13 @@ export function RashifalDetail({ f, lang = "en" }: { f: SignForecast; lang?: Lan
           const Icon = AREA_ICON[k];
           const t = tone(a.score);
           return (
-            <section key={k} className="surface flex flex-col rounded-[26px] p-5" style={{ ["--tone" as string]: TONE_VAR[t] }}>
+            <section key={k} className="surface flex flex-col rounded-[26px] p-5" style={{ ["--tone" as string]: TONE_VAR[t], ["--tone-ink" as string]: TONE_INK[t] }}>
               <div className="flex items-center gap-3">
-                <span className="grid size-11 shrink-0 place-items-center rounded-[14px]" style={{ background: "color-mix(in oklab, var(--tone) 16%, transparent)", color: "var(--tone)" }}>
+                <span className="grid size-11 shrink-0 place-items-center rounded-[14px]" style={{ background: "color-mix(in oklab, var(--tone) 16%, transparent)", color: "var(--tone-ink)" }}>
                   <Icon className="size-5" aria-hidden />
                 </span>
                 <h2 className="min-w-0 flex-1 text-title-3">{label}</h2>
-                <span className="text-title-3 tnum" style={{ color: "var(--tone)" }}>
+                <span className="text-title-3 tnum" style={{ color: "var(--tone-ink)" }}>
                   {a.score}
                 </span>
               </div>

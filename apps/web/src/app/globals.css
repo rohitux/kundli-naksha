@@ -55,6 +55,21 @@
   --shadow-md: 0 1px 2px rgb(16 17 30 / 0.04), 0 12px 32px -12px rgb(16 17 30 / 0.16);
   --shadow-lg: 0 2px 6px rgb(16 17 30 / 0.05), 0 28px 60px -20px rgb(16 17 30 / 0.28);
   --aurora-opacity: 0.55;
+
+  /* Text-safe accents. The brand colours are tuned as fills; as small text on
+     a light surface they fail WCAG AA (violet 3.16, mint 1.93, sun 1.63 against
+     our lightest-but-not-white card). These are the same hues darkened until
+     they clear 4.5:1 on both white and our darkest light surface. Fills keep
+     the bright originals. Redefined under [data-theme="dark"], so a dark panel
+     nested in a light page gets the bright colour back by inheritance. */
+  --violet-ink: #5742ff;
+  --mint-ink: #1c7348;
+  --rose-ink: #c90e47;
+  --coral-ink: #c32d00;
+  --sun-ink: #8b5c06;
+  --sky-ink: #076d9a;
+  --blue-ink: #0453ff;
+  --teal-ink: #0b7263;
 }
 
 /* Dark */
@@ -105,6 +120,16 @@
   --shadow-md: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 20px 40px -20px rgb(0 0 0 / 0.7);
   --shadow-lg: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 30px 70px -25px rgb(0 0 0 / 0.85);
   --aurora-opacity: 0.9;
+
+  /* On dark the brand colours already clear AA, so text uses them unchanged. */
+  --violet-ink: var(--violet);
+  --mint-ink: var(--mint);
+  --rose-ink: var(--rose);
+  --coral-ink: var(--coral);
+  --sun-ink: var(--sun);
+  --sky-ink: var(--sky);
+  --blue-ink: var(--blue);
+  --teal-ink: var(--teal);
 }
 
 @theme inline {
@@ -1154,9 +1179,23 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
 .card-fan .fan-card:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 0.9em; }
 @keyframes fan-in { from { opacity: 0; transform: translateX(-50%) rotate(0deg) translateY(20px); } }
 
+/* Accent text uses the text-safe ramp, not the fill colour. These override the
+   generated text-* utilities: unlayered rules beat Tailwind's @layer utilities,
+   and because the value is a custom property it re-resolves inside any nested
+   [data-theme="dark"] panel. Background and border utilities are untouched, so
+   fills keep the brand colours. */
+.text-violet { color: var(--violet-ink); }
+.text-mint { color: var(--mint-ink); }
+.text-rose { color: var(--rose-ink); }
+.text-coral { color: var(--coral-ink); }
+.text-sun { color: var(--sun-ink); }
+.text-sky { color: var(--sky-ink); }
+.text-blue { color: var(--blue-ink); }
+.text-teal { color: var(--teal-ink); }
+
 /* Tarot surfaces follow the theme. Gold is the deck's colour in the dark, but
    gold on a white page is washed out, so the accent becomes violet in light. */
-:root { --tarot-accent: var(--violet); --tarot-accent-ink: #ffffff; --tarot-rim: var(--line-2); }
+:root { --tarot-accent: var(--violet-ink); --tarot-accent-ink: #ffffff; --tarot-rim: var(--line-2); }
 [data-theme="dark"] { --tarot-accent: #f5c451; --tarot-accent-ink: #2a1a05; --tarot-rim: rgb(245 196 81 / 0.16); }
 
 /* Spread picker tiles. The clip-path keeps the sides and bottom square to the
@@ -1399,6 +1438,14 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
     --text: #0d0e16;
     --text-2: rgb(48 49 66 / 0.86);
     --text-3: rgb(48 49 66 / 0.74);
+    --violet-ink: #5742ff;
+    --mint-ink: #1c7348;
+    --rose-ink: #c90e47;
+    --coral-ink: #c32d00;
+    --sun-ink: #8b5c06;
+    --sky-ink: #076d9a;
+    --blue-ink: #0453ff;
+    --teal-ink: #0b7263;
     --line: rgb(16 17 30 / 0.12);
     --line-2: rgb(16 17 30 / 0.18);
     --chart-bg: #ffffff;

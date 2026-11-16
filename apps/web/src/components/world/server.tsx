@@ -102,6 +102,8 @@ async function horoscopeToday() {
 
 const longDate = (date: string) => new Intl.DateTimeFormat("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
 const TONE = { good: "var(--mint)", mixed: "var(--sun)", careful: "var(--coral)" } as const;
+/** Text-safe twins of TONE: the badge keeps the bright fill, the digits darken. */
+const TONE_INK = { good: "var(--mint-ink)", mixed: "var(--sun-ink)", careful: "var(--coral-ink)" } as const;
 
 function SignStripW({ current }: { current?: number }) {
   return (
@@ -172,7 +174,7 @@ export async function HoroscopeIndexBody() {
                   <span className="block text-title-3">{s.name}</span>
                   <span className="block text-caption text-ink-3">{s.dates}</span>
                 </span>
-                <span className="rounded-full px-2.5 py-1 text-caption font-bold tabular-nums" style={{ background: `color-mix(in oklab, ${TONE[f.tone]} 18%, transparent)`, color: TONE[f.tone] }}>
+                <span className="rounded-full px-2.5 py-1 text-caption font-bold tabular-nums" style={{ background: `color-mix(in oklab, ${TONE[f.tone]} 18%, transparent)`, color: TONE_INK[f.tone] }}>
                   {f.score}
                 </span>
               </span>
@@ -392,10 +394,10 @@ export function AngelBody({ slug }: { slug: string }) {
       </PageIntro>
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         {[
-          ["Love and relationships", a.love, "var(--rose)"],
-          ["Career and money", a.career, "var(--mint)"],
-          ["Twin flame", a.twinFlame, "var(--violet)"],
-          ["What to do next", a.action, "var(--sun)"],
+          ["Love and relationships", a.love, "var(--rose-ink)"],
+          ["Career and money", a.career, "var(--mint-ink)"],
+          ["Twin flame", a.twinFlame, "var(--violet-ink)"],
+          ["What to do next", a.action, "var(--sun-ink)"],
         ].map(([t, b, c]) => (
           <Card key={t}>
             <p className="text-micro font-semibold tracking-wide uppercase" style={{ color: c }}>
