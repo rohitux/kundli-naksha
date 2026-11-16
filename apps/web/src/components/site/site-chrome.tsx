@@ -5,7 +5,7 @@ import { AppPromo } from "./promo";
 import { SiteNav } from "./site-nav";
 import { CITIES } from "@/lib/site/cities";
 import { REPORTS } from "@/lib/reports/catalog";
-import { ldJson } from "@/lib/site/seo";
+import { breadcrumbLd, ldJson } from "@/lib/site/seo";
 
 
 export { hiHref, type SiteTool, toneOf, TOOLS } from "@/lib/site/tools-data";
@@ -37,6 +37,11 @@ export function ToolCard({ t, lang = "en", compact = false }: { t: SiteTool; lan
 
 /** Page wrapper for public pages: background, header, breadcrumbs, footer. */
 export function SitePage({ children, crumbs, jsonLd, alternate, lang = "en", appPromo = true }: { children: ReactNode; crumbs?: Array<{ name: string; href: string }>; jsonLd?: unknown[]; alternate?: { href: string; label: string }; lang?: "en" | "hi"; appPromo?: boolean }) {
+  const hasOwnCrumbLd = (jsonLd ?? []).some((d) => (d as { "@type"?: string } | null)?.["@type"] === "BreadcrumbList");
+  const autoCrumbLd =
+    crumbs?.length && !hasOwnCrumbLd
+      ? breadcrumbLd([{ name: lang === "hi" ? "होम" : "Home", path: lang === "hi" ? "/hi" : "/" }, ...crumbs.map((c) => ({ name: c.name, path: c.href }))])
+      : null;
   return (
     <div className="relative min-h-dvh overflow-x-clip bg-bg">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(60%_60%_at_20%_0%,color-mix(in_oklab,var(--violet)_26%,transparent),transparent),radial-gradient(50%_50%_at_90%_10%,color-mix(in_oklab,var(--sky)_18%,transparent),transparent)]" aria-hidden />
@@ -68,6 +73,11 @@ export function SitePage({ children, crumbs, jsonLd, alternate, lang = "en", app
       </main>
       <SiteFooter lang={lang} />
       {jsonLd?.map((d, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(d) }} />)}
+      {/* The visual breadcrumb and its schema used to be passed separately, so
+          they drifted: 14 pages rendered crumbs, only 9 described them. This
+          derives the schema from the crumbs actually on the page, unless the
+          page already supplied its own BreadcrumbList. */}
+      {autoCrumbLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(autoCrumbLd) }} /> : null}
     </div>
   );
 }

@@ -1,8 +1,13 @@
 import { SiteFooter } from "@/components/site/site-chrome";
 import { SiteNav } from "@/components/site/site-nav";
 import { Aurora, GlassIcon, type GlassIconName } from "@/components/ui/primitives";
+import { pageMeta } from "@/lib/site/seo";
 
-export const metadata = { title: "About, methodology and credits", description: "How Kundli Naksha calculates Kundlis, which conventions it uses, and the open data and software it relies on." };
+export const metadata = pageMeta({
+  title: "About, methodology and credits",
+  description: "How Kundli Naksha calculates Kundlis, which conventions it uses, and the open data and software it relies on.",
+  path: "/about",
+});
 
 const ROWS: Array<[GlassIconName, string, string]> = [
   ["transit", "Zodiac", "Sidereal. Default ayanamsha Lahiri (Chitrapaksha); Raman and Krishnamurti available. Ayanamsha includes nutation, matching Swiss Ephemeris."],

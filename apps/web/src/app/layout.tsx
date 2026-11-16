@@ -58,7 +58,7 @@ export const viewport: Viewport = {
 };
 
 // Resolve theme and language before first paint so nothing flashes.
-const bootScript = `(function(){var d=document.documentElement;var t='system';try{t=localStorage.getItem('naksha-theme')||'system'}catch(e){}var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);d.dataset.theme=dark?'dark':'light';try{var l=localStorage.getItem('naksha-locale');if(l)d.lang=l}catch(e){}})();`;
+const bootScript = `(function(){var d=document.documentElement;var t='system';try{t=localStorage.getItem('naksha-theme')||'system'}catch(e){}var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);d.dataset.theme=dark?'dark':'light';d.lang=location.pathname==='/hi'||location.pathname.indexOf('/hi/')===0?'hi':'en';try{var l=localStorage.getItem('naksha-locale');if(l)d.lang=l}catch(e){}})();`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
