@@ -46,7 +46,7 @@ export function SitePage({ children, crumbs, jsonLd, alternate, lang = "en", app
           <nav aria-label="Breadcrumb" className="mt-6 text-caption text-ink-3">
             <ol className="flex flex-wrap items-center gap-1.5">
               <li>
-                <Link href={lang === "hi" ? "/hi" : "/"} className="hover:text-ink">
+                <Link href={lang === "hi" ? "/hi" : "/"} className="inline-flex min-h-6 items-center hover:text-ink">
                   {lang === "hi" ? "होम" : "Home"}
                 </Link>
               </li>
@@ -56,7 +56,7 @@ export function SitePage({ children, crumbs, jsonLd, alternate, lang = "en", app
                 return (
                   <li key={`${i}-${c.href}`} className="flex items-center gap-1.5">
                     <span aria-hidden>›</span>
-                    {here ? <span className={i === crumbs.length - 1 ? "text-ink-2" : undefined}>{c.name}</span> : <Link href={c.href} className="hover:text-ink">{c.name}</Link>}
+                    {here ? <span className={i === crumbs.length - 1 ? "text-ink-2" : undefined}>{c.name}</span> : <Link href={c.href} className="inline-flex min-h-6 items-center hover:text-ink">{c.name}</Link>}
                   </li>
                 );
               })}
@@ -202,10 +202,10 @@ export function SiteFooter({ lang = "en" }: { lang?: "en" | "hi" }) {
         {cols.map((c) => (
           <div key={c.title}>
             <p className="text-body-sm font-semibold">{c.title}</p>
-            <ul className="mt-3 flex flex-col gap-1.5">
+            <ul className="mt-2 flex flex-col gap-0.5">
               {c.links.map(([href, label]) => (
                 <li key={href}>
-                  <Link href={href} className="text-caption text-ink-2 hover:text-ink">
+                  <Link href={href} className="inline-flex min-h-7 items-center text-caption text-ink-2 hover:text-ink">
                     {label}
                   </Link>
                 </li>

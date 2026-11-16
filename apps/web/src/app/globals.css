@@ -26,7 +26,7 @@
 
   --text: #0d0e16;
   --text-2: rgb(48 49 66 / 0.82);
-  --text-3: rgb(48 49 66 / 0.68);
+  --text-3: rgb(48 49 66 / 0.74); /* 0.68 failed WCAG AA (4.11-4.46) on our light surfaces */
   --line: rgb(16 17 30 / 0.07);
   --line-2: rgb(16 17 30 / 0.12);
 
@@ -76,7 +76,7 @@
 
   --text: #f4f4f8;
   --text-2: rgb(232 232 245 / 0.74);
-  --text-3: rgb(232 232 245 / 0.56);
+  --text-3: rgb(232 232 245 / 0.62); /* 0.56 gave 4.4 on --card-3 */
   --line: rgb(255 255 255 / 0.07);
   --line-2: rgb(255 255 255 / 0.12);
 
@@ -1398,7 +1398,7 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
     --fill-2: rgb(16 17 30 / 0.09);
     --text: #0d0e16;
     --text-2: rgb(48 49 66 / 0.86);
-    --text-3: rgb(48 49 66 / 0.7);
+    --text-3: rgb(48 49 66 / 0.74);
     --line: rgb(16 17 30 / 0.12);
     --line-2: rgb(16 17 30 / 0.18);
     --chart-bg: #ffffff;
