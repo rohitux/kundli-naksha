@@ -55,7 +55,7 @@ export function SpreadPicker({ value, onChange }: { value: string; onChange: (id
             className={["spread-tile group text-left", on ? "is-on" : ""].join(" ")}
           >
             {on ? (
-              <span className="absolute top-3 right-3 z-2 grid size-5 place-items-center rounded-full bg-[#f5c451] text-[#2a1a05]" aria-hidden>
+              <span className="absolute right-3 bottom-3 z-2 grid size-5 place-items-center rounded-full bg-[var(--tarot-accent)] text-[var(--tarot-accent-ink)]" aria-hidden>
                 <Check className="size-3.5" strokeWidth={3} />
               </span>
             ) : null}

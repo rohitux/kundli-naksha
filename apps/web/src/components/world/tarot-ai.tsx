@@ -73,7 +73,7 @@ export function TarotAiReading({ cards, spread, question }: { cards: Drawn[]; sp
   if (state === "off" || state === "checking") return null;
 
   return (
-    <div className="rounded-2xl border border-[rgb(245_196_81/0.22)] bg-[rgb(18_11_48/0.4)] p-5">
+    <div className="tarot-ai-panel">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           <Sparkles className="size-5 text-violet" aria-hidden />

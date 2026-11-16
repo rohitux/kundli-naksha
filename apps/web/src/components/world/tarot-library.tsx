@@ -25,31 +25,12 @@ export function TarotLibrary() {
     <section className="mt-10">
       {/* The rail: one rounded well holding the five pills, gold hairline. */}
       <div className="flex justify-center">
-        <div
-          role="tablist"
-          aria-label="Filter the deck by suit"
-          className="inline-flex max-w-full flex-wrap justify-center gap-1 rounded-full border border-[rgb(245_196_81/0.28)] bg-[rgb(18_11_48/0.55)] p-1.5"
-        >
-          {GROUPS.map((g) => {
-            const on = g.id === suit;
-            return (
-              <button
-                key={g.id}
-                type="button"
-                role="tab"
-                aria-selected={on}
-                onClick={() => setSuit(g.id)}
-                className={[
-                  "pressable inline-flex h-10 items-center rounded-full px-4 text-body-sm font-semibold transition-colors",
-                  on
-                    ? "bg-[linear-gradient(180deg,#f7d98a,#e0ab49)] text-[#2a1a05] shadow-[0_2px_10px_-2px_rgb(245_196_81/0.6)]"
-                    : "border border-[rgb(245_196_81/0.22)] text-ink-2 hover:text-ink",
-                ].join(" ")}
-              >
-                {g.name}
-              </button>
-            );
-          })}
+        <div role="tablist" aria-label="Filter the deck by suit" className="tarot-rail">
+          {GROUPS.map((g) => (
+            <button key={g.id} type="button" role="tab" aria-selected={g.id === suit} onClick={() => setSuit(g.id)} className="tarot-pill pressable text-body-sm">
+              {g.name}
+            </button>
+          ))}
         </div>
       </div>
 
