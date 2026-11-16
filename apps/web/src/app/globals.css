@@ -1154,6 +1154,51 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
 .card-fan .fan-card:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 0.9em; }
 @keyframes fan-in { from { opacity: 0; transform: translateX(-50%) rotate(0deg) translateY(20px); } }
 
+/* Spread picker tiles. The clip-path keeps the sides and bottom square to the
+   rounded edge while leaving the top open, so the mini cards can lift past it
+   on hover without escaping the tile anywhere else. */
+.spread-tile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 7.5rem;
+  border-radius: 1.25rem;
+  overflow: visible;
+  clip-path: inset(-28% 0% 0% 0% round 1.25rem);
+  background:
+    radial-gradient(120% 100% at 100% 0%, rgb(167 139 250 / 0.18), transparent 60%),
+    linear-gradient(150deg, rgb(32 21 72 / 0.9), rgb(18 11 48 / 0.9));
+  box-shadow: inset 0 0 0 1px rgb(245 196 81 / 0.16);
+  transition: box-shadow 220ms var(--ease-out), transform 220ms var(--ease-out), background 220ms var(--ease-out);
+}
+.spread-tile:hover,
+.spread-tile:focus-visible { transform: translateY(-3px); box-shadow: inset 0 0 0 1px rgb(245 196 81 / 0.38); }
+.spread-tile:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.spread-tile.is-on {
+  background:
+    radial-gradient(120% 100% at 100% 0%, rgb(167 139 250 / 0.3), transparent 60%),
+    linear-gradient(150deg, rgb(46 30 96 / 0.95), rgb(24 15 62 / 0.95));
+  box-shadow: inset 0 0 0 1px rgb(245 196 81 / 0.62), 0 10px 26px -14px rgb(245 196 81 / 0.5);
+}
+
+.spread-mini { position: relative; width: 122px; height: 92px; flex: none; margin-right: 0.85rem; }
+/* On a narrow phone the art well gives way before the words do. */
+@media (max-width: 400px) { .spread-mini { width: 92px; height: 78px; margin-right: 0.5rem; } }
+.spread-mini-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) translate(var(--x), var(--y)) rotate(var(--r));
+  transition: transform 320ms var(--ease-out);
+}
+.spread-tile:hover .spread-mini-card,
+.spread-tile:focus-visible .spread-mini-card,
+.spread-tile.is-on .spread-mini-card {
+  transform: translate(-50%, -50%) translate(calc(var(--x) * 1.42), calc((var(--y) * 1.25) - 7px)) rotate(calc(var(--r) * 1.55));
+}
+
 /* Cards deal onto the table: each one tips up from flat and settles, a beat
    after the one before it. --i is the card's index in the spread. */
 .deal-card {
@@ -1242,6 +1287,12 @@ button.flip-card:not(.is-flipped):hover { transform: translateY(-4px); transitio
 @media (prefers-reduced-motion: reduce) {
   .flip-card .flip-side { transition: none; }
   .card-fan .fan-card, .deal-card, .deck-shuffle .deck-card, .answer-stamp, .meter-fill, .num-medallion, .step-chip, .letter-tile, .animal-medal, .passport-stamp.is-stamped, .loshu-cell, .chart-wheel .wheel-planet, .hd-center, .flip-card.is-flipped .tarot-face { animation: none; }
+  /* The spread tiles still change state, they just stop moving to do it. */
+  .spread-tile, .spread-mini-card { transition: none; }
+  .spread-tile:hover, .spread-tile:focus-visible { transform: none; }
+  .spread-tile:hover .spread-mini-card, .spread-tile:focus-visible .spread-mini-card, .spread-tile.is-on .spread-mini-card {
+    transform: translate(-50%, -50%) translate(var(--x), var(--y)) rotate(var(--r));
+  }
   .chart-wheel .aspect-line { animation: none; stroke-dashoffset: 0; }
 }
 

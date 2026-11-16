@@ -6,8 +6,9 @@ import { useEffect, useMemo, useState } from "react";
 import { useNow } from "@/lib/use-now";
 import { Input } from "@/components/ui/primitives";
 import { DECK, type Drawn, draw, hashString, seeded, SPREADS, SUIT_INFO, type YesNo } from "@/lib/world/tarot";
-import { Chip, Eyebrow, Headline, ShareButton, useStamp, WPanel } from "./kit";
+import { Eyebrow, Headline, ShareButton, useStamp, WPanel } from "./kit";
 import { TarotAiReading } from "./tarot-ai";
+import { SpreadPicker } from "./tarot-spreads";
 import { FlipCard, TarotBack } from "./tarot-card";
 
 const FAN = 15;
@@ -94,14 +95,7 @@ export function TarotReading() {
           <div className="flex flex-col gap-5">
             <div>
               <Eyebrow>1 · Choose a spread</Eyebrow>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {SPREADS.map((s) => (
-                  <Chip key={s.id} active={s.id === spreadId} onClick={() => setSpreadId(s.id)}>
-                    {s.name}
-                  </Chip>
-                ))}
-              </div>
-              <p className="mt-2 text-body-sm text-ink-2">{spread.blurb}</p>
+              <SpreadPicker value={spreadId} onChange={setSpreadId} />
             </div>
             <div>
               <Eyebrow>2 · Hold a question in mind (optional)</Eyebrow>
