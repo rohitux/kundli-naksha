@@ -41,6 +41,8 @@ Written 12 Nov 2026. Start here to pick up where we left off. Related docs:
 
 ## 2. Roadmap
 
+> Competitor work: `docs/14-melooha-teardown.md` tears down Melooha (AI Vedic astrology, Razorpay, ₹9,499 flagship, India plus diaspora) and sets out a phased plan — pricing ceiling, credit packs, intent-named reports, funnelling the free tools into the AI, and USD for the diaspora. Phase 0 there is the same Razorpay blocker listed in section 3 below.
+
 ### Phase 1: start earning and growing (next 2–3 weeks)
 
 | # | Task | Why | Status |
@@ -83,7 +85,7 @@ Written 12 Nov 2026. Start here to pick up where we left off. Related docs:
 - [ ] Create a **Razorpay** account and complete business KYC. Needed for Kundli Pro *and* for the five report payment pages (each payment page's success redirect must be `https://kundlinaksha.com/reports/thank-you?r=<report-slug>`; then set `NEXT_PUBLIC_REPORT_CHECKOUT_MARRIAGE`, `_CAREER`, `_YEAR`, `_BABY` and `_WEDDING` in Amplify).
 - [ ] Optional: name a real **Jyotish reviewer** for the editorial policy page.
 - [ ] Later: recruit one or two real astrologers for Phase 3.
-- [ ] Optional: set `ANTHROPIC_API_KEY` in Amplify to switch on the AI palm-photo reading (without it, the guided questions still work).
+- [ ] Optional: set `ANTHROPIC_API_KEY` in Amplify to switch on the AI palm-photo reading **and the AI tarot reading** (without it both are simply absent; the guided palm questions and the per-card tarot meanings still work).
 
 ---
 
