@@ -42,6 +42,7 @@ Written 12 Nov 2026. Start here to pick up where we left off. Related docs:
 ## 2. Roadmap
 
 > Competitor work: `docs/14-melooha-teardown.md` tears down Melooha (AI Vedic astrology, Razorpay, ₹9,499 flagship, India plus diaspora) and sets out a phased plan — pricing ceiling, credit packs, intent-named reports, funnelling the free tools into the AI, and USD for the diaspora. Phase 0 there is the same Razorpay blocker listed in section 3 below.
+> Interaction and retention: `docs/15-engagement-features.md` benchmarks Co–Star, CHANI, The Pattern, Sanctuary, AstroSage and align27 on shipped features and store data, lists what we already have (interactive chart, passport stamps, streaks, profiles, PWA manifest) and what we do not. The two to build first are a personal verdict on today and push notifications — we compute the panchang and dasha data for it already and have no way to deliver it.
 
 ### Phase 1: start earning and growing (next 2–3 weeks)
 
